@@ -411811,5 +411811,76 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson": {
+  "title_ko": "스톡홀름 테겔바켄의 키오스크, 도시의 틈을 잇는 공공의 결절점",
+  "summary_ko": "스웨덴 스톡홀름 쿵스홀멘 지구에 위치한 테겔바켄 키오스크는 디넬요한손(DinellJohansson)이 설계한 소규모 상업 건축물이다. 단순한 판매 시설을 넘어 두 개의 녹지 광장과 재정비된 부두를 연결하며, 수변 공간의 공공성을 확보하는 거점으로 작동한다. 스톡홀름시와 협력하여 공공 보행 동선과 외부 좌석을 통합적으로 배치했다.",
+  "lens": "상업 시설을 도시의 인프라로 격상시켜, 파편화된 수변 광장과 보행로를 하나의 공공적 시노그래피로 묶어낸다.",
+  "why_now": "도시 개발이 획일적인 대규모 단지 위주로 흐르는 가운데, 점 단위의 개입으로 공공 공간의 밀도를 높이는 미세 건축의 가치가 재조명된다.",
+  "mechanism": "키오스크를 중심축으로 삼아 주변의 녹지 광장과 수변 부두를 동선으로 연결하고, 외부 좌석을 배치하여 상업 시설의 문턱을 낮추는 사회적 시노그래피를 구현했다.",
+  "sensory": "수변의 차가운 물성과 공원의 녹색 식생이 대비되며, 키오스크의 구조물은 도시의 입구에서 시각적 쉼표 역할을 수행한다.",
+  "transfer": "상업 시설을 설계할 때 건물의 외벽을 경계로 삼지 말고, 외부 좌석과 조경을 연장하여 도시의 보행 흐름을 내부로 유도하는 동선 설계를 적용한다.",
+  "context": "디넬요한손은 스톡홀름의 일상적 가판대를 영구적 건축 언어로 치환하는 작업을 지속해 왔다. 이들은 과거 폴크스 후스 리노베이션에서 보여준 원형 보존의 태도처럼, 이번 프로젝트에서도 도시의 맥락을 훼손하지 않는 최소한의 개입으로 공공성을 확보한다.",
+  "findings": [
+   {
+    "text": "디넬요한손은 스톡홀름 프리드헴스플란에서 상인의 활동을 존중하며 가판대를 영구적 건축물로 설계한 바 있다.",
+    "s": 2,
+    "quote": "도시의 일상적 풍경을 구성하는 가판대를 단순한 가설물이 아닌, 특정 장소의 시간과 상인의 활동을 존중하는 영구적 건축 언어로 치환했다."
+   }
+  ],
+  "keywords": [
+   "디넬요한손",
+   "스톡홀름",
+   "공공 공간",
+   "소규모 건축",
+   "도시 재생"
+  ],
+  "evidence": "The Kiosk on Tegelbacken creates entirely new public spaces in the heart of the city",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "소규모 상업 건축이 도시 공공 공간과 결합하는 구체적인 방식과 스튜디오의 일관된 건축 철학이 잘 드러나 있다.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson",
+  "original_title": "Kiosk Tegelbacken  / DinellJohansson",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1318,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 01:51",
+  "research": {
+   "entities": [
+    "DinellJohansson",
+    "Kalle Dinell",
+    "Morten Johansson",
+    "AJ Landskap",
+    "Kiosk Tegelbacken"
+   ],
+   "questions": [
+    "Tegelbacken 지역의 도시 재생 프로젝트에서 이 키오스크가 수행하는 구체적인 역할은 무엇인가요?",
+    "DinellJohansson 스튜디오가 공공 공간과 상업 시설을 결합할 때 중점을 두는 건축적 철학은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스웨덴 폴크스 후스의 복원, 근대 건축의 원형을 보존하는 태도",
+     "url": "https://www.archdaily.com/1185028/house-of-people-dinelljohansson"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스톡홀름 프리드헴스플란의 과일 가판대, 일상의 리듬을 담는 최소한의 건축",
+     "url": "https://www.archdaily.com/1184972/fruit-stand-in-fridhemsplan-dinelljohansson"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 535
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
