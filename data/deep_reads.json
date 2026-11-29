@@ -412313,5 +412313,290 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/christopher-dresser-guide": {
+  "title_ko": "산업의 뼈대와 식물의 기하학: 크리스토퍼 드레서의 디자인 미학",
+  "summary_ko": "영국 최초의 산업 디자이너 크리스토퍼 드레서는 식물학적 지식을 바탕으로 자연을 기하학적으로 추상화하여 대량 생산 가능한 생활 기물을 설계했다. 그는 일본의 비대칭적 미학을 수용하고 유리와 금속의 물성을 강조하며 장식적 공예를 산업적 표준으로 격상했다. 현재 슬리포드 허브(Hub)에서 그의 공공 전시가 진행 중이다.",
+  "lens": "자연의 유기적 형태를 엄격한 기하학적 질서로 환원하여, 대량 생산되는 공산품에 지적인 긴장감을 부여한다.",
+  "why_now": "수공예에 천착하던 윌리엄 모리스와 달리, 드레서는 제조 공정과 디자인의 결합을 꾀했다. 이는 디지털 제조가 일상이 된 오늘날, 생산 방식을 디자인의 핵심 요소로 인식하게 한다.",
+  "mechanism": "식물의 구조를 분석해 반복 가능한 모티프로 치환하고, 유리의 용융 상태를 인위적으로 보존해 재료 본연의 물리적 성질을 드러내는 방식을 취한다.",
+  "sensory": "금속의 차갑고 날카로운 실루엣과 유리의 유동적인 질감이 대조를 이룬다. 반복적인 기하학적 패턴은 시각적 리듬감을 극대화한다.",
+  "transfer": "제품의 실루엣을 결정할 때 식물의 단면이나 구조를 기하학적으로 단순화하여 콘티에 적용한다. 금속 기물의 경우 분할된 면의 반복을 통해 시각적 무게감을 조절하는 연출이 유효하다.",
+  "context": "윌리엄 모리스가 수공예의 가치를 옹호하며 중세적 장식성을 복원하려 했던 것과 달리, 드레서는 산업 생산의 효율성과 정밀함을 디자인의 본질로 보았다. 이는 RE:COLLECTION에서 다룬 윌리엄 모리스의 텍스타일 패턴이나 역사적 건물 개조 사례와는 대조되는 산업적 근대성의 기원을 보여준다.",
+  "findings": [
+   {
+    "text": "크리스토퍼 드레서는 미학 운동의 핵심 인물이었으며 현대 스타일의 주요 기여자였다.",
+    "s": 1,
+    "quote": "He was a pivotal figure in the Aesthetic Movement and a major contributor to the allied Anglo-Japanese or Modern Style"
+   }
+  ],
+  "keywords": [
+   "산업 디자인",
+   "기하학적 추상",
+   "대량 생산",
+   "물성 연구"
+  ],
+  "evidence": "Dresser was all for design and manufacturing working together.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "산업 디자인의 기원으로서 드레서의 방법론을 기술과 물성 측면에서 구체적으로 분석하고 현대적 연출로 연결했다.",
+  "v": 2,
+  "url": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide",
+  "original_title": "Discover Christopher Dresser, Britain's first industrial designer",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 5881,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 19:49",
+  "research": {
+   "entities": [
+    "Christopher Dresser",
+    "William Morris",
+    "Elkington & Co",
+    "Tiffany & Co.",
+    "Alessi"
+   ],
+   "questions": [
+    "크리스토퍼 드레서가 일본 여행을 통해 얻은 디자인적 영감과 그것이 그의 작품에 어떻게 반영되었나요?",
+    "윌리엄 모리스의 수공예 중심 디자인 철학과 크리스토퍼 드레서의 산업 디자인 접근 방식은 어떤 차이가 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Christopher Dresser",
+     "url": "https://en.wikipedia.org/wiki/Christopher%20Dresser"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "William Morris",
+     "url": "https://en.wikipedia.org/wiki/William%20Morris"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "공간의 깊이를 조절하는 아홉 가지 역동적 표면의 미학",
+     "url": "https://www.dezeen.com/2026/09/25/surfaces-tiles-wallpaper-dezeen-showroom/"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "티파니 블루를 천장에 쏟다: 코스타메사의 블루 박스 카페",
+     "url": "https://design-milk.com/tiffany-blue-box-cafe-south-coast-plaza/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에든버러의 역사적 건축과 공예를 품은 11개의 공간",
+     "url": "https://www.architecturaldigest.com/story/best-edinburgh-airbnbs"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chars": 2513
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/art/exhibitions-shows/leonard-baby-paints-anna-nicole-smith-miami-art-week": {
+  "title_ko": "레오나드 베이비가 재구성한 애나 니콜 스미스: 남성적 시선과 퀴어적 욕망의 교차",
+  "summary_ko": "미국 작가 레오나드 베이비는 마이애미 아트 위크에서 플레이보이와 협업하여 애나 니콜 스미스를 주제로 한 회화 연작을 선보인다. 그는 엄격한 종교적 환경에서 성장한 개인적 경험을 바탕으로, 대중문화의 아이콘이자 성적 대상화의 정점에 섰던 스미스의 이미지를 퀴어적 시선으로 재해석한다. 이번 전시는 인물을 향한 관음적 욕망을 넘어, 대상과 동일시하려는 작가의 내면적 열망을 담아낸다.",
+  "lens": "관음적 남성 시선의 전형인 플레이보이 화보를 퀴어적 동일시의 도구로 전유하여, 타자를 소유하는 대신 타자가 되고자 하는 역설적 에로티시즘을 구축한다.",
+  "why_now": "성적 담론이 과잉된 시대에, 종교적 억압과 대중적 소비 사이에서 소모된 신체를 퀴어적 감각으로 복원하여 주체성을 회복하려는 시도다.",
+  "mechanism": "스미스의 화보 이미지를 회화적 물성으로 옮기며, 그가 카메라를 응시하는 방식에 담긴 권력 역학을 작가의 개인적 서사와 결합해 재배치한다.",
+  "sensory": "화려한 글래머 이미지 이면에 숨겨진 취약성과 비정형적인 인간적 불안이 붓질의 질감과 색채를 통해 스펙터클한 스케일로 드러난다.",
+  "transfer": "인물을 촬영하거나 묘사할 때, 렌즈 너머의 대상과 거리를 두는 대신 대상의 욕망을 내면화하는 시점을 고정하여 피사체와의 심리적 거리감을 재설계한다.",
+  "context": "레오나드 베이비는 이전 작업에서 복음주의 가정 내 퀴어성과 여성성 금지의 결과를 다루며 억압된 정체성을 탐구해 왔다. 애나 니콜 스미스는 1990년대 플레이보이 모델로 데뷔하여 대중문화의 아이콘이 되었으나 사후 비극적 서사로 소비되었던 인물이다. 이번 전시는 마이애미 아트 위크의 거점인 델라노 마이애미 비치에서 열리며, 최근 마이애미로 본사를 이전한 플레이보이 브랜드의 전략적 행보와 맞물린다.",
+  "findings": [
+   {
+    "text": "애나 니콜 스미스는 1992년 플레이보이 센터폴드로 모델 경력을 시작하여 1993년 올해의 플레이메이트로 선정되었다.",
+    "s": 2,
+    "quote": "Smith began her modeling career as a Playboy magazine centerfold in May 1992 and won the title of 1993 Playmate of the Year."
+   },
+   {
+    "text": "플레이보이는 2026년 본사를 로스앤젤레스에서 마이애미 비치로 이전하였다.",
+    "s": 3,
+    "quote": "In 2012 the magazine moved its headquarters to Los Angeles and then in 2026 to Miami Beach."
+   }
+  ],
+  "keywords": [
+   "레오나드 베이비",
+   "애나 니콜 스미스",
+   "퀴어적 시선",
+   "마이애미 아트 위크",
+   "플레이보이"
+  ],
+  "evidence": "The pictures might resemble the familiar male gaze, but the desire is coming from somewhere else. I'm not looking at Anna thinking I'd like to have her. I'm looking at Anna thinking I'd like to be her.",
+  "kind": "전시",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "작가의 퀴어 정체성과 피사체에 대한 해석이 명확하며, 마이애미 아트 위크라는 구체적 맥락과 결합해 시각적 연출의 방향성을 제시한다.",
+  "v": 2,
+  "url": "https://www.wallpaper.com/art/exhibitions-shows/leonard-baby-paints-anna-nicole-smith-miami-art-week",
+  "original_title": "‘What I love about the Playboy pictures is how much fun she seems to be having’: Leonard Baby paints Anna Nicole Smith",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3803,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 19:50",
+  "research": {
+   "entities": [
+    "Leonard Baby",
+    "Anna Nicole Smith",
+    "Playboy",
+    "Delano Miami Beach"
+   ],
+   "questions": [
+    "레오나드 베이비가 안나 니콜 스미스를 통해 탐구하고자 하는 '남성적 시선(male gaze)'과 '퀴어적 욕망'의 차이는 무엇인가?",
+    "작가가 안나 니콜 스미스의 이미지를 재해석하는 과정에서 종교적 배경과 퀴어 정체성이 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Delano Miami Beach",
+     "url": "https://delanohotels.com/miami-beach/"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Anna Nicole Smith",
+     "url": "https://en.wikipedia.org/wiki/Anna%20Nicole%20Smith"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Playboy",
+     "url": "https://en.wikipedia.org/wiki/Playboy"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "성적 자기 결정권의 공백, Z세대 여성의 솔로 섹스 리세션",
+     "url": "https://www.dazeddigital.com/life-culture/article/71287/1/why-arent-young-women-masturbating-playboy-sex-survey-wanking-gen-z?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=why-aren-t-young-women-wanking"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마이애미 아트 위크 2026: 도시를 무대로 한 감각적 실천",
+     "url": "https://www.wallpaper.com/design-interiors/design-miami-2026-things-to-see"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "chars": 4481
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/11/29/interiors-tartan-accents-lookbooks": {
+  "title_ko": "타탄 체크로 연출하는 겨울 인테리어의 시각적 무게감",
+  "summary_ko": "데진(Dezeen)의 최신 룩북은 바닥, 벽, 가구 커버에 타탄 체크무늬를 적용한 6가지 주거 및 숙박 공간을 조명한다. 스코틀랜드 전통 직물인 타탄은 빅토리아 시대에 크리스마스 및 여행지와 결합하며 대중화되었다. 바 형태의 공간부터 파리의 타운하우스까지 다양한 인테리어 사례가 소개된다.",
+  "lens": "타탄 패턴을 벽면과 가구 전체에 대담하게 밀어 넣고 질감의 밀도를 높여 공간의 무게 중심을 잡는다.",
+  "why_now": "연말 시즌을 맞아 전통적인 직물이 지닌 격식과 질감을 공간 설계에 적극적으로 이식하는 흐름이 나타난다.",
+  "mechanism": "수직과 수평의 선이 겹치는 격자 구조를 바닥 마감재, 벽면 패널, 의자 업홀스터리에 반복 배치하여 시각적 밀도를 높인다.",
+  "sensory": "녹색, 빨강, 회색 계열의 짙은 색조가 중첩되면서 공간 전체에 아늑하고 무게감 있는 밀도가 형성된다.",
+  "transfer": "공간의 한쪽 면에 대형 격자 패턴의 패브릭을 전면 시공하여 장면의 배경 무게감을 순식간에 높이는 셋업으로 활용한다.",
+  "context": "빅토리아 시대 여왕과 알프레트 공의 영향으로 스코틀랜드 문화와 크리스마스 전통이 대중화된 역사적 배경을 지닌다.",
+  "findings": [
+   {
+    "text": "빅토리아 여왕과 알프레트 공은 스코틀랜드 여행지에 대한 대중적 관심을 대중화시켰다.",
+    "s": 2,
+    "quote": "Victoria came north and was immediately captivated. The affection she had for the Scots from then on was to profoundly shape both her own life and that of the country she effectively adopted."
+   }
+  ],
+  "keywords": [
+   "타탄체크",
+   "인테리어",
+   "패브릭",
+   "공간디자인"
+  ],
+  "evidence": "With December around the corner, our latest lookbook showcases residential and hospitality interiors featuring tartan floors, walls or upholstery.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "다양한 공간에 적용된 타탄 패턴의 사례를 소개하지만 단순 인테리어 모음에 가깝다.",
+  "v": 2,
+  "url": "https://www.dezeen.com/2026/11/29/interiors-tartan-accents-lookbooks/",
+  "original_title": "Six interiors with tartan accents that usher in an air of festivity",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4157,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 19:50",
+  "research": {
+   "entities": [
+    "Queen Victoria",
+    "Prince Albert",
+    "Eero Saarinen",
+    "V&A museum",
+    "TWA Flight Center"
+   ],
+   "questions": [
+    "타탄(Tartan) 패턴이 어떻게 스코틀랜드의 전통 문화에서 크리스마스 시즌의 상징으로 자리 잡게 되었나요?",
+    "기사에 소개된 인테리어 스튜디오들은 현대적인 공간 디자인에 타탄 패턴을 어떻게 조화시키고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Victorian Christmas traditions · V&A",
+     "url": "https://www.vam.ac.uk/articles/victorian-christmas-traditions?srsltid=AY6E963sJ4NWY-YEBndkn_mZEai5ANFm3RJ1oIcNA0p7eMSwi9nuU978"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "widespread interest in Scotland",
+     "url": "https://www.scotland.org.uk/history/victoria-balmoral"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Queen Victoria",
+     "url": "https://en.wikipedia.org/wiki/Queen%20Victoria"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Prince Albert of Saxe-Coburg and Gotha",
+     "url": "https://en.wikipedia.org/wiki/Prince%20Albert%20of%20Saxe-Coburg%20and%20Gotha"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "제국의 유령을 실은 함대: 휴 로크의 역사 추적",
+     "url": "https://www.thisiscolossal.com/2026/09/hew-locke-the-wanderers-ship-sculptures/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "오션 라이너의 압축된 선실을 닮은 뉴욕 킴튼 시대 호텔",
+     "url": "https://www.dezeen.com/2026/10/03/kimpton-era-hotel-new-york-city-inc/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "데이터 센터 청소가 게임이 된다, 브이앤에이(V&A)의 서버 설치작업",
+     "url": "https://www.designboom.com/art/playfool-game-installation-va-museum-data-center-cleaner-server/"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 8845
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
