@@ -412140,5 +412140,49 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "archdaily.com/1189087/private-villa-ten-kumano-horibe-associates": {
+  "title_ko": "쿠마노 텐: 산과 바다를 잇는 지형적 파노라마",
+  "summary_ko": "호리베 어소시에이츠(Horibe Associates)가 설계한 '프라이빗 빌라 텐 쿠마노'는 오사카 한난시의 산비탈에 자리 잡은 휴가용 별장이다. 건축가는 오사카만의 파노라마 전망을 확보하기 위해 지형의 고저 차를 활용한 배치를 선택했다. 일본 민박사업법에 따라 단독주택 형식을 띠면서도 단기 숙박 시설로 운영된다.",
+  "lens": "지형의 경사도를 따라 시선을 바다로 유도하며, 거주자가 자연의 수평선과 물리적으로 일체화되도록 설계한 공간이다.",
+  "why_now": "관광 산업의 변화로 인해 주거와 숙박의 경계가 모호해진 시점에서, 법적 규제를 공간적 개방감으로 치환하는 건축적 전략이 유효하다.",
+  "mechanism": "산비탈의 지형을 그대로 살린 단차 설계로 내부 동선과 외부 조망을 연동했다. 파노라마 뷰를 확보하기 위해 개구부를 오사카만 방향으로 정렬하고 시각적 장애물을 최소화했다.",
+  "sensory": "산에서 내려오는 바람과 바다의 수평선이 교차하는 지점의 개방감을 강조한다. 내부는 자연광이 깊숙이 들어오도록 구성해 시간의 흐름을 빛의 변화로 체감하게 한다.",
+  "transfer": "경사지 촬영 시 카메라의 높이를 지형의 레벨과 일치시켜 수평적 파노라마를 극대화하는 샷을 설계한다. 공간 연출 시 창틀의 두께를 줄여 외부 풍경을 액자가 아닌 연속된 배경으로 활용한다.",
+  "context": "호리베 어소시에이츠는 일본의 풍토적 특성과 지형에 순응하는 주거 공간을 지속적으로 탐구해 온 건축 사무소다.",
+  "findings": [],
+  "keywords": [
+   "지형순응",
+   "파노라마",
+   "별장건축",
+   "오사카"
+  ],
+  "evidence": "Situated on a mountainside in Hannan City, Osaka—where the mountains meet the sea—this project is a private vacation villa designed to maximize its unique topography and panoramic views of Osaka Bay.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "지형 활용의 의도는 명확하나, 세부적인 재료나 구조적 디테일에 대한 정보가 부족하여 일반적인 건축 프로젝트 소개에 머문다.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+  "original_title": "Private Villa Ten KUMANO / Horibe Associates",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1322,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 12:14",
+  "research": {
+   "entities": [
+    "Horibe Associates"
+   ],
+   "questions": [
+    "일본의 민박사업법(Private Lodging Business Act)이 건축물의 설계 및 운영에 어떤 영향을 미치는가?",
+    "한난시(Hannan City)의 지형적 특성이 이 별장의 공간 배치와 조망 설계에 어떻게 반영되었는가?"
+   ],
+   "sources": [],
+   "used": [],
+   "chars": 0
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
