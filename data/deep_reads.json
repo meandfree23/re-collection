@@ -412598,5 +412598,435 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "leibal.com/interiors/villa-in-la-croix-valmer": {
+  "title_ko": "구조가 된 방들과 거대한 수평 슬래브로 완성한 프랑스 해안 저택",
+  "summary_ko": "프랑스 라크루아발메르 해안 언덕에 세워진 저택은 침실과 주방이라는 개별 볼륨이 지붕 슬래브를 지탱하는 구조를 취한다. 아틀리에 팜펠론(Atelier Pampelonne)은 방들을 독립된 고체 블록으로 배치하고, 그 사이에 숲과 생트로페만을 관통하는 빈 거실 공간을 남겼다. 깊은 처마와 지역 고유의 재료를 사용하여 기후에 순응하는 건축적 방식을 보여준다.",
+  "lens": "방을 벽이 아니라 독립된 구조체로 세워 집 전체의 하중을 받친다.",
+  "why_now": "가벽을 허물고 공간을 비우는 전형적인 방식에서 벗어나, 기능적 볼륨 자체가 뼈대가 되는 새로운 공간 분할 방식을 보여준다.",
+  "mechanism": "침실과 주방을 별도의 폐쇄된 볼륨으로 구축하여 상부의 단일 수평 슬래브를 직접 지탱하게 만들고 그 사이를 비워 거실로 사용한다.",
+  "sensory": "실내 천장이 외부 테라스까지 끊김 없이 이어져 안팎의 경계가 지워지고, 현지 석재의 무게감이 서늘한 그늘과 대비를 이룬다.",
+  "transfer": "공간을 칸막이로 나누지 않고 커다란 매스 두 개를 먼저 안쳐서 그 사이의 유격과 빈 공간을 메인 뷰 포인트로 만드는 콘티에 적용한다.",
+  "context": "아틀리에 팜펠론(Atelier Pampelonne)이 프랑스 바르 해안의 기후적 특성에 맞춰 오래된 지역 건축의 지혜를 현대적으로 번역했다.",
+  "findings": [],
+  "keywords": [
+   "구조체",
+   "수평 슬래브",
+   "기후 순응",
+   "프랑스 저택"
+  ],
+  "evidence": "the bedrooms and kitchen do structural work. Atelier Pampelonne conceived each of them as a separate enclosed volume, and together they carry a single horizontal slab that roofs the whole house.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "구체적인 건축적 구조 해법과 기후 대응 재료가 명확하지만 추가 확장 자료가 없어 4점을 부여한다.",
+  "v": 2,
+  "url": "https://leibal.com/interiors/villa-in-la-croix-valmer/",
+  "original_title": "Villa in La Croix-Valmer",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1654,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:14",
+  "research": {
+   "entities": [
+    "Atelier Pampelonne"
+   ],
+   "questions": [
+    "Atelier Pampelonne가 제안한 '개별 볼륨이 구조적 역할을 하는' 건축 방식의 구체적인 장점은 무엇인가요?",
+    "프랑스 남부 해안 지역의 기후적 특성을 고려한 건축 재료(석재, 라임 렌더)의 활용 방식은 현대 건축에서 어떤 지속가능성을 갖나요?"
+   ],
+   "sources": [],
+   "used": [],
+   "chars": 0
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture": {
+  "title_ko": "바르샤바 엘렉트로브니아 포비실레에 들어선 소니 뮤직의 다목적 녹음실",
+  "summary_ko": "폴란드 바르샤바의 엘렉트로브니아 포비실레(Elektrownia Powiśle) 단지에 에바 라토셰크(Ewa Latoszek)가 설계한 소니 뮤직의 일렉트릭 스튜디오가 문을 열었다. 190㎡ 규모의 이 시설은 전문 녹음 환경과 아티스트 프로모션 행사를 위한 가변적 공간을 결합해 바르샤바 음악 산업의 인프라 공백을 메운다.",
+  "lens": "산업 유산의 골조 안에서 녹음실의 폐쇄성과 프로모션 공간의 개방성을 어떻게 조율했는지가 핵심이다.",
+  "why_now": "음악 레이블이 단순한 창작실을 넘어 브랜드 경험과 대중 접점을 통합한 복합 문화 공간으로 진화하고 있다.",
+  "mechanism": "녹음 시설의 물리적 방음 성능을 유지하면서도 가변적 가구 배치를 통해 아티스트 이벤트가 가능한 다목적 레이아웃을 구현했다.",
+  "sensory": "옛 발전소 단지의 거친 산업적 외관과 대비되는 정제된 실내 마감재의 질감이 정밀한 음향 환경을 암시한다.",
+  "transfer": "녹음실의 방음벽을 가동식 파티션으로 설계해 평소에는 창작 공간으로, 이벤트 시에는 오픈 스튜디오로 전환하는 동선을 제안한다.",
+  "context": "소니 뮤직은 과거 스튜디오 헤르스트룀과 협업해 레이블의 시각적 언어를 재구축하는 등 음악적 정체성을 공간과 그래픽으로 확장해왔다. 이번 프로젝트는 바르샤바의 재생 건축 단지 내에 자리 잡아 도시의 문화적 거점 역할을 수행한다.",
+  "findings": [
+   {
+    "text": "소니 뮤직 엔터테인먼트는 2019년 소니/ATV와 합병하여 소니 뮤직 그룹을 형성했다.",
+    "s": 1,
+    "quote": "On July 17, 2019, Sony announced a merger of Sony Music Entertainment and music publishing arm Sony/ATV (now Sony Music Publishing) to form the Sony Music Group."
+   }
+  ],
+  "keywords": [
+   "공간재생",
+   "음악스튜디오",
+   "바르샤바",
+   "소니뮤직"
+  ],
+  "evidence": "Officially opened at the beginning of the year, Electric Studio by Sony Music is a multifunctional recording facility located in Warsaw, within the Elektrownia Powiśle complex.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "녹음실의 기능적 배치와 공간 재생의 결합 방식에 대한 구체적 설계 정보가 부족하여 평이한 수준으로 평가함.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture",
+  "original_title": "Electric Studio by Sony Music / Ewa Latoszek Architecture",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1236,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:14",
+  "research": {
+   "entities": [
+    "Sony Music",
+    "Ewa Latoszek Architecture",
+    "Elektrownia Powiśle",
+    "Salak Studio",
+    "Migdal Studio"
+   ],
+   "questions": [
+    "바르샤바의 엘렉트로브니아 포비실레(Elektrownia Powiśle) 단지의 역사적 배경과 공간 재생 방식은 어떠한가?",
+    "Electric Studio는 음악 녹음 시설과 아티스트 프로모션 공간을 어떻게 유기적으로 결합했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Sony Music",
+     "url": "https://en.wikipedia.org/wiki/Sony%20Music"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스튜디오 헤르스트룀, 음악 레이블 밀크셰이크의 시각적 언어를 재구축하다",
+     "url": "https://www.itsnicethat.com/articles/studio-herrstrom-milkshake-graphic-design-201026"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 1694
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "designboom.com/art/54-mirror-polished-metallic-spheres-inscribed-memorial-wall-zolitude-remembrance-garden-riga": {
+  "title_ko": "라트비아 졸리투데 추모 정원: 소비에트 주거지 속 유기적 치유의 풍경",
+  "summary_ko": "알프스 랜드스케이프 워크숍(ALPS Landscape Workshop)과 디자인 스튜디오 H2E(Design Studio H2E)는 리가의 소비에트 시대 주거 단지 내 2013년 붕괴 사고 현장을 추모 정원으로 탈바꿈시켰다. 54개의 거울 금속 구체와 수면을 활용한 조경은 추모의 엄숙함과 일상적 휴식을 유기적으로 결합한다.",
+  "lens": "직선적인 소비에트 건축의 강박을 지우고, 비정형의 거울 구체와 수면을 배치해 상실의 기억을 도시의 일상적 흐름 속으로 부드럽게 통합한다.",
+  "why_now": "도시의 비극적 기억을 박제된 기념비가 아닌, 주민들이 매일 마주하는 치유의 풍경으로 전환하는 공공 설계의 새로운 문법을 제시한다.",
+  "mechanism": "54개의 금속 구체는 주변의 하늘과 녹지를 반사하며 시각적 무게를 분산하고, 붕괴 진원지에 설치된 원형 수면은 빛의 변화를 담아내며 공간의 중심을 잡는다.",
+  "sensory": "거울처럼 매끄러운 금속 표면에 맺히는 계절의 빛과 구름, 수면 위로 번지는 미세한 파동이 정적 속에서 감각을 일깨운다.",
+  "transfer": "금속 오브제를 배치할 때 주변 환경을 굴절시켜 투영하는 반사율을 조정해, 공간의 물리적 경계를 시각적으로 확장하는 연출에 활용한다.",
+  "context": "라트비아의 시인 라이니스(Rainis)의 시구를 새겨 장소의 서사를 구축했다. 이는 20세기 초 라트비아 문학의 상징적 인물인 라이니스의 민족적 서사를 현대적 비극 치유와 연결하려는 시도다.",
+  "findings": [
+   {
+    "text": "라트비아의 시인 라이니스는 1865년에서 1929년까지 활동하며 라트비아 문학 언어와 민족주의 상징에 깊은 영향을 미쳤다.",
+    "s": 1,
+    "quote": "His works had a profound influence on the literary Latvian language, and the ethnic symbolism he employed in his major works has been central to Latvian nationalism."
+   }
+  ],
+  "keywords": [
+   "추모 정원",
+   "공공 조경",
+   "반사 금속",
+   "도시 재생",
+   "장소성"
+  ],
+  "evidence": "54 mirror-polished metallic tear-shaped spheres of varying sizes commemorate the lives lost in the 2013 collapse while reflecting the surrounding greenery and sky.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "비극적 장소를 치유의 공공 공간으로 전환하는 조경적 장치와 재료의 반사 특성을 구체적으로 다루어 설계 적용점이 명확하다.",
+  "v": 2,
+  "url": "https://www.designboom.com/art/54-mirror-polished-metallic-spheres-inscribed-memorial-wall-zolitude-remembrance-garden-riga/",
+  "original_title": "54 mirror-polished metallic spheres and inscribed memorial wall anchor remembrance garden in riga",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 5223,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:14",
+  "research": {
+   "entities": [
+    "ALPS Landscape Workshop",
+    "Design Studio H2E",
+    "Zolitūde Remembrance Garden",
+    "Rainis"
+   ],
+   "questions": [
+    "졸리투데 추모 정원은 2013년 슈퍼마켓붕괴 참사의 아픔을 치유하기 위해 어떤 조경 및 건축적 요소를 적용했는가?",
+    "ALPS Landscape Workshop과 Design Studio H2E는 소비에트 시절의 주거 지역 맥락 속에서 어떻게 공공 공원을 설계했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Rainis",
+     "url": "https://en.wikipedia.org/wiki/Rainis"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 492
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture": {
+  "title_ko": "산업의 골조를 전유하다: 공장과 발전소에서 문화의 거점으로",
+  "summary_ko": "과거 기관차 공장, 발전소, 곡물 사일로였던 거대한 산업 시설들이 현대 미술을 위한 문화 공간으로 재탄생하고 있다. 피렐리 행거비코카(Pirelli HangarBicocca)와 상하이 현대미술관(PSA) 등은 기존 구조물의 압도적인 스케일과 산업적 흔적을 보존하며 예술가들에게 새로운 창작의 무대를 제공한다. 이는 단순히 건물을 재활용하는 것을 넘어, 도시의 생산 현장을 공공적 담론의 장으로 치환하는 전략적 전유 과정이다.",
+  "lens": "거대한 산업적 볼륨은 예술가의 개입을 강제하며, 공간의 과거 서사가 작품의 맥락을 압도하는 팽팽한 긴장감을 만든다.",
+  "why_now": "탈산업화 시대에 버려진 거대 인프라를 철거하지 않고 문화적 레이어를 덧입히는 방식은 지속 가능한 도시 재생의 핵심적인 방법론으로 자리 잡았다.",
+  "mechanism": "높은 층고와 광활한 평면을 가진 산업 골조를 그대로 노출하여 작품의 물리적 스케일을 확장하고, 기존의 설비 동선을 관람객의 이동 경로로 재설계하여 과거의 산업적 리듬을 공간 경험에 이식한다.",
+  "sensory": "산화된 금속, 거친 콘크리트, 차가운 강철의 물성이 빚어내는 육중한 질감과, 천창을 통해 쏟아지는 빛이 만드는 깊은 그림자가 공간의 스케일을 극대화한다.",
+  "transfer": "콘티 작업 시, 산업 현장의 수직적 파이프라인이나 반복적인 철골 그리드를 배경으로 인물을 배치해 공간의 압도적 비례감을 강조하는 롱 샷을 구성하라.",
+  "context": "상하이 현대미술관(PSA)은 과거 난시 발전소의 원형을 보존하며 시수오 디자인 오피스 등과 협업해 도시 공공 예술의 거점으로 기능해 왔다. 피렐리 행거비코카는 브레다(Breda)의 변압기 공장 시절부터 이어진 30미터 높이의 나바테(Navate) 공간을 안젤름 키퍼(Anselm Kiefer)와 같은 작가들의 장소 특정적 설치를 위한 최적의 조건으로 활용한다.",
+  "findings": [
+   {
+    "text": "피렐리 행거비코카의 나바테는 1963년에서 1965년 사이 변압기 부서의 조립 및 테스트를 위해 건설되었다.",
+    "s": 2,
+    "quote": "The huge building that joins the Shed and the Cubo, which is today called “Navate”, was constructed between 1963 and 1965 for the transformers department."
+   },
+   {
+    "text": "상하이 현대미술관은 1897년 개관한 난시 발전소 부지에 위치하며 2010년 엑스포 당시 미래관으로 사용되었다.",
+    "s": 4,
+    "quote": "Power Station of Art sits at the former site of the Nanshi Electric Plant, which opened in 1897 and relocated to the museum's present site on the Huangpu riverside in 1935. After being used as the Pavilion of Future duri"
+   },
+   {
+    "text": "프라하의 DOX 현대미술센터 건물은 1925년부터 아비아(Avia) 항공기 공장으로 잠시 운영되었다.",
+    "s": 1,
+    "quote": "From 1925 it was briefly the home of the Miloš Bondy factory producing Avia aeroplanes."
+   }
+  ],
+  "keywords": [
+   "산업유산",
+   "공간재생",
+   "산업골조",
+   "현대미술",
+   "시노그래피"
+  ],
+  "evidence": "these institutions have transformed industrial spaces, often just beyond historic city centers, into major cultural destinations.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "산업 유산의 역사적 맥락과 현대 미술 전시를 위한 공간적 전유 방식을 구체적인 사례와 기술적 배경을 통해 명확히 분석했다.",
+  "v": 2,
+  "url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+  "original_title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:14",
+  "research": {
+   "entities": [
+    "Tate Modern",
+    "Pirelli HangarBicocca",
+    "Power Station of Art",
+    "DOX Centre for Contemporary Art",
+    "Les Bassins des Lumières"
+   ],
+   "questions": [
+    "산업 시설을 문화 공간으로 재생할 때 건축적 원형을 보존하는 것과 현대적 기능을 도입하는 것 사이의 균형은 어떻게 이루어지는가?",
+    "과거 산업 유산의 역사적 맥락이 그곳에서 전시되는 현대 미술 작품의 해석에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "The Story of the DOX Centre",
+     "url": "https://www.dox.cz/en/the-story-of-the-dox-centre"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "History of the building – Pirelli HangarBicocca",
+     "url": "https://pirellihangarbicocca.org/en/history-of-the-building"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Tate Modern",
+     "url": "https://en.wikipedia.org/wiki/Tate%20Modern"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Power Station of Art",
+     "url": "https://en.wikipedia.org/wiki/Power%20Station%20of%20Art"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "헨리 웨셀, 운전석에서 포착한 캘리포니아의 우연한 질감",
+     "url": "https://www.thisiscolossal.com/2026/09/henry-wessel-grolier-club-photography-california/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "전통 공예와 도시 공공 예술의 결합, 상하이 보름달 설치미술",
+     "url": "https://www.archdaily.com/1036780/the-full-moon-shisuo-design-office"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상하이 현대미술관의 계화 문양 파빌리온, 오스만투스 문",
+     "url": "https://www.archdaily.com/1035956/osmanthus-moon-hcch-studio"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 7930
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot": {
+  "title_ko": "하이퍼카와 향수의 병치, 메르세데스-AMG ONE 스펙트럼",
+  "summary_ko": "프랑크푸르트의 CG 스튜디오 스타일프레임(Styleframe)이 이스탄불의 V3 비주얼스(V3 Visuals)와 협력하여 메르세데스-AMG ONE 하이퍼카와 클럽 블랙 오 드 퍼퓸을 결합한 스펙 광고를 선보였다. 기술 구현보다 구도와 조명, 재료를 다듬는 창의적 의사결정에 집중하여 여러 차례의 연구개발과 수정을 거쳤다.",
+  "lens": "기계적 속도감과 향수의 유기적 질감을 동일한 렌즈 위에서 충돌시킨다.",
+  "why_now": "서로 다른 카테고리의 물성을 단 하나의 컷으로 엮어내는 하이브리드 CG 연출이 상업 영상의 문법을 확장한다.",
+  "mechanism": "하이퍼카의 금속성 골조와 향수병의 밀도 높은 유리 질감을 동일한 스튜디오 조명 아래 배치해 시각적 긴장감을 만든다.",
+  "sensory": "차가운 카본 파이버의 질감과 무거운 향수의 액체적 물성이 교차하며 건조하고 날카로운 공간감을 형성한다.",
+  "transfer": "금속 표면의 반사와 액체의 투광율을 대조시키는 샷에서 제품과 차량을 한 화면에 엮는 콘티에 적용한다.",
+  "context": "스타일프레임과 V3 비주얼스는 이번 프로젝트를 통해 차량의 구조적 형태와 브랜드 향수의 추상적 이미지를 하나의 시각 언어로 번역했다.",
+  "findings": [
+   {
+    "text": "메르세데스-AMG ONE은 포뮬러 원 기술을 적용한 한정판 플러그인 하이브리드 스포츠카이다.",
+    "s": 1,
+    "quote": "The Mercedes-AMG One (R50, previously known as Project One) is a limited-production plug-in dual hybrid sports car manufactured by Mercedes-AMG, featuring Formula One–derived technology."
+   }
+  ],
+  "keywords": [
+   "메르세데스-AMG",
+   "모션그래픽",
+   "CG스튜디오",
+   "스펙광고"
+  ],
+  "evidence": "merging the muscle of the Mercedes-AMG ONE hypercar with the sophistication of the marque’s Club Black Eau de Parfum",
+  "kind": "영상·필름",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "스펙 광고의 제작 과정과 협업 구조를 충실히 보여주나 세부 시각 장치에 대한 정보가 제한적이다.",
+  "v": 2,
+  "url": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+  "original_title": "Styleframe & V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2550,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:14",
+  "research": {
+   "entities": [
+    "Mercedes-AMG ONE",
+    "Styleframe",
+    "V3 Visuals"
+   ],
+   "questions": [
+    "자동차와 향수라는 서로 다른 카테고리의 제품을 하나의 영상 광고로 결합할 때 어떤 시각적 전략을 사용했는가?",
+    "기술적 구현보다 창의적 의사결정이 더 큰 도전 과제였던 이유는 무엇이며, 구체적으로 어떤 방향으로 연출이 수정되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Mercedes-AMG One",
+     "url": "https://en.wikipedia.org/wiki/Mercedes-AMG%20One"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 503
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects": {
+  "title_ko": "재활용 플라스틱 3만 개로 빚은 네덜란드 수영 센터의 외피",
+  "summary_ko": "슬랑엔+쾨니스 아키텍츠(Slangen+Koenis Architects)가 네덜란드 에인트호번에 국립 수영 센터 드 통엘레이프(De Tongelreep)를 완공했다. 건물 외관은 소재 스타트업 프리티 플라스틱(Pretty Plastic)이 개발한 3만 개 이상의 재활용 플라스틱 지붕널로 마감되었으며, 목재 프레임 구조와 조화를 이룬다. 조경은 펠릭스 랜드스케이프&플래너스(Felixx Landscape & Planners)가 역사적 식생 분석을 바탕으로 세 구역으로 나누어 설계했다.",
+  "lens": "폐플라스틱 지붕널의 회색·녹색·청색 그라데이션을 통해 거대한 건축 면적을 주변 자연과 시각적으로 동화시키는 전략적 외피 설계다.",
+  "why_now": "산업 폐기물을 건축 자재로 전유하는 방식이 단순한 실험을 넘어 공공 시설의 대규모 외장재로 안착하고 있다.",
+  "mechanism": "재활용 플라스틱 슁글을 무작위 패턴으로 배치하고 녹색 톤의 그라데이션을 적용해 대형 파사드의 시각적 밀도를 낮추고 자연 지형과의 경계를 흐렸다.",
+  "sensory": "안트라사이트부터 녹색까지 이어지는 플라스틱 슁글의 질감과 내부의 따뜻한 목재 패널이 대비를 이루며 수영장의 물빛과 조화를 이룬다.",
+  "transfer": "대형 면적의 파사드에 재활용 소재를 적용할 때, 단색이 아닌 미세한 톤 변화를 둔 그라데이션 패턴을 활용해 인공물의 이질감을 제거하는 기법을 참고할 것.",
+  "context": "슬랑엔+쾨니스 아키텍츠는 공공 스포츠 시설과 수영장 설계를 전문으로 하며 기술적 설치와 구조적 책임을 통합하는 작업을 이어왔다. 프리티 플라스틱의 슁글은 2017년 네덜란드 디자인 위크의 피플스 파빌리온(People’s Pavilion)을 위해 처음 개발된 이후 상업 건축으로 확장 적용되고 있다.",
+  "findings": [
+   {
+    "text": "슬랑엔+쾨니스 아키텍츠는 공공 시설 및 수영장 설계에 전문성을 보유하고 있으며 구조와 기술적 설비에 대한 책임을 설계 단계부터 통합한다.",
+    "s": 1,
+    "quote": "We are specialists in public facilities and swimming and sports facilities with design responsibility for structures and technical installations."
+   },
+   {
+    "text": "펠릭스 랜드스케이프&플래너스는 기후 적응형 도시를 위해 생태적 전문성과 문화적 맥락을 결합하는 자연 지능 디자인을 추구한다.",
+    "s": 2,
+    "quote": "Weaving ecological and cultural expertise, we grow solutions that let urban landscapes thrive — and drive lasting social and environmental change."
+   }
+  ],
+  "keywords": [
+   "재활용플라스틱",
+   "외피설계",
+   "목재구조",
+   "친환경건축",
+   "에인트호번"
+  ],
+  "evidence": "cloaking the building in over 30,000 recycled plastic shingles designed by materials start-up Pretty Plastic",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "재활용 소재의 건축적 적용 사례로서 파사드 패턴 설계와 조경 전략이 구체적으로 제시되어 실무적 참고 가치가 높다.",
+  "v": 2,
+  "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
+  "original_title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4884,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:15",
+  "research": {
+   "entities": [
+    "Slangen + Koenis Architects",
+    "Pretty Plastic",
+    "Overtreders W",
+    "Bureau SLA",
+    "Felixx Landscape & Planners"
+   ],
+   "questions": [
+    "Pretty Plastic이 개발한 재활용 플라스틱 슁글의 친환경적 특성과 건축 자재로서의 장점은 무엇인가?",
+    "National Swimming Centre De Tongelreep 프로젝트에서 목재 구조와 재활용 플라스틱 외장재를 결합한 설계 의도는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Home - Slangen + Koenis Architecten",
+     "url": "https://slangenkoenis.nl/en/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Home",
+     "url": "https://www.felixx.nl/"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 3008
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
