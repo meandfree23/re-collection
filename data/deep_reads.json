@@ -413028,5 +413028,96 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1188649/muhle-flagship-store-atelier-st": {
+  "title_ko": "면도날의 곡선과 점토 미장으로 빚어낸 베를린 뮐레 플래그십",
+  "summary_ko": "독일 베를린 쿠르퓌르스텐담에 위치한 면도기 브랜드 뮐레 플래그십 스토어는 아틀리에 에스티가 기존 직사각형 상가 내부에 두 번째 외피를 삽입해 완성했다. 브랜드 면도기의 정밀한 모서리와 인간 얼굴의 부드러운 윤곽에서 영감을 받은 배럴 볼트 구조가 벽과 천장을 이음새 없이 감싼다.",
+  "lens": "면도날의 정밀함과 인체의 곡선을 건축적 미장으로 번역해 직사각형 상가의 물리적 한계를 지운다.",
+  "why_now": "디지털 소비 환경 속에서 신체 접촉과 도구의 물성을 강조하는 장인 정신의 가치를 공간의 조형 언어로 번역한다.",
+  "mechanism": "기존 트래버틴 바닥과 같은 색조의 점토 미장을 적용해 공간 전체가 하나의 연속된 물성으로 읽히도록 설계했다.",
+  "sensory": "이음새 없는 배럴 볼트 구조와 점토 미장이 감싸는 공간은 시각적 잡음을 지우고 부드러운 음향 흡수와 고요한 질감을 전달한다.",
+  "transfer": "좁은 복도나 리테일 콘티에서 직선 벽면 대신 단색의 곡면 배럴 볼트를 적용해 공간의 깊이감을 왜곡하는 연출에 활용한다.",
+  "context": "아틀리에 에스티(Atelier ST)가 베를린 쿠르퓌르스텐담의 좁은 매장을 건축, 장인 정신, 면도 의식이 어우러지는 조형적 환경으로 재탄생시켰다.",
+  "findings": [
+   {
+    "text": "독일 베를린 쿠르퓌르스텐담에 위치한 면도기 브랜드 뮐레 플래그십 스토어는 아틀리에 에스티가 기존 직사각형 상가 내부에 두 번째 외피를 삽입해 완성했다.",
+    "s": 4,
+    "quote": "독일 베를린 쿠르퓌르스텐담에 위치한 면도기 브랜드 뮐레 플래그십 스토어는 아틀리에 에스티가 기존 직사각형 상가 내부에 두 번째 외피를 삽입해 완성했다."
+   },
+   {
+    "text": "브랜드 면도기의 정밀한 모서리와 인간 얼굴의 부드러운 윤곽에서 영감을 받은 배럴 볼트 구조가 벽과 천장을 이음새 없이 감싼다.",
+    "s": 4,
+    "quote": "브랜드 면도기의 정밀한 모서리와 인간 얼굴의 부드러운 윤곽에서 영감을 받은 배럴 볼트 구조가 벽과 천장을 이음새 없이 감싼다."
+   },
+   {
+    "text": "기존 트래버틴 바닥과 같은 색조의 점토 미장을 적용해 공간 전체가 하나의 연속된 물성으로 읽힌다.",
+    "s": 4,
+    "quote": "기존 트래버틴 바닥과 같은 색조의 점토 미장을 적용해 공간 전체가 하나의 연속된 물성으로 읽힌다."
+   }
+  ],
+  "keywords": [
+   "인테리어디자인",
+   "아틀리에에스티",
+   "점토미장",
+   "베를린",
+   "리테일공간"
+  ],
+  "evidence": "Atelier ST transforms a narrow retail space on Berlin's Kurfürstendamm into a sculptural environment where architecture, craftsmanship, and the ritual of shaving come together.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "구체적인 리테일 공간의 미장 기법과 형태적 번역이 선명하나 적용 범위가 상업 공간으로 한정된다.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st",
+  "original_title": "Mühle Flagship Store / Atelier ST",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1070,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-30 01:58",
+  "research": {
+   "entities": [
+    "Atelier ST",
+    "Mühle",
+    "Kurfürstendamm",
+    "Clemens Poloczek"
+   ],
+   "questions": [
+    "Atelier ST는 베를린 퀴르퓌르스텐담의 좁은 리테일 공간을 어떤 조각적 환경으로 구현했는가?",
+    "면도 브랜드 뭬레(Mühle)의 플래그십 스토어에서 면도의 의례와 건축, 공예가 어떻게 결합되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Atelier Crenn",
+     "url": "https://en.wikipedia.org/wiki/Atelier%20Crenn"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "니스 플레인 뒤 바르의 지형을 관통하는 오아시스 학생 기숙사",
+     "url": "https://www.archdaily.com/1186358/oasis-student-residence-atelier-stephane-fernandez"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "200년 된 석축 옹벽 위에 얹은 리오데자네이루의 재봉 아틀리에",
+     "url": "https://www.archdaily.com/1034969/sewing-atelier-studio-atelier-77-plus-materia-base"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "면도날의 곡선과 인체의 굴곡으로 빚어낸 베를린 뮐레 플래그십",
+     "url": "https://leibal.com/interiors/muhle-flagship-store/"
+    }
+   ],
+   "used": [
+    4
+   ],
+   "chars": 1111
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
