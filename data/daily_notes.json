@@ -4382,45 +4382,45 @@
  },
  "2026-11-29": {
   "date": "2026-11-29",
-  "headline": "마이크로카의 좁은 차체와 보라색 철근으로 엮은 항구의 뼈대",
-  "editorial": "졸리 컬렉션의 마이크로카는 한정된 도심 공간을 점유하며 60년대의 낙관을 증명한다. 나리 워드가 미나 자예드 항구의 산업 폐기물을 보라색 철근으로 엮어 시간을 박제하는 방식 또한 거대한 환경을 다루는 집요한 태도를 보여준다. 마시 수장고는 퐁피두의 강철 유산을 목재 그리드로 옮겨와 미술품을 도시의 풍경 속으로 끌어들였다. 이들은 모두 물리적인 제약을 구조적 해법으로 돌파하며 공간이 가진 본래의 쓸모를 확장한다.",
+  "headline": "작은 바퀴가 굴러간 도심의 틈과 뼈대만 남은 항구의 철근",
+  "editorial": "졸리 컬렉션의 마이크로카는 한정된 면적을 점유하는 방식으로 미래 도시를 그린다. 이러한 효율의 논리는 스톡홀름 테겔바켄의 키오스크가 도시의 파편화된 보행로를 연결하는 모습과 맞닿아 있다. 한편 나리 워드는 미나 자예드 항구의 뼈대를 보라색 철근으로 엮어 산업적 시간을 박제한다. 이들은 모두 정해진 용도보다 더 큰 기능을 수행하며, 비어 있는 공간을 각자의 방식으로 채워 넣는 공통의 태도를 보인다.",
   "threads": [
    {
-    "name": "구조로 빚은 공간의 제약",
-    "note": "한정된 지형이나 기후의 물리적 한계를 구조적 형태를 통해 해결하는 방식이다.",
+    "name": "도심 속 틈새의 기능",
+    "note": "한정된 공간을 효율적으로 점유하여 공공성을 확보하는 건축적 시도들이다.",
     "items": [
      {
       "title": "도심의 틈을 파고든 60년대의 낙관, 졸리 컬렉션의 마이크로카들",
       "url": "https://www.wallpaper.com/transportation/micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale"
      },
      {
-      "title": "지형의 경사를 따라 굽이치는 15센티미터 흰색 콘크리트의 선",
-      "url": "https://www.wallpaper.com/architecture/residential/fran-silvestre-arquitectos-roca-views-ibiza"
+      "title": "스톡홀름 테겔바켄의 키오스크, 도시의 틈을 잇는 공공의 결절점",
+      "url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson"
      },
      {
-      "title": "북극의 가혹한 기후를 가로지르는 구조적 해법, 누크 공항",
-      "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects"
+      "title": "유휴지에서 커뮤니티 거점으로, 마카 커피숍의 도시 재생",
+      "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio"
      }
     ]
    },
    {
-    "name": "산업 유산의 새로운 쓰임",
-    "note": "오래된 항구의 뼈대나 철근을 활용해 새로운 시각적 질서를 부여하는 방법이다.",
+    "name": "뼈대와 산업적 흔적",
+    "note": "과거의 골조를 유지하거나 산업 폐기물을 활용해 공간의 정체성을 재정립한다.",
     "items": [
-     {
-      "title": "퐁피두의 강철 유산을 목재 그리드로 번역하다, 마시 수장고",
-      "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/"
-     },
      {
       "title": "나리 워드, 미나 자예드 항구의 뼈대를 보라색 철근으로 재구축하다",
       "url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/"
+     },
+     {
+      "title": "역사적 증기 제분소의 뼈대에 얹은 52채의 주거 풍경",
+      "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra"
      }
     ]
    }
   ],
-  "based_on": 11,
+  "based_on": 15,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-11-29 01:11"
+  "written_at": "2026-11-29 11:07"
  }
 }

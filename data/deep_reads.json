@@ -411990,5 +411990,155 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1189339/maka-coffee-shop-ins-studio": {
+  "title_ko": "유휴지에서 커뮤니티 거점으로, 마카 커피숍의 도시 재생",
+  "summary_ko": "인도네시아 라포치니에 위치한 마카 커피숍은 인도네시아 우정국 소유의 방치된 100제곱미터 부지를 활용해 조성되었다. 아이엔에스 스튜디오는 단순한 상업 공간을 넘어 지역 주민의 모임과 업무, 비공식적 커뮤니티 활동을 수용하는 도시의 거점으로 공간을 재편했다.",
+  "lens": "도시의 버려진 틈새를 공공의 접점으로 치환하여, 상업 시설이 어떻게 지역의 사회적 시노그래피를 구축하는지 보여준다.",
+  "why_now": "도심 내 유휴 공간이 늘어나는 상황에서, 공공 기관의 토지를 민간이 임대해 도시 활력을 되살리는 실용적인 재생 모델이다.",
+  "mechanism": "기존 지형과 부지 조건을 그대로 수용하고, 열린 구조를 통해 거리의 흐름이 내부로 자연스럽게 스며들도록 동선을 설계했다.",
+  "sensory": "주변의 거친 도시 환경과 대비되는 정돈된 100제곱미터의 밀도, 그리고 지역 사회의 소음과 활기가 섞이는 개방적인 공간감이 특징이다.",
+  "transfer": "콘티 작업 시, 도심 속 방치된 좁은 부지를 활용해 지역성과 상업성을 동시에 확보하는 롱 샷과 인물 간의 상호작용 동선을 설계하는 데 참고하라.",
+  "context": "인도네시아 우정국(Pos Indonesia)이 소유한 부지를 활용한 프로젝트다. 아이엔에스 스튜디오는 이번 작업을 통해 도시의 유휴지를 지역 사회를 위한 유연한 공간으로 전환하는 전략을 구사했다.",
+  "findings": [
+   {
+    "text": "마카 커피숍은 인도네시아 우정국이 소유하고 커피 브랜드가 임대한 유휴 부지에 들어섰다.",
+    "s": 1,
+    "quote": "项目坐落于印尼邮政（Pos Indonesia）出租的一块空地上，通过改造这一利用率较低的城市地块，为人们提供了一个集聚会、工作和非正式社区活动于一体的空间。"
+   }
+  ],
+  "keywords": [
+   "도시재생",
+   "유휴부지",
+   "커뮤니티",
+   "인도네시아건축"
+  ],
+  "evidence": "Occupying a 100-square-meter plot, this coffee shop is conceived as more than a place to enjoy coffee.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "유휴 부지 활용이라는 재생의 의미는 명확하나, 구체적인 건축적 기술이나 재료의 물성에 대한 정보가 부족하다.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio",
+  "original_title": "Maka Coffee Shop / INS Studio",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1130,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 11:07",
+  "research": {
+   "entities": [
+    "INS Studio",
+    "Pos Indonesia",
+    "Maka Coffee Shop",
+    "Wisnu Wardhana"
+   ],
+   "questions": [
+    "인도네시아의 유휴 부지를 활용한 도시 재생 프로젝트로서 Maka Coffee Shop이 가지는 사회적 의미는 무엇인가?",
+    "INS Studio가 Maka Coffee Shop 설계 시 지속 가능성을 고려하여 적용한 건축적 요소는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Maka 咖啡店 / 筑影设计事务所 / INS Studio",
+     "url": "https://www.archdaily.cn/1189344/maka-ka-pei-dian-zhu-ying-she-ji-shi-wu-suo-ins-studio?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "List of Microsoft Visual Studio add-ins",
+     "url": "https://en.wikipedia.org/wiki/List%20of%20Microsoft%20Visual%20Studio%20add-ins"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Pos Indonesia",
+     "url": "https://en.wikipedia.org/wiki/Pos%20Indonesia"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 1298
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1014541/malling-dampmolle-housing-complex-cebra": {
+  "title_ko": "역사적 증기 제분소의 뼈대에 얹은 52채의 주거 풍경",
+  "summary_ko": "덴마크 오胡스 인근의 말링에 위치한 말링 댐프묠레 集合住宅는 건축사무소 세브라가 과거 증기 제분소의 역사적 터 위에 52세대의 현대 주거를 구축한 프로젝트다. 지역의 유산을 보존하는 동시에 교외의 기존 도시 조직에 자연스럽게 스며드는 주거 단지 설계 방식을 제시한다.",
+  "lens": "과거 산업 유산의 흔적을 지우지 않고 현대적 주거의 뼈대로 전유한다.",
+  "why_now": "신축 개발이 기존 지형과 역사적 맥락을 지우는 방식에서 벗어나, 과거의 공간적 기억을 현대 주거 프로그램과 결합하는 태도가 필수적이다.",
+  "mechanism": "역사적 제분소 부지의 형태와 지형적 특성을 단지 배치에 그대로 이식하고, 현대적인 주거 유닛들을 기존 맥락에 직조하듯 밀도 있게 배치했다.",
+  "sensory": "천연 슬레이트 등의 재료가 만들어내는 단단한 회색 빛의 물성이 과거 공장의 무게감과 현대 건축의 정제된 선을 매개한다.",
+  "transfer": "공간 배경 설정 시, 완전히 새로운 세트 대신 철거된 공장의 콘크리트 바닥과 철골 기둥 자국을 그대로 남겨 두어 서사의 층위를 더하는 로케이션 연출로 차용한다.",
+  "context": "세브라는 덴마크 오르후스 인근의 말링 지역에서 과거 증기 제분소의 유적을 재해석하는 방식으로 5600제곱미터 규모의 52세대 주거 단지를 완성했다. 쿠파 피사라스의 천연 슬레이트를 활용한 내구성 높은 자재 선택은 과거의 시간성을 현대 건물 표피로 연장하는 장치로 작동한다.",
+  "findings": [
+   {
+    "text": "말링 댐프묠레 주거 복합단지는 5600제곱미터 면적에 52세대의 현대 주거를 수용한다.",
+    "s": 1,
+    "quote": "将 52 户现代住宅天衣无缝地织入现有的郊区肌理中"
+   },
+   {
+    "text": "이 프로젝트는 역사적인 증기 제분소 유적지를 재구성하여 교외 지역에 통합시켰다.",
+    "s": 1,
+    "quote": "这一全新的社区对历史悠久的蒸汽磨坊遗址进行了重新构想"
+   }
+  ],
+  "keywords": [
+   "산업유산전유",
+   "집합주택",
+   "지형순응",
+   "세브라"
+  ],
+  "evidence": "In Malling, a stone's throw from Aarhus, CEBRA melds historical reverence with contemporary living in the newly built housing complex of Malling Dampmølle.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "역사적 유산을 현대 주거로 전유하는 구조적 태도가 명확하나 원문의 상세 기술이 제한적이다.",
+  "v": 2,
+  "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
+  "original_title": "Malling Dampmølle Housing Complex  / CEBRA",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1092,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-11-29 11:07",
+  "research": {
+   "entities": [
+    "CEBRA",
+    "Malling Dampmølle",
+    "Cupa Pizarras",
+    "Arne Elkjær",
+    "CJ-Group"
+   ],
+   "questions": [
+    "Malling Dampmølle의 역사적 맥락인 증기 제분소(steam mill)의 흔적을 현대 건축물에 어떻게 반영했는가?",
+    "CEBRA가 제안한 이 주거 단지의 설계가 덴마크 교외 지역의 주거 문화와 어떻게 조화를 이루고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Malling Dampmølle 集合住宅 / CEBRA",
+     "url": "https://www.archdaily.cn/1168385/malling-dampmolle-ji-he-zhu-zhai-cebra?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간을 견디는 물성: 건축 자재의 생애 주기와 내구성의 역학",
+     "url": "https://www.archdaily.com/1188156/why-material-lifespan-matters-more-than-ever"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 703
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
