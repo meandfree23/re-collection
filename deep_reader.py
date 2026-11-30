@@ -59,7 +59,7 @@ DEPTH_RUBRIC = """가치 점수(depth) 엄격 기준 — 후하게 주지 말 �
 원문이 짧아도 리서치 자료(공식 페이지·위키백과·과거 기사)로 작업과 맥락이 확인되면 그만큼 인정한다. 반대로 자료가 없으면 해석을 부풀리지 않는다."""
 
 KST = timezone(timedelta(hours=9))
-VERSION = 2  # 2 = 외부 리서치(공식 페이지·위키백과·과거 아카이브) 반영
+VERSION = 3  # 3 = 2-Hop 공식·About + Wikidata P856 + 한/영 위키 + OpenAlex + 고품질 아카이브
 MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 MODEL_MIN_INTERVAL = 4.3  # 15 RPM 무료 한도 안쪽
 
@@ -325,7 +325,7 @@ ITEM_SCHEMA = {
             "s": {"type": "INTEGER", "description": "근거 자료 번호(S1이면 1)"},
             "quote": {"type": "STRING", "description": "그 자료 본문에서 글자 그대로 복사한 근거 구절(원어, 8~30단어). 번역·요약 금지."}},
             "required": ["text", "s", "quote"]},
-            "description": "리서치 노트: 원문 밖 자료에서 확인한 사실 0~4개. 자료가 없거나 무관하면 빈 배열."},
+            "description": "리서치 노트: 원문 밖 자료에서 확인한 사실 0~4개. [리서치 자료]에 관련 사실(연도·수치·이력·선례·기술)이 있으면 2~4개 추출하고, 자료가 없거나 무관하면 빈 배열."},
         "sources_used": {"type": "ARRAY", "items": {"type": "INTEGER"}, "description": "실제로 사용한 리서치 자료 번호"},
         "keywords": {"type": "ARRAY", "items": {"type": "STRING"}, "description": "한국어 키워드 3~5개, 각 2~8자"},
         "evidence": {"type": "STRING", "description": "원문에서 그대로 옮긴 짧은 구절(원어 그대로, 30단어 이내). 없으면 빈 문자열."},
@@ -396,7 +396,7 @@ ARCHIVE_SNAPSHOT = {}
 
 
 def gather_research(item, body, meta, links):
-    """계획 → 공식 페이지·위키백과·과거 아카이브 수집. 반환 (sources 목록, entities, questions)."""
+    """계획 → 공식 페이지(2-Hop)·Wikidata P856·위키백과(영/한)·과거 아카이브·OpenAlex 수집."""
     cands = rk.candidate_links(item.get("url", ""), links)
     link_lines = "\n".join(f"{i}. {c['text'] or '(텍스트 없음)'} — {c['url']}" for i, c in enumerate(cands, 1)) or "(없음)"
     plan_prompt = (f"원제: {item.get('original_title', '')}\n출처: {item.get('source_name', '')}\n"
@@ -413,16 +413,35 @@ def gather_research(item, body, meta, links):
         if e.get("type") in ("장소", "기타") and not re.search(r"(museum|gallery|house|tower|building|pavilion|church|hall|centre|center|palace|station)", e.get("wiki", ""), re.I):
             e["wiki"] = ""
     sources = []
-    # 1) 공식 페이지 / 1차 출처
+    seen_roots = set()
+
+    # 1) 공식 페이지 / 1차 출처 (본문 링크 + 2-Hop /about·/studio)
     for n in (plan.get("primary_links") or [])[:3]:
         if isinstance(n, int) and 1 <= n <= len(cands):
             c = cands[n - 1]
-            txt, m2, _, st = rk.fetch_page(c["url"], limit=2600)
-            txt = txt or m2.get("og:description", "")
+            txt, m2, st = rk.fetch_official_with_about(c["url"], limit=2600)
             if st == "ok" and len(txt) >= 150:
                 sources.append({"type": "공식·1차", "title": (m2.get("og:title") or c["text"] or c["host"])[:90],
                                 "url": c["url"], "text": txt[:2600]})
-    # 2) 위키백과
+                seen_roots.add(rk._root(rk._host(c["url"])))
+
+    # 2) Wikidata 프로필 + 공식 웹사이트(P856) 자동 발굴
+    specific_ents = [e for e in ents if e.get("type") in ("인물", "스튜디오", "브랜드", "기관", "작품")]
+    for e in specific_ents[:2]:
+        wd = rk.wikidata_profile(e["name"])
+        if not wd:
+            continue
+        off_u = wd.get("official_url") or ""
+        if off_u and rk._root(rk._host(off_u)) not in seen_roots and len(sources) < 5:
+            txt, m2, st = rk.fetch_official_with_about(off_u, limit=2400)
+            if st == "ok" and len(txt) >= 150:
+                sources.append({"type": "공식·1차", "title": (m2.get("og:title") or wd["title"])[:90],
+                                "url": off_u, "text": txt[:2400]})
+                seen_roots.add(rk._root(rk._host(off_u)))
+        if not any(s_["url"] == wd["url"] for s_ in sources):
+            sources.append({"type": "Wikidata", "title": wd["title"], "url": wd["url"], "text": wd["text"]})
+
+    # 3) 위키백과 (영어 우선, 한국어 폴백)
     wiki_done = 0
     for e in ents:
         if wiki_done >= 2:
@@ -434,12 +453,22 @@ def gather_research(item, body, meta, links):
         if w and not any(s_["url"] == w["url"] for s_ in sources):
             sources.append({"type": "위키백과", "title": w["title"], "url": w["url"], "text": w["text"]})
             wiki_done += 1
-    # 3) RE:COLLECTION 과거 기사
+
+    # 4) RE:COLLECTION 과거 기사 (깊이·최신순)
     names = [e["name"] for e in ents]
-    specific = [e["name"] for e in ents if e.get("type") in ("인물", "스튜디오", "브랜드", "기관", "작품")]
+    specific = [e["name"] for e in specific_ents]
     for mtc in rk.archive_matches(specific, ARCHIVE_SNAPSHOT, url_key(item.get("url", "")), url_key):
+        why = f" / 왜 지금: {mtc['why_now']}" if mtc.get("why_now") else ""
         sources.append({"type": "RE:COLLECTION 과거 기사", "title": mtc["title"], "url": mtc["url"],
-                        "text": f"{mtc['summary']} / 큐레이터의 시선: {mtc['lens']} (공통 대상: {mtc['match']})"})
+                        "text": f"{mtc['summary']} / 큐레이터의 시선: {mtc['lens']}{why} (공통 대상: {mtc['match']})"})
+
+    # 5) OpenAlex 학술·비평 맥락 (외부 자료가 부족하거나 미디어아트/현대미술인 경우)
+    ext_cnt = sum(1 for s_ in sources if s_["type"] in ("공식·1차", "위키백과", "Wikidata"))
+    if (ext_cnt < 2 or item.get("genre") in ("MEDIA FACADE & 3D", "CONTEMPORARY ART")) and specific:
+        for oa in rk.openalex_context(specific[0], max_n=1):
+            if not any(s_["url"] == oa["url"] for s_ in sources):
+                sources.append({"type": "학술·비평", "title": oa["title"][:90], "url": oa["url"], "text": oa["text"]})
+
     return sources, names, [q for q in plan.get("questions", []) if isinstance(q, str)][:2]
 
 

@@ -2,22 +2,25 @@
 RE:COLLECTION 리서치 도구 (표준 라이브러리만, 무료)
 
 deep_reader.py가 기사 한 건을 '깊이 읽기' 전에 쓰는 자료 수집 도구.
-  1. fetch_page      : 원문 본문 + JSON-LD articleBody + 본문 속 외부 링크 수집
-  2. candidate_links : 본문 링크 중 작가·스튜디오·기관 공식 페이지 후보만 추리기
-  3. wiki_intro      : 위키백과(영/한) 도입부 요약 (무료 공개 API)
-  4. archive_matches : RE:COLLECTION 과거 기사 중 같은 인물·작업을 다룬 글 찾기
+  1. fetch_page               : 원문 본문 + JSON-LD articleBody + 본문 속 외부 링크 수집 (재시도 포함)
+  2. fetch_official_with_about: 공식 페이지가 짧으면 내부 /about·/studio·/info 페이지까지 2-Hop 수집
+  3. candidate_links          : 본문 링크 중 작가·스튜디오·기관 공식 페이지 후보만 추리기
+  4. wikidata_profile         : Wikidata 무료 API로 공식 홈페이지(P856)·설립연도·설명 조회
+  5. wiki_intro               : 위키백과(영/한 폴백) 도입부 요약 (무료 공개 API)
+  6. openalex_context         : OpenAlex 무료 API로 학술·비평 맥락 초록 보강
+  7. archive_matches          : RE:COLLECTION 과거 기사 중 같은 인물·작업을 다룬 고품질 글 찾기
 
-웹 검색 엔진(Bing/DDG)은 봇 차단·엉뚱한 결과 때문에 쓰지 않는다.
-모델의 '기억'도 자료로 쓰지 않는다(지어내기 방지). 실제로 가져온 텍스트만 자료가 된다.
+모델의 '기억'은 자료로 쓰지 않는다(지어내기 방지). 실제로 가져온 텍스트만 자료가 된다.
 """
-import re
 import json
+import re
+import time
 from html.parser import HTMLParser
-from urllib import request, parse
+from urllib import error, parse, request
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/128.0 Safari/537.36")
-WIKI_UA = "RE-COLLECTION-research/1.0 (https://meandfree23.github.io/re-collection/)"
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+WIKI_UA = "RE-COLLECTION-research/1.1 (https://meandfree23.github.io/re-collection/)"
 
 BOILER = re.compile(
     r"(newsletter|subscribe|sign up|inbox|cookie|all rights reserved|advertis|"
@@ -29,6 +32,8 @@ SKIP_LINK_HOSTS = re.compile(
     r"amazon\.|ebay\.|etsy\.|apple\.com/app|play\.google|google\.|bit\.ly|mailchi|substack\.com/subscribe|"
     r"doubleclick|adsttc|disqus|wa\.me|t\.me|spotify|soundcloud|flickr|tumblr|patreon|shop\.|store\.|"
     r"condenast|futureplc|cdn\.|wp-content|\.jpg|\.png|\.pdf)", re.I)
+
+ABOUT_LINK_RE = re.compile(r"/(about|studio|info|biography|bio|profile|practice|manifesto|overview)(?:/|$|\?)", re.I)
 
 
 class PageParser(HTMLParser):
@@ -97,13 +102,34 @@ class PageParser(HTMLParser):
                 self._a[1].append(data)
 
 
-def _get(url, timeout=20, ua=UA, maxbytes=2_500_000):
-    req = request.Request(url, headers={"User-Agent": ua, "Accept-Language": "en,ko;q=0.8"})
-    with request.urlopen(req, timeout=timeout) as r:
-        raw = r.read(maxbytes)
-        charset = r.headers.get_content_charset() or "utf-8"
-        final = r.geturl()
-    return raw.decode(charset, errors="replace"), final
+def _get(url, timeout=18, ua=UA, maxbytes=2_500_000, retries=1):
+    headers = {
+        "User-Agent": ua,
+        "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9,ko;q=0.8",
+    }
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            req = request.Request(url, headers=headers)
+            with request.urlopen(req, timeout=timeout) as r:
+                raw = r.read(maxbytes)
+                charset = r.headers.get_content_charset() or "utf-8"
+                final = r.geturl()
+            return raw.decode(charset, errors="replace"), final
+        except error.HTTPError as e:
+            last_err = e
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries:
+                time.sleep(0.6)
+                continue
+            raise
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(0.6)
+                continue
+            raise
+    raise last_err
 
 
 def _ld_body(ld_list):
@@ -154,7 +180,6 @@ def fetch_page(url, limit=9000):
             break
     body = "\n".join(parts)
     ld = _ld_body(p.ld)
-    # JSON-LD 본문이 훨씬 길면(지연 로딩·페이월 사이트) 그것을 쓴다
     if len(ld) > len(body) * 1.3 and len(ld) > 400:
         body = ld
     links = []
@@ -181,6 +206,27 @@ def _root(h):
     return ".".join(parts[-2:]) if len(parts) >= 2 else h
 
 
+def fetch_official_with_about(url, limit=2600):
+    """공식 페이지 본문을 읽고, 본문이 짧으면 같은 도메인 내 /about·/studio 페이지까지 1회 더 추적."""
+    txt, meta, links, st = fetch_page(url, limit=limit)
+    txt = txt or meta.get("og:description", "")
+    if st != "ok":
+        return "", meta, st
+    if len(txt) < 900 and links:
+        base_root = _root(_host(url))
+        seen = {url.rstrip("/")}
+        for lu, ltxt in links:
+            if _root(_host(lu)) != base_root or lu.rstrip("/") in seen:
+                continue
+            if ABOUT_LINK_RE.search(lu) or re.search(r"\b(about|studio|info|biography|profile)\b", ltxt or "", re.I):
+                t2, m2, _, st2 = fetch_page(lu, limit=1800)
+                t2 = t2 or m2.get("og:description", "")
+                if st2 == "ok" and len(t2) >= 150:
+                    txt = (txt + "\n[About / Studio] " + t2).strip()[:limit]
+                break
+    return txt[:limit], meta, st
+
+
 def candidate_links(article_url, links, max_n=30):
     """기사 본문 속 외부 링크 중 1차 자료 후보(작가·스튜디오·기관 페이지)만."""
     src_root = _root(_host(article_url))
@@ -201,26 +247,117 @@ def candidate_links(article_url, links, max_n=30):
     return out
 
 
-def wiki_intro(query, lang="en", max_chars=1400):
-    """위키백과 검색 1위 문서의 도입부. 반환 dict 또는 None."""
+def wikidata_profile(query):
+    """Wikidata 무료 공개 API로 작가·스튜디오·기관의 공식 웹사이트(P856)와 기본 사실 조회."""
+    if not query or len(query.strip()) < 3:
+        return None
+    try:
+        q = parse.quote(query.strip())
+        s, _ = _get(
+            f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}"
+            f"&language=en&uselang=en&type=item&limit=6&format=json",
+            timeout=10, ua=WIKI_UA, maxbytes=200_000, retries=0,
+        )
+        hits = json.loads(s).get("search", [])
+        if not hits:
+            return None
+        q_low = query.strip().lower()
+        stop = {"the", "and", "studio", "studios", "design", "architects", "museum", "gallery", "foundation"}
+        qt = [w for w in re.findall(r"[a-z0-9]+", q_low) if len(w) >= 3 and w not in stop]
+        picked = None
+        best_score = -1
+        for h in hits:
+            lbl = (h.get("label") or "").strip().lower()
+            desc = (h.get("description") or "").lower()
+            if "wikimedia" in desc or "disambiguation" in desc:
+                continue
+            if qt and not any(w in lbl for w in qt):
+                continue
+            sc = 0
+            if lbl == q_low:
+                sc += 10
+            elif all(w in lbl for w in qt):
+                sc += 4
+            if desc:
+                sc += 1
+            if sc > best_score:
+                best_score = sc
+                picked = h
+        if not picked:
+            return None
+        qid = picked["id"]
+        s2, _ = _get(
+            f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={qid}"
+            f"&props=labels|descriptions|claims&languages=en|ko&format=json",
+            timeout=10, ua=WIKI_UA, maxbytes=300_000, retries=0,
+        )
+        ent = json.loads(s2).get("entities", {}).get(qid, {})
+        claims = ent.get("claims", {})
+        official_url = ""
+        for c in claims.get("P856", []):
+            val = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+            if isinstance(val, str) and val.startswith("http"):
+                official_url = val
+                break
+        inception = ""
+        for p_code in ("P571", "P569"):
+            for c in claims.get(p_code, []):
+                tval = (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("time", "")
+                m = re.match(r"^[+-]?(\d{4})", tval)
+                if m:
+                    inception = m.group(1)
+                    break
+            if inception:
+                break
+        en_lbl = (ent.get("labels", {}).get("en") or {}).get("value") or picked.get("label", query)
+        ko_lbl = (ent.get("labels", {}).get("ko") or {}).get("value") or ""
+        en_desc = (ent.get("descriptions", {}).get("en") or {}).get("value") or picked.get("description", "")
+        ko_desc = (ent.get("descriptions", {}).get("ko") or {}).get("value") or ""
+        parts = [en_lbl + (f" ({ko_lbl})" if ko_lbl and ko_lbl != en_lbl else "")]
+        if en_desc:
+            parts.append(en_desc)
+        if ko_desc:
+            parts.append(ko_desc)
+        if inception:
+            parts.append(f"Year/Founded: {inception}")
+        if official_url:
+            parts.append(f"Official website: {official_url}")
+        text = ". ".join(parts)
+        if len(text) < 25:
+            return None
+        return {
+            "title": en_lbl,
+            "url": f"https://www.wikidata.org/wiki/{qid}",
+            "official_url": official_url,
+            "text": text[:1000],
+        }
+    except Exception:
+        return None
+
+
+def _wiki_lookup(query, lang="en", max_chars=1400):
     if not query or len(query) < 3:
         return None
     try:
         q = parse.quote(query)
         s, _ = _get(f"https://{lang}.wikipedia.org/w/api.php?action=query&list=search&srsearch={q}"
-                    f"&srlimit=1&format=json", timeout=12, ua=WIKI_UA, maxbytes=300_000)
+                    f"&srlimit=2&format=json", timeout=12, ua=WIKI_UA, maxbytes=300_000, retries=0)
         hits = json.loads(s).get("query", {}).get("search", [])
         if not hits:
             return None
-        title = hits[0]["title"]
         stop = {"the", "and", "studio", "studios", "design", "architects", "museum", "gallery", "foundation"}
         qt = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) >= 4 and w not in stop]
-        tt = title.lower()
-        if qt and not all(w in tt for w in qt):
-            return None  # 검색 1위가 엉뚱한 문서면 버린다
+        title = None
+        for h in hits:
+            tt = h["title"].lower()
+            if not qt or all(w in tt for w in qt) or (len(qt) >= 2 and sum(1 for w in qt if w in tt) >= len(qt) - 1):
+                title = h["title"]
+                break
+        if not title:
+            return None
         t = parse.quote(title)
         s2, _ = _get(f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1"
-                     f"&explaintext=1&redirects=1&titles={t}&format=json", timeout=12, ua=WIKI_UA, maxbytes=600_000)
+                     f"&explaintext=1&redirects=1&titles={t}&format=json", timeout=12, ua=WIKI_UA, maxbytes=600_000, retries=0)
         pages = json.loads(s2).get("query", {}).get("pages", {})
         for pg in pages.values():
             ext = re.sub(r"\s+", " ", pg.get("extract", "") or "").strip()
@@ -232,12 +369,63 @@ def wiki_intro(query, lang="en", max_chars=1400):
     return None
 
 
-def archive_matches(entities, cache, self_key, key_fn, max_n=3):
-    """RE:COLLECTION 캐시에서 같은 인물·작업을 다룬 다른 기사."""
+def wiki_intro(query, lang="en", max_chars=1400):
+    """위키백과 검색(영어 우선, 없으면 한국어 폴백)."""
+    res = _wiki_lookup(query, lang=lang, max_chars=max_chars)
+    if res:
+        return res
+    if lang == "en":
+        return _wiki_lookup(query, lang="ko", max_chars=max_chars)
+    return None
+
+
+def openalex_context(query, max_n=2):
+    """OpenAlex 무료 공개 API로 작업/기법 관련 학술·비평 초록 조회."""
+    if not query or len(query.strip()) < 4:
+        return []
+    try:
+        q = parse.quote(query.strip())
+        s, _ = _get(
+            f"https://api.openalex.org/works?search={q}&per-page={max_n + 2}"
+            f"&select=id,title,publication_year,doi,abstract_inverted_index",
+            timeout=10, ua=WIKI_UA, maxbytes=400_000, retries=0,
+        )
+        results = json.loads(s).get("results", [])
+        out = []
+        for w in results:
+            inv = w.get("abstract_inverted_index")
+            if not isinstance(inv, dict) or not inv:
+                continue
+            words = {}
+            for tok, positions in inv.items():
+                for pos in positions:
+                    words[pos] = tok
+            abstract = " ".join(words[i] for i in sorted(words))
+            abstract = re.sub(r"\s+", " ", abstract).strip()
+            if len(abstract) < 120:
+                continue
+            title = w.get("title") or "OpenAlex Paper"
+            yr = w.get("publication_year") or ""
+            url = w.get("doi") or w.get("id") or ""
+            if url:
+                out.append({
+                    "title": f"{title} ({yr})" if yr else title,
+                    "url": url,
+                    "text": abstract[:1100],
+                })
+            if len(out) >= max_n:
+                break
+        return out
+    except Exception:
+        return []
+
+
+def archive_matches(entities, cache, self_key, key_fn, max_n=4):
+    """RE:COLLECTION 캐시에서 같은 인물·작업을 다룬 고품질 과거 기사."""
     names = [e for e in entities if isinstance(e, str) and len(e) >= 5]
     if not names:
         return []
-    out = []
+    scored = []
     for k, v in cache.items():
         if k == self_key or not isinstance(v, dict):
             continue
@@ -245,8 +433,18 @@ def archive_matches(entities, cache, self_key, key_fn, max_n=3):
                         " ".join((v.get("research") or {}).get("entities", []))]).lower()
         hit = [n for n in names if n.lower() in hay]
         if hit:
-            out.append({"title": v.get("title_ko", ""), "url": v.get("url", ""), "summary": v.get("summary_ko", ""),
-                        "lens": v.get("lens", ""), "match": hit[0], "date": v.get("read_at", "")[:10]})
-        if len(out) >= max_n:
-            break
-    return out
+            scored.append((
+                int(v.get("depth", 3)),
+                v.get("read_at", ""),
+                {
+                    "title": v.get("title_ko", ""),
+                    "url": v.get("url", ""),
+                    "summary": v.get("summary_ko", ""),
+                    "lens": v.get("lens", ""),
+                    "why_now": v.get("why_now", ""),
+                    "match": hit[0],
+                    "date": v.get("read_at", "")[:10],
+                },
+            ))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [x[2] for x in scored[:max_n]]
