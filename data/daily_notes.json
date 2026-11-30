@@ -4429,41 +4429,53 @@
  },
  "2026-11-30": {
   "date": "2026-11-30",
-  "headline": "베를린의 트래버틴 곡선과 54개의 거울 구체가 품은 하늘",
-  "editorial": "베를린 뮐레 플래그십의 점토 미장 벽면은 직사각형 상가의 모서리를 지우며 얼굴의 굴곡을 공간 안으로 들여놓는다. 소비에트 주거지 사이에 놓인 54개의 거울 금속 구체는 주변의 하늘과 녹음을 풍경 속으로 반사하며 상처 난 자리를 가만히 메운다. 톤겔레이프 수영 센터의 재활용 플라스틱 타일은 인공 건물을 자연 지형 속으로 엮어내며 단단한 질서를 세운다.",
+  "headline": "거대 암석의 캔틸레버와 은빛 가문비나무의 거친 뼈대",
+  "editorial": "토론토에 세워진 거대 암석의 캔틸레버는 압축력에 맞서는 공학적 도발을 증명하며, 멜버른의 타라나키 애비뉴는 외부의 은빛 가문비나무와 내부의 짙은 스팟티드 검 목재로 시간의 층위를 드러낸다. 브뤼셀의 카날은 산업 유산의 거대한 뼈대를 노출해 공공의 무대를 만들고, 토론토의 벨우즈 레지던스는 수직 채광창과 벽돌 외피로 빛의 궤적을 엮어낸다. 이처럼 단단한 재료와 구조적 골조는 도시와 건축 속에서 물리적 시간의 결을 묵묵히 쌓아 올린다.",
   "threads": [
    {
-    "name": "금속과 플라스틱의 엮임",
-    "note": "산업 폐기물과 금속 구체를 활용해 주변 풍경을 반사하거나 건축물을 지형에 융화시킨다.",
+    "name": "구조와 재료의 도발",
+    "note": "돌과 목재 등 무거운 재료에 긴장과 텐션을 주어 새로운 형태를 만들어낸 건축적 실험이다.",
     "items": [
      {
-      "title": "톤겔레이프 수영 센터, 재활용 플라스틱 싱글로 입힌 녹색 파사드",
-      "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/"
+      "title": "멜버른의 도시적 헛간, 타라나키 애비뉴의 목재 구조 미학",
+      "url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/"
      },
      {
-      "title": "소비에트 주거지 사이에 스며든 54개의 거울 금속 구체",
-      "url": "https://www.designboom.com/art/54-mirror-polished-metallic-spheres-inscribed-memorial-wall-zolitude-remembrance-garden-riga/"
+      "title": "토론토에 세워진 거대 암석의 캔틸레버: 석재 골조의 탄소 감축 실증",
+      "url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/"
+     },
+     {
+      "title": "아우라강의 곡선을 악기로 치환한 투르쿠의 새 음악당 푸가",
+      "url": "https://www.archdaily.com/1189385/pes-architects-recently-opened-music-centre-fuuga-in-turku-photographed-by-marc-goodwin"
+     },
+     {
+      "title": "수직 채광창과 벽돌 외피로 빛의 궤적을 그리는 토론토의 벨우즈 레지던스",
+      "url": "https://leibal.com/interiors/bellwoods-residence/"
      }
     ]
    },
    {
-    "name": "곡선과 미장의 지형",
-    "note": "직사각형의 딱딱한 모서리를 지우고 점토미장과 곡선으로 공간을 부드럽게 감싼다.",
+    "name": "산업 유산의 새로운 동선",
+    "note": "과거의 공장과 거대한 구조물의 뼈대를 그대로 살려 일상과 공공의 공간으로 되살린다.",
     "items": [
      {
-      "title": "면도날의 정밀함과 인체의 곡선으로 빚어낸 베를린 뮐레 플래그십",
-      "url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st"
+      "title": "브뤼셀의 거대한 자동차 성전, 4만 평방미터의 공공 거실로 변모한 카날",
+      "url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal"
      },
      {
-      "title": "베네토의 농경지 풍경을 건축 언어로 번역한 비 어드바이저 본사",
-      "url": "https://www.archdaily.com/1010607/be-advisor-headquarters-depaolidefranceschibaldan-architetti"
+      "title": "청두 반차오의 산업 유산, 슈 비단의 직조 리듬을 입다",
+      "url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio"
+     },
+     {
+      "title": "런던 자연사 박물관, 140년 건축에 새긴 간결한 안내 체계",
+      "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/"
      }
     ]
    }
   ],
-  "based_on": 11,
+  "based_on": 24,
   "v": 3,
   "model": "gemini-3.5-flash-lite",
-  "written_at": "2026-11-30 12:03"
+  "written_at": "2026-11-30 21:34"
  }
 }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-30 11:45 KST",
+  "generated_at": "2026-11-30 21:04 KST",
   "period": "2026.11.23 - 2026.11.30",
-  "total_articles": 441,
+  "total_articles": 469,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 270
+      "count": 283
     },
     {
       "genre": "동시대 미술",
-      "count": 109
+      "count": 119
     },
     {
       "genre": "아방가르드 패션",
-      "count": 44
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 18
+      "count": 19
     }
   ],
   "themes": [
@@ -119,33 +119,33 @@
     },
     {
       "keyword": "박물관·전시",
-      "count": 42,
+      "count": 45,
       "previous_count": 57,
       "trend": "falling",
       "items": [
+        {
+          "title": "슈 브로케이드 문화 박물관 / ARCHSTUDIO",
+          "url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio",
+          "image_url": "https://images.adsttc.com/media/images/6afd/1082/eabd/2a00/0193/1a74/large_jpg/23-_______.jpg?1794969748",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "아트 바젤은 잊으세요. 나탈리 포트만의 영화 '갤러리스트'가 아트 위크의 화려한 외관 뒤로 우리를 데려갑니다.",
+          "url": "https://www.wallpaper.com/art/film/the-making-of-the-gallerist-movie",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/5cQHeGc49DVzycWVZXAXHS-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "자연사 박물관의 새로운 길 찾기 시스템이 시대를 초월한 안내 표지판인 이유",
+          "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+          "image_url": "https://media.creativeboom.com/caf325be-34b1-47d4-911e-285dccc18163/conversions/fb0994e2fe0ef4b71907db8e8b8777ffd2190167-medium.webp",
+          "source_name": "Creative Boom"
+        },
         {
           "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
           "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_sq-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "이번 주에 많은 기대를 모았던 런던 박물관이 개관했습니다.",
-          "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/london-museum-stanton-williams-asif-khan-julian-harrap-architects-sq_dezeen_2364_col_1-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "디자이너들이 서머싯에서 '디너 파티' 전시회를 위해 한자리에 모였습니다.",
-          "url": "https://www.wallpaper.com/design-interiors/design-events/designer-supper-club-bruton-somerset",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/iewdcL2vDeF3WQruPRC5Q-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "선물을 사러 가시나요? 글렌 세스티그(Glenn Sestig)가 엄선한 The Get의 홀리데이 마켓에서 해결하세요.",
-          "url": "https://www.wallpaper.com/architecture/holiday-market-the-get-glenn-sestig-belgium",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/3Y2pU2bNjmWz87hpZXLAVZ-1920-80.jpg",
-          "source_name": "Wallpaper*"
         }
       ]
     },
@@ -218,6 +218,7 @@
     "London Museum",
     "Nan Goldin",
     "Dezeen Awards",
+    "Centre Pompidou",
     "BOV ESTUDIO",
     "Illustrator Spotlight",
     "Rachel Whiteread",
