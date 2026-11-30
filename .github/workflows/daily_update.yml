@@ -2,22 +2,14 @@ name: Daily Curated Spatial Journal Auto-Update
 
 on:
   schedule:
-    # Robust Off-Peak Multi-Shift Schedule (Zero Platform Jam):
+    # Optimized 4-Shift Off-Peak Schedule (Dawn / Midday / Quota Reset / Night):
     # 1. Early Dawn 06:18 KST (21:18 UTC) — Fresh daily feed ready before waking up
     - cron: '18 21 * * *'
-    # 2. Breakfast Golden Hour 07:32 KST (22:32 UTC) — Second dawn supplement
-    - cron: '32 22 * * *'
-    # 3. Morning Start 08:43 KST (23:43 UTC) — Morning supplement before work starts
-    - cron: '43 23 * * *'
-    # 3b. Morning Worktime 09:25 KST (00:25 UTC) — Morning prime refresh
-    - cron: '25 0 * * *'
-    # 4. Mid-day Refresh 11:27 KST (02:27 UTC) — European morning releases
+    # 2. Mid-day Refresh 11:27 KST (02:27 UTC) — Morning & European releases
     - cron: '27 2 * * *'
-    # 4b. 16:10 KST (07:10 UTC) — Gemini 무료 한도 초기화(16:00 KST) 직후, 정독 대기분 먼저 처리
+    # 3. 16:10 KST (07:10 UTC) — Gemini 무료 한도 초기화(16:00 KST) 직후, 정독 대기분 우선 처리
     - cron: '10 7 * * *'
-    # 5. Late Afternoon 17:14 KST (08:14 UTC) — Evening wrap-up
-    - cron: '14 8 * * *'
-    # 6. Night Wrap 21:30 KST (12:30 UTC) — Global night digest
+    # 4. Night Wrap 21:30 KST (12:30 UTC) — Global night digest
     - cron: '30 12 * * *'
   workflow_dispatch:
 
