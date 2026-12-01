@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01 11:59 KST",
+  "generated_at": "2026-12-01 18:59 KST",
   "period": "2026.11.24 - 2026.12.01",
-  "total_articles": 424,
+  "total_articles": 447,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 256
+      "count": 264
     },
     {
       "genre": "동시대 미술",
-      "count": 100
+      "count": 113
     },
     {
       "genre": "아방가르드 패션",
-      "count": 48
+      "count": 49
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 20
+      "count": 21
     }
   ],
   "themes": [
@@ -150,6 +150,38 @@
       ]
     },
     {
+      "keyword": "사진",
+      "count": 12,
+      "previous_count": 20,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "The most loved photo stories of November 2026",
+          "url": "https://www.dazeddigital.com/art-photography/article/71414/1/most-loved-photo-stories-november-2026-portraits-photographers?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-most-loved-photo-stories-of-november-2026",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460038.jpg",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "사진작가 키릴 무니아빈(Kirill Muniabin)의 '그을린 전선'",
+          "url": "https://www.booooooom.com/2026/11/30/charred-wires-by-photographer-kirill-muniabin/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Muniabin1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
+        {
+          "title": "공간 대화 III: 베를린 예술 아카데미의 포르마 갤러리 및 이그넌트",
+          "url": "https://www.ignant.com/2026/11/30/spatial-dialogue-iii-forma-gallery-and-ignant-at-berlins-akademie-der-kunste/",
+          "image_url": "https://www.ignant.com/wp-content/uploads/2026/11/forma-ignant-clemens-poloczek-18-720x960.jpg",
+          "source_name": "Ignant"
+        },
+        {
+          "title": "사진작가 베네딕트 레드그로브가 소니 플레이스테이션의 역사를 우아하게 표현하다",
+          "url": "https://www.wallpaper.com/tech/sony-playstation-the-first-30-years-book-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/5hAhZrGobwZEjdQFjizWDm-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        }
+      ]
+    },
+    {
       "keyword": "가구 디자인",
       "count": 11,
       "previous_count": 17,
@@ -178,38 +210,6 @@
           "url": "https://www.archdaily.com/1189382/s-house-bov-estudio-bov-estudio",
           "image_url": "https://images.adsttc.com/media/images/6b09/c3d9/3a16/4b00/0109/3322/large_jpg/BOV_Estudio_-_Casa_S___Javier_Bravo_245.jpg?1795802091",
           "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 11,
-      "previous_count": 20,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "사진작가 키릴 무니아빈(Kirill Muniabin)의 '그을린 전선'",
-          "url": "https://www.booooooom.com/2026/11/30/charred-wires-by-photographer-kirill-muniabin/",
-          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Muniabin1.jpg",
-          "source_name": "BOOOOOOOM"
-        },
-        {
-          "title": "공간 대화 III: 베를린 예술 아카데미의 포르마 갤러리 및 이그넌트",
-          "url": "https://www.ignant.com/2026/11/30/spatial-dialogue-iii-forma-gallery-and-ignant-at-berlins-akademie-der-kunste/",
-          "image_url": "https://www.ignant.com/wp-content/uploads/2026/11/forma-ignant-clemens-poloczek-18-720x960.jpg",
-          "source_name": "Ignant"
-        },
-        {
-          "title": "사진작가 베네딕트 레드그로브가 소니 플레이스테이션의 역사를 우아하게 표현하다",
-          "url": "https://www.wallpaper.com/tech/sony-playstation-the-first-30-years-book-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/5hAhZrGobwZEjdQFjizWDm-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "‘We were the resistance’: Rankin on the idealism of the 90s",
-          "url": "https://www.dazeddigital.com/art-photography/article/71418/1/rankin-contact-90s-photography-exhibition-photo-book-thom-yorke-bjork-jagger?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=we-were-the-resistance-rankin-on-the-idealism-of-the-90s",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460366.jpg",
-          "source_name": "Dazed"
         }
       ]
     }
