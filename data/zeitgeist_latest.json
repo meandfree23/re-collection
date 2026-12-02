@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02 13:23 KST",
+  "generated_at": "2026-12-02 20:10 KST",
   "period": "2026.11.25 - 2026.12.02",
-  "total_articles": 423,
+  "total_articles": 445,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 242
+      "count": 253
     },
     {
       "genre": "동시대 미술",
-      "count": 112
+      "count": 121
     },
     {
       "genre": "아방가르드 패션",
-      "count": 47
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 22
+      "count": 23
     }
   ],
   "themes": [
@@ -87,42 +87,48 @@
     },
     {
       "keyword": "박물관·전시",
-      "count": 20,
+      "count": 23,
       "previous_count": 62,
       "trend": "falling",
       "items": [
+        {
+          "title": "태디어스 모즐리: 시간 속의 공간, 공간 속의 무게",
+          "url": "https://elephant.art/thaddeus-mosley-space-in-time-weight-in-space/",
+          "image_url": "https://elephant.art/wp-content/uploads/2026/12/TM-64-005-0-880x1100.jpg",
+          "source_name": "Elephant"
+        },
+        {
+          "title": "베이징 '지속되는 미래' 전시회 / KiKi ARCHi",
+          "url": "https://www.archdaily.com/1189501/beijing-the-ongoing-future-exhibition-kiki-archi",
+          "image_url": "https://images.adsttc.com/media/images/6b0e/83d4/98bf/8f01/883a/27e7/large_jpg/beijing-the-ongoing-future-exhibition-kiki-archi_20.jpg?1796113385",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "헤르조그 & 드 뫼롱의 멤피스 미술관이 미시시피강변에 개관합니다",
+          "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-06.jpg",
+          "source_name": "Designboom Architecture"
+        },
         {
           "title": "피닉스의 허드 박물관, 매켄지 스콧으로부터 2천만 달러 기부금 수령",
           "url": "https://www.artforum.com/news/heard-museum-receives-20-million-gift-from-mackenzie-scott-1234764914/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2100039841.jpg?w=650",
           "source_name": "Artforum"
-        },
-        {
-          "title": "스텝웰 하우스",
-          "url": "https://leibal.com/interiors/stepwell-house/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-stepwell-house-wadhal-1.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "공간 대화 III: 베를린 예술 아카데미의 포르마 갤러리 및 이그넌트",
-          "url": "https://www.ignant.com/2026/11/30/spatial-dialogue-iii-forma-gallery-and-ignant-at-berlins-akademie-der-kunste/",
-          "image_url": "https://www.ignant.com/wp-content/uploads/2026/11/forma-ignant-clemens-poloczek-18-720x960.jpg",
-          "source_name": "Ignant"
-        },
-        {
-          "title": "‘Breath, sweat, spit’: Unpacking Sinéad O’Dwyer’s SS27 campaign",
-          "url": "https://www.dazeddigital.com/fashion/article/71431/1/breath-sweat-spit-unpacking-sinead-o-dwyer-s-ss27-campaign-notice-me?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=breath-sweat-spit-unpacking-sinead-o-dwyer-s-ss27-campaign",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460451.jpg",
-          "source_name": "Dazed"
         }
       ]
     },
     {
       "keyword": "가구 디자인",
-      "count": 12,
+      "count": 13,
       "previous_count": 15,
       "trend": "falling",
       "items": [
+        {
+          "title": "공중에 떠 있는 듯한 형태: 벽걸이형 세면대 가구의 건축적 역할",
+          "url": "https://www.archdaily.com/1189182/floating-forms-the-architectural-role-of-the-wall-hung-vanity",
+          "image_url": "https://images.adsttc.com/media/images/6b05/cf11/dd54/ea01/8880/f42a/large_jpg/floating-forms-the-architectural-role-of-the-wall-hung-vanity_1.jpg?1795542808",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "일상용 의자",
           "url": "https://leibal.com/furniture/everyday-chair/",
@@ -140,12 +146,6 @@
           "url": "https://www.yellowtrace.com.au/articolo-studios-handcrafted-lighting-furniture-design-australia/",
           "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/17154943/Yellowtrace-ASAlchemy-by-Aatos-Design-01_opt90.jpg",
           "source_name": "Yellowtrace"
-        },
-        {
-          "title": "지금 예약하면 좋은 트래블 튜즈데이 특가 상품 16선(2026년)",
-          "url": "https://www.architecturaldigest.com/story/travel-tuesday-deals",
-          "image_url": "https://media.architecturaldigest.com/photos/6b0dd1e45942dd321664e2df/master/pass/AutoCamp%20Catskills%20_%20Credit%20Matt%20Kisiday.jpg",
-          "source_name": "Architectural Digest"
         }
       ]
     },
@@ -182,11 +182,17 @@
       ]
     },
     {
-      "keyword": "목재 건축",
+      "keyword": "리노베이션·재생",
       "count": 9,
-      "previous_count": 16,
+      "previous_count": 18,
       "trend": "falling",
       "items": [
+        {
+          "title": "OMA/AMO가 리노베이션한 Stone Island의 밀라노 매장은 선구적인 브랜드의 '현대적 연금술'을 담고 있습니다.",
+          "url": "https://www.wallpaper.com/fashion-beauty/stone-island-milan-store-oma-amo",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/FDFbFqhGGziDmjYgaW4T7o-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "유리 지붕 타일이 교토의 작은 마치야 리노베이션에 햇빛을 끌어들입니다.",
           "url": "https://www.designboom.com/architecture/glass-roof-tiles-daylight-tato-architects-yo-shimada-tiny-machiya-renovation-kyoto-house-sanjo/",
@@ -194,21 +200,15 @@
           "source_name": "Designboom Architecture"
         },
         {
-          "title": "더 로지 하우스 / MM++ 건축사사무소",
-          "url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
-          "image_url": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/large_jpg/0576.jpg?1796036378",
+          "title": "즈보니차 하우스 / gmb.",
+          "url": "https://www.archdaily.com/991514/zvonica-house-gmb",
+          "image_url": "https://images.adsttc.com/media/images/6361/4f7d/bd13/2540/d067/f946/large_jpg/zvonica-house-gmb_2.jpg?1667321778",
           "source_name": "ArchDaily"
         },
         {
-          "title": "건물 전체에서 목재가 변화하는 방식",
-          "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
-          "image_url": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/large_jpg/how-wood-changes-across-a-building_12.jpg?1794312862",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Foomann Architects, '도시 속 헛간'을 연상시키는 목재 외장 주택을 멜버른에 설계하다",
-          "url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_sq2-1024x1024.jpg",
+          "title": "Studio Roam, '해안 생활의 의식'을 수용하기 위해 소박한 전원주택을 확장하다",
+          "url": "https://www.dezeen.com/2026/11/29/studio-roam-expand-cottage-home/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/Dougs-House-Studio-Roam_dezeen_2364_sq-1024x1024.jpg",
           "source_name": "Dezeen"
         }
       ]
