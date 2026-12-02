@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02 04:47 KST",
+  "generated_at": "2026-12-02 12:04 KST",
   "period": "2026.11.25 - 2026.12.02",
-  "total_articles": 399,
+  "total_articles": 418,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 230
+      "count": 237
     },
     {
       "genre": "동시대 미술",
-      "count": 105
+      "count": 112
     },
     {
       "genre": "아방가르드 패션",
-      "count": 45
+      "count": 47
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 19
+      "count": 22
     }
   ],
   "themes": [
@@ -49,10 +49,16 @@
     },
     {
       "keyword": "해변·리조트 건축",
-      "count": 8,
+      "count": 9,
       "previous_count": 9,
       "trend": "steady",
       "items": [
+        {
+          "title": "검은 흙, 눈 덮인 평원, 해변이 중국의 외딴 풍경 속에서 거대한 말풍선이 됩니다.",
+          "url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-1-6b073559b2315.jpg",
+          "source_name": "Designboom Art"
+        },
         {
           "title": "팬톤, 2027년 올해의 색상으로 화제몰이",
           "url": "https://design-milk.com/pantone-color-of-the-year-2027-aqua-splash/",
@@ -69,12 +75,6 @@
           "title": "호주에 위치한 창의적인 휴식 공간인 버터플라이 하우스에서 모더니즘 스타일의 해변 휴가를 꿈꿔보세요.",
           "url": "https://www.wallpaper.com/architecture/residential/butterfly-house-australia",
           "image_url": "https://cdn.mos.cms.futurecdn.net/ioNBmEFhYnVuTJDeM5uoeQ-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "바이스 시티를 위한 Wallpaper* 여행 가이드",
-          "url": "https://www.wallpaper.com/travel/guide-to-vice-city-gta6",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/SwyXLWfNXff5XYhTZmZxUH-1920-80.png",
           "source_name": "Wallpaper*"
         }
       ]
@@ -113,10 +113,16 @@
     },
     {
       "keyword": "박물관·전시",
-      "count": 19,
+      "count": 20,
       "previous_count": 62,
       "trend": "falling",
       "items": [
+        {
+          "title": "피닉스의 허드 박물관, 매켄지 스콧으로부터 2천만 달러 기부금 수령",
+          "url": "https://www.artforum.com/news/heard-museum-receives-20-million-gift-from-mackenzie-scott-1234764914/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2100039841.jpg?w=650",
+          "source_name": "Artforum"
+        },
         {
           "title": "스텝웰 하우스",
           "url": "https://leibal.com/interiors/stepwell-house/",
@@ -134,12 +140,6 @@
           "url": "https://www.dazeddigital.com/fashion/article/71431/1/breath-sweat-spit-unpacking-sinead-o-dwyer-s-ss27-campaign-notice-me?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=breath-sweat-spit-unpacking-sinead-o-dwyer-s-ss27-campaign",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460451.jpg",
           "source_name": "Dazed"
-        },
-        {
-          "title": "슈 브로케이드 문화 박물관 / ARCHSTUDIO",
-          "url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio",
-          "image_url": "https://images.adsttc.com/media/images/6afd/1082/eabd/2a00/0193/1a74/large_jpg/23-_______.jpg?1794969748",
-          "source_name": "ArchDaily"
         }
       ]
     },
@@ -209,6 +209,8 @@
     }
   ],
   "notable_names": [
+    "Pantone Colour",
+    "Artist Spotlight",
     "Dezeen Showroom",
     "Aqua Splash",
     "Roberto Brotero Arquitetura",
@@ -218,9 +220,7 @@
     "Centre Pompidou",
     "BOV ESTUDIO",
     "Illustrator Spotlight",
-    "Nan Goldin",
-    "Rachel Whiteread",
-    "Royal Designers"
+    "Nan Goldin"
   ],
   "has_comparison": true
 }
