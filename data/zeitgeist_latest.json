@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02 12:04 KST",
+  "generated_at": "2026-12-02 13:23 KST",
   "period": "2026.11.25 - 2026.12.02",
-  "total_articles": 418,
+  "total_articles": 423,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 237
+      "count": 242
     },
     {
       "genre": "동시대 미술",
@@ -21,32 +21,6 @@
     }
   ],
   "themes": [
-    {
-      "keyword": "키네틱 조형",
-      "count": 3,
-      "previous_count": 1,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "7,000개의 반짝이는 거울이 마이애미 비치에서 거대한 디스코 볼을 움직입니다.",
-          "url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/a-lore-supreme-christopher-joshua-benton-faena-miami-art-week-disco-ball-designboom-01.jpg",
-          "source_name": "Designboom Art"
-        },
-        {
-          "title": "\"조명이 켜진 랜드마크는 만남의 장소, 배경, 목적지 또는 상징이 될 수 있습니다.\"라고 Signify의 사미르 소디(Sameer Sodhi)는 말합니다.",
-          "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/Signify-_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "20세기 중반 키네틱 환경에 대한 고찰: 예술가들이 방 전체를 움직이는 기계로 바꿨을 때",
-          "url": "https://www.designboom.com/art/review-midcentury-kinetic-environments-artist-rooms-moving-machines/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/midcentury-kinetic-environments-states-motion-designboom-02.jpg",
-          "source_name": "Designboom Art"
-        }
-      ]
-    },
     {
       "keyword": "해변·리조트 건축",
       "count": 9,
@@ -204,6 +178,38 @@
           "url": "https://www.booooooom.com/2026/11/30/charred-wires-by-photographer-kirill-muniabin/",
           "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Muniabin1.jpg",
           "source_name": "BOOOOOOOM"
+        }
+      ]
+    },
+    {
+      "keyword": "목재 건축",
+      "count": 9,
+      "previous_count": 16,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "유리 지붕 타일이 교토의 작은 마치야 리노베이션에 햇빛을 끌어들입니다.",
+          "url": "https://www.designboom.com/architecture/glass-roof-tiles-daylight-tato-architects-yo-shimada-tiny-machiya-renovation-kyoto-house-sanjo/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/391083/2026-11-22/glass-roof-tiles-draw-daylight-into-tato-architects-tiny-machiya-renovation-in-kyoto-1-6b02c21dcb759.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "더 로지 하우스 / MM++ 건축사사무소",
+          "url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
+          "image_url": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/large_jpg/0576.jpg?1796036378",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "건물 전체에서 목재가 변화하는 방식",
+          "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
+          "image_url": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/large_jpg/how-wood-changes-across-a-building_12.jpg?1794312862",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Foomann Architects, '도시 속 헛간'을 연상시키는 목재 외장 주택을 멜버른에 설계하다",
+          "url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_sq2-1024x1024.jpg",
+          "source_name": "Dezeen"
         }
       ]
     }
