@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03 09:54 KST",
+  "generated_at": "2026-12-03 18:00 KST",
   "period": "2026.11.26 - 2026.12.03",
-  "total_articles": 429,
+  "total_articles": 448,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 248
+      "count": 263
     },
     {
       "genre": "동시대 미술",
-      "count": 117
+      "count": 120
     },
     {
       "genre": "아방가르드 패션",
@@ -17,7 +17,7 @@
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 22
+      "count": 23
     }
   ],
   "themes": [
@@ -138,6 +138,38 @@
       ]
     },
     {
+      "keyword": "리노베이션·재생",
+      "count": 11,
+      "previous_count": 18,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "다쓰노의 주택 / 아키오 이시키 건축사사무소",
+          "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+          "image_url": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/large_jpg/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "프라간터 청소년 수련원 / Imgang Architekten",
+          "url": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
+          "image_url": "https://images.adsttc.com/media/images/65cd/2bae/b451/ce1c/094e/bddc/large_jpg/fraganter-youth-hut-imgang-architekten_11.jpg?1707944902",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "카터 윌리엄슨 건축사무소가 시드니 뉴타운의 빅토리아 양식 테라스 하우스에 유쾌한 새로운 정체성을 부여하다",
+          "url": "https://www.yatzer.com/playhouse-sydney-carter-williamson-architects",
+          "image_url": "https://media.yatzer.com/10-Playhouse-Sydney-Carter-Williamson-Architects-photo-Pablo-Veiga-yatzer-1400x934.jpg",
+          "source_name": "Yatzer"
+        },
+        {
+          "title": "에스토릴 3 하우스 / Fragmentos",
+          "url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
+          "image_url": "https://images.adsttc.com/media/images/6b0d/a66a/3a16/4b00/0109/3858/large_jpg/2026_Fragmentos_Estoril_3_F_bio_Cunha_13.jpg?1796056719",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "가구 디자인",
       "count": 11,
       "previous_count": 14,
@@ -166,38 +198,6 @@
           "url": "https://www.yellowtrace.com.au/articolo-studios-handcrafted-lighting-furniture-design-australia/",
           "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/17154943/Yellowtrace-ASAlchemy-by-Aatos-Design-01_opt90.jpg",
           "source_name": "Yellowtrace"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 9,
-      "previous_count": 18,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "카터 윌리엄슨 건축사무소가 시드니 뉴타운의 빅토리아 양식 테라스 하우스에 유쾌한 새로운 정체성을 부여하다",
-          "url": "https://www.yatzer.com/playhouse-sydney-carter-williamson-architects",
-          "image_url": "https://media.yatzer.com/10-Playhouse-Sydney-Carter-Williamson-Architects-photo-Pablo-Veiga-yatzer-1400x934.jpg",
-          "source_name": "Yatzer"
-        },
-        {
-          "title": "에스토릴 3 하우스 / Fragmentos",
-          "url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
-          "image_url": "https://images.adsttc.com/media/images/6b0d/a66a/3a16/4b00/0109/3858/large_jpg/2026_Fragmentos_Estoril_3_F_bio_Cunha_13.jpg?1796056719",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "다른 용도를 위해 지어진 공간: 승마 공간의 적응형 재활용",
-          "url": "https://www.archdaily.com/1189391/built-for-another-body-adaptive-reuse-of-equestrian-spaces",
-          "image_url": "https://images.adsttc.com/media/images/6b0c/e3f4/98bf/8f6e/66e7/0b61/large_jpg/after-the-horse-how-equestrian-spaces-are-tranformed_27.jpg?1796006906",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "OMA/AMO가 리노베이션한 Stone Island의 밀라노 매장은 선구적인 브랜드의 '현대적 연금술'을 담고 있습니다.",
-          "url": "https://www.wallpaper.com/fashion-beauty/stone-island-milan-store-oma-amo",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/FDFbFqhGGziDmjYgaW4T7o-1920-80.jpg",
-          "source_name": "Wallpaper*"
         }
       ]
     }

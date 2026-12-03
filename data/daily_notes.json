@@ -4571,5 +4571,82 @@
   "v": 3,
   "model": "gemini-3.5-flash-lite",
   "written_at": "2026-12-02 05:12"
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "headline": "다짐 흙의 단면과 알루미늄 조각의 비정형 곡선",
+  "editorial": "디자인 도하 비엔날레의 아랍 디자인 리서치는 생산의 맥락을 전면에 배치하며 디자인이 지닌 생태적 함의를 되짚는다. RIBA 올해의 주택 후보로 오른 흙 건축과 오만 식물원의 비대칭 온실은 이와 궤를 같이하며 지형의 결을 공간의 언어로 치환한다. 매튜 바니가 오물과 금박으로 신체 제의를 벌이는 동안, 톰 프리드먼은 폐기물 야적장이라는 거친 지표면 위에서 물질의 새로운 지층을 쌓아 올린다. 우리는 완성을 향해 깎아내기보다 지형과 재료가 맺어온 긴 시간의 궤적을 겹쳐내는 방식에 주목한다.",
+  "threads": [
+   {
+    "name": "지형을 번역하는 건축",
+    "note": "토양과 절벽 등 대지가 가진 원형을 건축적 구조로 재해석하여 자연과 공간의 동선을 엮어낸다.",
+    "items": [
+     {
+      "title": "2026 RIBA 올해의 주택 후보: 흙의 물성과 도시의 기하학",
+      "url": "https://www.wallpaper.com/architecture/residential/2026-riba-house-of-the-year-first-two-shortlisted-homes-revealed"
+     },
+     {
+      "title": "고대 해저의 비정형 온실, 그림쇼와 아루프의 오만 식물원",
+      "url": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/"
+     },
+     {
+      "title": "절벽의 지형을 품은 수평적 파빌리온, 헤르조그 앤 드 뫼롱의 멤피스 미술관",
+      "url": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/"
+     },
+     {
+      "title": "사막의 돌과 캔버스로 구축한 프랭크 로이드 라이트의 겨울 실험실",
+      "url": "https://www.architecturaldigest.com/story/taliesin-west-everything-you-need-to-know"
+     }
+    ]
+   },
+   {
+    "name": "생산의 맥락을 입은 물성",
+    "note": "공예 기술과 산업 유산의 흔적을 공간의 주재료로 삼아 시간의 밀도를 증명한다.",
+    "items": [
+     {
+      "title": "맥락을 전면에 배치하다: 디자인 도하 비엔날레 2026의 아랍 디자인 리서치",
+      "url": "https://www.dezeen.com/2026/12/03/arab-design-now-2026/"
+     },
+     {
+      "title": "판금 공방의 골조를 품은 다쓰노의 시간 레이어 주택",
+      "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects"
+     },
+     {
+      "title": "선박의 선수를 조감하다, 도쿄 마루노우치에 세워진 NYK 본사 타워",
+      "url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/"
+     },
+     {
+      "title": "오크빌의 기억을 잇는 램드 어스와 철제 구조, 새뮤얼 앤드 마사 애덤스 기념관",
+      "url": "https://www.wallpaper.com/architecture/the-samuel-and-martha-memorial-ontario-canada"
+     }
+    ]
+   },
+   {
+    "name": "파편으로 잇는 기억의 층위",
+    "note": "물리적 파편을 반복적으로 겹치거나 배치하여 사라진 시간과 인물의 서사를 현재에 머물게 한다.",
+    "items": [
+     {
+      "title": "종이의 물리적 변주, 롤라 뒤프레가 해체하고 재구성한 건축의 시간",
+      "url": "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors/"
+     },
+     {
+      "title": "부재를 채우는 아카이브의 건축, 섀넌 아블로의 시카고 자택",
+      "url": "https://www.architecturaldigest.com/story/shannon-ablohs-chicago-home-designed-by-kara-mann"
+     },
+     {
+      "title": "기억의 파편을 잇는 유제 전사, 요스트 반데브루그의 아날로그 풍경",
+      "url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/"
+     },
+     {
+      "title": "682개의 기억을 품은 산호: 후디니로 자라난 가상의 조형물",
+      "url": "https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-03 18:19"
  }
 }
