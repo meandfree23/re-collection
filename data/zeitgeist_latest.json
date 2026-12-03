@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03 18:00 KST",
-  "period": "2026.11.26 - 2026.12.03",
-  "total_articles": 448,
+  "generated_at": "2026-12-04 00:18 KST",
+  "period": "2026.11.27 - 2026.12.04",
+  "total_articles": 425,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 263
+      "count": 239
     },
     {
       "genre": "동시대 미술",
-      "count": 120
+      "count": 123
     },
     {
       "genre": "아방가르드 패션",
-      "count": 42
+      "count": 43
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 23
+      "count": 20
     }
   ],
   "themes": [
@@ -49,8 +49,8 @@
     },
     {
       "keyword": "빛과 조명",
-      "count": 9,
-      "previous_count": 9,
+      "count": 8,
+      "previous_count": 7,
       "trend": "steady",
       "items": [
         {
@@ -86,6 +86,12 @@
       "trend": "steady",
       "items": [
         {
+          "title": "그을린 목재로 조각한 목재 물결 모양의 설치물과 노르웨이의 보호된 공공 좌석",
+          "url": "https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/452329/2026-11-24/community-landscape-averoy-4-6b05b97f508c5.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
           "title": "2026년 마이애미 아트 위크 기간에 꼭 봐야 할 디자인 설치 작품 13선",
           "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg",
@@ -96,19 +102,13 @@
           "url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "숯처럼 검게 그을린 목재 모듈이 대화형 놀이 설치물 내부의 육각형 거울 챔버를 가립니다.",
-          "url": "https://www.designboom.com/art/charred-wooden-modules-six-sided-mirror-chamber-interactive-play-installation-alchemy-florian-lopez/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/470766/2026-11-25/alchemy-immersive-free-play-installation-for-children-and-adults-3-6b076c775dc73.jpg",
-          "source_name": "Designboom Art"
         }
       ]
     },
     {
       "keyword": "박물관·전시",
-      "count": 24,
-      "previous_count": 56,
+      "count": 18,
+      "previous_count": 53,
       "trend": "falling",
       "items": [
         {
@@ -138,9 +138,41 @@
       ]
     },
     {
+      "keyword": "사진",
+      "count": 14,
+      "previous_count": 19,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "사진작가 랄프 밀레우스키(Ralph Milewski)의 '뒷좌석 일기'",
+          "url": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/RSD1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
+        {
+          "title": "Paris Photo 2026 Embraces Change",
+          "url": "https://coolhunting.com/culture/paris-photo-2026-embraces-change/",
+          "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Grand-Palais-Paris-Photo-2-768x576.jpg",
+          "source_name": "Cool Hunting"
+        },
+        {
+          "title": "‘I love bringing people together’: Meet the UK’s latest Dazed Club Curators",
+          "url": "https://www.dazeddigital.com/life-culture/article/71457/1/i-love-bringing-people-together-meet-the-uk-s-latest-dazed-club-curators?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=i-love-bringing-people-together-meet-the-uk-s-latest-dazed-club-curators",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460651.png",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "Morgan Maher’s new photo book is a romantic It Girl anthology",
+          "url": "https://www.dazeddigital.com/art-photography/article/71459/1/morgan-maher-everybody-wants-her-photo-book-it-girls-los-angeles?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=morgan-maher-s-new-photo-book-is-a-romantic-it-girl-anthology",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460679.jpeg",
+          "source_name": "Dazed"
+        }
+      ]
+    },
+    {
       "keyword": "리노베이션·재생",
-      "count": 11,
-      "previous_count": 18,
+      "count": 10,
+      "previous_count": 16,
       "trend": "falling",
       "items": [
         {
@@ -168,53 +200,19 @@
           "source_name": "ArchDaily"
         }
       ]
-    },
-    {
-      "keyword": "가구 디자인",
-      "count": 11,
-      "previous_count": 14,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "공중에 떠 있는 듯한 형태: 벽걸이형 세면대 가구의 건축적 역할",
-          "url": "https://www.archdaily.com/1189182/floating-forms-the-architectural-role-of-the-wall-hung-vanity",
-          "image_url": "https://images.adsttc.com/media/images/6b05/cf11/dd54/ea01/8880/f42a/large_jpg/floating-forms-the-architectural-role-of-the-wall-hung-vanity_1.jpg?1795542808",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "일상용 의자",
-          "url": "https://leibal.com/furniture/everyday-chair/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-everyday-chair-322a-1.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "WS11 by AC/AL",
-          "url": "https://minimalissimo.com/articles/ws11-by-ac-al",
-          "image_url": "https://minimalissimo.com/api/media/file/ws11-by-ac-al-3a247dc6ecfa-original-1-1200x630.jpg",
-          "source_name": "Minimalissimo"
-        },
-        {
-          "title": "조명은 집의 분위기를 좌우하며, Articolo Studios는 집안의 모든 공간을 위한 디자인을 선보입니다.",
-          "url": "https://www.yellowtrace.com.au/articolo-studios-handcrafted-lighting-furniture-design-australia/",
-          "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/17154943/Yellowtrace-ASAlchemy-by-Aatos-Design-01_opt90.jpg",
-          "source_name": "Yellowtrace"
-        }
-      ]
     }
   ],
   "notable_names": [
     "Aqua Splash",
+    "Matthieu Blazy",
+    "Art Basel Miami Beach",
     "North Carolina",
     "AnOther Loves",
     "Pantone Colour",
-    "Artist Spotlight",
-    "Dezeen Showroom",
     "Roberto Brotero Arquitetura",
     "Soffia Vega Arquitectura",
     "Centre Pompidou",
-    "BOV ESTUDIO",
-    "Rachel Whiteread",
-    "Royal Designers"
+    "BOV ESTUDIO"
   ],
   "has_comparison": true
 }
