@@ -4648,5 +4648,52 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-03 18:19"
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "headline": "타임스퀘어 전광판의 애도 텍스트와 유리에 갇힌 농구공",
+  "editorial": "제니 홀저가 타임스퀘어 전광판을 애도의 텍스트로 물들이는 동안, 유리로 빚은 농구공은 스포츠의 찰나와 노동을 정지된 오브제로 박제한다. 한편 론 네이글은 손바닥만 한 미세 세라믹을 거대한 기념비처럼 구축하며 디지털 과잉에 맞선다. 이처럼 도시의 거대한 스크린과 작은 사물들은 각자의 방식으로 단단한 물리적 질감을 세상에 새겨 넣는다.",
+  "threads": [
+   {
+    "name": "도시와 사물의 물성",
+    "note": "거대한 전광판과 미세한 조각, 그리고 깨지기 쉬운 소재로 일상을 포착한다.",
+    "items": [
+     {
+      "title": "제니 홀저, 타임스퀘어 전광판을 애도의 텍스트로 물들이다",
+      "url": "https://www.designboom.com/art/jenny-holzer-times-square-arts-billboards-public-memorial-world-aids-day/"
+     },
+     {
+      "title": "론 네이글: 손바닥 위에서 구축한 미세 건축의 거대한 무게",
+      "url": "https://www.artforum.com/news/ron-nagle-sculptor-of-tiny-tantalizing-ceramics-dies-at-87-1234765098/"
+     },
+     {
+      "title": "유리로 빚은 농구공, 스포츠의 찰나와 노동을 박제하다",
+      "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/"
+     }
+    ]
+   },
+   {
+    "name": "건축과 공간의 결속",
+    "note": "지형과 소리의 파동을 물리적 공간의 리듬으로 시각화하고 확장한다.",
+    "items": [
+     {
+      "title": "강변 절벽을 따라 층을 쌓다, 헤르조그 & 드 뫼롱의 멤피스 미술관",
+      "url": "https://www.wallpaper.com/architecture/public-buildings/memphis-art-museum-herzog-de-meuron"
+     },
+     {
+      "title": "모래사장을 비워둔 5개의 콘크리트 기둥, 루돌프 M. 쉰들러의 러벨 비치 하우스",
+      "url": "https://www.archdaily.com/1189029/ad-classics-the-lovell-beach-house-rudolph-m-schindler"
+     },
+     {
+      "title": "소리를 건축적 리듬으로 번역한 이탈리아 몬차의 리스닝 바, 테몬",
+      "url": "https://www.wallpaper.com/travel/bars/themon-listening-bar-monza-italy"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-04 20:11"
  }
 }
