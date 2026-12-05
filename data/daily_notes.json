@@ -4772,5 +4772,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-05 20:20"
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "headline": "삼십만 장의 붉은 벽돌과 탄화된 검은 목재의 그늘",
+  "editorial": "삼십만 장의 수제 벽돌로 틈새를 내어 항구의 빛을 들이는 카이 수문화 센터는 공공의 풍경을 바꾼다. 역사적 맥락과 동선을 잇는 빌라 아르젠티나와 침수 지형에 순응하는 스크린 하우스는 주변의 기억을 건축의 외피로 삼는다. 검은 목재와 비대칭 지붕으로 지역에 밀착하는 런던의 크리켓 파빌리온까지, 건축은 단단한 재료로 대지의 지형을 붙잡는다.",
+  "threads": [
+   {
+    "name": "벽돌과 목재의 외피",
+    "note": "수제 벽돌과 탄화 목재를 사용하여 건물이 주변 환경과 밀착하도록 만든다.",
+    "items": [
+     {
+      "title": "수제 벽돌의 피라미드, 코펜하겐 수변을 재정의한 카이 수문화 센터",
+      "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/"
+     },
+     {
+      "title": "스크린 하우스: 지역의 기억을 복제한 벽과 침수 지형에 순응하는 주거",
+      "url": "https://leibal.com/interiors/screen-house/"
+     },
+     {
+      "title": "검은 목재와 비대칭 지붕으로 재해석한 런던의 크리켓 파빌리온",
+      "url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio"
+     }
+    ]
+   },
+   {
+    "name": "기존 지형과 기억의 접점",
+    "note": "침수 지형이나 역사적 건축물의 맥락을 거스르지 않고 유기적으로 연결한다.",
+    "items": [
+     {
+      "title": "역사의 층위를 잇는 호텔, 빌라 아르젠티나의 재구성",
+      "url": "https://www.archdaily.com/1188644/villa-argentina-3lhd"
+     },
+     {
+      "title": "스크린 하우스: 지역의 기억을 복제한 벽과 침수 지형에 순응하는 주거",
+      "url": "https://leibal.com/interiors/screen-house/"
+     }
+    ]
+   }
+  ],
+  "based_on": 5,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-06 01:45"
  }
 }
