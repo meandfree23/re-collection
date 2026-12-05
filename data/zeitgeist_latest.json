@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05 11:57 KST",
+  "generated_at": "2026-12-05 20:02 KST",
   "period": "2026.11.28 - 2026.12.05",
-  "total_articles": 480,
+  "total_articles": 490,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 264
+      "count": 273
     },
     {
       "genre": "동시대 미술",
-      "count": 140
+      "count": 141
     },
     {
       "genre": "아방가르드 패션",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "설치 미술",
-      "count": 5,
+      "count": 6,
       "previous_count": 1,
       "trend": "rising",
       "items": [
+        {
+          "title": "Climate under Construction Installation / Natura Futura",
+          "url": "https://www.archdaily.com/1189728/climate-under-construction-installation-natura-futura",
+          "image_url": "https://images.adsttc.com/media/images/6b11/c444/1c72/c901/8964/4a90/large_jpg/instalacion-clima-en-construccion-natura-futura_12.jpg?1796326499",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "‘Swarovski crystals are never just a material. They are the final touch’ - Joanna Vasconcelo explains her Kristallwelten installation",
           "url": "https://www.wallpaper.com/watches-jewellery/swarovski-crystals-are-never-just-a-material-they-are-the-final-touch-joanna-vasconcelo-explains-her-kristallwelten-installation",
@@ -44,31 +50,37 @@
           "url": "https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/",
           "image_url": "https://www.designboom.com/wp-content/dbsub/452329/2026-11-24/community-landscape-averoy-4-6b05b97f508c5.jpg",
           "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "2026년 마이애미 아트 위크 기간에 꼭 봐야 할 디자인 설치 작품 13선",
-          "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
     {
-      "keyword": "지속가능성",
-      "count": 2,
-      "previous_count": 0,
-      "trend": "new",
+      "keyword": "리노베이션·재생",
+      "count": 12,
+      "previous_count": 13,
+      "trend": "steady",
       "items": [
         {
-          "title": "The Importance of Materials Innovation for Sustainable Construction",
-          "url": "https://www.archdaily.com/1189756/the-importance-of-materials-innovation-for-sustainable-construction",
-          "image_url": "https://images.adsttc.com/media/images/6b12/0809/205a/8d01/89a6/e1f4/large_jpg/the-importance-of-materials-innovation-for-sustainable-construction_5.jpg?1796343857",
+          "title": "Cacos Apartment / Mana arquitetura",
+          "url": "https://www.archdaily.com/1189479/cacos-apartment-mana-arquitetura",
+          "image_url": "https://images.adsttc.com/media/images/6b0d/c55d/3a16/4b00/0109/39d8/large_jpg/de552fb4-554e-4d07-81f3-52d8535b5314.jpg?1796064640",
           "source_name": "ArchDaily"
         },
         {
-          "title": "친환경, 저탄소, 순환: 지속 가능성 언어가 건축적 상상력을 형성하는 방식",
-          "url": "https://www.archdaily.com/1189529/green-low-carbon-circular-how-sustainability-language-shapes-architectural-imagination",
-          "image_url": "https://images.adsttc.com/media/images/6b0e/df8e/98bf/8f01/883a/2a02/large_jpg/how-environmental-narratives-shape-architectural-imagination_1.jpg?1796136852",
+          "title": "상벤투 하우스 / 페드로 하루프",
+          "url": "https://www.archdaily.com/1189579/sao-bento-house-pedro-haruf",
+          "image_url": "https://images.adsttc.com/media/images/6b0e/ff49/c1e6/c900/01d6/35ff/large_jpg/_08A8191-Pano-Edit_copyright_manuel_sa.jpg?1796145759",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "다쓰노의 주택 / 아키오 이시키 건축사사무소",
+          "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+          "image_url": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/large_jpg/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "프라간터 청소년 수련원 / Imgang Architekten",
+          "url": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
+          "image_url": "https://images.adsttc.com/media/images/65cd/2bae/b451/ce1c/094e/bddc/large_jpg/fraganter-youth-hut-imgang-architekten_11.jpg?1707944902",
           "source_name": "ArchDaily"
         }
       ]
@@ -102,6 +114,26 @@
           "url": "https://www.architecturaldigest.com/story/best-flush-mounts",
           "image_url": "https://media.architecturaldigest.com/photos/6b0f3649f478ced86399dd38/master/pass/2024OCT_Dusen_AD__0104%201%20copy.jpg",
           "source_name": "Architectural Digest"
+        }
+      ]
+    },
+    {
+      "keyword": "몰입형 경험",
+      "count": 2,
+      "previous_count": 1,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "Meet Leon Kluge, an immersive storyteller and creator of South African landscapes",
+          "url": "https://www.wallpaper.com/architecture/leon-kluge-profile-guide",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/AQVv8PJ8EQdHwfCbhS2J7b-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "‘Swarovski crystals are never just a material. They are the final touch’ - Joanna Vasconcelo explains her Kristallwelten installation",
+          "url": "https://www.wallpaper.com/watches-jewellery/swarovski-crystals-are-never-just-a-material-they-are-the-final-touch-joanna-vasconcelo-explains-her-kristallwelten-installation",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/vrJpSA6rtZpsyi2beBUscn-1920-80.png",
+          "source_name": "Wallpaper*"
         }
       ]
     },
@@ -166,38 +198,6 @@
           "url": "https://coolhunting.com/culture/paris-photo-2026-embraces-change/",
           "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Grand-Palais-Paris-Photo-2-768x576.jpg",
           "source_name": "Cool Hunting"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 11,
-      "previous_count": 13,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "상벤투 하우스 / 페드로 하루프",
-          "url": "https://www.archdaily.com/1189579/sao-bento-house-pedro-haruf",
-          "image_url": "https://images.adsttc.com/media/images/6b0e/ff49/c1e6/c900/01d6/35ff/large_jpg/_08A8191-Pano-Edit_copyright_manuel_sa.jpg?1796145759",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "다쓰노의 주택 / 아키오 이시키 건축사사무소",
-          "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
-          "image_url": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/large_jpg/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "프라간터 청소년 수련원 / Imgang Architekten",
-          "url": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
-          "image_url": "https://images.adsttc.com/media/images/65cd/2bae/b451/ce1c/094e/bddc/large_jpg/fraganter-youth-hut-imgang-architekten_11.jpg?1707944902",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "카터 윌리엄슨 건축사무소가 시드니 뉴타운의 빅토리아 양식 테라스 하우스에 유쾌한 새로운 정체성을 부여하다",
-          "url": "https://www.yatzer.com/playhouse-sydney-carter-williamson-architects",
-          "image_url": "https://media.yatzer.com/10-Playhouse-Sydney-Carter-Williamson-Architects-photo-Pablo-Veiga-yatzer-1400x934.jpg",
-          "source_name": "Yatzer"
         }
       ]
     }

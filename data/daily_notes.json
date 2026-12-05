@@ -4695,5 +4695,82 @@
   "v": 3,
   "model": "gemini-3.5-flash-lite",
   "written_at": "2026-12-04 20:11"
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "headline": "절벽을 가르는 벽돌의 틈과 흙으로 빚은 알프스의 은신처",
+  "editorial": "헤르조그 & 드 뫼롱의 멤피스 미술관은 강변의 지형을 수평적 동선으로 끌어와 도시의 일상과 건축을 잇는다. 켄고 쿠마의 카이 수문화 센터는 30만 장의 벽돌 사이로 항구의 빛을 여과하며 도시의 공공적 풍경을 구성한다. 에리로의 알프스 은신처는 티롤의 원형을 장식 없는 정직한 구축으로 환원하여 물리적 환경의 본질을 드러낸다. 이들은 모두 인위적 경계를 허물고 지형과 재료의 질감을 건축의 언어로 치환한다.",
+  "threads": [
+   {
+    "name": "지형을 옮기는 구조적 결단",
+    "note": "주변의 경사나 토양의 특성을 건축적 단면으로 가져와 고유한 장소성을 확보한다.",
+    "items": [
+     {
+      "title": "강변의 지질학적 층위, 헤르조그 & 드 뫼롱의 멤피스 미술관 완공",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/"
+     },
+     {
+      "title": "미시시피 강변의 절벽을 재해석한 헤르조그 & 드 뫼롱의 멤피스 미술관",
+      "url": "https://www.artforum.com/news/memphis-art-museum-set-to-open-in-new-home-1234765207/"
+     },
+     {
+      "title": "미시시피 강변의 수평적 파빌리온, 멤피스 미술관이 여는 공공의 시간",
+      "url": "https://www.archdaily.com/1189702/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026"
+     },
+     {
+      "title": "올리브 나무의 지형을 옮긴 로스앤젤레스의 건축적 숲",
+      "url": "https://www.wallpaper.com/design-interiors/tacklebox-architecture-olive-tree-people-venice-los-angeles-store-design"
+     },
+     {
+      "title": "지질의 층위를 입힌 파사드, 샌디에이고 토리 뷰 빌딩",
+      "url": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects"
+     }
+    ]
+   },
+   {
+    "name": "수공예로 빚은 도시의 틈",
+    "note": "반복적인 수작업을 통해 디지털 환경의 피로를 덜어내고 물리적 촉감을 회복한다.",
+    "items": [
+     {
+      "title": "페이퍼 아일랜드의 수제 벽돌 탑, 켄고 쿠마가 빚은 카이 수문화 센터",
+      "url": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark"
+     },
+     {
+      "title": "도시를 가로지르는 물리적 균열, 매스매틱의 수공예적 3D 시각화",
+      "url": "https://motionographer.com/news/mathematic-la-fracture-restos-du-coeur-thomas-bertrand/"
+     },
+     {
+      "title": "수학자 조지 불의 논리 체계를 종이 오려내기로 재구성한 BBC 아이디어스 영상",
+      "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/"
+     },
+     {
+      "title": "해양 식물플랑크톤의 부유하는 군락을 채색된 유리와 명주로 엮다",
+      "url": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/"
+     }
+    ]
+   },
+   {
+    "name": "산업 유산의 새로운 쓰임",
+    "note": "버려진 자재나 폐허의 흔적을 재료로 삼아 순환하는 건축의 가능성을 증명한다.",
+    "items": [
+     {
+      "title": "세스타오의 산업 유산을 잇는 철강 파빌리온, 페룸(FERRUM)",
+      "url": "https://www.designboom.com/art/reused-scrap-metal-plates-suspended-steel-canopy-blast-furnace-spain-ferrum-sestaos-tac2026-corma/"
+     },
+     {
+      "title": "빌라 파울라의 폐허를 잇는 나탈리아 트리아안타필리의 도자 서사",
+      "url": "https://www.architecturaldigest.com/story/inside-ad-pro-and-the-future-perfects-pretty-pink-kickoff-to-miami-art-and-design-week"
+     },
+     {
+      "title": "파리 마레 지구, 화가의 작업실을 이어받은 현대적 주거의 재구성",
+      "url": "https://www.architecturaldigest.com/story/former-artists-studio-paris"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-05 20:20"
  }
 }
