@@ -4775,45 +4775,57 @@
  },
  "2026-12-06": {
   "date": "2026-12-06",
-  "headline": "삼십만 장의 붉은 벽돌과 탄화된 검은 목재의 그늘",
-  "editorial": "삼십만 장의 수제 벽돌로 틈새를 내어 항구의 빛을 들이는 카이 수문화 센터는 공공의 풍경을 바꾼다. 역사적 맥락과 동선을 잇는 빌라 아르젠티나와 침수 지형에 순응하는 스크린 하우스는 주변의 기억을 건축의 외피로 삼는다. 검은 목재와 비대칭 지붕으로 지역에 밀착하는 런던의 크리켓 파빌리온까지, 건축은 단단한 재료로 대지의 지형을 붙잡는다.",
+  "headline": "목재 아치의 굽은 등과 벽돌 틈새로 스미는 항구의 빛",
+  "editorial": "싱가포르 제네오의 거대한 목재 아치는 연구의 일상을 사회적 광장으로 끌어내린다. 코펜하겐 수문화 센터의 벽돌 피라미드는 수영이라는 행위를 도시 풍경으로 변환하며, 30만 장의 틈새로 항구의 빛을 여과한다. 조나단 앤더슨이 고서가에서 길어 올린 지역 공예의 원초적 질감 또한 건축의 물리적 제약을 돌파하는 방식이다. 이들은 모두 닫힌 구조를 비워내어 공공의 밀도를 높이는 데 집중한다.",
   "threads": [
    {
-    "name": "벽돌과 목재의 외피",
-    "note": "수제 벽돌과 탄화 목재를 사용하여 건물이 주변 환경과 밀착하도록 만든다.",
+    "name": "구조가 만드는 열린 태도",
+    "note": "닫힌 기능을 해체하고 물리적 골조를 활용해 공공의 영역을 확보하는 설계 방식이다.",
     "items": [
+     {
+      "title": "싱가포르 제네오: 글루램 아치로 빚어낸 생명과학 단지의 사회적 광장",
+      "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/"
+     },
      {
       "title": "수제 벽돌의 피라미드, 코펜하겐 수변을 재정의한 카이 수문화 센터",
       "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/"
      },
      {
-      "title": "스크린 하우스: 지역의 기억을 복제한 벽과 침수 지형에 순응하는 주거",
-      "url": "https://leibal.com/interiors/screen-house/"
+      "title": "뼈대를 밖으로 드러낸 건축, 외골격 구조로 확보한 공간의 유연성",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup/"
      },
      {
-      "title": "검은 목재와 비대칭 지붕으로 재해석한 런던의 크리켓 파빌리온",
-      "url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio"
+      "title": "용도를 강제하지 않는 95제곱미터의 열린 공동체 파빌리온",
+      "url": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya"
      }
     ]
    },
    {
-    "name": "기존 지형과 기억의 접점",
-    "note": "침수 지형이나 역사적 건축물의 맥락을 거스르지 않고 유기적으로 연결한다.",
+    "name": "지역 맥락의 물리적 치환",
+    "note": "고유한 지역의 기억과 공예적 언어를 건축의 외피와 내부 동선으로 옮겨와 재해석한다.",
     "items": [
      {
-      "title": "역사의 층위를 잇는 호텔, 빌라 아르젠티나의 재구성",
-      "url": "https://www.archdaily.com/1188644/villa-argentina-3lhd"
+      "title": "교토 오카지마 염색 공방, 겉면의 절제 뒤에 숨긴 170년의 화려함",
+      "url": "https://www.wallpaper.com/design-interiors/okaju-kyoto-dye-house-book"
+     },
+     {
+      "title": "조나단 앤더슨, 더블린의 고서가에서 디올의 헤리티지를 재해석하다",
+      "url": "https://www.anothermag.com/fashion-beauty/17676/dior-pre-fall-2027-jonathan-anderson-dublin-show-ireland"
      },
      {
       "title": "스크린 하우스: 지역의 기억을 복제한 벽과 침수 지형에 순응하는 주거",
       "url": "https://leibal.com/interiors/screen-house/"
+     },
+     {
+      "title": "CL 레지던스: 마드리드 대지에 이식된 멕시코의 공간적 서사",
+      "url": "https://www.archdaily.com/1188419/cl-residence-jaime-arena"
      }
     ]
    }
   ],
-  "based_on": 5,
+  "based_on": 16,
   "v": 3,
-  "model": "gemini-3.5-flash-lite",
-  "written_at": "2026-12-06 01:45"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-06 20:12"
  }
 }
