@@ -4830,30 +4830,42 @@
  },
  "2026-12-07": {
   "date": "2026-12-07",
-  "headline": "35mm 필름에 담긴 도시의 적대적 틈새와 1996년의 개인적 기록들",
-  "editorial": "시프리앵 가야르의 35mm 필름 속에는 적대적 건축이 점령한 도시의 틈새가 오페라의 선율과 함께 흐른다. 이는 리처드 레날디가 1996년의 에이즈라는 시대적 비극을 개인의 사적인 아카이브로 엮어낸 방식과 맞닿아 있다. 두 작업은 모두 사라지거나 잊히기 쉬운 파편들을 박제하여 그 속에 담긴 상실과 역사를 선명하게 드러낸다. 우리는 건조한 건축의 틈에서 발견한 이 예리한 증언들에 주목한다.",
+  "headline": "시프노스섬의 돌 옹벽과 방콕 검은 지붕 아래의 잎사귀",
+  "editorial": "시프노스섬의 피시카는 인공의 벽을 지형의 일부로 녹여내며 거주지를 지표 아래로 숨긴다. 방콕 돈므앙의 검은 지붕은 외부를 철저히 차단하고 오직 내부의 식물에만 빛을 허락하며 폐쇄적인 안식처를 구현했다. 반면 리처드 레날디의 아카이브는 1996년이라는 특정한 시대를 향한 시선을 닫힌 일상의 파편 속에 기록한다. 이들은 모두 외부와의 단절을 통해 오히려 내면의 밀도를 높이는 각자의 방식에 주목한다.",
   "threads": [
    {
-    "name": "박제된 시대의 파편",
-    "note": "사라져가는 공간과 시절의 기록을 필름과 사진으로 남겨 역사적 증언으로 변모시킨다.",
+    "name": "외부를 닫고 내부를 세우는 방식",
+    "note": "외부와 시각적으로 차단된 구조체를 통해 공간의 밀도를 극대화하는 주거 설계다.",
     "items": [
      {
-      "title": "시프리앵 가야르, 35mm 필름으로 박제한 공공 공간의 적대적 풍경",
-      "url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/"
+      "title": "시프노스섬의 옹벽을 전유한 지하 주택, 피시카",
+      "url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect"
      },
      {
-      "title": "리처드 레날디의 1996: 에이즈의 시대, 일상과 상실을 잇는 아카이브의 재구성",
-      "url": "https://www.wallpaper.com/art/photography/richard-renaldis-intimate-memoir-reflects-on-love-and-loss-admist-the-aids-epidemic"
+      "title": "방콕 돈므앙의 검은 지붕, 판도라의 상자를 닮은 입체적 식생 정원",
+      "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/"
+     },
+     {
+      "title": "외부와 단절된 은신처, 그라나티 스튜디오의 란초 106 리노베이션",
+      "url": "https://www.archdaily.com/1189674/rancho-106-granatti-studio"
+     },
+     {
+      "title": "멕시코시티의 맞춤형 블록과 모래빛 스코츠데일 주택, 로사 블랑카",
+      "url": "https://minimalissimo.com/articles/rosa-blanca-by-minima-homes"
      }
     ]
    },
    {
-    "name": "밀도를 다스리는 매스",
-    "note": "콘크리트의 부피와 높이를 조절하여 주거 내부의 개방감과 밀도를 제어하는 방식이다.",
+    "name": "구조체를 감추거나 바꾸는 시도",
+    "note": "기존 건축의 내력 구조를 제거하거나 다른 소재로 치환하여 공간의 위계를 재설정한다.",
     "items": [
      {
       "title": "해머스미스 테라스 주택, 굴착과 콘크리트 매스로 만든 수직적 개방감",
       "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/"
+     },
+     {
+      "title": "하중지지 기둥을 자작나무 수종으로 번역한 잠실 아파트 리노베이션",
+      "url": "https://leibal.com/interiors/birch-forest-house/"
      },
      {
       "title": "하중의 흔적을 지운 올리브 그린의 곡선형 매스",
@@ -4862,9 +4874,9 @@
     ]
    }
   ],
-  "based_on": 6,
+  "based_on": 11,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-07 01:27"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-07 05:52"
  }
 }
