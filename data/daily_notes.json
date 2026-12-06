@@ -4827,5 +4827,44 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-06 20:12"
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "headline": "35mm 필름에 담긴 도시의 적대적 틈새와 1996년의 개인적 기록들",
+  "editorial": "시프리앵 가야르의 35mm 필름 속에는 적대적 건축이 점령한 도시의 틈새가 오페라의 선율과 함께 흐른다. 이는 리처드 레날디가 1996년의 에이즈라는 시대적 비극을 개인의 사적인 아카이브로 엮어낸 방식과 맞닿아 있다. 두 작업은 모두 사라지거나 잊히기 쉬운 파편들을 박제하여 그 속에 담긴 상실과 역사를 선명하게 드러낸다. 우리는 건조한 건축의 틈에서 발견한 이 예리한 증언들에 주목한다.",
+  "threads": [
+   {
+    "name": "박제된 시대의 파편",
+    "note": "사라져가는 공간과 시절의 기록을 필름과 사진으로 남겨 역사적 증언으로 변모시킨다.",
+    "items": [
+     {
+      "title": "시프리앵 가야르, 35mm 필름으로 박제한 공공 공간의 적대적 풍경",
+      "url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/"
+     },
+     {
+      "title": "리처드 레날디의 1996: 에이즈의 시대, 일상과 상실을 잇는 아카이브의 재구성",
+      "url": "https://www.wallpaper.com/art/photography/richard-renaldis-intimate-memoir-reflects-on-love-and-loss-admist-the-aids-epidemic"
+     }
+    ]
+   },
+   {
+    "name": "밀도를 다스리는 매스",
+    "note": "콘크리트의 부피와 높이를 조절하여 주거 내부의 개방감과 밀도를 제어하는 방식이다.",
+    "items": [
+     {
+      "title": "해머스미스 테라스 주택, 굴착과 콘크리트 매스로 만든 수직적 개방감",
+      "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/"
+     },
+     {
+      "title": "하중의 흔적을 지운 올리브 그린의 곡선형 매스",
+      "url": "https://www.archdaily.com/1188201/cabanon-bardo"
+     }
+    ]
+   }
+  ],
+  "based_on": 6,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-07 01:27"
  }
 }
