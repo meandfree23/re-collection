@@ -1,121 +1,31 @@
 {
-  "generated_at": "2026-12-07 20:56 KST",
-  "period": "2026.11.30 - 2026.12.07",
-  "total_articles": 493,
+  "generated_at": "2026-12-08 05:46 KST",
+  "period": "2026.12.01 - 2026.12.08",
+  "total_articles": 450,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 274
+      "count": 248
     },
     {
       "genre": "동시대 미술",
-      "count": 143
+      "count": 130
     },
     {
       "genre": "아방가르드 패션",
-      "count": 49
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 27
+      "count": 24
     }
   ],
   "themes": [
     {
-      "keyword": "설치 미술",
-      "count": 5,
-      "previous_count": 2,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "Climate under Construction Installation / Natura Futura",
-          "url": "https://www.archdaily.com/1189728/climate-under-construction-installation-natura-futura",
-          "image_url": "https://images.adsttc.com/media/images/6b11/c444/1c72/c901/8964/4a90/large_jpg/instalacion-clima-en-construccion-natura-futura_12.jpg?1796326499",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "‘Swarovski crystals are never just a material. They are the final touch’ - Joanna Vasconcelo explains her Kristallwelten installation",
-          "url": "https://www.wallpaper.com/watches-jewellery/swarovski-crystals-are-never-just-a-material-they-are-the-final-touch-joanna-vasconcelo-explains-her-kristallwelten-installation",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/vrJpSA6rtZpsyi2beBUscn-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "settle",
-          "url": "https://leibal.com/furniture/settle/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-settle-trestle-1.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "그을린 목재로 조각한 목재 물결 모양의 설치물과 노르웨이의 보호된 공공 좌석",
-          "url": "https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/452329/2026-11-24/community-landscape-averoy-4-6b05b97f508c5.jpg",
-          "source_name": "Designboom Architecture"
-        }
-      ]
-    },
-    {
-      "keyword": "레스토랑·호스피탈리티",
-      "count": 3,
-      "previous_count": 1,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "Unknown Surface Studio, 방콕 레스토랑을 위해 U자형 검은색 지붕 안에 테라스식 도시 숲을 조성하다",
-          "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/455612/2026-12-04/taitaan-2-6b1273790cfb6.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "오디세오 미식 및 레저 센터 / 클라벨 건축사사무소",
-          "url": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/608c/9348/f91c/816f/5300/0086/large_jpg/02_Photo_by_David_Frutos_(BIS_images).jpg?1619825463",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Bompas & Parr, 역회전하는 레스토랑 'The Gastrolabe'로 '즐거움의 회전목마'를 선보이다",
-          "url": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3-1024x1024.jpg",
-          "source_name": "Dezeen"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 14,
-      "previous_count": 13,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "데니즈 사분쿠(Deniz Sabuncu)의 '오프' 사진은 도시 사진이라기보다는 거리의 마법처럼 느껴집니다.",
-          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
-          "image_url": "https://admin.itsnicethat.com/images/roaVUroSeKPyFk4UXITI0OB4WA0=/285160/width-1440/deniz-subuncu-photography-itsnicethat-4.jpg",
-          "source_name": "It's Nice That"
-        },
-        {
-          "title": "What went down at the Dazed winter 2026 issue mag drop",
-          "url": "https://www.dazeddigital.com/fashion/article/71468/1/what-went-down-at-the-dazed-winter-2026-issue-mag-drop?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-went-down-at-the-dazed-winter-2026-issue-mag-drop",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460908.jpg",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "아이폰으로 이런 작업을 할 수 있나요? 세 명의 사진작가가 18 Pro를 사용해 봅니다",
-          "url": "https://www.wallpaper.com/art/photography/saatchi-yates-iphone-18-pro-photography-exhibition",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/PSz5JTZzarYXLc7uw7vYQh-1920-80.gif",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "사진작가 랄프 밀레우스키(Ralph Milewski)의 '뒷좌석 일기'",
-          "url": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/",
-          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/RSD1.jpg",
-          "source_name": "BOOOOOOOM"
-        }
-      ]
-    },
-    {
       "keyword": "리노베이션·재생",
-      "count": 12,
-      "previous_count": 12,
-      "trend": "steady",
+      "count": 11,
+      "previous_count": 9,
+      "trend": "rising",
       "items": [
         {
           "title": "자작나무 숲 속의 주택",
@@ -144,40 +54,104 @@
       ]
     },
     {
-      "keyword": "목재 건축",
-      "count": 9,
-      "previous_count": 10,
-      "trend": "steady",
+      "keyword": "레스토랑·호스피탈리티",
+      "count": 4,
+      "previous_count": 1,
+      "trend": "rising",
       "items": [
         {
-          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
-          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
+          "title": "2026년은 데이트가 오프라인으로 전환된 해였습니다.",
+          "url": "https://www.dazeddigital.com/life-culture/article/71476/1/2026-was-the-year-dating-went-analogue-relationships-sex-love-gen-z-irl?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-was-the-year-dating-went-offline",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461052.png",
+          "source_name": "Dazed"
         },
         {
-          "title": "Memel City / arches",
-          "url": "https://www.archdaily.com/1189714/memel-city-arches",
-          "image_url": "https://images.adsttc.com/media/images/6b11/913a/1c13/4b00/01b8/7743/large_jpg/4.jpg?1796313477",
+          "title": "Unknown Surface Studio, 방콕 레스토랑을 위해 U자형 검은색 지붕 안에 테라스식 도시 숲을 조성하다",
+          "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/455612/2026-12-04/taitaan-2-6b1273790cfb6.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "오디세오 미식 및 레저 센터 / 클라벨 건축사사무소",
+          "url": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/608c/9348/f91c/816f/5300/0086/large_jpg/02_Photo_by_David_Frutos_(BIS_images).jpg?1619825463",
           "source_name": "ArchDaily"
         },
         {
-          "title": "Steel columns and Japanese cedar form two-tone home in Gifu",
-          "url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2-1024x1024.jpg",
+          "title": "Bompas & Parr, 역회전하는 레스토랑 'The Gastrolabe'로 '즐거움의 회전목마'를 선보이다",
+          "url": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3-1024x1024.jpg",
           "source_name": "Dezeen"
+        }
+      ]
+    },
+    {
+      "keyword": "사진",
+      "count": 12,
+      "previous_count": 12,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "사진작가 지미 파이크(Jimmy Fike)의 '호리빌리스: 서부의 마지막 회색곰'",
+          "url": "https://www.booooooom.com/2026/12/07/horribilis-the-last-grizzly-bears-of-the-west-by-photographer-jimmy-fike/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Fike1.jpg",
+          "source_name": "BOOOOOOOM"
         },
         {
-          "title": "'사운드를 건축으로 변환'하는 이탈리아의 목재 마감 리스닝 바를 만나보세요.",
-          "url": "https://www.wallpaper.com/travel/bars/themon-listening-bar-monza-italy",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/ybTnWtpEwLKsYKowmikrfL-1920-80.jpg",
+          "title": "데니즈 사분쿠(Deniz Sabuncu)의 '오프' 사진은 도시 사진이라기보다는 거리의 마법처럼 느껴집니다.",
+          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+          "image_url": "https://admin.itsnicethat.com/images/roaVUroSeKPyFk4UXITI0OB4WA0=/285160/width-1440/deniz-subuncu-photography-itsnicethat-4.jpg",
+          "source_name": "It's Nice That"
+        },
+        {
+          "title": "What went down at the Dazed winter 2026 issue mag drop",
+          "url": "https://www.dazeddigital.com/fashion/article/71468/1/what-went-down-at-the-dazed-winter-2026-issue-mag-drop?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-went-down-at-the-dazed-winter-2026-issue-mag-drop",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460908.jpg",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "아이폰으로 이런 작업을 할 수 있나요? 세 명의 사진작가가 18 Pro를 사용해 봅니다",
+          "url": "https://www.wallpaper.com/art/photography/saatchi-yates-iphone-18-pro-photography-exhibition",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/PSz5JTZzarYXLc7uw7vYQh-1920-80.gif",
           "source_name": "Wallpaper*"
         }
       ]
     },
     {
-      "keyword": "빛과 조명",
+      "keyword": "해변·리조트 건축",
       "count": 7,
+      "previous_count": 8,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "알프스에 로마풍의 매력을 더한 르 그랄 코르티나(Le Graal Cortina)에 체크인합니다.",
+          "url": "https://www.wallpaper.com/travel/hotels/le-graal-cortina-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/3sVRuhhsw4ZQiZFwrZRFBZ-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "AD 클래식: 러벨 비치 하우스 / 루돌프 M. 신들러",
+          "url": "https://www.archdaily.com/1189029/ad-classics-the-lovell-beach-house-rudolph-m-schindler",
+          "image_url": "https://images.adsttc.com/media/images/6b05/e4f7/2bc2/8501/8901/2e83/large_jpg/ad-classics-the-lovell-beach-house-rudolph-m-schindler_13.jpg?1795548439",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "하와이섬 최고의 리조트 3곳 리뷰(2026)",
+          "url": "https://www.architecturaldigest.com/story/luxury-hawaii-resorts",
+          "image_url": "https://media.architecturaldigest.com/photos/6b106c803bb7f322274c1fb7/master/pass/Sea%20Shell%20PoolSMALL.jpg",
+          "source_name": "Architectural Digest"
+        },
+        {
+          "title": "촉감에 민감한 사람을 위한 최고의 와플 타월 6가지(2026)",
+          "url": "https://www.architecturaldigest.com/story/best-waffle-towel-set",
+          "image_url": "https://media.architecturaldigest.com/photos/68f28c1952f33145d9483ced/master/pass/AD0524_YEARS_9.jpg",
+          "source_name": "Architectural Digest"
+        }
+      ]
+    },
+    {
+      "keyword": "빛과 조명",
+      "count": 5,
       "previous_count": 6,
       "trend": "steady",
       "items": [
@@ -206,21 +180,52 @@
           "source_name": "ArchDaily"
         }
       ]
+    },
+    {
+      "keyword": "콘크리트 물성",
+      "count": 4,
+      "previous_count": 3,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "D 하우스",
+          "url": "https://leibal.com/interiors/d-house-3/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-d-house-nicolas-schuybroek-architects-11.jpg",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
+          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "카사 토살",
+          "url": "https://leibal.com/interiors/casa-tossal/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-casa-tossal-viruta-lab-27.jpg",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "길 위에 쓰인 글: 토착 문자 및 아프리카 도시",
+          "url": "https://www.archdaily.com/1189249/written-on-the-road-vernacular-lettering-and-the-african-city",
+          "image_url": "https://images.adsttc.com/media/images/6b07/25c8/dd54/ea01/8880/f880/large_jpg/vernacular-typography-and-african-urban-imaginaries_1.jpg?1795630564",
+          "source_name": "ArchDaily"
+        }
+      ]
     }
   ],
   "notable_names": [
     "Aqua Splash",
     "Norman Foster",
+    "Jonathan Anderson",
     "Kengo Kuma",
     "Memphis Art Museum",
     "Dezeen Showroom",
     "Dazed Club Curators",
     "AnOther Loves",
     "Matthieu Blazy",
-    "Art Basel Miami Beach",
     "North Carolina",
-    "Pantone Colour",
-    "Roberto Brotero Arquitetura"
+    "Pantone Colour"
   ],
   "has_comparison": true
 }

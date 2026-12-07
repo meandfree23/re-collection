@@ -4874,5 +4874,70 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-07 21:04"
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "headline": "머리카락으로 엮은 부재의 집과 낡은 CRT 모니터의 푸른 잔상",
+  "editorial": "도리스 살세도의 머리카락과 철사 구조물은 물리적 상실을 투명한 형태로 조각하고, 구식 테이프 머신과 CRT 모니터는 아날로그의 결함으로 종말의 정서를 시각화한다. 노트르담 대성당의 유동적인 스테인드글라스는 고딕의 엄격한 기하학적 질서 속에 살아있는 시간의 층위를 쌓아 올린다. 댄 플래빈이 빛으로 구축한 현상학적 공간은 관람객의 망막에 잔상을 남기며 물리적 환경을 실시간으로 재구성한다.",
+  "threads": [
+   {
+    "name": "사라진 흔적의 시각화",
+    "note": "물리적 존재가 지워진 자리에 남은 침묵과 부재의 무게를 아카이브와 조형물로 드러낸다.",
+    "items": [
+     {
+      "title": "도리스 살세도: 머리카락과 철사로 엮어낸 부재의 집",
+      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/"
+     },
+     {
+      "title": "지미 파이크, 서부의 마지막 그리즐리 베어가 남긴 생태적 부재의 기록",
+      "url": "https://www.booooooom.com/2026/12/07/horribilis-the-last-grizzly-bears-of-the-west-by-photographer-jimmy-fike/"
+     },
+     {
+      "title": "마야 우주론의 기둥, 점토 타일 260개로 세운 4개의 탑",
+      "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture/"
+     }
+    ]
+   },
+   {
+    "name": "기계와 빛의 잔상",
+    "note": "버려진 아날로그 기기의 결함과 빛의 조형을 통해 공간과 감각의 지형을 재구성한다.",
+    "items": [
+     {
+      "title": "댄 플래빈: 빛으로 구축한 상황과 색채의 현상학",
+      "url": "https://elephant.art/dan-flavin-more-than-some-light/"
+     },
+     {
+      "title": "구식 테이프 머신과 CRT 모니터로 구축한 종말 이후의 소리 풍경",
+      "url": "https://clotmag.com/sound/mujuice-alexey-seliverstov-explore-beauty-loss-escapism-in-gone-with-the-wind"
+     },
+     {
+      "title": "반세기 전의 모듈러 충전: 볼보 엘빌이 남긴 물리적 유산",
+      "url": "https://design-milk.com/volvo-elbil-first-electric-car/"
+     }
+    ]
+   },
+   {
+    "name": "유산의 구조적 번역",
+    "note": "역사적 건축과 산업 유산의 거친 뼈대 위에 현대적 감각과 재료를 얹어 새로운 기능으로 치환한다.",
+    "items": [
+     {
+      "title": "클레르 타부레가 노트르담 대성당에 새긴 21세기의 빛",
+      "url": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/"
+     },
+     {
+      "title": "브루클린의 폐창고, 투명한 공정으로 완성한 전기 자전거 쇼룸",
+      "url": "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-brooklyn/"
+     },
+     {
+      "title": "목화 공장의 유산을 엮은 로로피아나의 정교한 겜메 니트웨어 공장",
+      "url": "https://www.wallpaper.com/fashion-beauty/loro-piana-knitwear-factory-piedmont-italt"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-08 05:48"
  }
 }
