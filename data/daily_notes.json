@@ -4830,39 +4830,31 @@
  },
  "2026-12-07": {
   "date": "2026-12-07",
-  "headline": "시프노스섬의 돌 옹벽과 방콕 검은 지붕 아래의 잎사귀",
-  "editorial": "시프노스섬의 피시카는 인공의 벽을 지형의 일부로 녹여내며 거주지를 지표 아래로 숨긴다. 방콕 돈므앙의 검은 지붕은 외부를 철저히 차단하고 오직 내부의 식물에만 빛을 허락하며 폐쇄적인 안식처를 구현했다. 반면 리처드 레날디의 아카이브는 1996년이라는 특정한 시대를 향한 시선을 닫힌 일상의 파편 속에 기록한다. 이들은 모두 외부와의 단절을 통해 오히려 내면의 밀도를 높이는 각자의 방식에 주목한다.",
+  "headline": "시프노스섬의 지하 옹벽과 호치민의 4미터 그리드",
+  "editorial": "시프노스섬 피시카의 지하 주택은 인공 구조물을 지형 속에 매립하여 자연의 일부로 되돌린다. 이는 호치민 에버네선스 레지던시가 식민지 시대의 4미터 그리드라는 강제적 규격을 현대적 모듈로 전유하여 도시의 한계를 구조적 유희로 풀어내는 방식과 맥을 같이한다. 한편 시프리앵 가야르의 35mm 필름은 도시에 침투한 적대적 건축의 틈새를 포착하며, 우리는 이러한 구축물의 흔적 속에서 오늘날 거주가 처한 물리적, 사회적 환경을 읽어낸다.",
   "threads": [
    {
-    "name": "외부를 닫고 내부를 세우는 방식",
-    "note": "외부와 시각적으로 차단된 구조체를 통해 공간의 밀도를 극대화하는 주거 설계다.",
+    "name": "환경과 제약의 전유",
+    "note": "주어진 지형의 조건이나 역사적 규격의 한계를 물리적 구축으로 치환한다.",
     "items": [
      {
       "title": "시프노스섬의 옹벽을 전유한 지하 주택, 피시카",
       "url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect"
      },
      {
-      "title": "방콕 돈므앙의 검은 지붕, 판도라의 상자를 닮은 입체적 식생 정원",
-      "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/"
+      "title": "호치민의 4x4 미터 그리드, 에버네선스 레지던시의 주거 재구성",
+      "url": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh"
      },
      {
-      "title": "외부와 단절된 은신처, 그라나티 스튜디오의 란초 106 리노베이션",
-      "url": "https://www.archdaily.com/1189674/rancho-106-granatti-studio"
-     },
-     {
-      "title": "멕시코시티의 맞춤형 블록과 모래빛 스코츠데일 주택, 로사 블랑카",
-      "url": "https://minimalissimo.com/articles/rosa-blanca-by-minima-homes"
+      "title": "지형의 리듬을 따르는 집, 엘 포소 하우스",
+      "url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura"
      }
     ]
    },
    {
-    "name": "구조체를 감추거나 바꾸는 시도",
-    "note": "기존 건축의 내력 구조를 제거하거나 다른 소재로 치환하여 공간의 위계를 재설정한다.",
+    "name": "구조체를 감추거나 드러내는 방식",
+    "note": "철거할 수 없는 기존의 벽이나 기둥을 나무나 곡선형 매스로 치환하여 공간의 위계를 재편한다.",
     "items": [
-     {
-      "title": "해머스미스 테라스 주택, 굴착과 콘크리트 매스로 만든 수직적 개방감",
-      "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/"
-     },
      {
       "title": "하중지지 기둥을 자작나무 수종으로 번역한 잠실 아파트 리노베이션",
       "url": "https://leibal.com/interiors/birch-forest-house/"
@@ -4874,9 +4866,9 @@
     ]
    }
   ],
-  "based_on": 11,
+  "based_on": 16,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-07 05:52"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-07 11:35"
  }
 }

@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-07 05:52:06 KST",
+  "checked_at": "2026-12-07 11:35:37 KST",
   "healthy": true,
   "warnings": [],
   "last_7_days": {
-    "total_items": 457,
+    "total_items": 462,
     "pending_deep_reads": 0,
     "duplicate_urls": 0,
     "genre_breakdown": {
-      "MEDIA FACADE & 3D": 27,
-      "SPACE & ARCH": 261,
+      "MEDIA FACADE & 3D": 28,
+      "SPACE & ARCH": 265,
       "CONTEMPORARY ART": 125,
       "AVANT-GARDE FASHION": 44
     },
     "issues": [
       {
         "date": "2026-12-07",
-        "total": 11,
-        "ready": 11,
+        "total": 16,
+        "ready": 16,
         "pending": 0,
         "has_note": true
       },
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "total_deep_reads_cached": 5936,
+  "total_deep_reads_cached": 5941,
   "total_issue_files": 105
 }

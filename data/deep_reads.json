@@ -558740,5 +558740,341 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1021676/the-house-that-splits-voluar-arquitectura": {
+  "title_ko": "스페인 마드리드에 완공된 볼루아 아키텍트라의 분리되는 주택",
+  "summary_ko": "볼루아 아키텍트라가 스페인 마드리드에 연면적 600제곱미터 규모의 주택을 완공했다. 보르헤스의 단편소설 인용구를 바탕으로 설계된 이 프로젝트는 이미지 서브리미날의 사진 작업과 포르셀라노사 그루포 등의 자재가 적용되었다.",
+  "lens": "갈라지고 합쳐지는 시간의 네트워크를 건축적 매스로 시각화한다.",
+  "why_now": "절대적이고 균일한 시간관에서 벗어나 다중적이고 갈라지는 공간 경로를 주거 건축에 이식하려는 시도가 나타난다.",
+  "mechanism": "호르헤 루이스 보르헤스의 갈라지는 길들의 정원 개념을 공간의 분기와 교차라는 물리적 동선으로 번역한다.",
+  "sensory": "마드리드의 기후 속에서 천연석과 세라믹 타일, 알루미늄 프레임이 자아내는 단단한 물성의 대비를 드러낸다.",
+  "transfer": "공간의 시선을 여러 갈래로 쪼개는 분기형 복도와 교차하는 카메라 동선 설계에 적용한다.",
+  "context": "볼루아 아키텍트라의 보르하 로마스가 설계를 이끌었으며 스페인 마드리드 지역을 기반으로 한다.",
+  "findings": [],
+  "keywords": [
+   "볼루아아키텍트라",
+   "마드리드주택",
+   "보르헤스",
+   "스페인건축"
+  ],
+  "evidence": "The House that Splits / Voluar Arquitectura",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문의 정보가 제한적이나 구체적인 건축가와 완공 연도가 확인되는 프로젝트다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1021676/the-house-that-splits-voluar-arquitectura",
+  "original_title": "The House that Splits / Voluar Arquitectura",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1353,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-07 11:35",
+  "research": {
+   "entities": [
+    "Voluar Arquitectura",
+    "Borja Lomas",
+    "Porcelanosa Grupo"
+   ],
+   "questions": [
+    "볼루아 아키텍트라(Voluar Arquitectura)가 설계한 'The House that Splits' 프로젝트의 건축적 특징은 무엇인가요?",
+    "이 주택의 공간 구성이 보르헤스의 '갈라지는 벤들이 있는 정원' 개념과 어떻게 연결되나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Borja Lomas Rodríguez",
+     "url": "https://www.wikidata.org/wiki/Q136467262"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Porcelanosa",
+     "url": "https://en.wikipedia.org/wiki/Porcelanosa"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스페인 마드리드의 아파트 개조 프로젝트 카사 아틀리에 브라질리아",
+     "url": "https://www.archdaily.com/1184906/casa-atelier-brasilia"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "멕시코시티 콘데사의 오래된 뼈대를 재조립한 부티크 호텔 카사 쿠엔카",
+     "url": "https://www.archdaily.com/1187900/hotel-casa-cuenca-taller-ivan-esqueda-plus-gala-sanchez-renero-estudio-plus-mara-sanchez-renero"
+    }
+   ],
+   "used": [
+    3
+   ],
+   "chars": 1071
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "yellowtrace.com.au/estudio-reciente-chp19-madrid-apartment-renovation": {
+  "title_ko": "마드리드 아파트, 화이트 박스를 넘어선 색채의 조율",
+  "summary_ko": "뉴욕에서 마드리드로 거처를 옮긴 두 크리에이티브 디렉터가 에스투디오 레시엔테(Estudio Reciente)와 함께 주거 공간을 재구성했다. 단순한 화이트 박스 형태를 지향하면서도, 색채 전략을 통해 공간의 균형을 맞추며 빛의 흐름을 극대화한 프로젝트다.",
+  "lens": "단순한 흰색 배경을 넘어, 빛의 각도에 따라 변주되는 색채의 밀도로 공간의 깊이를 확보했다.",
+  "why_now": "최근 주거 공간에서 극단적인 미니멀리즘이 주는 피로감을 색채와 빛의 정교한 배합으로 돌파하려는 시도가 늘고 있다.",
+  "mechanism": "빛이 풍부하게 유입되는 마드리드의 환경을 활용해, 벽면의 색채가 일조량에 따라 다르게 읽히도록 설계했다.",
+  "sensory": "시간의 흐름에 따라 벽면을 타고 흐르는 빛의 궤적과, 그에 반응하는 색채의 미세한 명도 차이가 공간의 질감을 결정한다.",
+  "transfer": "공간의 조도를 조절하는 벽면 마감재에 채도가 낮은 다채로운 색상을 배치해, 빛의 이동에 따라 공간의 분위기가 변하도록 연출하라.",
+  "context": "에스투디오 레시엔테는 마드리드를 기반으로 공간의 기능과 미적 균형을 실험하는 스튜디오로, 이번 프로젝트는 그들의 색채 운용 능력을 보여준다.",
+  "findings": [],
+  "keywords": [
+   "색채전략",
+   "주거공간",
+   "에스투디오레시엔테",
+   "빛의설계"
+  ],
+  "evidence": "Two Creative Directors, One Light-Filled Madrid Flat and a Colour Strategy That Strikes the Right Balance.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 확보하지 못해 프로젝트의 구체적인 기법과 데이터 확인이 불가능하여 정보 전달 수준에 머물렀다.",
+  "v": 3,
+  "url": "https://www.yellowtrace.com.au/estudio-reciente-chp19-madrid-apartment-renovation/",
+  "original_title": "Two Creative Directors, One Light-Filled Madrid Flat and a Colour Strategy That Strikes the Right Balance.",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-07 11:35",
+  "research": {
+   "entities": [
+    "Estudio Reciente"
+   ],
+   "questions": [
+    "Estudio Reciente가 추구하는 디자인 철학이나 공간 구성의 특징은 무엇인가요?",
+    "마드리드 주거 공간에서 '화이트 박스' 컨셉을 어떻게 변주하여 색채 전략을 구현했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Estudios recientes en la lapidaria de Teopancazco (2019)",
+     "url": "https://openalex.org/W2950493962"
+    }
+   ],
+   "used": [],
+   "chars": 332
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1189864/el-pozo-house-vagon-arquitectura": {
+  "title_ko": "지형의 리듬을 따르는 집, 엘 포소 하우스",
+  "summary_ko": "아르헨티나 몬테 에르모소 해안가에 위치한 106㎡ 규모의 주택이다. 바다를 향해 불규칙하게 이어지는 완만한 경사면이라는 지형적 맥락을 반영하여, 원형 그대로의 경관을 훼손하지 않고 자연스럽게 안착하는 건축적 해법을 제시한다.",
+  "lens": "경사면의 무작위적 리듬을 건축의 물리적 높낮이로 번역하여 지형과 건물의 경계를 흐린다.",
+  "why_now": "인위적인 평탄화 작업 대신 주변 지형의 흐름을 수용하는 태도가 생태적 건축의 핵심으로 부상하고 있다.",
+  "mechanism": "지형의 경사를 따라 건물의 볼륨을 배치하고, 자연스러운 저지대의 역학을 공간 구조에 반영하여 물리적 간섭을 최소화한다.",
+  "sensory": "해안가 경사면을 따라 형성된 비정형적 공간감과 자연스러운 낙차가 시각적 긴장감을 만든다.",
+  "transfer": "경사지 촬영 시 카메라 앵글을 지면의 기울기와 평행하게 맞추어 지형의 연속성을 강조하는 샷을 설계한다.",
+  "context": "바곤 아키텍투라(Vagón Arquitectura)는 아르헨티나 해안 지형의 자연적 역학을 건축적 언어로 치환하는 작업을 지속한다.",
+  "findings": [],
+  "keywords": [
+   "지형순응",
+   "해안건축",
+   "몬테에르모소",
+   "지형적맥락"
+  ],
+  "evidence": "This geography, shaped by the natural dynamics of slopes and depressions, demands a sensitive response from architecture",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "지형과 건축의 관계에 대한 철학적 접근은 돋보이나, 구체적인 설계 기법이나 도면 정보가 부족하여 3점을 부여한다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura",
+  "original_title": "El Pozo House / Vagón Arquitectura",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1225,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-07 11:35",
+  "research": {
+   "entities": [
+    "Vagón Arquitectura",
+    "Juan Giovino",
+    "Juan Olea",
+    "El Pozo House"
+   ],
+   "questions": [
+    "El Pozo House가 위치한 아르헨티나 몬테 에르모소 지역의 지형적 특성이 건축 설계에 어떤 영향을 미쳤는가?",
+    "Vagón Arquitectura가 추구하는 자연 경관을 훼손하지 않는 건축적 접근 방식은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Ejercicios de empirismo conceptual en arquitectura (2005)",
+     "url": "https://openalex.org/W1521784529"
+    }
+   ],
+   "used": [],
+   "chars": 735
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1189154/evanescence-residency-hahn-hanh": {
+  "title_ko": "호치민의 4x4 미터 그리드, 에버네선스 레지던시의 주거 재구성",
+  "summary_ko": "베트남 호치민시에 위치한 에버네선스 레지던시는 도시의 표준적인 4x4m 그리드를 생성 모듈로 활용하여 좁고 긴 전통적 주거 유형을 새롭게 해석했다. 식민지 시대의 세금 정책과 높은 지가로 형성된 호치민의 주거 밀도를 건축적 모듈로 치환하여 공간의 효율과 구조적 질서를 재편했다.",
+  "lens": "식민지 시대의 세금 체계가 낳은 4m 폭의 강제적 규격을 현대적 모듈로 전유하여, 도시의 생태적 한계를 구조적 유희로 전환한다.",
+  "why_now": "도시의 밀도와 규격이 건축의 제약이 아닌, 설계의 출발점이 되는 모듈러 사고의 중요성이 커지고 있다.",
+  "mechanism": "기존 주거의 좁은 대지 폭을 4x4m 단위의 그리드로 분할하여, 수직적 적층과 공간의 유연한 확장을 유도하는 생성적 설계를 적용했다.",
+  "sensory": "좁고 긴 대지의 물리적 압박 속에서 모듈의 반복이 만드는 리듬감과, 밀도 높은 도시 조직 사이로 유입되는 빛의 깊이를 경험하게 한다.",
+  "transfer": "좁은 폭의 공간을 설계할 때, 고정된 벽체 대신 4m 단위의 그리드 모듈을 기준으로 동선과 기능을 배치하여 공간의 가변성을 확보하는 콘티를 제안한다.",
+  "context": "호치민의 전통적인 좁고 긴 주거 형태인 '숍하우스(shophouse)' 유형학을 연구의 바탕으로 삼았다. 식민지 시절의 세금 부과 방식이 대지의 폭을 좁게 고착시킨 역사적 맥락을 현대 건축의 언어로 재해석했다.",
+  "findings": [
+   {
+    "text": "호치민의 4m 표준 대지 폭은 식민지 시대의 세금 제도와 높은 지가, 비공식적 토지 분할 관행이 결합되어 형성되었다.",
+    "s": 1,
+    "quote": "标准地块尺寸（通常宽约 4 米）的出现，是由于殖民时期的税收制度（根据临街面宽度计算房产税）、城市中心高昂的地价以及非正规的土地细分共同作用的结果。"
+   }
+  ],
+  "keywords": [
+   "호치민",
+   "모듈러",
+   "주거유형",
+   "그리드",
+   "숍하우스"
+  ],
+  "evidence": "The project speculates on reconfiguring the prevailing housing typology in Ho Chi Minh City by using the conventional 4x4 meter grid as a generative module.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "도시의 역사적 맥락을 모듈러 설계로 치환한 논리가 명확하며, 주거 유형학에 대한 구체적인 분석이 동반되어 실무적 적용 가능성이 높다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh",
+  "original_title": "Evanescence Residency / hahn_hanh",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1187,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-07 11:35",
+  "research": {
+   "entities": [
+    "hahn_hanh"
+   ],
+   "questions": [
+    "호치민시의 전통적인 4x4 미터 그리드 주거 유형이 형성된 역사적 배경은 무엇인가?",
+    "Evanescence Residency 프로젝트가 기존의 좁고 긴 주거 형태를 어떻게 재구성했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Evanescence 住宅 / hahn_hanh",
+     "url": "https://www.archdaily.cn/1189165/evanescence-zhu-zhai-hahn-hanh?ad_name=article_cn_redirect=popup"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 430
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo": {
+  "title_ko": "보이지 않는 위협을 해양의 군집으로 물질화하다: 트리즈의 사이버 보안 CG",
+  "summary_ko": "바르셀로나의 모션 스튜디오 트리즈는 브랜드 에이전시 무초와 협력하여 사이버 보안 회사 오일로를 위한 CG 필름을 제작했다. 이 영상은 사이버 공격을 밤낮없이 밀려드는 악몽 같은 입자와 생물체 형태의 군집으로 시각화한다. 차분한 내레이션은 질서와 혼돈, 빛과 어둠의 대립을 통해 보안의 본질을 전달한다.",
+  "lens": "추상적인 보안 위협을 거대한 해양 생물의 군집과 입자 운동으로 번역해 공포를 실체화한다.",
+  "why_now": "보건과 보안 등 보이지 않는 거대 시스템이 일상을 지배하는 시대에, 이를 추상적인 도표 대신 감각적 군집으로 시각화하는 연출력이 주목받고 있다.",
+  "mechanism": "사이버 공격을 해양 세계를 유영하는 야행성 군집 형태의 파티클로 전환하고, 대비되는 음성과 대조적인 명암을 결합하여 긴장감을 유발한다.",
+  "sensory": "어두운 심해를 연상시키는 공간에서 불규칙하게 요동치는 미세 입자들의 군집이 차가운 소리와 함께 시각적 압박감을 형성한다.",
+  "transfer": "광고나 공간 미디어아트에서 보이지 않는 디지털 트래픽이나 네트워크 오류를 유기적인 입자의 군집과 밀도 변화로 묘사하는 숏에 적용한다.",
+  "context": "트리즈는 이전에도 구글 시큐리티와 테일러메이드 프로젝트를 통해 복잡한 기술 데이터와 물리적 현상을 정교한 CG로 시각화해 왔다. 협업을 진행한 에이전시 무초 역시 생명과학의 복잡한 구조를 기하학적 시스템으로 번역하는 작업을 다수 선보였다.",
+  "findings": [
+   {
+    "text": "바르셀로나의 모션 스튜디오 트리즈(Trizz)는 크리에이티브 컨설팅사 어크로스 더 폰드(Across the Pond)와 협력하여 구글의 사이버 보안 시스템을 추상적인 모션 그래픽으로 변환했다.",
+    "s": 3,
+    "quote": "바르셀로나의 모션 스튜디오 트리즈(Trizz)는 크리에이티브 컨설팅사 어크로스 더 폰드(Across the Pond)와 협력하여 구글의 사이버 보안 시스템을 추상적인 모션 그래픽으로 변환했다"
+   },
+   {
+    "text": "디자인 에이전시 무초는 합성 생물학 조직 바이오틱의 정체성을 구축하며 복잡한 과학 기술을 직관적인 시각 언어로 번역했다.",
+    "s": 2,
+    "quote": "디자인 에이전시 무초는 합성 생물학 조직 바이오틱의 정체성을 구축하며 복잡한 과학 기술을 직관적인 시각 언어로 번역했다."
+   },
+   {
+    "text": "바르셀로나의 모션 스튜디오 트리즈는 LA의 제작사 에벨링 그룹 및 에이전시 잠베지와 협업해 테일러메이드의 골프채와 공이 충돌하는 물리적 에너지를 시각화했다.",
+    "s": 4,
+    "quote": "바르셀로나의 모션 스튜디오 트리즈는 LA의 제작사 에벨링 그룹 및 에이전시 잠베지와 협업해 테일러메이드의 골프채와 공이 충돌하는 물리적 에너지를 시각화했다."
+   }
+  ],
+  "keywords": [
+   "사이버보안",
+   "모션그래픽",
+   "파티클",
+   "트리즈"
+  ],
+  "evidence": "Pure abstraction is having a moment in the corporate motion world as seen here and in this CG film from Trizz for cybersecurity firm Oylo",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "구체적인 제작 스튜디오와 에이전시의 협업 맥락이 선명하고 기술의 시각화 방식이 뚜렷하나 범용적인 광고 프로덕션의 범주를 크게 벗어나지 않는다.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+  "original_title": "Threats From the Blue: Trizz Navigates Order & Chaos for Oylo",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2851,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-07 11:35",
+  "research": {
+   "entities": [
+    "Trizz",
+    "Oylo",
+    "Mucho",
+    "Oriol Puig"
+   ],
+   "questions": [
+    "사이버 보안이라는 추상적인 개념을 시각화하기 위해 Trizz 스튜디오는 어떤 은유적 장치들을 사용했는가?",
+    "기업 모션 그래픽 분야에서 순수 추상(Pure abstraction) 스타일이 최근 트렌드로 자리 잡게 된 배경은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Oylo Shet'",
+     "url": "https://www.wikidata.org/wiki/Q23962794"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "합성 세포의 생명력을 시각화하다: 무초(Mucho)의 바이오틱(Biotic) 브랜딩",
+     "url": "https://www.itsnicethat.com/articles/mucho-biotic-spudcells-graphic-design-project-081026"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "보이지 않는 보안의 시각화: 트리즈가 재구성한 구글의 추상적 체계",
+     "url": "https://www.stashmedia.tv/trizz-reframes-complexity-for-google-security/"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "골프 클럽과 공의 충돌: 트리즈가 가시화한 엔지니어링의 물리학",
+     "url": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/"
+    },
+    {
+     "n": 5,
+     "type": "학술·비평",
+     "title": "La mujer que trabaja en puestos directivos, identidad, agencia y psicoterapia (2024)",
+     "url": "https://openalex.org/W7135290882"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    4
+   ],
+   "chars": 2155
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
