@@ -4830,45 +4830,49 @@
  },
  "2026-12-07": {
   "date": "2026-12-07",
-  "headline": "시프노스섬의 지하 옹벽과 호치민의 4미터 그리드",
-  "editorial": "시프노스섬 피시카의 지하 주택은 인공 구조물을 지형 속에 매립하여 자연의 일부로 되돌린다. 이는 호치민 에버네선스 레지던시가 식민지 시대의 4미터 그리드라는 강제적 규격을 현대적 모듈로 전유하여 도시의 한계를 구조적 유희로 풀어내는 방식과 맥을 같이한다. 한편 시프리앵 가야르의 35mm 필름은 도시에 침투한 적대적 건축의 틈새를 포착하며, 우리는 이러한 구축물의 흔적 속에서 오늘날 거주가 처한 물리적, 사회적 환경을 읽어낸다.",
+  "headline": "디지털의 매끄러운 틈을 메우는 옻칠의 파편과 찰흙의 지문",
+  "editorial": "디지털 도구의 매끄러운 표면을 거부하고 물리적 질감을 선택하는 태도가 두드러진다. 준이치 하코세는 메추리알 껍질의 파편으로 하이 주얼리의 표면을 빚어내고, 아드만 애니메이션은 클레이의 지문을 통해 디지털 환경에서 잃어버린 수공예적 정체성을 복원한다. 또한 시게루 반은 종이 관이라는 재료를 통해 공간의 질서를 새롭게 다잡는다. 기술의 정밀함을 넘어 창작자의 손길이 닿은 흔적이 도구의 한계를 어떻게 넘어설 수 있는지 보여준다.",
   "threads": [
    {
-    "name": "환경과 제약의 전유",
-    "note": "주어진 지형의 조건이나 역사적 규격의 한계를 물리적 구축으로 치환한다.",
+    "name": "수공예적 질감으로 빚은 표면",
+    "note": "디지털의 매끄러움 대신 실제 재료가 가진 고유한 질감과 흔적을 디자인의 핵심 언어로 활용한다.",
     "items": [
      {
-      "title": "시프노스섬의 옹벽을 전유한 지하 주택, 피시카",
-      "url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect"
+      "title": "반클리프 아펠의 나비, 와지마 칠기 장인 준이치 하코세의 마키에로 빚다",
+      "url": "https://www.wallpaper.com/watches-jewellery/van-cleef-and-arpels-butterflies-junichi-hakose"
      },
      {
-      "title": "호치민의 4x4 미터 그리드, 에버네선스 레지던시의 주거 재구성",
-      "url": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh"
+      "title": "아드만 애니메이션 50주년, BBC 아이덴티티로 재현한 영국의 풍경",
+      "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/"
      },
      {
-      "title": "지형의 리듬을 따르는 집, 엘 포소 하우스",
-      "url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura"
+      "title": "칠리 오일을 책상에 부어 완성한 카사 마차의 유동적 타이포그래피",
+      "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/"
      }
     ]
    },
    {
-    "name": "구조체를 감추거나 드러내는 방식",
-    "note": "철거할 수 없는 기존의 벽이나 기둥을 나무나 곡선형 매스로 치환하여 공간의 위계를 재편한다.",
+    "name": "구조로 치환된 물리적 공간",
+    "note": "건축적 골조와 재료의 물성을 일치시켜 공간의 의미를 새롭게 구성한다.",
     "items": [
      {
-      "title": "하중지지 기둥을 자작나무 수종으로 번역한 잠실 아파트 리노베이션",
-      "url": "https://leibal.com/interiors/birch-forest-house/"
+      "title": "구조가 곧 성전이 되는 기하학, 비야케 잉겔스의 로마 산안셀모 성당",
+      "url": "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/"
      },
      {
-      "title": "하중의 흔적을 지운 올리브 그린의 곡선형 매스",
-      "url": "https://www.archdaily.com/1188201/cabanon-bardo"
+      "title": "교차하는 두 개의 십자가로 빚은 로마 산안셀모 성당",
+      "url": "https://www.archdaily.com/1189882/big-wins-competition-to-design-santanselmo-church-in-rome-italy"
+     },
+     {
+      "title": "시게루 반, 종이 관으로 퐁피두 메츠의 공간 서사를 재구성하다",
+      "url": "https://www.wallpaper.com/architecture/architecture-events/shigeru-ban-exhibition-building-a-better-world-france"
      }
     ]
    }
   ],
-  "based_on": 16,
+  "based_on": 24,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-07 11:35"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-07 21:04"
  }
 }

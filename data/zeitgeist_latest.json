@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07 11:35 KST",
+  "generated_at": "2026-12-07 20:56 KST",
   "period": "2026.11.30 - 2026.12.07",
-  "total_articles": 462,
+  "total_articles": 493,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 259
+      "count": 274
     },
     {
       "genre": "동시대 미술",
-      "count": 129
+      "count": 143
     },
     {
       "genre": "아방가르드 패션",
-      "count": 47
+      "count": 49
     },
     {
       "genre": "미디어 파사드·3D",
@@ -81,10 +81,16 @@
     },
     {
       "keyword": "사진",
-      "count": 13,
+      "count": 14,
       "previous_count": 13,
       "trend": "steady",
       "items": [
+        {
+          "title": "데니즈 사분쿠(Deniz Sabuncu)의 '오프' 사진은 도시 사진이라기보다는 거리의 마법처럼 느껴집니다.",
+          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+          "image_url": "https://admin.itsnicethat.com/images/roaVUroSeKPyFk4UXITI0OB4WA0=/285160/width-1440/deniz-subuncu-photography-itsnicethat-4.jpg",
+          "source_name": "It's Nice That"
+        },
         {
           "title": "What went down at the Dazed winter 2026 issue mag drop",
           "url": "https://www.dazeddigital.com/fashion/article/71468/1/what-went-down-at-the-dazed-winter-2026-issue-mag-drop?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-went-down-at-the-dazed-winter-2026-issue-mag-drop",
@@ -102,12 +108,6 @@
           "url": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/",
           "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/RSD1.jpg",
           "source_name": "BOOOOOOOM"
-        },
-        {
-          "title": "Paris Photo 2026 Embraces Change",
-          "url": "https://coolhunting.com/culture/paris-photo-2026-embraces-change/",
-          "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Grand-Palais-Paris-Photo-2-768x576.jpg",
-          "source_name": "Cool Hunting"
         }
       ]
     },
@@ -210,6 +210,7 @@
   ],
   "notable_names": [
     "Aqua Splash",
+    "Norman Foster",
     "Kengo Kuma",
     "Memphis Art Museum",
     "Dezeen Showroom",
@@ -219,8 +220,7 @@
     "Art Basel Miami Beach",
     "North Carolina",
     "Pantone Colour",
-    "Roberto Brotero Arquitetura",
-    "Soffia Vega Arquitectura"
+    "Roberto Brotero Arquitetura"
   ],
   "has_comparison": true
 }
