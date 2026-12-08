@@ -1,29 +1,61 @@
 {
-  "generated_at": "2026-12-08 22:35 KST",
-  "period": "2026.12.01 - 2026.12.08",
-  "total_articles": 504,
+  "generated_at": "2026-12-09 04:31 KST",
+  "period": "2026.12.02 - 2026.12.09",
+  "total_articles": 433,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 278
+      "count": 245
     },
     {
       "genre": "동시대 미술",
-      "count": 146
+      "count": 119
     },
     {
       "genre": "아방가르드 패션",
-      "count": 54
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 26
+      "count": 21
     }
   ],
   "themes": [
     {
+      "keyword": "박물관·전시",
+      "count": 29,
+      "previous_count": 23,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "볼로냐 박물관에서 관람객이 열쇠로 바로크 양식의 그림을 훼손하다",
+          "url": "https://www.artforum.com/news/visitor-defaces-baroque-painting-with-a-key-in-bologna-1234765411/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-1155652663.jpg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "10명의 Dazed 클러버가 테이트 브리튼에서 90년대 좋아하는 예술 작품을 공유합니다",
+          "url": "https://www.dazeddigital.com/life-culture/article/71487/1/10-dazed-clubbers-share-favourite-artworks-from-the-90s-at-tate-britain?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-dazed-clubbers-share-favourite-artworks-from-the-90s-at-tate-britain",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461072.jpg",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "리처드 버브리지(Richard Burbridge)와 프란치스카 바호펜-에흐트(Franziska Bachofen-Echt)가 그린 뉴욕의 초상",
+          "url": "https://www.anothermag.com/art-photography/17682/richard-burbridge-and-franziska-bachofen-frontal",
+          "image_url": "https://images-prod.anothermag.com/1214/235-854-1214-809/azure/another-prod/480/0/480829.jpg",
+          "source_name": "AnOther Magazine"
+        },
+        {
+          "title": "컷러앤그로스의 새로운 런던 매장은 갤러리 같은 느낌을 주도록 설계되었습니다.",
+          "url": "https://www.wallpaper.com/fashion-beauty/cutler-gross-store-design-london-regent-street",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/zTbSqAmgugiStyeytReNVG-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        }
+      ]
+    },
+    {
       "keyword": "리노베이션·재생",
-      "count": 13,
+      "count": 11,
       "previous_count": 9,
       "trend": "rising",
       "items": [
@@ -43,6 +75,70 @@
           "title": "자작나무 숲 속의 주택",
           "url": "https://leibal.com/interiors/birch-forest-house/",
           "image_url": "http://leibal.com/wp-content/uploads/2026/12/leibal-birch-forest-house-muagonggan-17.jpg",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
+          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        }
+      ]
+    },
+    {
+      "keyword": "미니멀리즘",
+      "count": 6,
+      "previous_count": 4,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "더 렌즈 하우스 / MU Architecture",
+          "url": "https://www.archdaily.com/1189827/the-lens-house-mu-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b13/2a1a/1c13/4b00/01b8/7edf/large_jpg/0010_L-H_07389_Raphael-Thibodeau_copie.jpg?1796418115",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "시게오 다키자와 건축사무소가 '깊이감과 확장감을' 갖춘 미니멀리즘 일본식 주택을 설계했습니다.",
+          "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "미니멀리즘 음악의 아버지 라 몬테 영, 향년 91세로 별세",
+          "url": "https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2209940909.jpg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "댄 플래빈: 빛 그 이상",
+          "url": "https://elephant.art/dan-flavin-more-than-some-light/",
+          "image_url": "https://elephant.art/wp-content/uploads/2026/12/1-untitled-to-Barbara-Nusse-scaled.jpg",
+          "source_name": "Elephant"
+        }
+      ]
+    },
+    {
+      "keyword": "콘크리트 물성",
+      "count": 5,
+      "previous_count": 3,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Circolo Italiano – 상업용 인테리어 / MNMA 스튜디오",
+          "url": "https://www.archdaily.com/1189892/circolo-italiano-commercial-interiors-mnma-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b16/a40b/1c13/4b00/01b8/829e/large_jpg/mnma.studio_2751.jpg?1796645967",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "UMAI 하우스 / Veö 스튜디오",
+          "url": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
+          "image_url": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/large_jpg/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "D 하우스",
+          "url": "https://leibal.com/interiors/d-house-3/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-d-house-nicolas-schuybroek-architects-11.jpg",
           "source_name": "Leibal"
         },
         {
@@ -86,91 +182,27 @@
       ]
     },
     {
-      "keyword": "콘크리트 물성",
-      "count": 5,
-      "previous_count": 3,
-      "trend": "rising",
+      "keyword": "텍스타일·직물",
+      "count": 4,
+      "previous_count": 0,
+      "trend": "new",
       "items": [
         {
-          "title": "UMAI 하우스 / Veö 스튜디오",
-          "url": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
-          "image_url": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/large_jpg/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
-          "source_name": "ArchDaily"
+          "title": "라이징어의 핑크 드레이퍼리와 REEFLINE의 안무로 안다즈 마이애미 비치를 장악한 예술",
+          "url": "https://www.designboom.com/art/andaz-miami-beach-andres-reisingers-pink-reefline-choreography-subodh-kerkar/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/andaz-miami-beach-resort-spa-andres-reisinger-reefline-designboom-01.jpg",
+          "source_name": "Designboom Art"
         },
         {
-          "title": "D 하우스",
-          "url": "https://leibal.com/interiors/d-house-3/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-d-house-nicolas-schuybroek-architects-11.jpg",
-          "source_name": "Leibal"
+          "title": "점토, 짚, 코르크: Spacegram이 베르디 호텔 산타렘에 강한 현지성을 부여합니다.",
+          "url": "https://www.yellowtrace.com.au/spacegram-studio-verdi-santarem-hotel-portugal-hospitality-design/",
+          "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/30180211/Yellowtrace-SPACEGRAM-Studio-Verdi-Santarem-Hotel-Portugal-Hospitality-Design-Photo-Francisco-Nogueira-08_opt80.jpg",
+          "source_name": "Yellowtrace"
         },
         {
-          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
-          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "카사 토살",
-          "url": "https://leibal.com/interiors/casa-tossal/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-casa-tossal-viruta-lab-27.jpg",
-          "source_name": "Leibal"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 13,
-      "previous_count": 12,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "10명의 사진작가가 여성성의 힘과 고통을 탐구합니다.",
-          "url": "https://www.dazeddigital.com/art-photography/article/71480/1/what-we-summon-venetia-scott-elizaveta-porodina-exhibition-photography-london?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photographers-explore-the-power-and-pain-of-womanhood",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461053.jpg",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "사진작가 지미 파이크(Jimmy Fike)의 '호리빌리스: 서부의 마지막 회색곰'",
-          "url": "https://www.booooooom.com/2026/12/07/horribilis-the-last-grizzly-bears-of-the-west-by-photographer-jimmy-fike/",
-          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Fike1.jpg",
-          "source_name": "BOOOOOOOM"
-        },
-        {
-          "title": "데니즈 사분쿠(Deniz Sabuncu)의 '오프' 사진은 도시 사진이라기보다는 거리의 마법처럼 느껴집니다.",
-          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
-          "image_url": "https://admin.itsnicethat.com/images/roaVUroSeKPyFk4UXITI0OB4WA0=/285160/width-1440/deniz-subuncu-photography-itsnicethat-4.jpg",
-          "source_name": "It's Nice That"
-        },
-        {
-          "title": "What went down at the Dazed winter 2026 issue mag drop",
-          "url": "https://www.dazeddigital.com/fashion/article/71468/1/what-went-down-at-the-dazed-winter-2026-issue-mag-drop?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-went-down-at-the-dazed-winter-2026-issue-mag-drop",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460908.jpg",
-          "source_name": "Dazed"
-        }
-      ]
-    },
-    {
-      "keyword": "해변·리조트 건축",
-      "count": 7,
-      "previous_count": 8,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "알프스에 로마풍의 매력을 더한 르 그랄 코르티나(Le Graal Cortina)에 체크인합니다.",
-          "url": "https://www.wallpaper.com/travel/hotels/le-graal-cortina-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/3sVRuhhsw4ZQiZFwrZRFBZ-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "AD 클래식: 러벨 비치 하우스 / 루돌프 M. 신들러",
-          "url": "https://www.archdaily.com/1189029/ad-classics-the-lovell-beach-house-rudolph-m-schindler",
-          "image_url": "https://images.adsttc.com/media/images/6b05/e4f7/2bc2/8501/8901/2e83/large_jpg/ad-classics-the-lovell-beach-house-rudolph-m-schindler_13.jpg?1795548439",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "하와이섬 최고의 리조트 3곳 리뷰(2026)",
-          "url": "https://www.architecturaldigest.com/story/luxury-hawaii-resorts",
-          "image_url": "https://media.architecturaldigest.com/photos/6b106c803bb7f322274c1fb7/master/pass/Sea%20Shell%20PoolSMALL.jpg",
+          "title": "AD가 테스트한 디자인 애호가를 위한 최고의 욕실 매트 7선(2026)",
+          "url": "https://www.architecturaldigest.com/story/best-bath-mats",
+          "image_url": "https://media.architecturaldigest.com/photos/6a15e5a2cec382a9cb31f4cc/master/pass/2026_0422_AD_Shot06_0426_Final_Crop_LowiRes.jpg",
           "source_name": "Architectural Digest"
         },
         {
@@ -180,50 +212,18 @@
           "source_name": "Architectural Digest"
         }
       ]
-    },
-    {
-      "keyword": "미니멀리즘",
-      "count": 5,
-      "previous_count": 5,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "시게오 다키자와 건축사무소가 '깊이감과 확장감을' 갖춘 미니멀리즘 일본식 주택을 설계했습니다.",
-          "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "미니멀리즘 음악의 아버지 라 몬테 영, 향년 91세로 별세",
-          "url": "https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2209940909.jpg?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "댄 플래빈: 빛 그 이상",
-          "url": "https://elephant.art/dan-flavin-more-than-some-light/",
-          "image_url": "https://elephant.art/wp-content/uploads/2026/12/1-untitled-to-Barbara-Nusse-scaled.jpg",
-          "source_name": "Elephant"
-        },
-        {
-          "title": "Onchae House / Patio Livity",
-          "url": "https://www.archdaily.com/1189535/onchae-house-patio-livity",
-          "image_url": "https://images.adsttc.com/media/images/6b0e/e14f/3a16/4b00/0109/3db1/large_jpg/1.jpg?1796137351",
-          "source_name": "ArchDaily"
-        }
-      ]
     }
   ],
   "notable_names": [
-    "Aqua Splash",
     "Memphis Art Museum",
-    "Norman Foster",
+    "Seoul Biennale",
     "Shigeru Ban",
     "Top Brands",
     "Adaptive Reuse",
     "Jonathan Anderson",
+    "Norman Foster",
+    "Aqua Splash",
     "Kengo Kuma",
-    "Dezeen Showroom",
     "Dazed Club Curators",
     "AnOther Loves",
     "Matthieu Blazy"
