@@ -1,64 +1,76 @@
 {
-  "generated_at": "2026-12-10 00:17 KST",
+  "generated_at": "2026-12-10 07:25 KST",
   "period": "2026.12.03 - 2026.12.10",
-  "total_articles": 420,
+  "total_articles": 448,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 225
+      "count": 241
     },
     {
       "genre": "동시대 미술",
-      "count": 121
+      "count": 130
     },
     {
       "genre": "아방가르드 패션",
-      "count": 52
+      "count": 54
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 22
+      "count": 23
     }
   ],
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 29,
+      "count": 32,
       "previous_count": 24,
       "trend": "rising",
       "items": [
+        {
+          "title": "한나 스터드닉: 혈연 관계가 없는 사람들을 위한 변론",
+          "url": "https://elephant.art/hannah-studnick-making-a-case-for-the-unrelated/",
+          "image_url": "https://elephant.art/wp-content/uploads/2026/12/IMG_0907-scaled.jpg",
+          "source_name": "Elephant"
+        },
+        {
+          "title": "JKMM의 핀란드 국립박물관 증축 건물에 떠 있는 듯한 세라믹 마감 지붕",
+          "url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-01.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "마크 레키, 2028년 베네치아 비엔날레에서 영국 대표로 참가 예정",
+          "url": "https://www.artforum.com/news/mark-leckey-to-represent-great-britain-at-venice-biennale-1234765522/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2246089137.jpg?w=650",
+          "source_name": "Artforum"
+        },
         {
           "title": "Spazio Leone, 톱 전시회를 위해 런던에 베네치아 갤러리 재현",
           "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "한 전시회에서 다음 전시회로: 전시 시스템 재고하기",
-          "url": "https://www.archdaily.com/1189869/from-one-exhibition-to-the-next-rethinking-display-systems",
-          "image_url": "https://images.adsttc.com/media/images/6b15/f7af/1c72/c901/8964/53f2/large_jpg/from-one-exhibition-to-the-next-rethinking-display-systems_8.jpg?1796601780",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "스미소니언, 새로운 이사회 구성 승인을 위해 의회에 기대",
-          "url": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/intermediate_sizes/2020/04/featured00_square-134864.jpg?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "견딜 수 없는 가벼움: 바르샤바 갤러리 투어",
-          "url": "https://www.artforum.com/columns/the-unbearable-lightness-1234765282/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/KRAJOBRAZ_WOJNY_wystawa_Bartka_Kielbowicza_fot.-Marta-Ankiersztejn-16.jpg?w=650",
-          "source_name": "Artforum"
         }
       ]
     },
     {
       "keyword": "사진",
-      "count": 14,
+      "count": 16,
       "previous_count": 10,
       "trend": "rising",
       "items": [
+        {
+          "title": "2026년 올해의 오로라 사진작가상 수상자가 포착한 빛나는 세상",
+          "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/northern-lights-1.jpg",
+          "source_name": "This Is Colossal"
+        },
+        {
+          "title": "헬무트 뉴턴의 변치 않는 매력",
+          "url": "https://www.anothermag.com/art-photography/17684/helmut-newton-femmes-secretes-1976-taschen-legacy",
+          "image_url": "https://images-prod.anothermag.com/1374/0-820-1374-916/azure/another-prod/480/0/480860.jpg",
+          "source_name": "AnOther Magazine"
+        },
         {
           "title": "사진을 찍는 데 무엇이 필요할까요? 세 명의 이미지 제작자가 자신만의 비법을 공유합니다.",
           "url": "https://www.itsnicethat.com/articles/trade-secrets-mpb-photography-webinars-guide-brand-partnership-091226",
@@ -70,18 +82,6 @@
           "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
           "image_url": "https://admin.itsnicethat.com/images/wWuoCpbH6Jzb6hUsx0h7RDLDggI=/285633/width-1440/luke-stephenson-photography-itsnicethat-3_g8NjouX.jpg",
           "source_name": "It's Nice That"
-        },
-        {
-          "title": "How Hawaiʻi’s hardcore scene is turning rage into resistance",
-          "url": "https://www.dazeddigital.com/music/article/71495/1/alt-hardcore-musicians-calling-hawaiian-sovereignty-hawaii-independence?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hawai-i-s-hardcore-scene-is-turning-rage-into-resistance",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461203.jpeg",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "랭킨의 콘택트 시트를 통해 그의 사진 포트폴리오를 독점적으로 살펴보세요.",
-          "url": "https://www.wallpaper.com/art/photography/rankin-book-contact-interview",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/LczfkzR6SaMCEL62xzikV8-1920-80.jpg",
-          "source_name": "Wallpaper*"
         }
       ]
     },
@@ -119,10 +119,16 @@
     },
     {
       "keyword": "콘크리트 물성",
-      "count": 5,
+      "count": 6,
       "previous_count": 3,
       "trend": "rising",
       "items": [
+        {
+          "title": "콘크리트와 그래피티: 재건을 기다리는 마이애미 마린 스타디움",
+          "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore",
+          "image_url": "https://images.adsttc.com/media/images/6b12/3b56/205a/8d01/89a6/e265/large_jpg/miami-marine-stadium-awaits-its-encore_2.jpg?1796356980",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "Circolo Italiano – 상업용 인테리어 / MNMA 스튜디오",
           "url": "https://www.archdaily.com/1189892/circolo-italiano-commercial-interiors-mnma-studio",
@@ -140,21 +146,53 @@
           "url": "https://leibal.com/interiors/d-house-3/",
           "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-d-house-nicolas-schuybroek-architects-11.jpg",
           "source_name": "Leibal"
+        }
+      ]
+    },
+    {
+      "keyword": "설치 미술",
+      "count": 5,
+      "previous_count": 3,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "상민 오의 기념비적인 직물 설치 작품이 룩셈부르크의 숨겨진 노동을 조명하다",
+          "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
+          "source_name": "This Is Colossal"
         },
         {
-          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
-          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
+          "title": "Climate under Construction Installation / Natura Futura",
+          "url": "https://www.archdaily.com/1189728/climate-under-construction-installation-natura-futura",
+          "image_url": "https://images.adsttc.com/media/images/6b11/c444/1c72/c901/8964/4a90/large_jpg/instalacion-clima-en-construccion-natura-futura_12.jpg?1796326499",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "‘Swarovski crystals are never just a material. They are the final touch’ - Joanna Vasconcelo explains her Kristallwelten installation",
+          "url": "https://www.wallpaper.com/watches-jewellery/swarovski-crystals-are-never-just-a-material-they-are-the-final-touch-joanna-vasconcelo-explains-her-kristallwelten-installation",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/vrJpSA6rtZpsyi2beBUscn-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "settle",
+          "url": "https://leibal.com/furniture/settle/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-settle-trestle-1.jpg",
+          "source_name": "Leibal"
         }
       ]
     },
     {
       "keyword": "레스토랑·호스피탈리티",
-      "count": 7,
+      "count": 8,
       "previous_count": 0,
       "trend": "new",
       "items": [
+        {
+          "title": "조각 같은 셰프 모자와 체크무늬 앞치마가 레스토랑을 런웨이로 바꿔놓은 네덜란드 디자인 위크",
+          "url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/466049/2026-11-29/reality-psd-reimagines-restaurant-uniforms-through-an-immersive-fashion-performance-at-dutch-design-week-1-6b0be8349300a.jpg",
+          "source_name": "Designboom Art"
+        },
         {
           "title": "롤라의 다양한 모습: Znamy się가 크라쿠프 피자집에 화려한 개성을 부여하다",
           "url": "https://www.yatzer.com/lola-krakow-znamy-sie",
@@ -172,49 +210,13 @@
           "url": "https://www.yellowtrace.com.au/spacegram-studio-verdi-santarem-hotel-portugal-hospitality-design/",
           "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/30180211/Yellowtrace-SPACEGRAM-Studio-Verdi-Santarem-Hotel-Portugal-Hospitality-Design-Photo-Francisco-Nogueira-08_opt80.jpg",
           "source_name": "Yellowtrace"
-        },
-        {
-          "title": "2026년은 데이트가 오프라인으로 전환된 해였습니다.",
-          "url": "https://www.dazeddigital.com/life-culture/article/71476/1/2026-was-the-year-dating-went-analogue-relationships-sex-love-gen-z-irl?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-was-the-year-dating-went-offline",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461052.png",
-          "source_name": "Dazed"
-        }
-      ]
-    },
-    {
-      "keyword": "목재 건축",
-      "count": 8,
-      "previous_count": 9,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "게스트하우스",
-          "url": "https://leibal.com/interiors/guest-house/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-guest-house-mints-design-18.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "세리",
-          "url": "https://leibal.com/interiors/sery/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-sery-pareil-1.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "브라질의 나무들 사이에 말뚝 위에 세워진 목재 링 파빌리온을 덮은 수작업으로 쪼갠 과하라 지붕널",
-          "url": "https://www.designboom.com/architecture/hand-split-guajara-shingles-timber-ring-pavilion-stilts-trees-brazil-alan-chu-mirante-de-sao-jorge/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/448733/2026-12-04/mirante-de-sao-jorge-1-6b1211e5b0300.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "Architecture for London, 리노베이션된 런던 테라스 하우스에 복층 거실 공간 도입",
-          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     }
   ],
   "notable_names": [
+    "Opening Titles",
+    "Dezeen Showroom",
     "Trinity College",
     "Tove Jansson",
     "Miami Art",
@@ -224,9 +226,7 @@
     "Top Brands",
     "Jonathan Anderson",
     "Norman Foster",
-    "Kengo Kuma",
-    "Dazed Club Curators",
-    "Matthieu Blazy"
+    "Kengo Kuma"
   ],
   "has_comparison": true
 }
