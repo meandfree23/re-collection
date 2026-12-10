@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10 07:25 KST",
+  "generated_at": "2026-12-10 12:31 KST",
   "period": "2026.12.03 - 2026.12.10",
-  "total_articles": 448,
+  "total_articles": 456,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 241
+      "count": 247
     },
     {
       "genre": "동시대 미술",
-      "count": 130
+      "count": 132
     },
     {
       "genre": "아방가르드 패션",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 32,
+      "count": 33,
       "previous_count": 24,
       "trend": "rising",
       "items": [
+        {
+          "title": "아티스트 스포트라이트: 일리야 카자코프",
+          "url": "https://www.booooooom.com/2026/12/09/artist-spotlight-ilya-kazakov/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Ilya1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
         {
           "title": "한나 스터드닉: 혈연 관계가 없는 사람들을 위한 변론",
           "url": "https://elephant.art/hannah-studnick-making-a-case-for-the-unrelated/",
@@ -44,12 +50,6 @@
           "url": "https://www.artforum.com/news/mark-leckey-to-represent-great-britain-at-venice-biennale-1234765522/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2246089137.jpg?w=650",
           "source_name": "Artforum"
-        },
-        {
-          "title": "Spazio Leone, 톱 전시회를 위해 런던에 베네치아 갤러리 재현",
-          "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
@@ -86,6 +86,38 @@
       ]
     },
     {
+      "keyword": "콘크리트 물성",
+      "count": 7,
+      "previous_count": 3,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "SHAWADS, 원초적인 금속 질감과 뿌리줄기 모양의 금속 사인으로 상하이 와인 바에 중심을 더하다",
+          "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/456766/2026-12-08/shawads-create-a-space-for-bar-bleue-in-shanghai-with-metal-and-ambience-1-6b17af8a87eec.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "콘크리트와 그래피티: 재건을 기다리는 마이애미 마린 스타디움",
+          "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore",
+          "image_url": "https://images.adsttc.com/media/images/6b12/3b56/205a/8d01/89a6/e265/large_jpg/miami-marine-stadium-awaits-its-encore_2.jpg?1796356980",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Circolo Italiano – 상업용 인테리어 / MNMA 스튜디오",
+          "url": "https://www.archdaily.com/1189892/circolo-italiano-commercial-interiors-mnma-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b16/a40b/1c13/4b00/01b8/829e/large_jpg/mnma.studio_2751.jpg?1796645967",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "UMAI 하우스 / Veö 스튜디오",
+          "url": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
+          "image_url": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/large_jpg/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "미니멀리즘",
       "count": 7,
       "previous_count": 3,
@@ -114,38 +146,6 @@
           "url": "https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2209940909.jpg?w=650",
           "source_name": "Artforum"
-        }
-      ]
-    },
-    {
-      "keyword": "콘크리트 물성",
-      "count": 6,
-      "previous_count": 3,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "콘크리트와 그래피티: 재건을 기다리는 마이애미 마린 스타디움",
-          "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore",
-          "image_url": "https://images.adsttc.com/media/images/6b12/3b56/205a/8d01/89a6/e265/large_jpg/miami-marine-stadium-awaits-its-encore_2.jpg?1796356980",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Circolo Italiano – 상업용 인테리어 / MNMA 스튜디오",
-          "url": "https://www.archdaily.com/1189892/circolo-italiano-commercial-interiors-mnma-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b16/a40b/1c13/4b00/01b8/829e/large_jpg/mnma.studio_2751.jpg?1796645967",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "UMAI 하우스 / Veö 스튜디오",
-          "url": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
-          "image_url": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/large_jpg/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "D 하우스",
-          "url": "https://leibal.com/interiors/d-house-3/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/11/leibal-d-house-nicolas-schuybroek-architects-11.jpg",
-          "source_name": "Leibal"
         }
       ]
     },

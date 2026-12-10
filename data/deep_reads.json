@@ -582817,5 +582817,604 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1189842/refurbishment-alqueria-in-valencia-mmarq-arquitectura-y-urbanismo": {
+  "title_ko": "발렌시아 알케리아: 전통 농가 골조와 현대적 삶의 대화",
+  "summary_ko": "스페인 발렌시아의 전통 농가 알케리아를 엠마르크 아르키텍투라 이 우르바니스모가 리노베이션했다. 과거의 재현이 아닌 기존 건축물과 새로운 주거 방식 사이의 대화에 집중했다. 378제곱미터 규모로 전통적인 토착 건축의 가치를 현대적 풍경 속에 재구성했다.",
+  "lens": "역사적 골조를 박제하지 않고 현대적 삶의 층위를 덧입혀 농가의 시간성을 재해석한다.",
+  "why_now": "기존 건축 유산을 철거하지 않고 보존하며 새로운 기능적 요구를 수용하는 리노베이션 방식이 지속 가능한 공간 설계의 핵심으로 자리 잡았다.",
+  "mechanism": "기존 농가의 구조적 뼈대를 유지하면서 현대적 마감재를 결합해 과거와 현재가 공존하는 공간적 레이어를 설계한다.",
+  "sensory": "거친 석재와 전통적인 벽체 질감이 현대적인 알루미늄 창호와 대비되며 물리적인 시간의 깊이를 드러낸다.",
+  "transfer": "역사적 건축물의 내부를 촬영할 때, 기존 벽체의 균열이나 질감을 살린 채 정밀한 현대적 가구를 배치해 대비를 극대화하는 미장센을 구성한다.",
+  "context": "엠마르크 아르키텍투라 이 우르바니스모는 발렌시아 지역의 토착 건축 가치를 현대적 맥락으로 전환하는 작업을 수행한다. 과거 리서치에서 다룬 카스트로페로 아르키텍투라의 사례와 마찬가지로, 코르티소 시스템을 활용해 역사적 골조의 구조적 안정성과 현대적 성능을 동시에 확보한다.",
+  "findings": [],
+  "keywords": [
+   "알케리아",
+   "발렌시아",
+   "건축유산",
+   "리노베이션"
+  ],
+  "evidence": "The recovery of built heritage is understood not as a reproduction of the past, but as an opportunity to establish a dialogue with the existing architecture",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "전통 건축의 현대적 전환이라는 관점은 선명하나, 구체적인 리노베이션 기법과 재료의 상세한 작동 방식에 대한 정보가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189842/refurbishment-alqueria-in-valencia-mmarq-arquitectura-y-urbanismo",
+  "original_title": "Refurbishment Alqueria in Valencia / mmarq arquitectura y urbanismo",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1351,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "mmarq arquitectura y urbanismo",
+    "Pilar Martí Rodrigo",
+    "Mariela Apollonio",
+    "Cortizo",
+    "Kerakoll"
+   ],
+   "questions": [
+    "발렌시아 전통 농가(Alqueria) 리노베이션에서 보존된 원형 건축 요소는 무엇인가요?",
+    "현대적인 주거 공간으로 전환하기 위해 적용된 지속 가능성 전략은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "비고의 기억을 잇는 마소 아파트, 역사적 골조와 현대적 물성의 조우",
+     "url": "https://www.archdaily.com/1187909/masso-apartment-castroferro-arquitectura"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 323
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1189983/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect": {
+  "title_ko": "쿠알라룸푸르 데사 툰 라자크의 낡은 안뜰을 재생하는 사회적 시노그래피",
+  "summary_ko": "엘리나 자밀 건축사무소가 쿠알라룸푸르의 저소득층 사회주택 단지 내 방치된 중앙 안뜰을 공원으로 탈바꿈시켰다. 1998년 준공 이후 유지보수 문제와 야외 공간 부족을 겪던 약 8,000명 주민을 위해 2,440제곱미터 규모의 공공 공간을 조성하여 주거 환경의 질을 개선했다.",
+  "lens": "고밀도 주거 단지의 파편화된 외부 공간을 주민의 일상을 담는 통합적 커뮤니티 플랫폼으로 재편했다.",
+  "why_now": "도시 내 노후화된 저소득층 주거 단지의 물리적 결핍을 건축적 개입으로 해결하려는 공공 재생 프로젝트의 중요성이 커지고 있다.",
+  "mechanism": "기존 주거 블록의 폐쇄적인 구조를 보완하기 위해 중앙 안뜰에 다목적 활동 영역을 배치하여 거주자의 동선을 외부로 유도하고 교류를 촉진한다.",
+  "sensory": "17층 규모의 고층 블록이 에워싼 비좁은 환경 속에서 재활용 지붕재와 놀이 시설이 제공하는 개방감과 질감이 대조를 이룬다.",
+  "transfer": "고층 아파트 단지 내 유휴 공간을 설계할 때, 거주자의 밀도와 이동 흐름을 분석해 다목적 활동이 가능한 거점을 배치하는 방식을 참고할 수 있다.",
+  "context": "본 프로젝트는 도시 재생 전문 기관인 씽크 시티(Think City)가 클라이언트로 참여하여 사회적 가치를 구현했다. 엘리나 자밀은 말레이시아의 지형과 기후에 순응하는 재료 사용으로 공공 건축의 가능성을 확장해 온 건축가다.",
+  "findings": [],
+  "keywords": [
+   "사회주택",
+   "도시재생",
+   "엘리나자밀",
+   "공공건축",
+   "커뮤니티"
+  ],
+  "evidence": "The park serves PPR Desa Tun Razak, a low-income social housing estate in Kuala Lumpur with a large central courtyard.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "저소득층 주거 환경 개선이라는 사회적 의의는 명확하나, 공원의 구체적인 구조적 장치나 설계 기법에 대한 상세 정보가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189983/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect",
+  "original_title": "Detura Park (Taman Kejiranan PPR Desa Tun Razak) / Eleena Jamil Architect",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1486,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Eleena Jamil Architect",
+    "Think City",
+    "Detura Park"
+   ],
+   "questions": [
+    "PPR Desa Tun Razak과 같은 저소득층 주거 단지의 주거 환경 개선을 위해 건축가가 어떤 사회적 가치를 설계에 반영했는가?",
+    "Think City와 같은 도시 재생 기관이 지역 커뮤니티 공간을 조성할 때 중점적으로 고려하는 요소는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Th!nk City",
+     "url": "https://www.wikidata.org/wiki/Q3695595"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Raja Eleena",
+     "url": "https://en.wikipedia.org/wiki/Raja%20Eleena"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Think City",
+     "url": "https://en.wikipedia.org/wiki/Think%20City"
+    }
+   ],
+   "used": [],
+   "chars": 1776
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "thisiscolossal.com/2026/12/colossals-best-books-of-2026": {
+  "title_ko": "2026년을 관통하는 9가지 틈새의 기록: 흑인 로데오부터 영화 속 고양이까지",
+  "summary_ko": "콜로살(Colossal)이 2026년에 주목한 9권의 도서를 조명한다. 북캘리포니아의 자생적 건축, 블랙 로데오 문화의 실존, 영화 속 700여 마리의 고양이를 아우르며 거대 서사 대신 대상을 깊숙이 파고드는 틈새 출판의 흐름을 짚어낸다.",
+  "lens": "거대한 트렌드 대신 극단적인 구체성을 택한 9권의 도서로 당대 시각 문화의 지형도를 그린다.",
+  "why_now": "획일화된 미디어 환경 속에서 개별 공동체의 고유한 역사와 사소한 하위문화를 깊게 파고드는 기록 태도가 도리어 강력한 시각적 대안으로 떠오르는 시점이다.",
+  "mechanism": "10년간 현장에 밀착한 사진 아카이브와 1,900장의 영화 스틸 인덱싱 등 극단적인 분류학적 집착을 통해 시각적 밀도를 높인다.",
+  "sensory": "먼지 날리는 로데오 경기장의 거친 질감부터 흑백으로 조율된 멕시코 퀴어 커뮤니티의 조각적 의복까지 생생한 물성이 화면을 채운다.",
+  "transfer": "광고나 공간 연출의 레퍼런스로 주류 트렌드 대신 소수자 커뮤니티의 스타일과 사소한 아카이브 이미지를 콘티의 핵심 텍스처로 이식한다.",
+  "context": "제임스 와인즈는 환경 예술 조직 사이트(SITE)를 통해 상업 건축의 규격을 비틀며 대중성과 민주성을 옹호해 온 작가이다.",
+  "findings": [
+   {
+    "text": "제임스 와인즈는 환경 건축과 주변 환경의 통합을 추구하며 1970년에 설립된 뉴욕 기반의 건축 및 환경 예술 조직 사이트(SITE)의 설립자이자 대표이다.",
+    "s": 5,
+    "quote": "Wines is founder and president of SITE, a New York City-based architecture and environmental arts organization chartered in 1970."
+   },
+   {
+    "text": "에24(A24)가 출판한 《영화 속 고양이 백과사전》은 1,900장의 영화 스틸 속에서 700마리가 넘는 고양이 배우를 색인화했다.",
+    "s": 2,
+    "quote": "The Encyclopedia of Movie Cats features over 1,000 cats, from household names like Puss in Boots to Mr. Bigglesworth"
+   },
+   {
+    "text": "핸드메이드 유토피아는 1960년대 후반과 1970년대 북캘리포니아의 자생적 건축을 다룬다.",
+    "s": 1,
+    "quote": "Handmade Utopia: Back-to-the-Land Architecture in Northern California tracks down the rogue souls still committed to this way of life"
+   }
+  ],
+  "keywords": [
+   "틈새도서",
+   "시각아카이브",
+   "하위문화",
+   "모노그래프"
+  ],
+  "evidence": "These 9 titles have captured and sustained our attention this year. They're new, notable, and undeniably niche.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "콜로살이 엄선한 2026년 주요 출판물 목록을 다룬 큐레이션 기사로 정보 전달 중심의 리스트형 콘텐츠다.",
+  "v": 3,
+  "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/",
+  "original_title": "Niche and Notable: Colossal’s Must-Read Books of 2026",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 5182,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Ivan McClellan",
+    "A24",
+    "SITE",
+    "James Wines",
+    "Pieter Henket"
+   ],
+   "questions": [
+    "2026년 출판계에서 주목받은 '니치(Niche)'한 도서들이 공통적으로 다루는 문화적, 사회적 가치는 무엇인가?",
+    "제임스 와인즈(James Wines)와 스튜디오 SITE가 추구하는 건축 철학이 현대 예술의 대중성과 민주성에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Handmade Utopia",
+     "url": "https://colossal.shop/products/handmade-utopia-pre-order"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "The Encyclopedia of Movie Cats",
+     "url": "https://colossal.shop/products/the-encyclopedia-of-movie-cats"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "A24",
+     "url": "https://a24films.com"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "A24",
+     "url": "https://www.wikidata.org/wiki/Q16248298"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "James Wines",
+     "url": "https://en.wikipedia.org/wiki/James%20Wines"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Pieter Henket",
+     "url": "https://en.wikipedia.org/wiki/Pieter%20Henket"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "흑인 로데오의 서사: 이반 매클렐런이 포착한 서부의 새로운 실존",
+     "url": "https://www.dazeddigital.com/art-photography/article/71022/1/ivan-mcclellan-photography-black-rodeo-eight-seconds-legacy-motion?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photos-that-capture-the-glamorous-world-of-black-rodeo"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "해체하고 비트는 쇼룸: 제임스 와인즈와 사이트의 건축적 전복",
+     "url": "https://www.wallpaper.com/architecture/what-else-could-it-mean-james-wines-site-book-review"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "이반 매클렐런이 기록한 흑인 로데오의 실존적 풍경",
+     "url": "https://www.thisiscolossal.com/2026/11/ivan-mclellan-eight-seconds-legacy-in-motion/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "흑인 카우보이의 서부: 91장의 미공개 사진으로 다시 쓴 로데오의 기록",
+     "url": "https://www.wallpaper.com/art/photography/eight-seconds-legacy-in-motion-book-by-ivan-mcclellan"
+    },
+    {
+     "n": 11,
+     "type": "학술·비평",
+     "title": "An Artist with Shoes On: An Oral History of Founding UC Santa Cruz Professor of Art Dougla",
+     "url": "https://openalex.org/W310154268"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    5
+   ],
+   "chars": 7326
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1189929/adobe-vault-esfahk-mud-center": {
+  "title_ko": "이란 에스파크, 대지 아래 흙으로 빚은 현대적 아치 볼트",
+  "summary_ko": "이란 동부 에스파크 마을에 129㎡ 규모로 완공된 어도비 볼트는 현장에서 채취한 흙을 벽돌로 성형해 구축했다. 푸야 카잘리(Pouya Khazaeli)가 이끄는 설계팀은 이 지역의 고유한 건축 유산인 생토 재료를 활용해 현대적인 구조적 가능성을 실험했다.",
+  "lens": "대지에서 파낸 흙을 다시 건축의 뼈대로 환원하며, 건조한 기후에 순응하는 가장 원초적인 구조미를 증명한다.",
+  "why_now": "기후 위기 시대에 탄소 배출이 적은 현지 재료의 구조적 효용성을 재발견하고, 지역의 맥락을 보존하는 건축적 대안을 제시한다.",
+  "mechanism": "현장에서 채굴한 흙을 벽돌로 성형한 뒤 아치형 볼트 구조로 쌓아 올려, 별도의 가공 없이도 스스로 하중을 견디는 구조적 안정성을 확보한다.",
+  "sensory": "거친 질감의 생토 벽돌이 만드는 육중한 아치 곡면과, 건조한 바람이 통과하며 만들어내는 서늘한 내부 공기의 밀도를 체감하게 한다.",
+  "transfer": "공간 연출 시 현장의 토양을 마감재로 활용해 장소의 고유성을 강조하고, 단순한 아치 구조만으로도 깊이 있는 그림자와 입체감을 형성하는 조명 설계를 시도한다.",
+  "context": "에스파크 마을의 역사적 건축 언어를 계승하면서도, 푸야 카잘리는 이전 작업들에서 보여준 재료 본연의 물성과 구조적 실험을 확장한다. 이 프로젝트는 지역 공동체의 의뢰로 기획되어 과거와 현재를 잇는 공공적 공유 공간의 역할을 수행한다.",
+  "findings": [
+   {
+    "text": "푸야 카잘리는 1975년생 이란 건축가이다.",
+    "s": 2,
+    "quote": "Pouya Khazaeli. Iranian architect. Year/Founded: 1975"
+   }
+  ],
+  "keywords": [
+   "생토건축",
+   "아치구조",
+   "현지재료",
+   "에스파크",
+   "지속가능성"
+  ],
+  "evidence": "The earth beneath the building became the building itself: excavated from the site, shaped into adobe bricks, and brought together to form a remarkable vault.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "지역 고유의 재료와 구조 방식을 현대적 볼트 형태로 재해석한 구체적인 사례이며, 재료의 기원과 구축 과정이 명확하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
+  "original_title": "Adobe Vault / Esfahk Mud Center",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1762,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Esfahk Mud Center",
+    "Pouya Khazaeli",
+    "Esfahak"
+   ],
+   "questions": [
+    "이란의 전통 건축 방식인 어도비(Adobe) 구조가 현대 건축에서 어떻게 구조적 가능성을 확장하고 있나요?",
+    "Esfahk 마을의 역사적 맥락과 지역적 재료를 활용한 이 프로젝트가 지속가능성 측면에서 갖는 의미는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "泥砖拱顶 / Esfahk Mud Center",
+     "url": "https://www.archdaily.cn/1189936/ni-zhuan-gong-ding-esfahk-mud-center?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Pouya Khazaeli",
+     "url": "https://www.wikidata.org/wiki/Q7235811"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 1012
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1189582/energia-das-nascentes-environmental-reserve-community-center-pablo-patriota-arquitetos-associados": {
+  "title_ko": "에네르지아 다스 나센치스 커뮤니티 센터: 지형의 전이와 물의 기억",
+  "summary_ko": "브라질 페르남부쿠주 벨루 자르딩의 에네르지아 다스 나센치스 환경보전구역에 422㎡ 규모의 커뮤니티 센터가 들어섰다. 파블로 파트리오타 건축사사무소가 설계한 이 공간은 카팅가와 대서양림이 만나는 고지대 습지 지형에 자리 잡았다. 이곳은 도시의 식수원인 비투리강의 발원지를 보호하며 지역 공동체와 생태계를 연결하는 거점으로 기능한다.",
+  "lens": "지형의 전이 지대인 고지대 습지를 건축적 완충지로 삼아, 물의 발원지를 보존하는 생태적 동선을 구축했다.",
+  "why_now": "기후 위기 속에서 특정 지역의 생태적 가치를 지키기 위해 건축이 어떻게 경계 지대에서 중재자 역할을 할 수 있는지 보여준다.",
+  "mechanism": "비투리강의 발원지를 포함한 습지 지형을 보존하기 위해 건축물은 대지의 윤곽을 따라 낮게 배치되어 지형의 흐름을 방해하지 않는다.",
+  "sensory": "고지대 습지의 습한 공기와 대서양림의 식생이 건축물 내부로 스며들며, 산화된 대지의 질감과 식물의 생명력이 대비를 이룬다.",
+  "transfer": "습지나 경사지 프로젝트 시 건물을 지형 위에 올리지 말고, 지형의 등고선을 따라 '틈'을 만들어 자연의 흐름을 통과시키는 배치 기법을 적용한다.",
+  "context": "파블로 파트리오타는 이전 작업인 카사 포고에서 암석과 수목을 건축의 골조로 삼아 자연과 건축의 경계를 지운 바 있다. 이번 프로젝트 역시 지형적 제약을 건축적 해결책으로 전환하는 스튜디오의 일관된 태도를 보여준다.",
+  "findings": [
+   {
+    "text": "벨치오르는 브라질의 싱어송라이터이자 시인으로, 그의 1976년 앨범 '알루시나상'은 브라질 대중음악사에서 가장 영향력 있는 앨범 중 하나로 평가받는다.",
+    "s": 2,
+    "quote": "His 1976 album Alucinação [English: Hallucination] is considered by many critics to be the single most influential album in the history of MPB"
+   }
+  ],
+  "keywords": [
+   "생태건축",
+   "지형순응",
+   "브라질건축",
+   "습지보전"
+  ],
+  "evidence": "What transforms the old into the new will be the blessed fruit of the people.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "지역 생태계와 건축의 공생 관계를 명확히 다루고 있으나, 세부적인 건축적 디테일과 재료 정보가 다소 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189582/energia-das-nascentes-environmental-reserve-community-center-pablo-patriota-arquitetos-associados",
+  "original_title": "Energia das Nascentes Environmental Reserve Community Center / Pablo Patriota Arquitetos Associados",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1660,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Pablo Patriota Arquitetos Associados",
+    "Belchior",
+    "Belo Jardim"
+   ],
+   "questions": [
+    "Energia das Nascentes 환경보전구역 커뮤니티 센터 프로젝트가 지역 생태계 보전에 기여하는 건축적 특징은 무엇인가?",
+    "브라질 페르남부쿠 주의 자연환경과 카팅카-대서양림 전이 지대라는 지역적 맥락이 건축 디자인에 어떻게 반영되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Belchior",
+     "url": "https://www.wikidata.org/wiki/Q4882073"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Belchior (singer)",
+     "url": "https://en.wikipedia.org/wiki/Belchior%20%28singer%29"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "카사 포고: 브라질 세라 네그라의 거대한 암석과 조응하는 주거",
+     "url": "https://www.archdaily.com/1188433/casa-fogo-pablo-patriota-arquitetos-associados"
+    }
+   ],
+   "used": [
+    2,
+    3
+   ],
+   "chars": 1814
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue": {
+  "title_ko": "상하이 바 블루: 산화된 금속과 뿌리줄기 구조로 빚은 시간의 레이어",
+  "summary_ko": "쇼 아키텍처 앤 디자인 스튜디오(SHAWADS)가 상하이의 노후 건물을 자연 와인 바 '바 블루(Bar Bleue)'로 재탄생시켰다. 산화된 금속과 뿌리줄기 형태의 금속 사인을 도입하고, 벌집 모양 알루미늄 천장과 파란색 테라조 바닥을 배치해 기존 건물의 거친 물성과 현대적 기능을 결합했다.",
+  "lens": "금속의 부식과 식물적 형태를 결합해, 노후 건축물의 시간성을 박제하는 동시에 감각적인 긴장감을 조성한다.",
+  "why_now": "디지털 피로를 돌파하기 위해 재료의 산화 과정과 물리적 물성을 건축의 전면에 내세우는 흐름이 뚜렷하다.",
+  "mechanism": "산화된 구리와 은 질감의 도어 핸들, 뿌리줄기를 본뜬 금속 사인 등 유기적 형태를 금속으로 캐스팅해 공간 곳곳에 배치했다. 180도 회전시킨 콘크리트 계단은 동선을 재편하며 상층부의 개방감을 극대화한다.",
+  "sensory": "금속의 차갑고 거친 질감이 노출 벽돌의 다공성 질감과 대조를 이루며, 공기 흐름에 따라 미세하게 진동하는 금속 사인이 공간의 정적인 분위기를 깨뜨린다.",
+  "transfer": "금속 캐스팅 기법을 활용해 사물의 유기적 형태를 고정하거나, 산화된 금속판을 도어 핸들 등 접촉이 잦은 곳에 배치해 사용자의 손길이 닿을수록 변화하는 물성을 연출한다.",
+  "context": "SHAWADS는 '주변 기술의 지도(atlas of ambient technology)'라는 방법론을 통해 자연적 형태와 인공적 금속을 결합한다. 이는 기존 건물의 낡은 뼈대를 유지하면서도 현대적 기능성을 덧입히는 이들의 공간 설계 방식을 보여준다.",
+  "findings": [],
+  "keywords": [
+   "상하이건축",
+   "금속캐스팅",
+   "공간리노베이션",
+   "물성실험"
+  ],
+  "evidence": "Guided by a design methodology termed the ‘atlas of ambient technology,’ the studio pairs raw metallic finishes with organic, nature-referenced forms",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "기존 건축물을 다루는 구체적인 전략과 재료적 실험이 명확하게 제시되어 실무적 적용 가능성이 높다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
+  "original_title": "SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 7084,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "SHAW Architecture & Design Studio",
+    "Bar Bleue"
+   ],
+   "questions": [
+    "SHAW Architecture & Design Studio가 언급한 'atlas of ambient technology' 디자인 방법론의 구체적인 개념은 무엇인가?",
+    "상하이의 오래된 건물을 리노베이션할 때 원형의 질감을 유지하면서 식품 안전 검사 기준을 충족하기 위해 어떤 자재들이 활용되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "The impact of architectural design studio education on perceptions of sustainability (2022",
+     "url": "https://doi.org/10.1108/arch-09-2021-0251"
+    }
+   ],
+   "used": [],
+   "chars": 1100
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/beautiful-beach-house-airbnbs": {
+  "title_ko": "해안 지형과 조응하는 주거의 기술: 2026년 주목할 8개의 해변 숙소",
+  "summary_ko": "세계 곳곳의 해변에 위치한 숙소들은 지형과 기후에 순응하는 건축적 장치를 통해 자연을 실내로 확장한다. 멕시코의 브루탈리즘 콘크리트, 캘리포니아의 1960년대 목조 프레임, 코스타리카의 친환경 빌라 등은 각기 다른 물성과 구조로 주변 환경과 관계를 맺는다. 이러한 공간들은 단순한 휴식을 넘어 지형적 특수성을 반영한 설계와 지속 가능한 운영 방식을 제안한다.",
+  "lens": "지형의 물리적 한계를 구조적 미학으로 치환하여, 외부의 자연을 내부의 일상으로 정교하게 편입하는 공간 설계의 정점이다.",
+  "why_now": "디지털 과잉 시대에 기후와 지형에 순응하는 원초적 물성과 구조가 주는 심리적 안정감이 공간의 핵심 가치로 부상했다.",
+  "mechanism": "벽면을 유리로 대체해 수평선을 실내로 끌어들이거나, 콘크리트와 노출 목재를 결합해 주변 식생과 시각적 연속성을 확보하는 방식을 취한다.",
+  "sensory": "거친 콘크리트의 질감과 부드러운 목재의 온기, 파도 소리와 함께 공간을 가로지르는 자연풍이 감각의 대비를 극대화한다.",
+  "transfer": "콘티에 활용할 시, 창을 통해 들어오는 빛의 각도를 조절해 실내의 수평선과 외부의 지평선을 일치시키는 롱테이크 샷을 구성하라.",
+  "context": "코스타리카의 아치오테 빌라를 설계한 포르마파탈(Formafatal)은 다그마르 슈테파노바가 설립한 스튜디오로, 지형의 맥락을 보존하는 지속 가능한 건축에 집중한다. 이는 1965년 지어진 시 랜치(Sea Ranch)의 원형 목조 프레임이 현대적 감각으로 재해석되는 과정과 궤를 같이한다.",
+  "findings": [
+   {
+    "text": "포르마파탈은 다그마르 슈테파노바가 2015년 프라하에 설립했으며, 현재는 코스타리카와 체코를 기반으로 활동하며 자연과 맥락을 중시하는 설계를 선보인다.",
+    "s": 1,
+    "quote": "Formafatal is an internationally recognized architecture and interior design studio founded in 2015 by Czech architect Dagmar Štěpánová, who now lives and works in Costa Rica. The studio operates between two bases —Costa"
+   },
+   {
+    "text": "지속 가능한 관광을 위한 마이크로 하우징 설계 시, 바이오필리아와 생체 모방 디자인을 결합하는 것이 효율적인 전략으로 권장된다.",
+    "s": 2,
+    "quote": "tende a recomendar a união entre biofi lia e bioinspiração como pressupostos projetuais eficientes, principalmente no âmbito de projetos voltados para o turismo sustentável."
+   }
+  ],
+  "keywords": [
+   "지형순응",
+   "브루탈리즘",
+   "공간시노그래피",
+   "물성"
+  ],
+  "evidence": "The home pairs stark, Brutalist concrete with warm, natural details—like exposed timber, open-air bathrooms, and plenty of potted tropical plants.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "건축적 물성과 지형의 관계를 구체적인 사례로 분석하여 공간 설계의 실무적 통찰을 제공한다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/beautiful-beach-house-airbnbs",
+  "original_title": "13 Best Beachfront Airbnbs Around the World (2026)",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Sea Ranch",
+    "Formafatal"
+   ],
+   "questions": [
+    "Sea Ranch의 건축적 특징과 이곳의 주거 디자인이 자연환경과 어떻게 조화를 이루고 있나요?",
+    "Formafatal과 같은 건축 스튜디오가 휴양지 숙소를 설계할 때 중요하게 고려하는 디자인 요소는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "About — Formafatal",
+     "url": "https://www.formafatal.cz/about-me"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "PRÉ-FABRICAÇÃO EM PROJETOS DE ESPAÇOS COMPACTOS VOLTADOS PARA TURISMO SUSTENTÁVEL (2024)",
+     "url": "https://doi.org/10.21726/pl.v7i1.2377"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 3700
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "booooooom.com/2026/12/09/artist-spotlight-ilya-kazakov": {
+  "title_ko": "지우개 없는 펜 드로잉: 일리야 카자코프의 스케치북 연작",
+  "summary_ko": "파리에서 활동하는 일러스트레이터 일리야 카자코프가 비엔나 자연사 박물관에서 산 스케치북을 시작으로 매달 한 권씩 채우는 드로잉 연작을 공개했다. 연필 밑그림과 지우개를 쓰지 않고 펜 선을 곧바로 내리그어 실수를 화면의 우회로로 흡수하는 방식을 고수한다. 이미 10권의 책에 걸쳐 822페이지를 완성했으며 2027년 초 아트북 발간을 앞두고 있다.",
+  "lens": "실수를 지우지 않고 선의 우회로로 삼아 즉흥성과 구조적 긴장을 동시에 붙잡는다.",
+  "why_now": "디지털 보정과 무한 수정이 기본값이 된 시대에 원초적인 펜 선의 물리적 제약이 도리어 강력한 시각적 밀도를 만든다.",
+  "mechanism": "밑그림 없이 펜으로 직접 그어 선이 빗나갈 경우 화면 전체의 구도가 그 오차를 수용하는 방식으로 작동한다.",
+  "sensory": "수백 페이지의 종이 위를 메운 촘촘한 펜 자국과 박물관 스터디, 로봇, 사무라이가 뒤섞인 밀도 높은 흑백 질감이 다가온다.",
+  "transfer": "실시간 드로잉이나 애니메이션 시퀀스에서 수정 단계를 생략하고 틀린 획을 다음 프레임의 전환점으로 삼는 연출에 적용한다.",
+  "context": "파리를 기반으로 일러스트레이션과 애니메이션 작업을 이어가는 일리야 카자코프는 캐릭터와 시각적 스토리 중심의 드로잉 세계를 구축해 왔다.",
+  "findings": [],
+  "keywords": [
+   "일리야카자코프",
+   "스케치북",
+   "펜드로잉",
+   "일러스트레이션",
+   "애니메이션"
+  ],
+  "evidence": "Every line goes straight down in pen: no pencil underneath, no eraser.",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "구체적인 작업의 제작 공정과 물성이 선명하게 드러나며 창작자에게 실질적인 영감을 주지만 단일 아티스트 소개에 가깝다.",
+  "v": 3,
+  "url": "https://www.booooooom.com/2026/12/09/artist-spotlight-ilya-kazakov/",
+  "original_title": "Artist Spotlight: Ilya Kazakov",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 772,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-10 12:31",
+  "research": {
+   "entities": [
+    "Ilya Kazakov",
+    "Natural History Museum in Vienna"
+   ],
+   "questions": [
+    "일리아 카자코프가 연필 스케치 없이 펜으로만 드로잉하는 방식이 그의 예술적 스타일 형성에 어떤 영향을 미쳤는가?",
+    "매달 스케치북 한 권을 채우는 프로젝트를 통해 작가가 탐구하고자 하는 주제나 기록의 의미는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Ilya Kazakov",
+     "url": "https://ilyakazakov.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Ilya Kazakov",
+     "url": "https://www.wikidata.org/wiki/Q4207560"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Natural History Museum, Vienna",
+     "url": "https://en.wikipedia.org/wiki/Natural%20History%20Museum%2C%20Vienna"
+    },
+    {
+     "n": 4,
+     "type": "학술·비평",
+     "title": "SYNCRETISM OF THE STEPPE WORLDVIEW AND THE AESTHETICS OF INFORMATION TECHNOLOGIES IN THE W",
+     "url": "https://doi.org/10.36871/hon.202403130"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 3321
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
