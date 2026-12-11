@@ -591923,5 +591923,492 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/11/all-male-panel-share-festival": {
+  "title_ko": "런던 건축 페스티벌의 남성 중심 패널 논란과 업계의 자성",
+  "summary_ko": "영국왕립건축가협회(RIBA) 회장 크리스 윌리엄슨과 여러 건축계 인사가 런던 바비칸에서 열린 셰어 아키텍처 페스티벌의 인공지능 세션이 남성 패널만으로 구성된 점을 공개적으로 비판했다. 주최 측은 여성 연사들의 불참으로 발생한 결과였다고 해명하며 향후 모든 패널에 여성 연사를 포함하도록 규정을 바꾸겠다고 밝혔다. 참여 스튜디오인 베노이 등도 향후 성별 균형을 점검하는 내부 정책을 도입하겠다고 나섰다.",
+  "lens": "건축 담론의 장에서 관성이 만든 성별 불균형을 방치하는 것은 구조적 공모다.",
+  "why_now": "기술과 미래를 논하는 자리에서 여전히 답습되는 구시대적 섭외 관행이 동시대 디자인계의 윤리적 기준과 충돌하고 있다.",
+  "mechanism": "주최 측은 병렬 세션 전체의 프로그램 안배를 이유로 들었으나 단일 세션 내 인원 구성의 편향성을 사전에 걸러내지 못했다.",
+  "sensory": "유력 건축 사무소의 남성 연사들로만 채워진 무대가 소셜 미디어를 통해 투명하게 노출되며 시각적 이질감을 드러낸다.",
+  "transfer": "공간 디자인이나 인공지능 포럼 콘티를 구성할 때 사전에 성별과 시각의 다양성을 검증하는 체크리스트를 연출 프로토콜로 심는다.",
+  "context": "영국왕립건축가협회(RIBA)는 1834년에 설립된 영국의 대표적인 건축 전문 기관으로 과거 남성 중심적 조직 구조에 대한 비판과 함께 다양성 제고 요구를 꾸준히 받아왔다.",
+  "findings": [],
+  "keywords": [
+   "건축 페스티벌",
+   "성별 다양성",
+   "RIBA",
+   "패널 구성",
+   "건축 담론"
+  ],
+  "evidence": "RIBA president Chris Williamson is among those who have drawn attention to an all-male panel that took place during the Share Architecture Festival at the Barbican in London last week.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "건축계 성별 다양성 논란을 다룬 뉴스 이슈로 업계의 정책 변화를 보여주나 구체적인 디자인 산물은 아니다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/11/all-male-panel-share-festival/",
+  "original_title": "RIBA president calls out London architecture festival for all-male panel",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 5968,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 19:58",
+  "research": {
+   "entities": [
+    "RIBA",
+    "Chris Williamson",
+    "Foster + Partners",
+    "ZHA",
+    "Heatherwick Studio"
+   ],
+   "questions": [
+    "건축계 행사에서 성별 다양성을 확보하기 위해 주최 측과 참가 스튜디오는 어떤 가이드라인을 마련해야 하는가?",
+    "건축 분야의 인공지능(AI) 논의 과정에서 발생할 수 있는 대표적인 섭외 불균형 문제를 어떻게 해결할 수 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "SHARE London 2026 | International Architecture Forum",
+     "url": "https://share-architects.com/events-2026/share-london-forum/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Riba",
+     "url": "https://www.wikidata.org/wiki/Q37031899"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Luxury Pool Villas & Hotels Pattaya, Koh Samui, Koh Phangan",
+     "url": "http://www.chriswilliamson.org"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Chris Williamson",
+     "url": "https://www.wikidata.org/wiki/Q266647"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Royal Institute of British Architects",
+     "url": "https://en.wikipedia.org/wiki/Royal%20Institute%20of%20British%20Architects"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Foster and Partners",
+     "url": "https://en.wikipedia.org/wiki/Foster%20and%20Partners"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빌바오 미술관의 공중 회랑, 아그라비타스가 잇는 산업의 기억",
+     "url": "https://www.dezeen.com/2026/10/06/foster-partners-bilbao-fine-arts-museum/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빌바오 미술관의 공중 가교, 아그라비타스가 띄운 새로운 층위",
+     "url": "https://www.archdaily.com/1186349/bilbao-fine-arts-museum-foster-plus-partners"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "랜턴 하우스의 철도 유산과 조우한 라카브라 커피의 첼시 플래그십",
+     "url": "https://coolhunting.com/design/la-cabra-coffee-opens-at-lantern-house-in-chelsea/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "포스터 + 파트너스가 설계한 노턴 모터사이클의 조각적 쇼룸",
+     "url": "https://www.dezeen.com/2026/08/30/foster-partners-norton-motorcycles-showroom/"
+    }
+   ],
+   "used": [
+    1,
+    5
+   ],
+   "chars": 9154
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190044/99-practices-one-archive-built99-maps-contemporary-architecture-in-india": {
+  "title_ko": "인도 현대 건축 99곳의 지형학: 빌트99 아카이브가 포착한 지역적 실천",
+  "summary_ko": "디샤 샤가 설립하고 칸디드 커뮤니케이션즈가 조직한 하드커버 아카이브 '빌트99'가 뉴델리에서 700부 한정으로 발간되었다. 디자인붐과 아크데일리가 참여한 심사단이 선정했으며, 인도 전역의 99개 건축 사무소가 지역 공예와 생태적 절제를 바탕으로 구축한 공간적 실천을 담아낸다.",
+  "lens": "화려한 완공 이미지보다 지역 자원과 노동의 윤리적 사용을 우선하여, 건축을 땅의 맥락과 연결하는 맥락적 지능을 기록한다.",
+  "why_now": "기술 중심의 급진적 설계가 주류를 이루는 가운데, 지역 자원과 장인 정신을 바탕으로 구축한 지속 가능한 건축 생태계가 새로운 대안으로 떠오르고 있다.",
+  "mechanism": "벽돌 조적, 현장 출토 토양, 건설 폐기물을 재활용한 특허 잔해 벽 방식을 통해 건물이 거친 기후와 지형적 제약에 물리적으로 순응하도록 설계했다.",
+  "sensory": "소프트 터치 차콜 보드 표지와 구리 박 가공, 묵직한 무광 종이의 질감이 어우러져 디지털 피로를 상쇄하는 아날로그적 물성을 전달한다.",
+  "transfer": "공간 다큐멘터리나 인터뷰 숏을 구성할 때, 장식적 그래픽을 배제하고 무광의 어두운 배경과 텍스처가 살아있는 건축 자재의 표면을 극단적인 클로즈업으로 담아낸다.",
+  "context": "디자인붐과 아크데일리가 공동 큐레이션한 빌트99는 인도 전역의 건축 사무소 99곳을 선정해 지역 공예와 지속 가능한 설계 방식을 기록하는 독립적 큐레이션 플랫폼이다.",
+  "findings": [],
+  "keywords": [
+   "인도건축",
+   "아카이브",
+   "지속가능성",
+   "지역공예",
+   "건축큐레이션"
+  ],
+  "evidence": "Opening with a clear declaration printed onto its first page, the inaugural Built99 hardcover positions itself not as a decorative coffee table book, but as a permanent global archive of contemporary Indian architecture.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "인도 현대 건축의 흐름을 짚어내는 의미 있는 아카이브이나 다수의 프로젝트가 백과사전식으로 나열되어 있어 적용 범위가 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190044/99-practices-one-archive-built99-maps-contemporary-architecture-in-india",
+  "original_title": "99 Practices, One Archive: Built99 Maps Contemporary Architecture in India",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4271,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 19:58",
+  "research": {
+   "entities": [
+    "Built99",
+    "Disha Shah",
+    "Wallmakers",
+    "Vinu Daniel",
+    "CP Kukreja Architects"
+   ],
+   "questions": [
+    "Built99 아카이브에 선정된 99개의 건축 스튜디오는 어떤 기준으로 심사되고 선정되었는가?",
+    "인도의 현대 건축가들이 지역의 공예와 생태적 제약을 어떻게 건축물에 구현하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Built99",
+     "url": "https://www.built99.org/?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Disha Shah",
+     "url": "https://www.wikidata.org/wiki/Q57385543"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Vinu Abraham",
+     "url": "https://en.wikipedia.org/wiki/Vinu%20Abraham"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "C P Kukreja Architects",
+     "url": "https://en.wikipedia.org/wiki/C%20P%20Kukreja%20Architects"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "인도 건축의 맥락적 지능을 기록하는 영구 아카이브, 빌트99",
+     "url": "https://www.designboom.com/architecture/built99-coffee-table-book-indian-architecture/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빌트99: 인도 현대 건축의 맥락적 지능을 기록하는 99개의 시선",
+     "url": "https://www.archdaily.com/1188574/built99-brings-together-99-practices-in-a-survey-of-contemporary-indian-architecture"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "인도 건축의 지형을 기록하다: 빌트99(Built99)가 제시하는 99개 스튜디오의 맥락적 지능",
+     "url": "https://www.designboom.com/architecture/built99-india-contextual-intelligence/"
+    }
+   ],
+   "used": [
+    5,
+    6,
+    7
+   ],
+   "chars": 3578
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190048/knm-house-ken-workshop": {
+  "title_ko": "켄 워크숍의 케이엔엠 하우스, 성숙한 나무와 골목의 리듬을 잇는 볼륨의 조합",
+  "summary_ko": "인도네시아 팔렘방의 오래된 주택가 코너 부지에 완공된 케이엔엠 하우스는 주변의 성숙한 수목과 골목의 고요한 리듬에 반응한다. 건축가 켄 워크숍의 케니 크리스찬은 폐쇄된 단일 상자가 아니라 단단한 볼륨과 열린 공간, 상호 연결된 층위의 조합으로 주거 공간을 조직했다. 이를 통해 사적 영역의 친밀함을 유지하면서도 주변 환경과 끊임없이 연결되는 방식을 탐구한다.",
+  "lens": "단단한 건축적 볼륨과 빈 공간을 교차시켜 도심 주거지의 프라이버시와 외부 환경의 개방성을 동시에 확보한다.",
+  "why_now": "디지털 과부하와 밀집된 도시 환경 속에서 사적 공간이 외부의 생태적 리듬과 어떻게 관계를 맺어야 하는지 보여주는 주거 설계의 해법이다.",
+  "mechanism": "고정된 단일 매스 대신 솔리드 볼륨과 열린 공간을 겹쳐 배치해 시선이 차단되는 면과 외부로 열리는 틈을 정교하게 제어한다.",
+  "sensory": "구불구불한 골목의 고요한 공기와 오래된 나무 그늘의 밀도가 실내의 다층적 동선 속으로 부드럽게 스며든다.",
+  "transfer": "공간 콘티에서 벽면을 통째로 세우는 대신 매스를 분할하고 틈을 만들어 피사체와 외부 풍경이 겹치는 레이어드 샷을 구성할 때 활용한다.",
+  "context": "인도네시아 팔렘방에서 활동하는 켄 워크숍이 설계했으며 550제곱미터 규모로 2026년에 완성되었다.",
+  "findings": [],
+  "keywords": [
+   "주거 건축",
+   "볼륨 조합",
+   "인도네시아",
+   "도심 주거"
+  ],
+  "evidence": "Situated within an established residential neighbourhood, the house occupies a corner site surrounded by mature trees and the quiet rhythm of its neighbouring streets.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 분량이 짧아 주거의 일반적인 볼륨 구성 방식을 확인하는 수준에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190048/knm-house-ken-workshop",
+  "original_title": "KNM House / Ken Workshop",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1465,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 19:59",
+  "research": {
+   "entities": [
+    "Ken Workshop",
+    "Kenny Christian",
+    "Duravit",
+    "Kohler"
+   ],
+   "questions": [
+    "KNM House는 주변의 성숙한 나무들과 주거 지역 환경을 건축적으로 어떻게 통합했는가?",
+    "솔리드 볼륨과 열린 공간의 유기적인 결합이 내부 공간의 프라이버시와 개방감에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Duravit",
+     "url": "https://en.wikipedia.org/wiki/Duravit"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Kohler Co.",
+     "url": "https://en.wikipedia.org/wiki/Kohler%20Co."
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디자인 마이애미 2026: 박람회장의 문턱을 넘어 도시로 확장되는 창작의 동선",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/design-miami-highlights-2026"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스튜디오 맥기의 오프라인 전환, 7,500평방피트의 주거 시노그래피",
+     "url": "https://www.architecturaldigest.com/story/shea-mcgees-retail-empire-is-just-getting-started"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "버려진 채석장과 토속을 엮는 톈톈 쉬의 최소한의 개입",
+     "url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고대 아시리아의 라마수, 아디다스와 멕시코 타일로 소환된 디아스포라의 신들",
+     "url": "https://www.thisiscolossal.com/2026/11/esther-elia-assyrian-culture-tile-sculptures-paintings/"
+    }
+   ],
+   "used": [],
+   "chars": 2541
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "anothermag.com/design-living/17677/czech-new-wave-films-movies-what-to-watch-guide": {
+  "title_ko": "강철과 필름의 파열: 프라하의 봄이 낳은 체코 뉴웨이브의 전위적 걸작들",
+  "summary_ko": "체코슬로바키아 영화의 황금기를 이끈 베라 치트닐로바 감독의 컬트 코미디 '데이지' 개봉 60주년을 맞아, 당대의 검열과 탄압 속에서도 반권위주의적 태도와 초현실주의적 미학을 고수했던 체코 뉴웨이브 영화 다섯 편을 조명한다. 프라하의 봄과 소련의 침공이라는 역사적 격동 속에서 이 영화들은 파격적인 편집, 블랙 코미디, 민속적 우화를 통해 체제 순응주의에 균열을 냈다.",
+  "lens": "검열의 압박 속에서 폭발한 체코 전위 영화의 과격한 콜라주와 육체적 저항.",
+  "why_now": "디지털 매체의 정형화된 시각 문법을 돌파하기 위해, 1960년대 필름이 품었던 물리적 질감과 정치적 불복종의 태도를 소환한다.",
+  "mechanism": "점프 컷, 무질서한 원색, 콜라주 기법을 충돌시켜 관람객의 시각적 안정감을 의도적으로 교란한다.",
+  "sensory": "거친 필름 입자와 현기증을 유발하는 파격적인 색채 대비가 전위적인 긴장감을 만든다.",
+  "transfer": "공간 연출이나 영상 콘티에서 매끄러운 서사를 끊어내고, 불규칙한 점프 컷과 질감 있는 파편으로 시각적 충격을 설계한다.",
+  "context": "베라 치트닐로바(Věra Chytilová)는 체코슬로바키아 정부로부터 영화 제작 금지 처분을 받는 등 당대 권력과 치열하게 대립한 전위 영화감독이다. 이들의 작업은 카프카와 부뉴엘의 전통을 이어받아 부조리한 현실을 초현실적 코미디와 블랙 유머로 번역했다.",
+  "findings": [
+   {
+    "text": "체코의 전위 영화감독 베라 치트닐로바는 1960년대 체코슬로바키아 정부로부터 영화 제작을 금지당했다.",
+    "s": 1,
+    "quote": "Banned by the Czechoslovak government in the 1960s, she is best known for her 1966 Czech New Wave film Daisies."
+   }
+  ],
+  "keywords": [
+   "체코뉴웨이브",
+   "전위영화",
+   "초현실주의",
+   "콜라주",
+   "베라치트닐로바"
+  ],
+  "evidence": "A freewheeling piece of pop art to rank with anything Andy Warhol squeegeed on to a screen, Daisies is a crown jewel of the short-lived Czechoslovak “new wave” of cinema.",
+  "kind": "영상·필름",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "원문에 등장하는 영화들의 역사적 맥락과 미학적 특징을 잘 정리했으나 외부 리서치 자료의 추가 확보가 제한적이다.",
+  "v": 3,
+  "url": "https://www.anothermag.com/design-living/17677/czech-new-wave-films-movies-what-to-watch-guide",
+  "original_title": "Five Films to Watch from the Czech New Wave",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 6316,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 20:00",
+  "research": {
+   "entities": [
+    "Vera Chytnilova",
+    "Andy Warhol",
+    "Alexander Dubček",
+    "Jiří Menzel",
+    "Jan Němec"
+   ],
+   "questions": [
+    "체코슬로바키아 누벨바그 시기의 영화들이 프라하의 봄과 소련의 침공이라는 역사적 배경 속에서 어떻게 탄생하고 검열되었나요?",
+    "베라 히틸로바 감독의 영화 'Daisies'가 당대 체코슬로바키아 공산주의 체제와 페미니즘 운동에 던진 의미는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Věra Chytilová",
+     "url": "https://en.wikipedia.org/wiki/V%C4%9Bra%20Chytilov%C3%A1"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Andy Warhol",
+     "url": "https://en.wikipedia.org/wiki/Andy%20Warhol"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "프로메테우스의 메아리: 구리판 위에서 타오르는 기술의 모호한 진보",
+     "url": "https://neural.it/2026/12/the-echoes-of-prometheus-progress-ambiguity-left-lying-within-fire/"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "샤리프 베이: 고통의 파편을 엮어 빚은 기념비적 인류학",
+     "url": "https://www.thisiscolossal.com/2026/10/sharif-bey-homecoming-ceramic-sculptures/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "사회적 공상과학의 아카이브: 로버트 니데퍼가 MMORPG에서 추출한 12년의 기록",
+     "url": "https://neural.it/2026/12/12-years-in-azeroth-the-journey-begins-social-science-fiction/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간의 뼈대와 예술의 무게: 조셉 디랑이 재구성한 팜 비치의 역사적 저택",
+     "url": "https://www.architecturaldigest.com/story/joseph-dirand-joins-forces-with-peter-brant-and-stephanie-seymour-brant-to-reconstruct-addison-mizner-house"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 3309
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "nowness.com/films/atlantic-alexander-stamatiadis-thimios-bakatakis": {
+  "title_ko": "차가운 아테네의 오후, 16mm 필름에 담긴 첫사랑의 마지막 궤적",
+  "summary_ko": "알렉산더 스타마티아디스 감독의 단편 영화 '대서양(Atlantic)'은 도시를 떠나는 청소년과 남겨진 첫사랑의 마지막 하루를 그린다. 아테네의 추운 오후를 배경으로 어른들의 결정에 휘둘리는 두 소년이 겪는 감정의 균열을 포착한다.",
+  "lens": "디지털의 매끄러움을 거부하고 16mm 필름의 거친 입자로 소년기 유년의 질감을 고스란히 복원한다.",
+  "why_now": "가상과 디지털이 지배하는 시각 환경 속에서, 아날로그 필름의 물질성이 지닌 향수와 비가역적 상실감이 지닌 동시대적 무게를 환기한다.",
+  "mechanism": "촬영감독 팀미스 바카타키스(Thimios Bakatakis)는 14세 주연 배우들이 캐릭터와 함께 시간의 흐름을 겪도록 하루 동안 연대기순으로 16mm 촬영을 진행했다.",
+  "sensory": "차가운 아테네의 겨울 공기와 16mm 필름 특유의 거친 입자감이 결합해 눈물과 침묵의 무게를 촉각적으로 전달한다.",
+  "transfer": "인물의 감정이 북에 오르는 롱테이크 씬에서 디지털 카메라 대신 16mm 필름의 입자감과 자연광만을 사용해 찰나의 불안을 포착한다.",
+  "context": "요요르고스 란티모스(Yorgos Lanthimos) 감독의 작품에 참여해 온 촬영감독 팀미스 바카타키스는 이번 작품에서도 사실적인 질감과 서정적 공간감을 16mm 필름으로 구현했다.",
+  "findings": [
+   {
+    "text": "팀미스 바카타키스는 그리스 출신의 촬영감독으로 요요르고스 란티모스 감독의 프로젝트에 자주 협업자로 참여해 왔다.",
+    "s": 2,
+    "quote": "Thimios Bakatakis is a Greek cinematographer. He has served as a cinematographer for various feature films, short films, music videos, and commercials, often collaborating with director Yorgos Lanthimos on his projects."
+   }
+  ],
+  "keywords": [
+   "대서양",
+   "아테네",
+   "16mm필름",
+   "첫사랑",
+   "유년기"
+  ],
+  "evidence": "Captured on 16mm film by cinematographer – and frequent Yorgos Lanthimos collaborator – Thimios Bakatakis, Atlantic was shot over the course of a single day, largely in chronological order",
+  "kind": "영상·필름",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "독창적인 제작 방식과 16mm 필름의 물성이 돋보이나 단편 영화 소개의 범위를 크게 벗어나지 않는다.",
+  "v": 3,
+  "url": "https://www.nowness.com/films/atlantic-alexander-stamatiadis-thimios-bakatakis/",
+  "original_title": "Atlantic",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2049,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 20:00",
+  "research": {
+   "entities": [
+    "Alexander Stamatiadis",
+    "Thimios Bakatakis",
+    "Yorgos Lanthimos",
+    "Atlantic",
+    "NOWNESS"
+   ],
+   "questions": [
+    "단편 영화 'Atlantic'의 연출을 맡은 Alexander Stamatiadis 감독의 전작이나 주요 작품 세계는 어떠한가?",
+    "요요르고스 란티모스 감독의 작품들로 유명한 촬영감독 팀미스 바카타키스는 이 영화에서 16mm 필름을 통해 어떤 시각적 분위기를 연출하고자 했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Thimios Bakatakis",
+     "url": "https://www.wikidata.org/wiki/Q43406097"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Thimios Bakatakis",
+     "url": "https://en.wikipedia.org/wiki/Thimios%20Bakatakis"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Yorgos Lanthimos",
+     "url": "https://en.wikipedia.org/wiki/Yorgos%20Lanthimos"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "용암의 흐름을 도시의 골조로, 아이슬란드의 화산 브루탈리즘",
+     "url": "https://www.nowness.com/series/nowness-experiments/lavaforming-sukanya-mukherjee-arnar-skarphedinsson"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "피치스와 아그니야 갈다노바가 파리 거리 위로 풀어놓은 내면의 크리처",
+     "url": "https://www.nowness.com/story/peaches-youre-alright-agniia-galdanova"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "벙커의 육중함 위로 덧입힌 유년의 낙서, 더 와의 'A Kid Could Do It'",
+     "url": "https://www.thisiscolossal.com/2026/09/a-kid-could-do-it-the-wa-pfffestival-murals/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지질학적 시간의 퇴적, 인간의 개입으로 빚은 도자의 비기능성",
+     "url": "https://www.nowness.com/series/raw-materials/what-remains-billy-adams-ceramics"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 3131
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
