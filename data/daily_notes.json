@@ -5094,5 +5094,52 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-11 09:08"
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "headline": "캔틸레버의 수직 동선과 녹슨 기계의 차가운 뼈대",
+  "editorial": "마야 버드-머피는 이동식 제작소로 도시의 외곽을 다시 연결하고, 빌뉴스의 캔틸레버는 구시가지와 신시가지 사이의 수직적 공공성을 잇는다. 이는 단순히 형태를 만드는 일을 넘어 시민이 공간의 주체가 되어 도시의 틈을 메우는 과정이다. 한편 남극에 방치된 오프로드 차량의 골조는 극한의 시간을 견디며 기계가 가진 순수한 물리적 시간을 증명한다. 이처럼 우리는 낡은 뼈대 위에 현대의 빛을 덧대거나, 버려진 장소에 새로운 산업 인프라를 이식하며 공간의 시간을 조율한다.",
+  "threads": [
+   {
+    "name": "도시의 틈을 잇는 방식",
+    "note": "소외된 지역이나 단절된 도시 구간에 새로운 동선과 공공성을 도입하여 물리적 연결을 시도한다.",
+    "items": [
+     {
+      "title": "마야 버드-머피: 건축의 문턱을 낮추는 이동식 제작소와 대안적 실천",
+      "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview/"
+     },
+     {
+      "title": "펨브로크 칼리지의 시간, 돌비 쿼터로 잇는 6개의 켜",
+      "url": "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins"
+     },
+     {
+      "title": "빌뉴스, 구시가지와 신시가지의 틈을 잇는 캔틸레버의 수직적 공공성",
+      "url": "https://www.archdaily.com/1189659/savarzele-office-building-rshp"
+     }
+    ]
+   },
+   {
+    "name": "시간의 뼈대를 다루는 법",
+    "note": "과거의 건축 유산이나 기계 골조를 현대적 재료로 감싸거나 보존하며 시간의 층위를 쌓아 올린다.",
+    "items": [
+     {
+      "title": "자동차 복원의 정교함으로 되살린 빅토리아 시대 전원주택, 헤인즈 II",
+      "url": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii/"
+     },
+     {
+      "title": "1914년의 뼈대와 현대의 빛: 스톡홀름 성 에릭스플란 주거 리노베이션",
+      "url": "https://leibal.com/interiors/st-eriksplan/"
+     },
+     {
+      "title": "남극 빙하 속 9개월, 냉동 수면에서 깨어난 오프로드 차량",
+      "url": "https://www.wallpaper.com/transportation/ineos-grenadier-white-desert"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-12 03:35"
  }
 }
