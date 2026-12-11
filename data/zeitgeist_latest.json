@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11 02:09 KST",
+  "generated_at": "2026-12-11 09:05 KST",
   "period": "2026.12.04 - 2026.12.11",
-  "total_articles": 427,
+  "total_articles": 451,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 235
+      "count": 247
     },
     {
       "genre": "동시대 미술",
-      "count": 125
+      "count": 133
     },
     {
       "genre": "아방가르드 패션",
-      "count": 45
+      "count": 49
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,22 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 36,
+      "count": 38,
       "previous_count": 21,
       "trend": "rising",
       "items": [
+        {
+          "title": "고(故) 프랭크 게리 건축가가 설계한 아부다비 구겐하임 미술관 내부",
+          "url": "https://www.designboom.com/architecture/inside-the-guggenheim-abu-dhabi-created-by-late-architect-frank-gehry/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-07.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "칠레 패션 박물관, 다이애나비의 '복수' 드레스에 720만 달러 지출",
+          "url": "https://www.artforum.com/news/chilean-museum-splashes-out-for-princess-dis-revenge-dress-1234765620/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-73399197.jpg?w=650",
+          "source_name": "Artforum"
+        },
         {
           "title": "도시 중심지를 벗어난 박물관: 기억, 공예, 지역 생활",
           "url": "https://www.archdaily.com/1189934/museums-beyond-urban-centers-memory-craft-and-local-life",
@@ -38,27 +50,21 @@
           "url": "https://www.archdaily.com/1189574/more-time-on-the-building-less-on-the-drawings",
           "image_url": "https://images.adsttc.com/media/images/6b0f/09eb/e442/ec01/8a49/a531/large_jpg/more-time-on-the-building-less-on-the-drawings_1.jpg?1796147704",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "런던 디자인 뮤지엄에서 새로운 레고 전시회가 열립니다.",
-          "url": "https://www.wallpaper.com/design-interiors/lego-exhibition-announced-design-museum-london",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/bKyutn3e3aA3W5PBxy4pHG-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "난 골딘, 영국 전역의 빌보드를 점령할 사진 작품으로 대규모 전시 개최 예정",
-          "url": "https://www.wallpaper.com/art/exhibitions-shows/nan-goldin-uk-billboards",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/Bp9TQ8E6avfBVBrbyRk96i-1920-80.png",
-          "source_name": "Wallpaper*"
         }
       ]
     },
     {
       "keyword": "레스토랑·호스피탈리티",
-      "count": 8,
+      "count": 9,
       "previous_count": 1,
       "trend": "rising",
       "items": [
+        {
+          "title": "헤일리겐슈테트 비즈니스 파크 / 스노헤타 + 스튜디오 AW",
+          "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
+          "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
           "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
@@ -76,12 +82,6 @@
           "url": "https://www.yatzer.com/lola-krakow-znamy-sie",
           "image_url": "https://media.yatzer.com/16-Lola-Krakow-Znamysie-architects-photo-Migdal-Studio-yatzer-1400x1050.jpg",
           "source_name": "Yatzer"
-        },
-        {
-          "title": "브라질의 나무들 사이에 말뚝 위에 세워진 목재 링 파빌리온을 덮은 수작업으로 쪼갠 과하라 지붕널",
-          "url": "https://www.designboom.com/architecture/hand-split-guajara-shingles-timber-ring-pavilion-stilts-trees-brazil-alan-chu-mirante-de-sao-jorge/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/448733/2026-12-04/mirante-de-sao-jorge-1-6b1211e5b0300.jpg",
-          "source_name": "Designboom Architecture"
         }
       ]
     },
@@ -150,43 +150,55 @@
       ]
     },
     {
-      "keyword": "몰입형 경험",
+      "keyword": "텍스타일·직물",
       "count": 5,
-      "previous_count": 0,
-      "trend": "new",
+      "previous_count": 1,
+      "trend": "rising",
       "items": [
         {
-          "title": "마르셀 즈마가 마이애미를 초현실적인 달의 세계로 초대합니다",
-          "url": "https://coolhunting.com/culture/marcel-dzama-invites-miami-into-a-surreal-lunar-world/",
-          "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/Who-Loves-the-Moon-by-Marcel-Dzama_Capital-One-and-The-Cultivist-2026_29-768x512.jpg",
-          "source_name": "Cool Hunting"
+          "title": "메이크업 브랜드 Zaiie는 팔레스타인 뷰티의 생동감 넘치는 태피스트리입니다.",
+          "url": "https://www.dazeddigital.com/beauty/article/71510/1/make-up-brand-zaiie-is-a-vibrant-tapestry-of-palestinian-beauty-reema-shihadeh?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=make-up-brand-zaiie-is-a-vibrant-tapestry-of-palestinian-beauty",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461352.jpg",
+          "source_name": "Dazed"
         },
         {
-          "title": "이아코포 카포네-두마스가 동심의 몰입형 세계에서 여름과 겨울을 함께 선보입니다.",
-          "url": "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood-designboom-01.jpg",
+          "title": "상민 오의 기념비적인 직물 설치 작품이 룩셈부르크의 숨겨진 노동을 조명하다",
+          "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
+          "source_name": "This Is Colossal"
+        },
+        {
+          "title": "라이징어의 핑크 드레이퍼리와 REEFLINE의 안무로 안다즈 마이애미 비치를 장악한 예술",
+          "url": "https://www.designboom.com/art/andaz-miami-beach-andres-reisingers-pink-reefline-choreography-subodh-kerkar/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/andaz-miami-beach-resort-spa-andres-reisinger-reefline-designboom-01.jpg",
           "source_name": "Designboom Art"
         },
         {
-          "title": "잭 에머리(Jack Emery)가 자신의 포트폴리오를 GTA에서 영감을 받은 플레이 가능한 도시로 만들었습니다.",
-          "url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
-          "image_url": "https://media.creativeboom.com/2f991c59-6e23-42e6-ac18-6da085e0bf4e/conversions/9ba4e7b5e44e60170c1d17ed3ac419dc34bf35cc-medium.webp",
-          "source_name": "Creative Boom"
-        },
-        {
-          "title": "Meet Leon Kluge, an immersive storyteller and creator of South African landscapes",
-          "url": "https://www.wallpaper.com/architecture/leon-kluge-profile-guide",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/AQVv8PJ8EQdHwfCbhS2J7b-1920-80.jpg",
-          "source_name": "Wallpaper*"
+          "title": "점토, 짚, 코르크: Spacegram이 베르디 호텔 산타렘에 강한 현지성을 부여합니다.",
+          "url": "https://www.yellowtrace.com.au/spacegram-studio-verdi-santarem-hotel-portugal-hospitality-design/",
+          "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/30180211/Yellowtrace-SPACEGRAM-Studio-Verdi-Santarem-Hotel-Portugal-Hospitality-Design-Photo-Francisco-Nogueira-08_opt80.jpg",
+          "source_name": "Yellowtrace"
         }
       ]
     },
     {
       "keyword": "사진",
-      "count": 14,
+      "count": 16,
       "previous_count": 15,
       "trend": "steady",
       "items": [
+        {
+          "title": "트빌리시의 드래그 나이트, '기묘하고 과감한' 패션, 사진 등",
+          "url": "https://www.dazeddigital.com/art-photography/article/71465/1/dazed-club-spotlight-december-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=drag-nights-in-tbilisi-uncanny-brutal-fashion-photography-and-more",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/0/1460858.png",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "Dazed 2026년 겨울호에 소개된 파리지앵 Dazed Club 크리에이터 12명을 만나보세요.",
+          "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
+          "source_name": "Dazed"
+        },
         {
           "title": "정신 건강에 필수적인 요소로서의 창의성에 대한 Stonie Blue의 의견",
           "url": "https://elephant.art/stonie-blue-on-creativity-as-a-mental-health-essential/",
@@ -198,23 +210,12 @@
           "url": "https://www.dazeddigital.com/art-photography/article/71493/1/7-emerging-photographers-2026-kendal-walker-efron-danzig-india-italy-new-york?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-through-the-eyes-of-7-emerging-photographers",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461161.jpg",
           "source_name": "Dazed"
-        },
-        {
-          "title": "Masahisa Fukase’s Lyrical Portrait of the Life of His Father",
-          "url": "https://www.anothermag.com/art-photography/17685/masahisa-fukase-memories-of-father-mack-reissue-1991",
-          "image_url": "https://images-prod.anothermag.com/1570/0-0-1570-1047/azure/another-prod/480/0/480870.jpg",
-          "source_name": "AnOther Magazine"
-        },
-        {
-          "title": "윌렘 대포와 함께하는 복싱 버블: 전설적인 배우와 함께한 코너 커닝햄의 재치 있는 촬영 현장",
-          "url": "https://www.itsnicethat.com/articles/conor-cunningham-outlander-willem-dafoe-photography-project-101226",
-          "image_url": "https://admin.itsnicethat.com/images/1tQO7jLi1l5ssvkBzmH8JBLeX7U=/285765/width-1440/OUTLANDER_WILLEM_DAFOE_3CUNNINGHAM.jpg",
-          "source_name": "It's Nice That"
         }
       ]
     }
   ],
   "notable_names": [
+    "La Maison",
     "Natura Futura",
     "Dezeen Showroom",
     "Trinity College",

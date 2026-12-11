@@ -5047,5 +5047,52 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-10 00:21"
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "headline": "사막의 원추형 지붕과 굽어지는 15cm 콘크리트 슬래브",
+  "editorial": "프랭크 게리의 구겐하임 아부다비는 원추형 건축으로 사막의 빛을 포착하며 고정된 구조물의 한계를 넘어선다. 이와 유사하게 프란실베스트레의 카사 엔 이비자는 15cm 두께의 콘크리트 슬래브를 지형에 맞게 접어 경사라는 제약을 조망의 기회로 치환한다. 건축과 조각은 이제 고정된 형태를 벗어나 거주자의 움직임과 지형의 물리적 조건에 응답하는 유연한 체계로 거듭나고 있다. 이러한 태도는 단단한 재료를 다루는 방식에서부터 도시의 동선을 공공의 영역으로 이끄는 시도까지 폭넓게 확장된다.",
+  "threads": [
+   {
+    "name": "지형과 각도를 잇는 기하학",
+    "note": "지형의 높낮이와 경사면을 활용해 건축의 형태를 순응시키거나 조망의 장치로 전환한다.",
+    "items": [
+     {
+      "title": "이비자의 경사를 가로지르는 15cm의 정교한 선, 카사 엔 이비자",
+      "url": "https://minimalissimo.com/articles/casa-en-ibiza-by-fran-silvestre-arquitectos"
+     },
+     {
+      "title": "모듈식 벽돌과 단차의 지형 순응: 멕고니글 맥그라스의 톨리모어",
+      "url": "https://leibal.com/interiors/tollymore/"
+     },
+     {
+      "title": "사디야트섬의 거대한 조각, 프랭크 게리의 구겐하임 아부다비 개관",
+      "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"
+     }
+    ]
+   },
+   {
+    "name": "분해와 재조립의 순환 체계",
+    "note": "기존 구조물을 파괴하지 않고 모듈 단위로 분해하여 새로운 쓰임과 생애 주기를 부여한다.",
+    "items": [
+     {
+      "title": "아마존 강변의 순환, 기존 목조 가옥을 해체해 재구성한 투파나 하우스",
+      "url": "https://www.archdaily.com/1189796/tupana-house-dimitri-buriti"
+     },
+     {
+      "title": "해안선 후퇴에 순응하는 모듈식 목조 주택과 순환 자재 은행",
+      "url": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses/"
+     },
+     {
+      "title": "시간을 견디는 가구: 킹 리빙의 모듈러 엔지니어링과 수명 연장 전략",
+      "url": "https://design-milk.com/king-living-designs-furniture-worth-keeping/"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-11 09:08"
  }
 }
