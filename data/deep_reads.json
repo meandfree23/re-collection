@@ -591300,5 +591300,628 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software": {
+  "title_ko": "스프레드시트를 넘어: 6개 스튜디오가 공간 설계 협업을 조율하는 방식",
+  "summary_ko": "디진 어워즈 2026에서 주목받은 6곳의 건축 및 인테리어 스튜디오가 디자인 소프트웨어인 프로그램(Programa)을 활용해 콘셉트부터 완공까지 프로젝트를 조율했다. 스튜디오들은 이 플랫폼을 통해 자재 사양과 제품 정보를 실시간으로 기록하고, 클라이언트와 데이터를 공유하며 소통 과정을 간소화했다.",
+  "lens": "분산된 자재 사양과 발주 데이터를 단일 인터페이스로 묶어 설계의 시각적 형태와 물적 실체를 일치시킨다.",
+  "why_now": "시각 자료 제작 속도가 빨라진 반면 시공과 물류 단계에서 규격 불일치로 인한 실무의 비효율이 한계에 이르렀기 때문이다.",
+  "mechanism": "제품 코드, 공급업체, 마감, 치수, 수량, 가격을 단일 항목으로 연결하여 스프레드시트의 수동 입력 오류를 차단하고 3D 모델과 실시간으로 연동한다.",
+  "sensory": "황동 시트, 거친 석재, 조각된 목재 같은 복잡한 실내 물성이 디지털 문서 위에서 오차 없이 정렬되어 현장의 물리적 무게감으로 이어진다.",
+  "transfer": "공간 디자인 시 자재 샘플과 발주 내역을 실시간으로 공유하는 클라이언트 대시보드를 연출 콘티의 데이터 베이스로 이식한다.",
+  "context": "에딘버러의 세기를 넘긴 공장을 개조한 그라스(GRAS)는 스코틀랜드 엔지니어링 회사 리추얼 웍스(The Ritual Works)와 협업해 맞춤형 철제 가구를 설계했다.",
+  "findings": [],
+  "keywords": [
+   "인테리어 소프트웨어",
+   "프로그램",
+   "데이터 동기화",
+   "자재 명세"
+  ],
+  "evidence": "Six studios recently shortlisted or awarded regional titles at the Dezeen Awards 2026 used interior design software, Programa, across their projects",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "여러 스튜디오의 실무 소프트웨어 활용 사례를 다루나 도구 소개 중심이라 정보 전달에 그친다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software/",
+  "original_title": "Six Dezeen Award shortlisted and regional winning studios that use Programa software",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 6718,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "Programa",
+    "GRAS",
+    "CUAIK | CDS",
+    "Verhaal",
+    "SketchUp"
+   ],
+   "questions": [
+    "인테리어 디자인 협업 소프트웨어인 Programa가 실제 설계 및 시공 과정에서 기존 스프레드시트 방식에 비해 어떤 구체적인 시간 절감 효과를 내는가?",
+    "디자인 스튜디오 GRAS, CUAIK | CDS, Verhaal은 각각 서로 다른 지역과 문화권의 프로젝트에서 Programa를 어떻게 활용하여 클라이언트와의 소통을 강화했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Interior Design Project Management Software | Programa",
+     "url": "https://programa.design/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "CUAIK | CDS",
+     "url": "https://cuaik.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Programaster 1125",
+     "url": "https://www.wikidata.org/wiki/Q66828713"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Gras",
+     "url": "https://www.wikidata.org/wiki/Q36854383"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "SketchUp",
+     "url": "https://en.wikipedia.org/wiki/SketchUp"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스케치업 모델과 자재 명세를 잇는 데이터 동기화, 프로그램(Programa) 확장 프로그램",
+     "url": "https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디자인의 미래를 묻다: 디진 어워즈 2026 심사위원단의 시선",
+     "url": "https://www.dezeen.com/2026/09/24/dezeen-awards-2026-trimble-master-jury-video/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스프레드시트의 흩어진 셀을 단일 도면으로 묶는 인테리어 운영 소프트웨어 프로그램",
+     "url": "https://www.dezeen.com/2026/11/19/programa-interior-design-software/"
+    }
+   ],
+   "used": [],
+   "chars": 6062
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1189946/weili-transmission-main-gearbox-smart-factory-zzt-industrial-buildings": {
+  "title_ko": "웨일리 트랜스미션 스마트 팩토리: 100톤급 기어박스를 위한 거대 산업 공간",
+  "summary_ko": "중국 인촨에 위치한 웨일리 트랜스미션의 두 번째 공장은 100톤에 육박하는 풍력 발전용 메인 기어박스의 제조와 이동을 위해 설계되었다. 중국연합공정공사가 설계를 맡아 생산 홀의 규모와 동선을 공정 효율에 맞춰 최적화했다. 2026년 완공된 이 시설은 거대 산업 기계의 물리적 요구를 공간 구조로 번역한 사례다.",
+  "lens": "100톤급 기어박스의 무게와 이동 반경을 공간의 척도로 삼아, 건축을 거대한 생산 도구로 재정의한다.",
+  "why_now": "자동화 공정의 효율성이 공간의 형태를 결정짓는 산업 건축의 본질적인 기능주의를 보여준다.",
+  "mechanism": "기어박스의 중량과 조립 동선을 고려해 생산 홀의 수직·수평적 치수를 결정하며, 거대 하중을 견디는 골조와 물류 동선을 일체화한다.",
+  "sensory": "거대한 금속 부품이 이동하는 압도적인 스케일과, 산업용 강철 구조물이 만들어내는 차갑고 정밀한 공간적 긴장감이 지배한다.",
+  "transfer": "공간의 폭과 높이를 설정할 때 내부 집기의 최대 물리적 치수와 이동 궤적을 1:1로 시뮬레이션하여 설계에 반영한다.",
+  "context": "설계를 주도한 중국연합공정공사는 1953년 설립된 중국 기계공업부 산하 설계 연구원을 모태로 한 대형 엔지니어링 기업이다. 대규모 산업 설비와 에너지 인프라 설계를 전문으로 하며 국가 주요 산업 프로젝트를 수행해 왔다.",
+  "findings": [
+   {
+    "text": "중국연합공정공사는 1953년에 설립된 항저우 소재의 대형 엔지니어링 기업이다.",
+    "s": 2,
+    "quote": "China United Engineering Corporation Limited. coompany in Hangzhou. Year/Founded: 1953."
+   },
+   {
+    "text": "중국연합공정공사는 중국 기계공업부 산하 제2설계연구원을 핵심으로 여러 갑급 설계 단위가 합쳐져 구성되었다.",
+    "s": 1,
+    "quote": "中国联合工程有限公司是以原机械工业第二设计研究院为核心，联合多家国家甲级勘察设计单位组建的大型科技型工程公司"
+   }
+  ],
+  "keywords": [
+   "산업건축",
+   "스마트팩토리",
+   "중국연합공정공사",
+   "기능주의건축"
+  ],
+  "evidence": "the dimensions of the production hall grew out of a practical question: how much space is needed to manufacture and move a wind main gearbox weighing close to 100 metric tons?",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "산업 건축의 기능적 설계 논리를 명확히 제시하나, 구체적인 건축적 디테일이나 재료의 물성에 관한 정보는 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189946/weili-transmission-main-gearbox-smart-factory-zzt-industrial-buildings",
+  "original_title": "WEILI Transmission Main Gearbox Smart Factory / ZZT Industrial Buildings",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1272,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "China United Engineering Corporation",
+    "Butler Manufacturing"
+   ],
+   "questions": [
+    "위릴 트랜스미션 스마트 공장의 설계는 100톤에 달하는 풍력 발전용 메인 기어박스의 생산 공정에 어떻게 최적화되었는가?",
+    "중국연합공정공사(China United Engineering Corporation)는 이 산업 건축 프로젝트에서 어떤 기술적 요구사항을 해결했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "China United Engineering Corporation Limited",
+     "url": "http://www.chinacuc.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "China United Engineering Corporation Limited",
+     "url": "https://www.wikidata.org/wiki/Q9384403"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "China State Construction Engineering Corporation",
+     "url": "https://en.wikipedia.org/wiki/China%20State%20Construction%20Engineering%20Corporation"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Butler, Pennsylvania",
+     "url": "https://en.wikipedia.org/wiki/Butler%2C%20Pennsylvania"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2991
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "design-milk.com/amanvari-resort-architecture-design": {
+  "title_ko": "사막에서 코르테스해로 이어지는 지형의 동선과 백색 콘크리트",
+  "summary_ko": "멕시코 바하칼리포르니아주 동부 해안에 자리 잡은 아만바리 리조트는 사막, 협만, 바다로 이어지는 지형의 순서를 따라 배치되었다. 엘라스틱 아키텍츠가 설계를 맡았으며, 18개의 카시타와 로비 공간은 현장에서 직접 섞은 백색 콘크리트와 천연 석재로 마감되었다. 실내 공간의 두 배에 달하는 야외 테라스에는 온수 수영장과 벽난로가 마련되어 자연 속에서 머무는 방식을 제안한다.",
+  "lens": "거친 사막의 지형을 정제된 백색 콘크리트와 석재로 감싸 자연과 인공의 경계를 허문다.",
+  "why_now": "화려한 디지털 스크린 연출이 피로감을 주는 시점에서, 건축적 스케일의 공간 전체를 물리적 서사와 날것의 물성으로 채우는 방식이 주목받는다.",
+  "mechanism": "방문객은 사막의 도착 지점에서 기존 협만을 거쳐 바다로 향하는 지형의 순서대로 공간을 이동한다. 백색 노출 콘크리트와 이로코 나무, 샴페인 라임스톤이 내부와 외부를 연결하며 빛의 이동에 따라 질감이 달라진다.",
+  "sensory": "현장에서 손으로 발라 굳힌 백색 콘크리트의 거친 결 위로 바다와 사막의 자연광이 스며든다. 칼레도니아 블랙 화강암으로 만든 수영장 수면은 시시각각 변하는 하늘을 그대로 반사한다.",
+  "transfer": "광고나 공간 콘티에서 사막이나 해안의 지형적 순서를 그대로 동선에 이식해, 인위적인 세트 대신 자연광과 수면의 반사를 활용한 롱테이크 샷을 구성한다.",
+  "context": "엘라스틱 아키텍츠는 마이애미 델라노 펜트하우스에서 역사적 건물의 유산을 웰니스 공간으로 재구성한 바 있으며, 이번 아만바리 프로젝트에서는 멕시코 바하 반도의 자연 지형을 건축적 언어로 번역했다.",
+  "findings": [
+   {
+    "text": "멕시코 바하칼리포르니아 해안에 자리 잡은 아만바리는 18개의 객실로 이루어진 리조트다.",
+    "s": 2,
+    "quote": "멕시코 바하칼리포르니아 해안에 자리 잡은 아만바리는 18개의 객실로 이루어진 리조트다."
+   },
+   {
+    "text": "엘라스틱 아키텍츠가 설계했으며 사막, 바다, 협만이라는 지역의 지형에서 영감을 받아 백색 콘크리트와 천연 석재로 실내외 공간을 구성했다.",
+    "s": 2,
+    "quote": "엘라스틱 아키텍츠(Elastic Architects)가 설계했으며 사막, 바다, 협만이라는 지역의 지형에서 영감을 받아 백색 콘크리트와 천연 석재로 실내외 공간을 구성했다."
+   },
+   {
+    "text": "멕시코 현대 미술과 전통 공예품을 공간 곳곳에 배치하여 장소성과 자연의 감각을 강조한다.",
+    "s": 2,
+    "quote": "멕시코 현대 미술과 전통 공예품을 공간 곳곳에 배치하여 장소성과 자연의 감각을 강조한다."
+   }
+  ],
+  "keywords": [
+   "아만바리",
+   "지형 순응",
+   "백색 콘크리트",
+   "바하 반도",
+   "엘라스틱 아키텍츠"
+  ],
+  "evidence": "Each of the 18 Casitas at Amanvari has 880 square feet of interior space and 1,720 square feet of terrace space.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "구체적인 지형과 재료적 실험이 돋보이지만, 리조트 건축이라는 장르적 선례 범위 안에 머문다.",
+  "v": 3,
+  "url": "https://design-milk.com/amanvari-resort-architecture-design/",
+  "original_title": "Amanvari Takes Its Design Cues From Mexico’s Baja Peninsula",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 5424,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "Amanvari",
+    "Elastic Architects",
+    "Extra Neutro",
+    "Raíz Mx"
+   ],
+   "questions": [
+    "Amanvari 리조트의 건축 디자인이 멕시코 바하 반도의 자연 지형과 어떻게 조화를 이루고 있나요?",
+    "리조트 내부에 사용된 멕시코 전통 세라믹과 예술적 요소들이 공간의 분위기를 어떻게 형성하고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "해안의 곡선과 붉은 래커: 마이애미 델라노 펜트하우스의 영화적 재구성",
+     "url": "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach/"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "사막과 바다 사이에 세운 콘크리트 미니멀리즘: 멕시코 아만바리",
+     "url": "https://www.wallpaper.com/travel/hotels/amanvari-review"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 689
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects": {
+  "title_ko": "윈난성 양티안와, 지형의 낙차를 활용한 수평적 휴게 공간",
+  "summary_ko": "샹 아키텍츠(Xiang Architects)가 설계한 양티안와 테라스 논 휴게소는 윈난성 텅충의 계단식 논과 숲 사이 4미터 낙차를 이용해 매립형으로 조성되었다. 300mm 두께의 노출 콘크리트 옹벽이 지형을 지지하고, 그 위로 강철과 목재를 결합한 경량 지붕을 띄워 주변 경관을 가리지 않는 동선을 구현했다.",
+  "lens": "지형의 높낮이를 건축의 뼈대로 삼아, 건물이 풍경을 가리는 구조물이 아닌 풍경의 일부가 되도록 설계했다.",
+  "why_now": "대규모 개발 대신 기존 지형의 굴곡을 따라 건물을 안착시키는 방식은 기후와 지형에 순응하는 건축의 실천적 대안이다.",
+  "mechanism": "상부 도로와 하부 휴식 공간을 수직으로 분리하고, 콘크리트 옹벽과 지붕 사이의 클리어스토리 틈새로 빛을 유입해 내부 공간에 깊이감을 더한다.",
+  "sensory": "거친 보드 폼 콘크리트의 질감과 숲을 향해 열린 통창이 대비를 이루며, 5월부터 10월까지 이어지는 우기의 빗소리를 걸러내는 금속 지붕의 물성이 강조된다.",
+  "transfer": "콘티 작업 시 건물을 정면으로 보여주기보다, 상부 도로에서 지붕의 얇은 선만 노출되는 롱샷을 통해 지형에 순응하는 공간감을 연출할 수 있다.",
+  "context": "샹 아키텍츠는 차마고도의 전통적인 쉼터 개념을 현대적 휴게 시설로 재해석하며, 지역의 농업적 맥락과 생태적 조건을 결합하는 작업을 이어오고 있다.",
+  "findings": [],
+  "keywords": [
+   "지형순응",
+   "매립형건축",
+   "콘크리트옹벽",
+   "지형시노그래피"
+  ],
+  "evidence": "The building occupies a four-meter elevation drop between two existing terraces rather than sitting on the level ground beside the village road.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "지형의 낙차를 활용한 배치와 구조적 결합 방식이 명확하며, 현대적 휴게소의 공간 설계 전략을 구체적으로 제시한다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
+  "original_title": "steel-and-timber roof marks rural rest station tucked between rice terraces in yunnan",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4463,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "Xiang Architects",
+    "Yangtianwa Terraced Paddy Field Station",
+    "Tengchong",
+    "Gaoligong Mountains"
+   ],
+   "questions": [
+    "양티안와 테라스 논 휴게소는 주변 지형과 경관을 훼손하지 않기 위해 어떤 건축적 전략을 사용했나요?",
+    "차마고도(Tea Horse Road)의 전통적인 릴레이 스테이션 개념이 현대적인 휴게소 설계에 어떻게 재해석되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Kuai Xiang",
+     "url": "https://en.wikipedia.org/wiki/Kuai%20Xiang"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Heritage,Innovation and Development An Interview with Professor Sun Xiao-xiang,Master of t",
+     "url": "https://openalex.org/W930483737"
+    }
+   ],
+   "used": [],
+   "chars": 1228
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1189876/7x01-youth-hostel-xstudio": {
+  "title_ko": "카날레하스의 기억을 보존하는 7x01 유스호스텔",
+  "summary_ko": "스페인 라스팔마스 데 그란카나리아의 카날레하스 지역에 위치한 노후 연립 주택을 엑스스튜디오(XStudio)가 유스호스텔로 재탄생시켰다. 문화재 보호 대상은 아니지만 도시의 역사적 맥락을 간직한 건물의 뼈대를 유지하며 현대적인 숙박 시설로 전환했다.",
+  "lens": "법적 보호를 받지 않는 무명의 노후 건축물을 도시의 기억으로 간주하고, 그 구조적 가치를 현대 호스텔의 골조로 치환했다.",
+  "why_now": "무분별한 재개발 대신 기존 건축물이 가진 도시적 맥락을 보존하며 새로운 기능을 삽입하는 방식이 지속 가능한 공간 설계의 핵심으로 자리 잡았다.",
+  "mechanism": "건물의 원형이 가진 공간적 가치를 분석하여 현대적인 숙박 동선에 맞게 내부를 재배치하고, 기존 건물의 뼈대를 도시의 기억으로 활용했다.",
+  "sensory": "역사적인 카날레하스 지역의 질감과 어우러지는 노후 건물의 물리적 시간성이 현대적인 호스텔의 기능과 대비를 이룬다.",
+  "transfer": "노후 주택의 좁고 깊은 평면을 활용할 때, 불필요한 벽체를 제거하여 빛의 유입을 극대화하고 시각적 개방감을 확보하는 동선 설계를 적용한다.",
+  "context": "엑스스튜디오는 기존 건축물의 역사적 가치를 존중하며 그 형태적 특징을 보존하는 리노베이션 작업을 수행한다. 이번 프로젝트는 카날레하스의 도시적 맥락을 유지하는 데 집중했다.",
+  "findings": [
+   {
+    "text": "이 프로젝트는 스페인 라스팔마스 데 그란카나리아의 카날레하스 지역에 위치한 노후 연립 주택을 개조한 것이다.",
+    "s": 1,
+    "quote": "该项目对位于历史悠久的卡纳莱哈斯（Canalejas）街区的一栋古老联排建筑进行了改造。"
+   },
+   {
+    "text": "해당 건축물은 문화재 보호 대상은 아니지만 도시의 기억을 담고 있는 가치를 지닌다.",
+    "s": 1,
+    "quote": "尽管该建筑不属于文化遗产保护范畴，但它仍保留了特定的历史价值，让人能够一眼认出它是城市既有肌理记忆的一部分。"
+   }
+  ],
+  "keywords": [
+   "건축 리노베이션",
+   "도시 맥락",
+   "유스호스텔",
+   "공간 보존"
+  ],
+  "evidence": "Although it lacks heritage protection, it retains certain values that make it recognizable as part of the memory of the built fabric.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "건축적 전략에 대한 구체적인 시각 정보나 상세 도면 없이 개념적 설명에 그쳐 정보의 깊이가 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189876/7x01-youth-hostel-xstudio",
+  "original_title": "7x01 Youth Hostel / XStudio",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1112,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "XStudio",
+    "7x01 Youth Hostel",
+    "Leticia Romero",
+    "Ancor Suárez"
+   ],
+   "questions": [
+    "카날레하스(Canalejas) 지역의 역사적 맥락을 유지하기 위해 건축가가 어떤 디자인 전략을 사용했는가?",
+    "기존 노후 건물의 구조적 특징을 보존하면서 현대적인 호스텔 기능을 어떻게 구현했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "7x01 青年旅舍 / XStudio",
+     "url": "https://www.archdaily.cn/1189877/7x01-qing-nian-lu-she-xstudio?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "TeXstudio",
+     "url": "https://en.wikipedia.org/wiki/TeXstudio"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 921
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1189376/steel-architectural-awards-asean-2026-brings-together-200-architects-and-guests-in-bangkok": {
+  "title_ko": "강철의 시간성: 아세안 건축 어워드 2026이 제시하는 기후 대응의 해법",
+  "summary_ko": "방콕에서 열린 '스틸 아키텍처럴 어워즈 아세안 2026'은 지속 가능한 미래를 위한 코팅 강철의 건축적 가능성을 조명했다. 글렌 머컷의 기조 필름과 제프 크로커의 강연을 통해 사람, 장소, 기후를 잇는 시대를 초월한 디자인의 가치를 논의했다. 최종 후보작들은 적응형 재사용과 수동적 환경 전략을 중심으로 동남아시아 건축의 새로운 지형을 보여주었다.",
+  "lens": "강철이라는 산업적 물성을 기후와 장소의 맥락에 얹어, 시간이 흘러도 변치 않는 건축적 원형을 구축하는 전략을 제시한다.",
+  "why_now": "디지털 설계의 휘발성이 강한 시대에, 기후 변화에 대응하며 수십 년간 성능을 유지하는 코팅 강철의 물리적 지속 가능성이 건축의 실질적 지표로 부상하고 있다.",
+  "mechanism": "코팅 강철의 내구성을 활용해 기후 반응형 외피를 구현하고, 산업 설비부터 주거까지 다양한 프로그램에 적용하여 건축물의 생애 주기와 공간적 효율을 극대화한다.",
+  "sensory": "주름진 파사드와 겹쳐진 지붕의 레이어가 빛과 그림자를 분절하며, 금속 특유의 서늘한 질감이 열대 기후의 습도와 대비되어 건축적 긴장감을 형성한다.",
+  "transfer": "산업용 강철 패널을 단순한 외장재가 아닌, 빛의 투과율과 공기 흐름을 제어하는 능동적 필터로 활용해 콘티 내 공간의 깊이감을 조절한다.",
+  "context": "글렌 머컷은 장소와 기후에 순응하는 건축을 평생 실천해 온 건축가로, 이번 프로그램에서 그의 사유가 동남아시아의 산업 건축 맥락과 결합했다. 제프 크로커는 하버드에서 도시 설계를 전공하고 fjcstudio를 이끌며 공공 건축의 사회적 시노그래피를 다뤄온 인물이다.",
+  "findings": [
+   {
+    "text": "글렌 머컷은 건축이 장소와 문화, 생태적 요구에 반응해야 하며 책임감 있는 기술적 해결책을 통합해야 한다고 강조한다.",
+    "s": 2,
+    "quote": "With some thought, I believe that one can discover an architecture that responds to its place, culture and ecological demands, incorporating appropriate, responsible, technological solutions."
+   },
+   {
+    "text": "제프 크로커는 호주 건축가 협회로부터 오세아니아 지역을 대표하는 UIA 건축·도시·영토 작업 프로그램의 일원으로 선정되었다.",
+    "s": 3,
+    "quote": "He was selected by the Australian Institute of Architects to represent Australia in the Oceania region on the UIA (United Nations, ‘Union of Architects’) Architecture, Cities and Territories works program."
+   },
+   {
+    "text": "글렌 머컷은 2002년 프리츠커 건축상을 수상한 호주의 대표적인 건축가로, 외부 직원 없이 단독으로 실무를 수행하는 것으로 유명하다.",
+    "s": 6,
+    "quote": "Glenn Marcus Murcutt (born 25 July 1936) is an Australian architect. He has been the recipient of the 1992 Alvar Aalto Medal, the 2002 Pritzker Architecture Prize"
+   }
+  ],
+  "keywords": [
+   "코팅 강철",
+   "기후 대응",
+   "시대를 초월한 디자인",
+   "산업 건축",
+   "장소성"
+  ],
+  "evidence": "Shaping Resilient Futures: Timeless Design with Coated Steel.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "건축 어워드의 결과와 기조 강연의 핵심 사유를 연결하여 강철이라는 재료의 건축적 방법론을 구체적으로 도출했기 때문이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189376/steel-architectural-awards-asean-2026-brings-together-200-architects-and-guests-in-bangkok",
+  "original_title": "Steel Architectural Awards ASEAN 2026 Brings Together 200 Architects and Guests in Bangkok",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "NS BlueScope",
+    "Glenn Murcutt",
+    "fjcstudio",
+    "Geoff Croker"
+   ],
+   "questions": [
+    "Steel Architectural Awards ASEAN이 추구하는 '지속 가능한 미래를 위한 코팅 강철의 활용'이란 구체적으로 어떤 건축적 가치를 의미하는가?",
+    "Geoff Croker가 강조한 '사람, 장소, 기후'의 관계가 어떻게 건축물의 시대를 초월한 디자인(Timeless Design)으로 구현되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Steel Architectural Awards ASEAN 2026 | BlueScope",
+     "url": "https://www.steelarchawards.com/?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Glenn Murcutt Architecture Foundation Australia",
+     "url": "https://www.murcuttfoundation.org/?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Geoff Croker, Principal | fjcstudio",
+     "url": "https://fjcstudio.com/staff/geoff-croker/?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Glenn Murcutt",
+     "url": "https://www.wikidata.org/wiki/Q333509"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "BlueScope",
+     "url": "https://en.wikipedia.org/wiki/BlueScope"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Glenn Murcutt",
+     "url": "https://en.wikipedia.org/wiki/Glenn%20Murcutt"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "글렌 머컷, 55년의 실무로 증명한 건축 기록의 무게",
+     "url": "https://www.architectural-review.com/letters/birthday-wishes-glen-murcutt-2"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 6886
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/hella-jongerius-moving-sculptures-guggenheim-abu-dhabi": {
+  "title_ko": "사막을 가로지르는 직조의 궤도, 헬라 용게리우스의 이동식 조각 카트",
+  "summary_ko": "디자이너 헬라 용게리우스가 최근 개관한 구겐하임 아부다비를 위해 3D 직조 기술을 적용한 10대의 이동식 조각 카트를 선보였다. 이 카트들은 아부다비 하우스 오브 아티산의 장인들과 협력해 베두인 전통의 알 사두 직조 기법을 결합하고 태양광 패널을 탑재했다. 주차장에서 미술관 입구까지 관람객을 실어 나르며 운송 수단과 공공 예술의 경계를 허문다.",
+  "lens": "차가운 산업 생산물의 상징인 자동차를 수공예 직조의 궤도로 재편하여 이동 동선을 조각적 행위로 바꾼다.",
+  "why_now": "디지털 제조 방식이 고도화된 시점에서, 전통 직조 공예의 물성과 첨단 테크놀로지를 결합해 건축과 운송 디자인의 새로운 접점을 제시한다.",
+  "mechanism": "기존 직조의 이진법 구조를 탈피해 제3의 실인 '윅스'를 도입한 새로운 직조 기법으로 가볍고 강성 높은 3D 구조물을 형성한다. 태양광 셀을 직조 표면에 직접 내장해 에너지 자립형 이동 수단으로 작동한다.",
+  "sensory": "거친 사막의 기후 속에서 부드러운 패브릭 질감과 금속적 카트 프레임이 대조를 이루며, 원추형 미술관 주변을 타원형 궤도로 순환하는 시각적 리듬을 만든다.",
+  "transfer": "관람객 이동 구간을 설계할 때 정형화된 무빙워크 대신 공예적 오브제를 도입하는 동선 연출로 응용한다. 카트의 조향 장치 커버나 소형 직조 깃발 등 세밀한 디테일을 패션 필름이나 공간 소품의 텍스처 레퍼런스로 활용한다.",
+  "context": "디자이너 헬라 용게리우스는 색채와 가구 디자인 연구를 넘어 최근 직조 실험을 통한 대규모 프로젝트로 작업 반경을 확장해왔다. 2021년 베를린 그로피우스 바우에서 열린 '우븐 코스모스' 전시는 이러한 직조 중심의 조형 실험을 집대성한 분기점이었다.",
+  "findings": [],
+  "keywords": [
+   "헬라용게리우스",
+   "구겐하임아부다비",
+   "3D직조",
+   "이동식조각",
+   "알사두"
+  ],
+  "evidence": "Ten woven, moving sculptures by Hella Jongerius for Guggenheim Abu Dhabi will take visitors from the car park to the museum",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전통 직조와 운송 수단을 결합한 구체적이고 독창적인 공공 예술 프로젝트로 실행력이 돋보인다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/hella-jongerius-moving-sculptures-guggenheim-abu-dhabi",
+  "original_title": "All aboard! Hella Jongerius creates moving sculptures to get around Guggenheim Abu Dhabi",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4893,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-11 15:06",
+  "research": {
+   "entities": [
+    "Hella Jongerius",
+    "Guggenheim Abu Dhabi",
+    "Vitra Design Museum",
+    "Gropius Bau"
+   ],
+   "questions": [
+    "헬라 용게리우스가 개발한 3D 직조 기술인 'wix'는 기존의 이진법 기반 직조 방식과 어떤 기술적 차이가 있나요?",
+    "이번 구겐하임 아부다비 프로젝트에서 선보인 'Orbit Looms'가 예술적, 기능적 측면에서 가지는 의미는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Home - Jongeriuslab - Jongeriuslab",
+     "url": "http://www.jongeriuslab.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Hella Jongerius",
+     "url": "https://www.wikidata.org/wiki/Q924426"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Architecture | The Guggenheim Museums and Foundation",
+     "url": "https://www.guggenheim.org/about-us/architecture#abu-dhabi"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Guggenheim Abu Dhabi",
+     "url": "https://www.wikidata.org/wiki/Q1321116"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Hella Jongerius",
+     "url": "https://en.wikipedia.org/wiki/Hella%20Jongerius"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Guggenheim Abu Dhabi",
+     "url": "https://en.wikipedia.org/wiki/Guggenheim%20Abu%20Dhabi"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "프랭크 게리의 유작, 구겐하임 아부다비가 빚어낸 10개의 원추형 풍경",
+     "url": "https://www.designboom.com/architecture/inside-the-guggenheim-abu-dhabi-created-by-late-architect-frank-gehry/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "뮤리엘 브란돌리니, 강변의 빛을 가둔 신비로운 부유의 세계",
+     "url": "https://www.architecturaldigest.com/story/muriel-brandolini-turns-her-manhattan-apartment-into-a-jewel-toned-floating-world"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "제프리 바와: 열대 모더니즘이라는 낡은 수식어를 넘어",
+     "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "사디야트섬의 거대한 조각, 프랭크 게리의 구겐하임 아부다비 개관",
+     "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 4988
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }

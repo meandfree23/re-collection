@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11 09:05 KST",
+  "generated_at": "2026-12-11 15:06 KST",
   "period": "2026.12.04 - 2026.12.11",
-  "total_articles": 451,
+  "total_articles": 458,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 247
+      "count": 254
     },
     {
       "genre": "동시대 미술",
@@ -87,10 +87,16 @@
     },
     {
       "keyword": "콘크리트 물성",
-      "count": 7,
+      "count": 8,
       "previous_count": 3,
       "trend": "rising",
       "items": [
+        {
+          "title": "윈난성의 계단식 논 사이에 자리한 시골 휴게소의 철제 및 목재 지붕이 눈길을 끕니다.",
+          "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/467719/2026-11-21/building-into-the-folds-of-the-land-5-6b01abec1a96f.jpg",
+          "source_name": "Designboom Architecture"
+        },
         {
           "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
           "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
@@ -107,12 +113,6 @@
           "title": "콘크리트와 그래피티: 재건을 기다리는 마이애미 마린 스타디움",
           "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore",
           "image_url": "https://images.adsttc.com/media/images/6b12/3b56/205a/8d01/89a6/e265/large_jpg/miami-marine-stadium-awaits-its-encore_2.jpg?1796356980",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Circolo Italiano – 상업용 인테리어 / MNMA 스튜디오",
-          "url": "https://www.archdaily.com/1189892/circolo-italiano-commercial-interiors-mnma-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b16/a40b/1c13/4b00/01b8/829e/large_jpg/mnma.studio_2751.jpg?1796645967",
           "source_name": "ArchDaily"
         }
       ]
@@ -215,6 +215,7 @@
     }
   ],
   "notable_names": [
+    "Guggenheim Abu Dhabi",
     "La Maison",
     "Natura Futura",
     "Dezeen Showroom",
@@ -225,8 +226,7 @@
     "Shigeru Ban",
     "Memphis Art Museum",
     "Jonathan Anderson",
-    "Norman Foster",
-    "Kengo Kuma"
+    "Norman Foster"
   ],
   "has_comparison": true
 }
