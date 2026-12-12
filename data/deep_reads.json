@@ -598790,5 +598790,565 @@
   },
   "depth_raw": 5,
   "depth_v": 2
+ },
+ "archdaily.com/1190049/laguna-bay-residence-saota": {
+  "title_ko": "에브리에 석호를 향한 저층의 응답, 아비장 라구나 베이 레지던스",
+  "summary_ko": "코트디부아르 아비장에 위치한 라구나 베이 레지던스는 10채의 빌라와 80채의 아파트를 통합한 주거 단지다. 사오타(SAOTA)는 콘크리트 구조와 그늘진 테라스를 활용해 저층 위주의 밀도 높은 정원형 환경을 조성했다. 개별 주택의 독립성과 공동 주거의 편의를 조화시키며 보행로와 조경을 유기적으로 연결했다.",
+  "lens": "열대 기후 속에서 콘크리트의 매스감을 덜어내고, 수평적 저층 구성으로 석호와 정원을 내부 공간으로 끌어들인 주거 설계다.",
+  "why_now": "도시 인구 밀도가 높아지는 아비장에서 고층화 대신 수평적 밀도를 선택해 자연과 주거의 공존을 꾀하는 대안적 모델이다.",
+  "mechanism": "건물 사이의 보행로와 조경을 통합 설계하여 빌라와 아파트의 경계를 지웠으며, 깊은 테라스로 직사광선을 차단해 실내 온도를 조절한다.",
+  "sensory": "거친 콘크리트 마감과 풍성한 식재가 대비를 이루며, 그늘진 테라스를 통과한 빛이 실내에 깊은 명암을 드리운다.",
+  "transfer": "공동 주거 단지 촬영 시, 건물 외벽의 수직적 정보보다 보행로와 조경이 만나는 지점의 시각적 연속성을 강조하는 로우 앵글 샷을 활용한다.",
+  "context": "사오타는 이전 작업인 빌라 N&N을 통해 에브리에 석호의 수평적 풍경과 도시의 수직적 스카이라인을 조율하는 건축 언어를 선보인 바 있다. 본 프로젝트는 해당 지역의 지형적 맥락을 대규모 단지 단위로 확장하여 적용한 사례다.",
+  "findings": [
+   {
+    "text": "사오타는 아비장의 에브리에 석호 인근에서 빌라 N&N 프로젝트를 수행하며 지역적 환경과 조화를 이루는 건축 언어를 구축했다.",
+    "s": 3,
+    "quote": "코트디부아르 아비장의 에브리에 석호 변에 위치한 빌라 N&N은 860㎡ 규모의 주거 공간이다. 사오타(SAOTA)가 설계를 맡아 프라이버시를 유지하면서도 플라토 비즈니스 지구의 스카이라인을 조망하는 개방적인 구조를 완성했다."
+   }
+  ],
+  "keywords": [
+   "사오타",
+   "아비장",
+   "저층 주거",
+   "석호 건축",
+   "통합 조경"
+  ],
+  "evidence": "Laguna Bay is a garden-set residential development of 10 villas and 80 apartments, arranged as a low-rise composition of concrete buildings, shaded terraces and landscaped outdoor spaces.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "대규모 주거 단지에서 빌라와 아파트의 위계 차이를 조경과 보행로로 해결한 구체적 전략이 확인된다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
+  "original_title": "Laguna Bay Residence / SAOTA",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1541,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "SAOTA",
+    "Claude Missir Interiors",
+    "Laguna Bay Residence"
+   ],
+   "questions": [
+    "Laguna Bay Residence 프로젝트가 아비장(Abidjan)의 지역적 기후와 환경을 건축적으로 어떻게 해결했나요?",
+    "SAOTA가 이 주거 단지에서 빌라와 아파트를 하나의 통합된 환경으로 구현하기 위해 적용한 핵심 디자인 전략은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Saota",
+     "url": "https://www.wikidata.org/wiki/Q60424356"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Saota railway station",
+     "url": "https://en.wikipedia.org/wiki/Saota%20railway%20station"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에브리에 석호의 수평선을 담은 빌라 N&N, 아비장의 새로운 건축 언어",
+     "url": "https://www.archdaily.com/1188547/villa-n-and-n-saota"
+    }
+   ],
+   "used": [
+    3
+   ],
+   "chars": 668
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1189843/arce-apartment-fallone-studio": {
+  "title_ko": "도심의 녹지와 가로수를 끌어들인 코너 주거의 유연한 재해석",
+  "summary_ko": "아르헨티나 산페드로에 위치한 140제곱미터 규모의 아르체 아파트먼트는 팔로네 스튜디오가 기존 코너 주택을 빛과 조망에 맞춰 유연한 주거 공간으로 바꾼 프로젝트다. 셰노 가로수길과 카니타스의 녹지를 실내로 들여오고 소유주의 예술품 컬렉션을 공간의 정체성으로 결합했다. 알바노 가르시아가 사진을 기록했다.",
+  "lens": "기존 코너 주거의 고정된 구획을 허물고 가로수의 초록과 자연광을 내부의 주요 마감재처럼 끌어들인다.",
+  "why_now": "디지털 피로가 가중되는 시기에 도시의 자연적 풍경과 개인의 소장품을 주거의 구조적 축으로 삼는 방식은 공간의 밀도를 회복하는 유효한 대안이다.",
+  "mechanism": "창을 통해 유입되는 채광과 외부 녹지의 시각적 확장성을 활용해 경직된 벽체 대신 유동적인 동선과 시선을 만든다.",
+  "sensory": "창밖으로 펼쳐진 가로수의 녹음과 시간에 따라 방안을 이동하는 빛의 궤적이 실내의 질감과 수집품의 표면을 입체적으로 바꾼다.",
+  "transfer": "공간 촬영이나 영상 콘티에서 인공 조명 대신 대형 창을 통과하는 자연광과 피사체의 그림자를 활용해 정적인 깊이를 연출한다.",
+  "context": "팔로네 스튜디오는 아르헨티나에서 코너 아파트의 구조적 한계를 빛과 조망을 통해 유연한 주거 공간으로 재해석하는 작업을 선보였다.",
+  "findings": [],
+  "keywords": [
+   "주거디자인",
+   "공간건축",
+   "자연채광",
+   "인테리어"
+  ],
+  "evidence": "With open views over Boulevard Chenaut and surrounded by the urban greenery of Cañitas, Departamento Arce reimagines a conventional corner apartment as a fluid home shaped by light, outlook and its owner's way of living.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "원문 분량이 짧아 구체적인 도면이나 세부 재료가 생략되어 일반적인 수준의 프로젝트 소개에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189843/arce-apartment-fallone-studio",
+  "original_title": "Arce Apartment / Fallone Studio",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1103,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "Fallone Studio",
+    "Jimena Marrano",
+    "Esteban Fallone",
+    "Arce Apartment"
+   ],
+   "questions": [
+    "Fallone Studio가 Arce Apartment의 공간을 구성할 때 빛과 조망을 활용한 구체적인 설계 전략은 무엇인가?",
+    "거주자의 예술품과 수집품이 인테리어 디자인의 정체성에 어떻게 통합되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Steve Fallone",
+     "url": "https://en.wikipedia.org/wiki/Steve%20Fallone"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "The effects of sleep extension and sleep hygiene advice on sleep and depressive symptoms i",
+     "url": "https://doi.org/10.1111/jcpp.12157"
+    }
+   ],
+   "used": [],
+   "chars": 1324
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review": {
+  "title_ko": "코펜하겐 다프네: 출판사 골조 위로 얹은 미식의 레이어",
+  "summary_ko": "셰프 프레데릭 빌레 브라헤가 코펜하겐의 전직 출판사 사무실을 개조해 다이닝 공간 다프네를 열었다. 건축 스튜디오 멘츠 오텐슈타인이 설계를 맡아 기존 건물의 콘크리트 바닥과 노출 천장을 살리되, 유리 모자이크와 아연 바 등 정교한 물성을 더해 안락함을 극대화했다.",
+  "lens": "질서 정연한 공간에 유르겐 텔러의 사진을 배치해 의도적인 불균형을 만들고, 미식의 경험을 일상의 안락함으로 치환한다.",
+  "why_now": "디지털 피로가 극에 달한 시기, 정교하게 다듬은 산업 유산과 날것의 예술 사진을 병치해 공간의 서사를 구축하는 방식이 유효하다.",
+  "mechanism": "건물 외관의 창 형태를 실내 유리 패널로 반복하고, 바닥의 콘크리트 스크리드에 유리 모자이크 패턴을 삽입해 시간의 층위를 시각화한다.",
+  "sensory": "녹색 화강암 카운터톱과 아연으로 마감한 바의 차가운 물성이, 소나무 소재 부스 좌석의 따뜻한 질감과 대비되며 공간의 밀도를 높인다.",
+  "transfer": "공간 연출 시 노출된 배관과 천장을 그대로 두되, 가구와 카운터의 마감재를 극단적으로 대비시켜 공간의 '시간적 레이어'를 연출하라.",
+  "context": "멘츠 오텐슈타인은 가변형 프레임 장치를 통해 공간의 긴장감을 조절하는 설계로 알려져 있으며, 프레데릭 빌레 브라헤는 과거 아틀리에 셉템버와 아폴로 바를 통해 공간의 기능적 한계를 실험해 왔다. 유르겐 텔러는 디지털 보정을 배제한 날것의 시선으로 오브제의 본질을 포착하는 사진가로, 이번 프로젝트에서도 공간의 정돈된 분위기를 전복하는 장치로 기능한다.",
+  "findings": [
+   {
+    "text": "멘츠 오텐슈타인은 가변형 프레임 장치를 통해 공간의 인상을 능동적으로 조절하는 설계를 선보인 바 있다.",
+    "s": 4,
+    "quote": "멘츠 오텐슈타인이 설계한 가변형 프레임 트로포스를 통해 프린트 작품과 빈티지 가구를 일상적인 주거 공간처럼 배치했다."
+   },
+   {
+    "text": "유르겐 텔러는 디지털 보정 없이 대상의 날것을 포착하는 사진가로 국내 대림미술관 등에서 전시를 개최했다.",
+    "s": 2,
+    "quote": "Major solo exhibitions of his work have been organised at Fondation Cartier pour l’art Contemporain, Paris (2006); Le Consortium, Dijon, France (2010); Dallas Contemporary, Texas (2011); Daelim Museum, Seoul (2011)"
+   }
+  ],
+  "keywords": [
+   "공간설계",
+   "산업유산",
+   "프레데릭빌레브라헤",
+   "멘츠오텐슈타인"
+  ],
+  "evidence": "‘Building restaurants is a craft,’ Bille Brahe says. ‘And any time I do a new restaurant, I get a little bit better because there's always something I learn.’",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "건축적 리노베이션 전략과 예술적 개입이 구체적이며, 공간의 물성과 동선에 대한 디테일이 명확하다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
+  "original_title": "Inside Daphne, Copenhagen's latest dining hotspot by Frederik Bille Brahe",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3317,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "Frederik Bille Brahe",
+    "Mentze Ottenstein",
+    "Kunsthal Charlottenborg",
+    "Juergen Teller"
+   ],
+   "questions": [
+    "Frederik Bille Brahe의 이전 레스토랑인 Atelier September와 Apollo Bar는 Daphne와 어떤 차이점을 가지고 있는가?",
+    "건축 스튜디오 Mentze Ottenstein은 코펜하겐의 출판사 구 건물 인테리어를 리노베이션하면서 어떤 디자인 요소를 강조했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Charlottenborg Spring Exhibition",
+     "url": "https://en.wikipedia.org/wiki/Charlottenborg%20Spring%20Exhibition"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Juergen Teller",
+     "url": "https://en.wikipedia.org/wiki/Juergen%20Teller"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "휴대폰과 알고리즘 이전, 1990년대 영국 패션과 미술이 품었던 저항적 자유",
+     "url": "https://www.wallpaper.com/art/exhibitions-shows/back-to-the-90s-edward-enninful-and-juergen-teller-look-back-on-a-decade-defined-by-a-free-spirit-of-creative-collaboration"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코펜하겐의 쇼룸, 프레임의 방향으로 공간의 서사를 재구성하다",
+     "url": "https://leibal.com/interiors/borch-editions/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "하늘과 별을 새긴 하이주얼리, 유르겐 텔러의 날것으로 포착되다",
+     "url": "https://www.wallpaper.com/watches-jewellery/high-jewellery/sophie-bille-brahe-tangerine-sky-collection-juergen-teller"
+    },
+    {
+     "n": 6,
+     "type": "학술·비평",
+     "title": "Tycho Brahe og den nye stjerne (2022)",
+     "url": "https://doi.org/10.7146/kvant.168203"
+    }
+   ],
+   "used": [
+    2,
+    4
+   ],
+   "chars": 3314
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "design-milk.com/design-miami-2026-highlights": {
+  "title_ko": "디자인 마이애미 2026: 유기적 형태와 물성으로 드러낸 감각의 이면",
+  "summary_ko": "제22회 디자인 마이애미는 큐레이터 샬린 펨페의 제안으로 'Unveiling'을 주제로 열렸다. 75개 이상의 전시자가 참여하여 산호, 균사체, 유리 등 자연 유래 재료의 비정형적 형태를 탐구하며 사물에 내재된 서사를 드러냈다. 전시는 실내 가구부터 도시 야외 설치물까지 물리적 경계를 확장하며 관람객의 감각을 자극했다.",
+  "lens": "고정된 형태의 박제를 넘어, 미시적 생태계의 유기적 증식을 건축적 스케일로 확장해 사물의 내면을 가시화한다.",
+  "why_now": "디지털 피로도가 높은 시기, 균사체나 유리 같은 물질의 비정형적 물성을 전면에 내세워 물리적 세계의 실재감을 복원하려는 시도가 창작의 돌파구가 된다.",
+  "mechanism": "스테인리스 스틸 골조 위에 유리 버섯이나 균사체 코어를 덧대어, 산업적 구조와 자연적 유기체의 결합을 통해 사물의 생명력을 연출한다.",
+  "sensory": "산화된 청동의 묵직한 질감과 투명한 유리 표면의 빛 산란, 곰팡이 균사체의 섬유질 조직이 만드는 거친 촉각이 대비를 이룬다.",
+  "transfer": "콘티 작업 시 텍스처가 살아있는 자연 재료(균사체, 유기 유리)를 금속 골조와 결합해, 인위적인 조명 대신 재료 고유의 반사율로 공간의 깊이를 조절한다.",
+  "context": "디자인 마이애미는 매년 12월 마이애미 비치에서 열리는 국제 디자인 전시회다. 올해는 샬린 펨페의 큐레이팅 아래 박람회장의 물리적 폐쇄성을 넘어 도시 지형과 상호작용하는 공공적 동선 설계를 강조했다.",
+  "findings": [
+   {
+    "text": "디자인 마이애미는 2026년 12월 1일부터 6일까지 제22회 행사를 개최했다.",
+    "s": 1,
+    "quote": "Presenting at Design MiamiDecember 1–6, 2026"
+   },
+   {
+    "text": "샬린 펨페는 영국 출신의 큐레이터이자 작가로 이번 행사의 큐레이터 디렉터를 맡았다.",
+    "s": 5,
+    "quote": "Charlene Prempeh. British curator and writer"
+   },
+   {
+    "text": "디자인 마이애미는 마이애미 디자인 디스트릭트 인근의 문화적 생태계와 연결되어 있다.",
+    "s": 6,
+    "quote": "The Miami Design District is a neighborhood in Miami, Florida, United States, and a shopping, dining and cultural destination"
+   }
+  ],
+  "keywords": [
+   "디자인마이애미",
+   "유기적형태",
+   "물성",
+   "큐레이팅",
+   "공간설계"
+  ],
+  "evidence": "Unveiling speaks to Design Miami’s role as a site of discovery and exploration, where the ideas, craftsmanship, and cultural narratives embedded within objects are revealed.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "전시의 큐레이팅 철학부터 구체적인 재료 기법, 공간적 확장성까지 창작자가 실무에 즉시 적용할 수 있는 정보가 충분하다.",
+  "v": 3,
+  "url": "https://design-milk.com/design-miami-2026-highlights/",
+  "original_title": "The Strange and Wonderful World of Design Miami 2026",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "Design Miami",
+    "Charlene Prempeh",
+    "Klove",
+    "Prateek Jain",
+    "Uchronia"
+   ],
+   "questions": [
+    "2026년 디자인 마이애미의 주제인 'Unveiling'은 어떤 현대 미술 및 디자인 트렌드를 반영하고 있는가?",
+    "인도의 전통 유리 공예를 현대적인 조명 인스톨레이션으로 재해석한 Klove 스튜디오의 작업 방식은 구체적으로 어떠한가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Klove At Design Miami 2026 | Enchanted Forest",
+     "url": "https://klovestudio.com/design-miami-2026/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Uchronia",
+     "url": "https://uchronia.fr/en/sections"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Design Miami 2026 - R & Company",
+     "url": "https://r-and-company.com/exhibition/design-miami-26/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Design Miami",
+     "url": "https://www.wikidata.org/wiki/Q5264286"
+    },
+    {
+     "n": 5,
+     "type": "Wikidata",
+     "title": "Charlene Prempeh",
+     "url": "https://www.wikidata.org/wiki/Q137995657"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Miami Design District",
+     "url": "https://en.wikipedia.org/wiki/Miami%20Design%20District"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디자인 마이애미 2026: 박람회장의 문턱을 넘어 도시로 확장되는 창작의 동선",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/design-miami-highlights-2026"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "강변의 지질학적 층위, 헤르조그 & 드 뫼롱의 멤피스 미술관 완공",
+     "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마이애미 아트 위크 2026: 물리적 지형과 감각적 개입의 시노그래피",
+     "url": "https://www.wallpaper.com/design-interiors/design-miami-2026-things-to-see"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마이애미 아트 위크 2026: 도시 지형을 가로지르는 감각적 개입",
+     "url": "https://www.designboom.com/art/designboom-guide-design-miami-art-basel-2026/"
+    }
+   ],
+   "used": [
+    1,
+    5,
+    6,
+    7,
+    9
+   ],
+   "chars": 6303
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "archdaily.com/1190024/turku-music-centre-fuuga-pes-architects": {
+  "title_ko": "투르쿠 음악 센터 푸우가: 아우라강의 흐름을 품은 도시의 거실",
+  "summary_ko": "핀란드 투르쿠 아우라강변에 들어선 푸우가는 투르쿠 필하모닉 오케스트라의 새 본거지다. 페스 아키텍츠가 설계한 1만 5300제곱미터 규모의 이 건물은 강물의 유선형을 모방한 비정형 곡선과 구리 파사드를 통해 도시의 풍경에 자연스럽게 녹아든다. 공연장 내부에는 1,350석 규모의 메인 홀과 소규모 홀을 배치해 일상적인 문화 교류를 위한 공공 인프라로 기능한다.",
+  "lens": "강물의 유선형을 음향 기하학으로 번역해 공간 자체가 거대한 악기로 작동하게 만든다.",
+  "why_now": "티켓 구매 없이도 누구나 출입 가능한 개방성을 통해, 음악당이 고립된 예술 공간이 아닌 도시의 필수 공공 인프라로 진화하는 모델을 제시한다.",
+  "mechanism": "강물의 흐름을 모방한 비정형 곡선 외벽과 구리 파사드가 도시의 맥락을 투영하며, 내부의 음향 기하학 설계가 소리의 밀도를 공간 전체에 고르게 분산시킨다.",
+  "sensory": "구리 파사드의 산화된 금속 질감이 강물에 반사되는 빛과 어우러지며, 대규모 공연장의 목재 마감은 소리의 입자를 부드럽게 감싸는 물리적 무게감을 형성한다.",
+  "transfer": "공간의 물리적 곡선을 보행 동선으로 확장하여, 실내와 실외의 경계를 허무는 시노그래피를 연출할 때 참고할 만하다.",
+  "context": "1968년 설립된 페스 아키텍츠는 핀란드의 건축적 유산을 현대적 기술로 번역하는 작업을 이어왔다. 이번 프로젝트는 1790년 창단되어 세계에서 가장 오래된 오케스트라 중 하나인 투르쿠 필하모닉 오케스트라의 새로운 보금자리로서 도시의 역사적 맥락을 잇는다.",
+  "findings": [
+   {
+    "text": "투르쿠 필하모닉 오케스트라는 1790년 투르쿠 음악 협회라는 이름으로 창단된 핀란드에서 가장 오래된 오케스트라이다.",
+    "s": 5,
+    "quote": "The orchestra was founded in 1790 under the name Turun Soitannollinen Seura (Musical Society of Turku)."
+   },
+   {
+    "text": "페스 아키텍츠는 1968년 페카 살미넨에 의해 핀란드 헬싱키에 설립되었다.",
+    "s": 4,
+    "quote": "Pekka Salminen (11 August 1937 – 30 May 2024) was a Finnish Professor of Architecture and founder and a senior partner of PES-Architects, formed in 1968, in Helsinki, Finland."
+   }
+  ],
+  "keywords": [
+   "공공 인프라",
+   "비정형 건축",
+   "음향 기하학",
+   "구리 파사드"
+  ],
+  "evidence": "Fuuga brings together world-class performance spaces, public functions and shared experiences in an accessible, open building.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "강물의 유선형을 음향 기하학으로 번역한 설계 기법과 공공 인프라로서의 동선 설계가 구체적이고 독창적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects",
+  "original_title": "Turku Music Centre Fuuga / PES-Architects",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1780,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "PES-Architects",
+    "Turku Philharmonic Orchestra",
+    "Akukon",
+    "Kahle Acoustics",
+    "Tuomas Silvennoinen"
+   ],
+   "questions": [
+    "Turku Music Centre Fuuga의 건축적 설계가 투르쿠의 아우라 강변 경관과 어떻게 조화를 이루도록 의도되었나요?",
+    "세계적인 수준의 음향 설계를 위해 Akukon과 Kahle Acoustics가 어떤 기술적 접근 방식을 취했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "PES Architects",
+     "url": "https://www.wikidata.org/wiki/Q126372905"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Front page - Turun filharmoninen orkesteri",
+     "url": "http://www.tfo.fi/en"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Turku Philharmonic Orchestra",
+     "url": "https://www.wikidata.org/wiki/Q2082994"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Pekka Salminen",
+     "url": "https://en.wikipedia.org/wiki/Pekka%20Salminen"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Turku Philharmonic Orchestra",
+     "url": "https://en.wikipedia.org/wiki/Turku%20Philharmonic%20Orchestra"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "투르쿠의 푸우가: 강물의 흐름을 잇고 도시의 문턱을 낮춘 음악의 인프라",
+     "url": "https://www.wallpaper.com/architecture/turku-music-centre-fuuga-finland"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아우라강의 곡선을 악기로 치환한 투르쿠의 새 음악당 푸가",
+     "url": "https://www.archdaily.com/1189385/pes-architects-recently-opened-music-centre-fuuga-in-turku-photographed-by-marc-goodwin"
+    }
+   ],
+   "used": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 2727
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/did-mark-wahlberg-buy-a-james-bond-inspired-megamansion": {
+  "title_ko": "델레이 비치의 메가맨션, 제임스 본드 미학으로 재구성된 주거 공간",
+  "summary_ko": "배우 마크 월버그가 플로리다 델레이 비치의 스톤 크릭 랜치 내 대저택 '빌라 스카이폴'을 매입했다. 알도 스타크가 설계한 이 공간은 22,500평방피트 규모로, 오닉스와 마카사르 흑단 등 고급 자재를 사용하고 자동차 갤러리와 비밀 라운지를 갖춘 영화적 연출이 특징이다.",
+  "lens": "고급 주거를 영화적 서사로 치환하는 공간 미학으로, 기능적 공간을 은밀한 유희의 장치로 변주하는 방식에 주목한다.",
+  "why_now": "개인 주거 공간이 단순한 거주를 넘어 소유자의 취향과 서사를 투영하는 극적인 시노그래피로 진화하고 있다.",
+  "mechanism": "빛을 투과하는 오닉스 벽면과 회전식 자동차 전시 플랫폼을 배치해 정적인 공간에 극적 긴장감을 부여하고, 비밀 문으로 연결된 포커 룸으로 은밀한 동선을 설계한다.",
+  "sensory": "백라이트 오닉스의 차가운 광택과 마카사르 흑단, 브라질산 가이아나 목재의 묵직한 질감이 대비를 이루며, 32피트 높이의 살롱이 압도적인 수직적 스케일을 형성한다.",
+  "transfer": "공간의 특정 구역을 영화적 장면처럼 연출하기 위해 회전식 디스플레이나 비밀 통로와 같은 기계적 장치를 도입해 관람자의 호기심을 자극하라.",
+  "context": "설계자 알도 스타크는 월버그의 이전 저택인 '팔라초 디 라고'를 포함해 동일 커뮤니티 내 다수의 메가맨션을 작업했다. 월버그는 리처드 랜드리가 설계한 베벌리힐스 저택을 매각하는 등 대규모 주거 자산의 포트폴리오를 지속적으로 재편하고 있다.",
+  "findings": [
+   {
+    "text": "리처드 랜드리는 로스앤젤레스 지역 기업가와 유명인을 위한 대저택을 설계해 '메가맨션의 왕'이라 불리는 캐나다 출신 건축가이다.",
+    "s": 5,
+    "quote": "Richard Landry (born 1957) is a Canadian architect. Known as the \"King of the Megamansion,\" he has designed many private residences for corporate moguls and celebrities in Los Angeles County, California."
+   }
+  ],
+  "keywords": [
+   "메가맨션",
+   "시노그래피",
+   "주거디자인",
+   "공간서사"
+  ],
+  "evidence": "Villa Skyfall boasts a long list of high-end features, including a 32-foot-tall salon lined with backlit onyx, Macassar ebony, and glossy Brazilian Guyana wood.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "고급 주거 공간의 구체적인 재료와 동선 설계 장치를 명확히 제시하여 공간 연출 측면에서 실질적인 참조가 가능하다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/did-mark-wahlberg-buy-a-james-bond-inspired-megamansion",
+  "original_title": "Did Mark Wahlberg Buy a James Bond–Inspired Megamansion for $60 Million?",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3191,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 15:04",
+  "research": {
+   "entities": [
+    "Mark Wahlberg",
+    "Aldo Stark",
+    "Stone Creek Ranch",
+    "Richard Landry"
+   ],
+   "questions": [
+    "마크 월버그가 델레이 비치 지역의 부동산을 연달아 매매하는 투자 전략은 무엇인가?",
+    "제임스 본드 영화에서 영감을 받은 저택들의 건축적 특징과 럭셔리 주거 디자인의 트렌드는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Mark Wahlberg",
+     "url": "http://www.markwahlberg.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Mark Wahlberg",
+     "url": "https://www.wikidata.org/wiki/Q164119"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Aldo Leopold",
+     "url": "https://www.wikidata.org/wiki/Q971382"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Mark Wahlberg",
+     "url": "https://en.wikipedia.org/wiki/Mark%20Wahlberg"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Richard Landry",
+     "url": "https://en.wikipedia.org/wiki/Richard%20Landry"
+    }
+   ],
+   "used": [
+    5
+   ],
+   "chars": 2321
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
