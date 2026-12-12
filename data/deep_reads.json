@@ -599350,5 +599350,686 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup": {
+  "title_ko": "가전의 조각화: 공간에 스며드는 6가지 사운드 오브제",
+  "summary_ko": "블루투스 스피커가 거실의 중심을 점유하는 시대, 기기를 가전이 아닌 조각적 오브제로 재해석한 사례 6종을 살핀다. 이케아의 조형적 스피커부터 뱅 앤 올룹슨의 층을 쌓은 베오사운드 밸런스, 폐기물을 재활용한 고미의 모듈식 스피커까지, 기술을 인테리어의 질감으로 치환하는 동시대 디자인 전략을 조명한다.",
+  "lens": "기술 기기를 가구의 일부로 치환하여, 하드웨어의 위압감을 인테리어의 물성으로 중화하는 전략이다.",
+  "why_now": "디지털 스크린과 기기가 거실의 중심을 점유하는 시대, 기기의 외관을 공간의 색채와 물성에 동기화하려는 시도가 늘고 있다.",
+  "mechanism": "스피커의 물리적 부피를 캔버스나 선반 위 조각처럼 다루어, 음향 장비가 아닌 인테리어의 레이어로 기능하게 한다.",
+  "sensory": "크롬의 차가운 광택, 나무의 견고한 질감, 폐플라스틱의 비정형적 색채가 섞이며 디지털 사운드에 구체적인 촉각적 무게를 더한다.",
+  "transfer": "콘티 내 인물 중심의 공간 샷에서 스피커를 배경 오브제로 배치할 때, 기기의 기계적 형태를 숨기고 공간의 조형적 리듬에 맞춘 조명과 앵글을 적용한다.",
+  "context": "뱅 앤 올룹슨은 리스닝 룸을 통해 브랜드 경험을 재정의하며, 물리적 매체를 통해 디지털 피로를 겪는 대중에게 집중의 시간을 제공한다. 디터 람스의 기능주의는 사물의 본질을 덜어내고 형태를 정제하여, 손끝에 닿는 기계적 안정감을 구현한다.",
+  "findings": [
+   {
+    "text": "뱅 앤 올룹슨은 1925년 피터 뱅과 스벤 올룹슨이 설립한 덴마크의 하이엔드 가전 기업이다.",
+    "s": 3,
+    "quote": "Bang & Olufsen A/S (B&O) is a Danish high-end consumer electronics company that designs and manufactures audio products, television sets, and telephones, originally from Denmark, founded in 1925 by Peter Bang and Svend O"
+   },
+   {
+    "text": "에르완 부룰렉은 1976년생 프랑스 디자이너로, 형 로낭 부룰렉과 함께 다양한 가구와 예술 오브제를 설계하는 듀오로 활동한다.",
+    "s": 2,
+    "quote": "Ronan and Erwan Bouroullec (born 1971 and 1976) are French brothers who comprise a well known design duo. Their work spans a wide range from tables and chairs to tableware, rugs, textile walls, office furniture, ceramics"
+   }
+  ],
+  "keywords": [
+   "사운드오브제",
+   "가구형가전",
+   "순환디자인",
+   "물성레이어링"
+  ],
+  "evidence": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "디자인 오브제로서의 스피커 사례를 잘 정리했으나, 각 제품의 기술적 상세나 순환 경제의 실제 지속 가능성에 대한 심층적 분석은 부족하다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
+  "original_title": "Six Bluetooth speakers aimed at design lovers",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3136,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:10",
+  "research": {
+   "entities": [
+    "Johanna Jelinek",
+    "Erwan Bouroullec",
+    "Bang & Olufsen",
+    "Dieter Rams",
+    "Gomi"
+   ],
+   "questions": [
+    "디자인 오브제 형태의 블루투스 스피커가 음향 성능에 미치는 영향은 무엇인가?",
+    "가전제품 분야에서 순환 경제(circular economy) 원칙을 적용한 모듈식 설계의 실제 지속 가능성은 어떠한가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Erwan Bouroullec",
+     "url": "https://www.wikidata.org/wiki/Q21544711"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Ronan & Erwan Bouroullec",
+     "url": "https://en.wikipedia.org/wiki/Ronan%20%26%20Erwan%20Bouroullec"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Bang & Olufsen",
+     "url": "https://en.wikipedia.org/wiki/Bang%20%26%20Olufsen"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "소리의 물리적 형상화: 브랜드 공간이 감각적 몰입을 설계하는 방식",
+     "url": "https://www.wallpaper.com/tech/new-world-of-audio-installations"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스웨덴 자연의 층위를 직조하다: 뱅 앤 올룹슨과 프론트의 울스케이프",
+     "url": "https://www.wallpaper.com/tech/kvadrat-febrik-and-front-design-to-create-a-nature-inspired-fabric-for-bang-and-olufsen"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "로에베의 아틀리에, 360가지 조합으로 완성하는 맞춤형 OLED TV",
+     "url": "https://www.wallpaper.com/tech/the-loewe-atelier-is-a-high-end-television-that-can-be-tailored-to-match-your-interior-style"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디터 람스의 1986년 도어 핸들, 알루미늄의 물성으로 복원되다",
+     "url": "https://minimalissimo.com/articles/fsb-1138-door-handle"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    4,
+    7
+   ],
+   "chars": 2229
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/travel/restaurants/ergon-restaurant-covent-garden-uk": {
+  "title_ko": "그리스 식문화를 담은 코벤트가든의 미니 생태계, 에르곤 하우스",
+  "summary_ko": "그리스 브랜드 에르곤이 런던 코벤트가든에 영국 플래그십인 에르곤 하우스를 열었다. 이곳은 레스토랑, 카페, 식료품점, 부티크 호텔 객실을 결합한 복합 공간이다. 어반 소울 프로젝트와 에르곤 아틀리에가 공동으로 인테리어를 맡아 전통 그리스 타베르나의 감성을 현대적인 국제적 미학으로 풀어냈다.",
+  "lens": "지역의 식재료와 장인의 공예품을 수직으로 밀집시켜 거대 도시 속 완결된 하나의 생태계를 구축한다.",
+  "why_now": "세계화된 도시에서 지역성의 고유한 물성과 장인 정신을 공간 구조 전체에 이식하려는 시도가 늘고 있다.",
+  "mechanism": "따뜻한 목재 마감, 다채로운 타일, 금속 디테일을 조합하고 현지 장인의 테이블웨어를 배치해 국경을 넘는 하이브리드 미학을 만든다.",
+  "sensory": "거친 질감의 종이 절단 기법으로 제작된 대형 벽화와 따뜻한 목재의 물성이 코벤트가든의 차가운 도시 공기와 대비를 이룬다.",
+  "transfer": "공간 연출 콘티에서 이국적인 로컬 재료와 현대적인 금속 디테일을 교차 배치해 시각적 밀도를 높이는 장치로 쓴다.",
+  "context": "토마스와 조지 두지스 형제가 설립한 에르곤은 테살로니키의 작은 식료품점에서 출발해 그리스 전역과 도하, 두바이로 확장했다.",
+  "findings": [
+   {
+    "text": "에르곤 하우스 런던은 레스토랑, 델리 및 카페, 숙박 시설을 결합한 복합 공간이다.",
+    "s": 1,
+    "quote": "At the entrance of ERGON House London, ERGON Deli & Cafe is where Greek food culture meets everyday London life."
+   },
+   {
+    "text": "에르곤 레스토랑과 델리 카페는 런던 코벤트가든의 킹 스트리트 26번지에 위치한다.",
+    "s": 1,
+    "quote": "ERGON Restaurant and ERGON Deli & Cafe sit at 26 King Street, just off the cobbled Piazza in Covent Garden"
+   }
+  ],
+  "keywords": [
+   "에르곤하우스",
+   "코벤트가든",
+   "그리스요리",
+   "공간디자인"
+  ],
+  "evidence": "This new restaurant in Covent Garden is part of Ergon House, a mini Greek universe including a deli, a café and a boutique hotel",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "식음료와 숙박이 결합된 복합 공간의 기획과 인테리어적 특징이 명확하게 드러난다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/travel/restaurants/ergon-restaurant-covent-garden-uk",
+  "original_title": "Visit Ergon to enjoy traditional Greek cuisine with a cosmopolitan attitude",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4315,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:10",
+  "research": {
+   "entities": [
+    "Ergon",
+    "Urban Soul Project",
+    "Stratis Tavlaridis"
+   ],
+   "questions": [
+    "런던 코벤트가든에 위치한 에르곤 하우스(Ergon House)는 레스토랑과 숙박 시설을 결합한 공간으로서 어떤 콘셉트를 가지고 운영되고 있는가?",
+    "에르곤의 인테리어 디자인을 공동 개발한 어반 소울 프로젝트(Urban Soul Project)와 에르곤 아틀리에(Ergon Atelier)는 전통적인 그리스 타베르나의 분위기를 어떻게 현대적이고 글로벌한 감각으로 재해석했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Ergon Restaurant London — Ergon Houses",
+     "url": "https://houses.ergonfoods.com/ergon-restaurant-london"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Ergon",
+     "url": "https://www.wikidata.org/wiki/Q50332526"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "루이비통의 유연한 인체공학, 중력을 거스르는 옷의 구조",
+     "url": "https://www.anothermag.com/fashion-beauty/17561/louis-vuitton-spring-summer-2027-ss27-review?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=at-louis-vuitton-the-future-is-ergonomic"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "기술을 은폐하는 가구: AI 시대, 인체공학 의자의 새로운 문법",
+     "url": "https://www.archdaily.com/1185014/the-ergonomic-office-chair-in-the-age-of-ai"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "유레카 에르고노믹의 캔버스, 단일 알루미늄 프레임으로 구축한 벽면 시스템",
+     "url": "https://design-milk.com/eureka-ergonomics-arundel-collection-moves-onto-the-wall-with-canvas-its-new-wall-system/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "월넛과 가죽의 만남, 유레카 에르고노믹의 아룬델 컬렉션",
+     "url": "https://design-milk.com/walnut-and-leather-meet-at-the-seams-of-eureka-ergonomics-arundel-collection/"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "The Ergon Inference (1989)",
+     "url": "https://doi.org/10.1163/156852889x00116"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 4081
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/travel/restaurants/ralphies-london-review": {
+  "title_ko": "런던 벨그라비아의 비스트로 랄피스, 로컬 공예로 빚어낸 친밀한 미식 공간",
+  "summary_ko": "셰프 톰 부튼이 반려견 랄피의 이름을 딴 첫 단독 레스토랑 랄피스를 런던 벨그라비아에 열었다. 그는 인근 매장에서 공수한 패브릭과 조명, 영국산 식기를 사용해 공간을 직접 설계했다. 정통 영국 요리를 현대적으로 재해석한 메뉴를 선보이며, 주방을 조망하는 프라이빗 룸에는 자신의 바이닐 컬렉션을 배치해 사적인 분위기를 조성했다.",
+  "lens": "지역 브랜드의 물성을 공간 곳곳에 직조하여, 고급스러운 정취와 동네 식당의 친근함을 동시에 구현했다.",
+  "why_now": "파인 다이닝의 격식을 덜어내고 셰프의 사적인 취향과 로컬 커뮤니티의 결속을 공간 중심에 둔 흐름을 보여준다.",
+  "mechanism": "옥스블러드 색상을 주조로 층별로 핑크와 오렌지 톤을 조절하고, 주방과 연결된 프라이빗 룸에 셰프의 개인 바이닐 컬렉션을 배치해 시각과 청각의 동선을 설계했다.",
+  "sensory": "랄피의 형상이 새겨진 버터와 도자기, 올리브 그린 가죽 의자의 질감, 그리고 주방의 온기가 섞인 공간의 밀도가 느껴진다.",
+  "transfer": "로컬 숍의 패브릭과 조명을 인테리어의 핵심 요소로 활용해 공간의 맥락을 형성하고, 특정 캐릭터의 실루엣을 식기와 소품에 반복 배치해 브랜드의 서사를 시각화하라.",
+  "context": "셰프 톰 부튼은 더 도체스터 호텔의 최연소 총괄 셰프 출신으로, 기존의 정형화된 호텔 다이닝을 벗어나 자신의 반려견에서 영감을 얻은 캐주얼한 개인 공간을 구축했다. 랄피스는 지역 내 이웃 브랜드들과 협업하며 벨그라비아의 로컬 미학을 공간 내부에 투영한다.",
+  "findings": [
+   {
+    "text": "톰 부튼은 15세였던 2008년부터 요리를 시작하며 자신의 레스토랑을 여는 것을 꿈꿔왔다.",
+    "s": 1,
+    "quote": "Opening my own restaurant has been a dream since I started cheffing back in 2008 when I was 15."
+   },
+   {
+    "text": "프라이빗 다이닝 룸에서는 셰프의 개인 바이닐 컬렉션과 육류 숙성고를 직접 확인할 수 있다.",
+    "s": 1,
+    "quote": "Enjoy an exclusive view into the kitchen, a selection of records from Tom’s personal vinyl collection, alongside a glimpse into the craft of our meat-ageing fridges."
+   }
+  ],
+  "keywords": [
+   "비스트로",
+   "벨그라비아",
+   "로컬브랜드",
+   "공간브랜딩",
+   "톰부튼"
+  ],
+  "evidence": "Booton, who designed the room himself with a little input from Russell Sage, has been shopping from his neighbours.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "셰프의 개인적 서사와 로컬 브랜드 협업을 통한 공간 구성이 구체적이며, 인테리어 설계 방식이 명확하게 드러난다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/travel/restaurants/ralphies-london-review",
+  "original_title": "At Ralphie's, a beloved pooch is the inspiration behind a new Belgravia bistro",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4169,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:10",
+  "research": {
+   "entities": [
+    "Tom Booton",
+    "The Dorchester",
+    "Colefax and Fowler",
+    "Jamb",
+    "William Edwards"
+   ],
+   "questions": [
+    "톰 부튼(Tom Booton)이 파인 다이닝을 떠나 캐주얼한 비스트로를 창업하게 된 배경과 그가 추구하는 요리 철학은 무엇인가요?",
+    "벨그라비아 지역의 인테리어적 특성을 살리기 위해 톰 부튼이 주변 로컬 브랜드들과 어떻게 협업했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Homepage - Ralphie's By Tom Booton",
+     "url": "https://ralphies.co.uk/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Contract Chair Co. | Hospitality Contract Furniture Supplier",
+     "url": "https://www.thecontractchair.co.uk/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Bloomsbury Revisited",
+     "url": "https://bloomsburyrevisited.co.uk/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "The Dorchester",
+     "url": "https://www.wikidata.org/wiki/Q2749941"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Joseph Booton (actor)",
+     "url": "https://en.wikipedia.org/wiki/Joseph%20Booton%20%28actor%29"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "The Dorchester",
+     "url": "https://en.wikipedia.org/wiki/The%20Dorchester"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "The effect of increasing the antenna height on radio signal reception at Tom Bevill Lock a",
+     "url": "https://doi.org/10.21079/11681/48730"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "chars": 5665
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera": {
+  "title_ko": "런던의 흙으로 빚은 신석기, 스튜디오 데라의 코브바우지 커뮤니티 허브",
+  "summary_ko": "스튜디오 데라(Studio Dera)가 런던 미첨에 완공한 커뮤니티 허브는 현대 건축 규정을 충족하는 코브바우지(CobBauge) 공법을 적용한 런던 최초의 건물이다. 흙, 대마, 짚을 섞어 만든 이 구조물은 신석기 시대 롱하우스의 자급적 건축 방식을 차용해 지역 주민과 자원봉사자들이 직접 벽체를 쌓아 올렸다.",
+  "lens": "디지털 피로를 해소하는 흙의 열 관성, 그 투박한 물성이 현대 규정을 통과하며 건축의 원형으로 회귀한다.",
+  "why_now": "기후 위기 시대, 고도의 에너지 효율을 갖춘 흙 건축이 현대적 공학 기술과 만나 지속 가능한 도시 건축의 실질적 대안으로 부상하고 있다.",
+  "mechanism": "단열 성능을 극대화한 대마와 점토의 외벽, 구조적 강도를 확보한 점토·자갈·짚의 내벽으로 이루어진 이중 레이어 구조가 외부 전력 없이도 실내 온도를 15도 이상 낮게 유지한다.",
+  "sensory": "금속 메쉬 거푸집이 남긴 거친 질감의 내벽과 곡선형 목재 지붕이 만드는 깊은 그림자가 빛의 유입을 조절하며, 흙 특유의 묵직한 정적을 공간에 채운다.",
+  "transfer": "공간의 물리적 경계를 짓는 벽체를 단순 마감이 아닌, 재료의 밀도 차이를 이용한 단열 장치로 설계하여 조명 연출 시 반사율과 흡수율을 제어하는 콘티에 활용하라.",
+  "context": "리나 보 바르디(Lina Bo Bardi)의 작업에서 영감을 얻은 타원형 창을 통해 아침 빛을 적극적으로 끌어들였다. 이는 고정된 전시 공간을 넘어 물리적 지형과 상호작용하는 보 바르디의 공간 철학을 커뮤니티 허브라는 공공적 맥락으로 확장한 사례다.",
+  "findings": [
+   {
+    "text": "바틀릿 건축학교는 1841년에 설립되었으며 건축, 도시 계획, 환경 디자인 등 건축 환경 연구를 전문으로 한다.",
+    "s": 1,
+    "quote": "The Bartlett, is the academic centre for the study of the built environment at University College London (UCL), United Kingdom. It is home to thirteen departments, with specialisms including architecture, urban planning,"
+   },
+   {
+    "text": "플리머스 대학교는 영국 플리머스에 위치한 공립 연구 중심 대학으로 코브바우지 시스템의 기술적 토대를 제공했다.",
+    "s": 3,
+    "quote": "The University of Plymouth is a public research university based predominantly in Plymouth, England, where the main campus is located, but the university has campuses and affiliated colleges across South West England."
+   }
+  ],
+  "keywords": [
+   "코브바우지",
+   "지속가능건축",
+   "흙건축",
+   "커뮤니티허브"
+  ],
+  "evidence": "The CobBauge walls comprise two layers – a smooth outer insulating layer made of hemp and clay, and a textured inner layer made of clay, ballast and straw",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "전통 공법을 현대 건축 규정에 맞게 재해석한 공학적 장치와 신석기 건축의 사회적 가치를 결합하여 실질적인 설계 적용 가능성을 제시한다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/",
+  "original_title": "Neolithic longhouses inform CobBauge community hub by Studio Dera",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3733,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:10",
+  "research": {
+   "entities": [
+    "Studio Dera",
+    "CobBauge",
+    "Bartlett School of Architecture",
+    "University of Plymouth",
+    "Lina Bo Bardi"
+   ],
+   "questions": [
+    "CobBauge 공법이 기존의 전통적인 흙 건축(Cob)과 비교했을 때 현대 건축 규정을 충족하기 위해 어떤 기술적 개선을 거쳤는가?",
+    "신석기 시대 롱하우스의 건축적 특징이 현대 커뮤니티 허브 설계에 어떻게 재해석되어 적용되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "The Bartlett",
+     "url": "https://www.wikidata.org/wiki/Q7715722"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "The Bartlett",
+     "url": "https://en.wikipedia.org/wiki/The%20Bartlett"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "University of Plymouth",
+     "url": "https://en.wikipedia.org/wiki/University%20of%20Plymouth"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디자인 마이애미 2026: 박람회장의 문턱을 넘어 도시로 확장되는 창작의 동선",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/design-miami-highlights-2026"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시선을 압도하는 물리적 거리, 주변 시야를 파고드는 예술의 장치들",
+     "url": "https://www.designboom.com/art/peripheral-vision-artwork-exceeds-eye/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "하우스 트로피칼리아: 런던 주택에 이식된 브라질 모더니즘의 이질적 조각들",
+     "url": "https://www.dezeen.com/2026/11/20/can-house-tropicalia/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마이애미 아트 위크 2026: 물리적 지형과 감각적 개입의 시노그래피",
+     "url": "https://www.wallpaper.com/design-interiors/design-miami-2026-things-to-see"
+    }
+   ],
+   "used": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 2566
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/vladimir-kagan-unicorn-collection": {
+  "title_ko": "블라디미르 카간의 유니콘 컬렉션, 1960년대 우주 시대 조형의 귀환",
+  "summary_ko": "홀리 헌트가 1960년대 블라디미르 카간이 디자인한 유니콘 컬렉션을 재출시했다. 콘스탄틴 브랑쿠시의 조각에서 영감을 받은 이 의자 시리즈는 당시 카간이 처음 시도한 폴리시드 캐스트 알루미늄 베이스의 유연한 곡선미가 특징이다. 홀리 헌트는 카간 아카이브를 분석해 원형의 인체공학적 프로필과 베이스 의도를 복원했다.",
+  "lens": "바람에 깎인 듯한 알루미늄 베이스와 인체에 밀착되는 시트의 결합으로, 1960년대 우주 시대의 낙관적 조형 언어를 현대 공간에 재현한다.",
+  "why_now": "디지털 기술의 정밀함이 극에 달한 지금, 20세기 거장이 탐구했던 아날로그적 곡선과 인체에 대한 물리적 해석은 공간에 새로운 리듬을 부여한다.",
+  "mechanism": "폴리시드 캐스트 알루미늄을 사용해 금속을 유체처럼 다루고, 시트의 패딩을 얇게 걷어내 신체 곡선을 따라 흐르는 인체공학적 접점을 극대화했다.",
+  "sensory": "차가운 알루미늄의 매끄러운 반사광과 신체를 부드럽게 감싸는 패브릭의 딤플(dimple)이 빚어내는 질감의 대비가 시각적 긴장감을 만든다.",
+  "transfer": "공간 연출 시, 금속과 패브릭의 이질적인 물성을 한 프레임에 담아 빛의 반사각을 조절하고, 인물의 움직임이 곡선형 베이스의 흐름과 일치하도록 동선을 설계한다.",
+  "context": "블라디미르 카간은 1950년대부터 유기적인 목재 프레임을 활용한 미드센추리 모던 가구로 명성을 얻었다. 홀리 헌트는 2016년 카간 브랜드 인수 이후 그의 아카이브를 체계적으로 복원하며, 과거의 실험적 조형을 현대적 품질로 재구성하는 작업을 지속하고 있다.",
+  "findings": [
+   {
+    "text": "블라디미르 카간은 1927년 독일에서 태어난 미국 가구 디자이너이며 2016년 사망했다.",
+    "s": 4,
+    "quote": "Vladimir Kagan (August 29, 1927 – April 7, 2016) was an American furniture designer."
+   },
+   {
+    "text": "블라디미르 카간은 2009년 인테리어 디자이너 명예의 전당에 헌액되었다.",
+    "s": 4,
+    "quote": "He was inducted in the Interior Designer Hall of Fame in 2009, 62 years after he started designing and producing furniture."
+   }
+  ],
+  "keywords": [
+   "블라디미르카간",
+   "스페이스에이지",
+   "가구디자인",
+   "홀리헌트",
+   "알루미늄"
+  ],
+  "evidence": "Inspired by Constantin Brâncuși’s Bird in Space sculpture, which he had seen at the Museum of Modern Art in New York",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "거장의 아카이브를 현대적으로 재해석하는 구체적인 공정과 재료적 시도가 명확히 드러나 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/vladimir-kagan-unicorn-collection",
+  "original_title": "Holly Hunt brings back Vladimir Kagan’s Space Age ‘Unicorn’",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3896,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:10",
+  "research": {
+   "entities": [
+    "Vladimir Kagan",
+    "Holly Hunt",
+    "Constantin Brâncuși",
+    "Unicorn collection",
+    "Vladimir Kagan Design Group"
+   ],
+   "questions": [
+    "블라디미르 카간의 '유니콘' 컬렉션이 1960년대 우주 시대 디자인과 브랑쿠시의 조각으로부터 어떤 조형적 영향을 받았는가?",
+    "홀리 헌트가 카간의 디자인 아카이브를 복원하고 재출시하는 과정에서 원형을 유지하기 위해 어떤 기술적 노력을 기울였는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Vladimir Kagan",
+     "url": "https://www.vladimirkagan.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Vladimir Kagan",
+     "url": "https://www.wikidata.org/wiki/Q103664"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Holly Hunt",
+     "url": "https://www.wikidata.org/wiki/Q26703239"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Vladimir Kagan",
+     "url": "https://en.wikipedia.org/wiki/Vladimir%20Kagan"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Holly Hunt",
+     "url": "https://en.wikipedia.org/wiki/Holly%20Hunt"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브루클린 타운하우스, 잊힌 디자이너 헤이즐 델 브라운의 실험을 잇다",
+     "url": "https://www.architecturaldigest.com/story/a-brooklyn-townhouse-celebrates-a-forgotten-design-pioneer"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "뉴욕의 잔상과 싱가포르의 습기가 빚어낸 듀플렉스의 곡선적 서사",
+     "url": "https://www.architecturaldigest.com/story/studio-valle-de-valle-brings-a-new-york-state-of-mind-to-this-singapore-home"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "펑크의 아이콘 조앤 제트와 주얼리 디자이너 해나 마틴의 조우",
+     "url": "https://www.wallpaper.com/watches-jewellery/joan-jett-hannah-martin-collection"
+    }
+   ],
+   "used": [
+    1,
+    4
+   ],
+   "chars": 2804
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review": {
+  "title_ko": "런던 서부의 저택에 이식된 70년의 작업실, 피터 블레이크의 팝 아카이브",
+  "summary_ko": "영국 팝 아트의 거장 피터 블레이크가 해머스미스에 있던 작업실을 런던의 피츠행어 매너 앤드 갤러리로 고스란히 옮겨왔다. 이번 전시는 70년 경력의 회화, 콜라주, 조각뿐만 아니라 그가 수집한 5만여 점의 빈티지 오브제와 메모를 저택의 방마다 배치해 창작의 물리적 과정을 가감 없이 드러낸다.",
+  "lens": "작가의 골동품 수집품과 작업 도구를 역사적 저택의 방에 그대로 이식해, 창작의 물리적 현장을 입체적인 공간 시노그래피로 확장한다.",
+  "why_now": "디지털 아카이브가 일상화된 시점에서, 한 작가가 70년 동안 수집한 실물 잡동사니와 수공업적 콜라주의 무게감은 창작의 물질적 실재감을 환기한다.",
+  "mechanism": "작가 해머스미스 작업실의 도구와 미완성 작업물을 피츠행어 매너의 방들 사이에 그대로 재현하고, 존 소언의 신고전주의 건축물과 이질적인 팝 아트 수집품을 충돌시킨다.",
+  "sensory": "장난감, 기차 세트, 권투 기념품 등 5만여 점에 달하는 수집품이 조밀하게 쌓인 선반과 알록달록한 콜라주 작품들이 역사적인 저택의 실내와 겹치며 밀도 높은 시각적 잡음을 만든다.",
+  "transfer": "공간 디자인이나 영상 콘티에서 서로 다른 시대의 소품과 빈티지 오브제를 한 공간에 빽빽하게 밀집시켜, 거주자의 오랜 취향과 시간의 두께를 시각적으로 직조하는 연출에 활용한다.",
+  "context": "피터 블레이크는 1932년생 영국의 팝 아트 거장으로 비틀즈의 1967년 음반 커버 디자인으로 유명하며, 2002년 미술계에 기여한 공로로 기사 작위를 받았다. 전시가 열리는 피츠행어 매너는 신고전주의 건축가 존 소언의 옛 저택으로, 그 역시 생전에 자신의 수집품을 집 안에 빼곡하게 채워 전시용 박물관처럼 설계한 이력이 있다.",
+  "findings": [
+   {
+    "text": "피터 블레이크는 70년에 걸친 경력 동안 앨범 커버, 회화, 콜라주, 판화 등 다양한 매체를 아우르며 풍부하고 다채로운 작품 포트폴리오를 구축했다.",
+    "s": 2,
+    "quote": "In a career spanning seven decades, Blake has become the defining figure of British Pop Art with his paintings, collages, prints and album covers."
+   },
+   {
+    "text": "피츠행어 매너 앤드 갤러리는 영국의 신고전주의 건축가 존 소언의 옛 저택이다.",
+    "s": 6,
+    "quote": "Sir John Soane (; né Soan; 10 September 1753 – 20 January 1837) was an English architect who specialised in the Neo-Classical style."
+   },
+   {
+    "text": "피터 블레이크의 개인 수집품은 장난감, 어린이 기차 세트, 권투 기념품 등 5만여 점에 이른다.",
+    "s": 2,
+    "quote": "an extraordinary collection of curiosities, memorabilia and artifacts that have inspired him throughout"
+   },
+   {
+    "text": "피터 블레이크는 2002년 버킹엄 궁전에서 미술에 기여한 공로로 기사 작위를 받았다.",
+    "s": 5,
+    "quote": "In 2002 he was knighted at Buckingham Palace for his services to art."
+   }
+  ],
+  "keywords": [
+   "피터블레이크",
+   "팝아트",
+   "피츠행어매너",
+   "콜라주",
+   "아카이브"
+  ],
+  "evidence": "Blake’s studio, transplanted from its Hammersmith home, has been faithfully reproduced, and filled with tools, inspirations, works in progress and paraphernalia from his artistic process.",
+  "kind": "전시",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "작가 작업실과 5만 점의 수집품을 역사적 저택에 이식하는 공간적 시도가 구체적이나 신선한 충격보다는 팝 아트 거장의 회고전 성격에 가깝다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review",
+  "original_title": "Step inside Peter Blake’s eclectic world at Pitzhanger Manor & Gallery",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 3083,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-12 20:11",
+  "research": {
+   "entities": [
+    "Peter Blake",
+    "Pitzhanger Manor & Gallery",
+    "Sir John Soane",
+    "Robert Rauschenberg",
+    "Jasper Johns"
+   ],
+   "questions": [
+    "피터 블레이크의 작품 세계에서 팝 아트와 대중문화적 요소가 어떻게 결합되어 나타나는가?",
+    "피츠행어 매너의 건축적 특징과 피터 블레이크의 수집품 및 예술적 작업이 전시 공간에서 어떤 방식으로 상호작용하는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Pitzhanger - Home",
+     "url": "https://www.pitzhanger.org.uk/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Pitzhanger - Peter Blake: In the Studio",
+     "url": "https://www.pitzhanger.org.uk/whatson/peter-blake/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Peter Blake",
+     "url": "https://www.wikidata.org/wiki/Q1430261"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Sir John Soane",
+     "url": "https://www.wikidata.org/wiki/Q28049047"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Peter Blake (artist)",
+     "url": "https://en.wikipedia.org/wiki/Peter%20Blake%20%28artist%29"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "John Soane",
+     "url": "https://en.wikipedia.org/wiki/John%20Soane"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "60년의 실험, 제미나이 G.E.L.이 판화의 경계를 해체하는 방식",
+     "url": "https://hyperallergic.com/at-60-a-legendary-la-print-workshop-still-urges-us-to-pay-attention/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브라이스 마든이 구축한 추상의 중립성: 4 (Bone)에 나타난 회화적 긴장",
+     "url": "https://www.artforum.com/columns/hal-foster-brice-marden-1234765319/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "무엇을 그릴 것인가보다 무엇을 지울 것인가: 부재로 작동하는 공간과 시간",
+     "url": "https://www.designboom.com/art/nothing-absence-spectacle/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "백색 상자의 변주: 캘리포니아 저택의 시간적 레이어와 아날로그 물성",
+     "url": "https://www.architecturaldigest.com/story/luke-foss-hillsborough-california"
+    },
+    {
+     "n": 11,
+     "type": "학술·비평",
+     "title": "Peter Blake's ABC (2010)",
+     "url": "https://openalex.org/W580998099"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "chars": 9452
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12 15:04 KST",
+  "generated_at": "2026-12-12 20:10 KST",
   "period": "2026.12.05 - 2026.12.12",
-  "total_articles": 447,
+  "total_articles": 453,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 249
+      "count": 252
     },
     {
       "genre": "동시대 미술",
-      "count": 127
+      "count": 130
     },
     {
       "genre": "아방가르드 패션",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 34,
+      "count": 35,
       "previous_count": 27,
       "trend": "rising",
       "items": [
+        {
+          "title": "피츠핸저 매너 & 갤러리에서 피터 블레이크의 절충주의적 세계를 만나보세요",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/eoR6tRdBoCBHvAzZ4L5vqe-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "에마뉘엘 마크롱 대통령, 유럽 및 지중해 문명 박물관 관장 해임",
           "url": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
@@ -44,12 +50,6 @@
           "url": "https://www.dazeddigital.com/fashion/article/71523/1/swarovski-kristallwelten-joana-vasconcelos-dreamscape-chamber-of-wonder?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=swarovski-s-kristallwelten-is-winter-wonderland-for-modern-art-nerds",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461455.jpg",
           "source_name": "Dazed"
-        },
-        {
-          "title": "브라질관, 2027년 베네치아 건축 비엔날레에서 공예, 기억, 국가 정체성을 탐구하다",
-          "url": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale",
-          "image_url": "https://images.adsttc.com/media/images/6b1b/76b3/205a/8d20/e151/48f1/large_jpg/brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale_4.jpg?1796961977",
-          "source_name": "ArchDaily"
         }
       ]
     },
@@ -86,6 +86,38 @@
       ]
     },
     {
+      "keyword": "레스토랑·호스피탈리티",
+      "count": 11,
+      "previous_count": 1,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Ralphie's에서 사랑스러운 반려견이 새로운 벨그라비아 비스트로의 영감이 되다",
+          "url": "https://www.wallpaper.com/travel/restaurants/ralphies-london-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/bnoJnDVzxZCHWBoiqJoybd-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "프레데릭 빌레 브라헤(Frederik Bille Brahe)가 선보이는 코펜하겐의 최신 다이닝 핫스팟, 다프네(Daphne) 내부 모습",
+          "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/zdVFPFVh8R5ANXDNkwFtzg-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "헤일리겐슈테트 비즈니스 파크 / 스노헤타 + 스튜디오 AW",
+          "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
+          "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
+          "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
+          "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "콘크리트 물성",
       "count": 10,
       "previous_count": 2,
@@ -114,38 +146,6 @@
           "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
           "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
           "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "레스토랑·호스피탈리티",
-      "count": 10,
-      "previous_count": 1,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "프레데릭 빌레 브라헤(Frederik Bille Brahe)가 선보이는 코펜하겐의 최신 다이닝 핫스팟, 다프네(Daphne) 내부 모습",
-          "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/zdVFPFVh8R5ANXDNkwFtzg-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "헤일리겐슈테트 비즈니스 파크 / 스노헤타 + 스튜디오 AW",
-          "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
-          "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
-          "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
-          "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "조각 같은 셰프 모자와 체크무늬 앞치마가 레스토랑을 런웨이로 바꿔놓은 네덜란드 디자인 위크",
-          "url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/466049/2026-11-29/reality-psd-reimagines-restaurant-uniforms-through-an-immersive-fashion-performance-at-dutch-design-week-1-6b0be8349300a.jpg",
-          "source_name": "Designboom Art"
         }
       ]
     },
