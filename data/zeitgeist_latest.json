@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12 03:33 KST",
+  "generated_at": "2026-12-12 09:29 KST",
   "period": "2026.12.05 - 2026.12.12",
-  "total_articles": 417,
+  "total_articles": 441,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 228
+      "count": 244
     },
     {
       "genre": "동시대 미술",
-      "count": 122
+      "count": 126
     },
     {
       "genre": "아방가르드 패션",
-      "count": 48
+      "count": 52
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 33,
+      "count": 34,
       "previous_count": 27,
       "trend": "rising",
       "items": [
+        {
+          "title": "에마뉘엘 마크롱 대통령, 유럽 및 지중해 문명 박물관 관장 해임",
+          "url": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650",
+          "source_name": "Artforum"
+        },
         {
           "title": "뉴욕에서 McIntosh MT5 턴테이블의 새로운 Virgil Abloh 에디션이 전시됩니다.",
           "url": "https://www.wallpaper.com/tech/mcintosh-mt5-virgil-abloh-precision-turntable",
@@ -44,21 +50,21 @@
           "url": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale",
           "image_url": "https://images.adsttc.com/media/images/6b1b/76b3/205a/8d20/e151/48f1/large_jpg/brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale_4.jpg?1796961977",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
-          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
     {
       "keyword": "사진",
-      "count": 15,
+      "count": 16,
       "previous_count": 13,
       "trend": "rising",
       "items": [
+        {
+          "title": "사진작가 베네데타 리스토리(Benedetta Ristori)의 '벽은 두 번 기억한다(The Wall Remembers Twice)'",
+          "url": "https://www.booooooom.com/2026/12/11/the-wall-remembers-twice-by-photographer-benedetta-ristori/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Ristori1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
         {
           "title": "트빌리시의 드래그 나이트, '기묘하고 과감한' 패션, 사진 등",
           "url": "https://www.dazeddigital.com/art-photography/article/71465/1/dazed-club-spotlight-december-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=drag-nights-in-tbilisi-uncanny-brutal-fashion-photography-and-more",
@@ -76,12 +82,70 @@
           "url": "https://elephant.art/stonie-blue-on-creativity-as-a-mental-health-essential/",
           "image_url": "https://elephant.art/wp-content/uploads/2026/12/DSCF3628.jpg",
           "source_name": "Elephant"
+        }
+      ]
+    },
+    {
+      "keyword": "콘크리트 물성",
+      "count": 9,
+      "previous_count": 2,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "마이애미의 리프라인(Reefline) 수중 조각상에 서식지가 형성되기 시작했습니다.",
+          "url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
+          "source_name": "Dezeen"
         },
         {
-          "title": "2026 through the eyes of 7 emerging photographers",
-          "url": "https://www.dazeddigital.com/art-photography/article/71493/1/7-emerging-photographers-2026-kendal-walker-efron-danzig-india-italy-new-york?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-through-the-eyes-of-7-emerging-photographers",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461161.jpg",
+          "title": "윈난성의 계단식 논 사이에 자리한 시골 휴게소의 철제 및 목재 지붕이 눈길을 끕니다.",
+          "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/467719/2026-11-21/building-into-the-folds-of-the-land-5-6b01abec1a96f.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
+          "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
+          "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "SHAWADS, 원초적인 금속 질감과 뿌리줄기 모양의 금속 사인으로 상하이 와인 바에 중심을 더하다",
+          "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/456766/2026-12-08/shawads-create-a-space-for-bar-bleue-in-shanghai-with-metal-and-ambience-1-6b17af8a87eec.jpg",
+          "source_name": "Designboom Architecture"
+        }
+      ]
+    },
+    {
+      "keyword": "빛과 조명",
+      "count": 9,
+      "previous_count": 6,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Louis Poulsen과 Elsewhere가 코펜하겐의 라디오하우셋(Radiohuset)을 향기로 표현하다",
+          "url": "https://design-milk.com/louis-poulsen-elsewhere-lighting-fragrance/",
+          "image_url": "https://design-milk.com/images/2026/12/DSCF8437-1500x1875.jpg",
+          "source_name": "Design Milk"
+        },
+        {
+          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
+          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "Dazed 2026년 겨울호에 소개된 파리지앵 Dazed Club 크리에이터 12명을 만나보세요.",
+          "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
           "source_name": "Dazed"
+        },
+        {
+          "title": "재료로서의 시간: 지속 시간, 반복, 빛, 움직임을 탐구하는 예술가들",
+          "url": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/time-material-artists-duration-light-movement-designboom-03.jpg",
+          "source_name": "Designboom Art"
         }
       ]
     },
@@ -114,70 +178,6 @@
           "url": "https://www.yatzer.com/lola-krakow-znamy-sie",
           "image_url": "https://media.yatzer.com/16-Lola-Krakow-Znamysie-architects-photo-Migdal-Studio-yatzer-1400x1050.jpg",
           "source_name": "Yatzer"
-        }
-      ]
-    },
-    {
-      "keyword": "빛과 조명",
-      "count": 8,
-      "previous_count": 6,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
-          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "Dazed 2026년 겨울호에 소개된 파리지앵 Dazed Club 크리에이터 12명을 만나보세요.",
-          "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "재료로서의 시간: 지속 시간, 반복, 빛, 움직임을 탐구하는 예술가들",
-          "url": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/time-material-artists-duration-light-movement-designboom-03.jpg",
-          "source_name": "Designboom Art"
-        },
-        {
-          "title": "클럽 키즈 모여라 – 게리 그라임스(Gary Grimes)가 전하는 마돈나와 조던 퍼스트맨(Jordan Firstman)의 나이트라이프 영감",
-          "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
-          "image_url": "https://admin.itsnicethat.com/images/_gzFQcC7lF_x7mjXYA7OWIkDG_I=/285789/width-1440/club_kid_jordan_firstman_a24_poster_compressed.jpeg",
-          "source_name": "It's Nice That"
-        }
-      ]
-    },
-    {
-      "keyword": "콘크리트 물성",
-      "count": 8,
-      "previous_count": 2,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "윈난성의 계단식 논 사이에 자리한 시골 휴게소의 철제 및 목재 지붕이 눈길을 끕니다.",
-          "url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/467719/2026-11-21/building-into-the-folds-of-the-land-5-6b01abec1a96f.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
-          "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
-          "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "SHAWADS, 원초적인 금속 질감과 뿌리줄기 모양의 금속 사인으로 상하이 와인 바에 중심을 더하다",
-          "url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/456766/2026-12-08/shawads-create-a-space-for-bar-bleue-in-shanghai-with-metal-and-ambience-1-6b17af8a87eec.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "콘크리트와 그래피티: 재건을 기다리는 마이애미 마린 스타디움",
-          "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore",
-          "image_url": "https://images.adsttc.com/media/images/6b12/3b56/205a/8d01/89a6/e265/large_jpg/miami-marine-stadium-awaits-its-encore_2.jpg?1796356980",
-          "source_name": "ArchDaily"
         }
       ]
     },
