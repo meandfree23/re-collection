@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13 02:10 KST",
+  "generated_at": "2026-12-13 08:03 KST",
   "period": "2026.12.06 - 2026.12.13",
-  "total_articles": 444,
+  "total_articles": 449,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 241
+      "count": 245
     },
     {
       "genre": "동시대 미술",
-      "count": 134
+      "count": 135
     },
     {
       "genre": "아방가르드 패션",
@@ -86,6 +86,38 @@
       ]
     },
     {
+      "keyword": "레스토랑·호스피탈리티",
+      "count": 11,
+      "previous_count": 2,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "멕시코시티의 오스쿠로 라멘(Oscuro Ramen)은 20세기 중반 일본 디자인의 영향을 받았습니다.",
+          "url": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_sq2-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "Ralphie's에서 사랑스러운 반려견이 새로운 벨그라비아 비스트로의 영감이 되다",
+          "url": "https://www.wallpaper.com/travel/restaurants/ralphies-london-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/bnoJnDVzxZCHWBoiqJoybd-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "프레데릭 빌레 브라헤(Frederik Bille Brahe)가 선보이는 코펜하겐의 최신 다이닝 핫스팟, 다프네(Daphne) 내부 모습",
+          "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/zdVFPFVh8R5ANXDNkwFtzg-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "헤일리겐슈테트 비즈니스 파크 / 스노헤타 + 스튜디오 AW",
+          "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
+          "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "빛과 조명",
       "count": 10,
       "previous_count": 6,
@@ -114,38 +146,6 @@
           "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
           "source_name": "Dazed"
-        }
-      ]
-    },
-    {
-      "keyword": "레스토랑·호스피탈리티",
-      "count": 10,
-      "previous_count": 2,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "Ralphie's에서 사랑스러운 반려견이 새로운 벨그라비아 비스트로의 영감이 되다",
-          "url": "https://www.wallpaper.com/travel/restaurants/ralphies-london-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/bnoJnDVzxZCHWBoiqJoybd-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "프레데릭 빌레 브라헤(Frederik Bille Brahe)가 선보이는 코펜하겐의 최신 다이닝 핫스팟, 다프네(Daphne) 내부 모습",
-          "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/zdVFPFVh8R5ANXDNkwFtzg-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "헤일리겐슈테트 비즈니스 파크 / 스노헤타 + 스튜디오 AW",
-          "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
-          "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "직선, 곡선 쉘: 멕시코시티의 펠릭스 칸델라(Félix Candela)의 로스 마난티알레스(Los Manantiales)",
-          "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
-          "image_url": "https://images.adsttc.com/media/images/6b18/927e/1c72/c96d/fef3/bae3/large_jpg/hyperbolic-paraboloids-in-concrete-felix-candelas-los-manantiales-in-mexico-city_9.jpg?1796772503",
-          "source_name": "ArchDaily"
         }
       ]
     },
@@ -216,6 +216,7 @@
   ],
   "notable_names": [
     "Guggenheim Abu Dhabi",
+    "Mexico City",
     "Dezeen Showroom",
     "Frank Gehry",
     "Virgil Abloh",

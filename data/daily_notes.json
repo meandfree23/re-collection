@@ -5144,41 +5144,45 @@
  },
  "2026-12-13": {
   "date": "2026-12-13",
-  "headline": "18세기 궁전의 금박과 강 위로 뻗은 17미터 네온",
-  "editorial": "오텔 드 크리용의 고전적 골조는 동시대의 조명과 미술을 만나 새로운 무대로 탈바꿈한다. 암스텔 강 위에 세워진 네온 다이빙 타워 또한 정적인 수직 프레임으로 찰나의 정지를 붙잡는다. 크리스틴 가쇼가 설계한 호스팅의 시노그래피는 이러한 물리적 연출을 손님을 위한 사적인 환대로 확장한다. 고정된 틀을 벗어나 시간의 흐름과 빛의 배치를 통해 공간의 주도권을 되찾는 방식에 주목한다.",
+  "headline": "멕시코시티의 목재 선반과 18세기 궁전의 조명",
+  "editorial": "멕시코시티 오스쿠로 라멘은 목재와 스테인리스를 섞어 일본의 기하학을 낯선 땅에 이식했다. 오텔 드 크리용은 18세기 궁전의 뼈대 위로 동시대 미술을 덧대어 고전의 시간을 현재로 끌어당긴다. 캘리포니아 프리팹 퍼머넌스는 정해진 규격의 한계를 넘어 주거 공간에 새로운 동선의 리듬을 심어 넣었다. 이들은 모두 기존의 틀을 그대로 두지 않고 새로운 감각의 층을 겹쳐 우리가 머무는 환경을 다르게 감각하도록 유도한다.",
   "threads": [
    {
-    "name": "고정된 틀의 뒤바뀜",
-    "note": "기존 건축의 관습적인 사용이나 위치를 비틀어 새로운 기능을 부여한다.",
+    "name": "기존 구조의 변주와 덧댐",
+    "note": "역사적 골조나 정해진 규격을 재해석하여 새로운 쓰임과 리듬을 부여하는 건축적 시도다.",
     "items": [
+     {
+      "title": "멕시코시티 오스쿠로 라멘, 20세기 중반 일본의 기하학적 리듬과 음향의 결합",
+      "url": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/"
+     },
      {
       "title": "오텔 드 크리용: 18세기 궁전의 뼈대 위에 얹은 동시대적 레이어",
       "url": "https://leibal.com/a-night-at/hotel-de-crillon/"
      },
      {
-      "title": "암스텔 강 위로 세워진 17미터 네온 다이빙 타워",
-      "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/"
+      "title": "모듈러의 한계를 넘는 공간의 리듬: 캘리포니아 프리팹 퍼머넌스",
+      "url": "https://www.wallpaper.com/architecture/residential/prefab-permanence-hennessey-architecture-usa"
      }
     ]
    },
    {
-    "name": "환대를 위한 공간 연출",
-    "note": "사용자와 손님을 위해 환경의 밀도와 시각적 리듬을 조절한다.",
+    "name": "경계를 허무는 물리적 장치",
+    "note": "수직 루버나 하중 전이 방식을 활용해 공간의 폐쇄성을 걷어내고 거주자의 자유도를 높인다.",
     "items": [
      {
-      "title": "모듈러의 한계를 넘는 공간의 리듬: 캘리포니아 프리팹 퍼머넌스",
-      "url": "https://www.wallpaper.com/architecture/residential/prefab-permanence-hennessey-architecture-usa"
+      "title": "YM 하우스: 수직 루버와 식생 지붕으로 빚은 브라질의 필터링 건축",
+      "url": "https://www.archdaily.com/1189731/ym-house-leo-romano"
      },
      {
-      "title": "호스트의 시노그래피: 크리스틴 가쇼가 제안하는 사적인 환대",
-      "url": "https://www.wallpaper.com/entertaining/hosting/christine-gachot-hosting-tips"
+      "title": "소피아의 붉은 벽돌, 오보리슈테 26이 증명한 기둥 없는 주거",
+      "url": "https://www.archdaily.com/1189056/oborishte-26-nima-design"
      }
     ]
    }
   ],
-  "based_on": 7,
+  "based_on": 12,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-13 02:10"
+  "written_at": "2026-12-13 08:04"
  }
 }
