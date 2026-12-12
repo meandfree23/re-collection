@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-12 20:10 KST",
-  "period": "2026.12.05 - 2026.12.12",
-  "total_articles": 453,
+  "generated_at": "2026-12-13 02:10 KST",
+  "period": "2026.12.06 - 2026.12.13",
+  "total_articles": 444,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 252
+      "count": 241
     },
     {
       "genre": "동시대 미술",
-      "count": 130
+      "count": 134
     },
     {
       "genre": "아방가르드 패션",
-      "count": 52
+      "count": 51
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 19
+      "count": 18
     }
   ],
   "themes": [
     {
       "keyword": "박물관·전시",
       "count": 35,
-      "previous_count": 27,
+      "previous_count": 26,
       "trend": "rising",
       "items": [
         {
@@ -86,9 +86,41 @@
       ]
     },
     {
+      "keyword": "빛과 조명",
+      "count": 10,
+      "previous_count": 6,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "아틀리에 오트 퀴진(Atelier Haute Cuisine)의 17m 높이 LED 네온 다이빙 타워가 암스테르담 암스텔 강에 들어섰습니다.",
+          "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/17-meter-tall-LED-neon-diving-tower-atelier-haute-cuisine-amsterdam-river-leap-designboom-818-1.jpg",
+          "source_name": "Designboom Art"
+        },
+        {
+          "title": "Louis Poulsen과 Elsewhere가 코펜하겐의 라디오하우셋(Radiohuset)을 향기로 표현하다",
+          "url": "https://design-milk.com/louis-poulsen-elsewhere-lighting-fragrance/",
+          "image_url": "https://design-milk.com/images/2026/12/DSCF8437-1500x1875.jpg",
+          "source_name": "Design Milk"
+        },
+        {
+          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
+          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "Dazed 2026년 겨울호에 소개된 파리지앵 Dazed Club 크리에이터 12명을 만나보세요.",
+          "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
+          "source_name": "Dazed"
+        }
+      ]
+    },
+    {
       "keyword": "레스토랑·호스피탈리티",
-      "count": 11,
-      "previous_count": 1,
+      "count": 10,
+      "previous_count": 2,
       "trend": "rising",
       "items": [
         {
@@ -150,66 +182,34 @@
       ]
     },
     {
-      "keyword": "빛과 조명",
-      "count": 9,
-      "previous_count": 6,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "Louis Poulsen과 Elsewhere가 코펜하겐의 라디오하우셋(Radiohuset)을 향기로 표현하다",
-          "url": "https://design-milk.com/louis-poulsen-elsewhere-lighting-fragrance/",
-          "image_url": "https://design-milk.com/images/2026/12/DSCF8437-1500x1875.jpg",
-          "source_name": "Design Milk"
-        },
-        {
-          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
-          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "Dazed 2026년 겨울호에 소개된 파리지앵 Dazed Club 크리에이터 12명을 만나보세요.",
-          "url": "https://www.dazeddigital.com/life-culture/article/71492/1/meet-the-12-paris-dazed-club-creatives-featured-in-the-fantasy-issue?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-12-parisian-dazed-club-creatives-featured-in-dazed-s-winter-2026-issue",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461105.png",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "재료로서의 시간: 지속 시간, 반복, 빛, 움직임을 탐구하는 예술가들",
-          "url": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/time-material-artists-duration-light-movement-designboom-03.jpg",
-          "source_name": "Designboom Art"
-        }
-      ]
-    },
-    {
-      "keyword": "텍스타일·직물",
+      "keyword": "미니멀리즘",
       "count": 7,
-      "previous_count": 1,
+      "previous_count": 2,
       "trend": "rising",
       "items": [
         {
-          "title": "구겐하임 아부다비에서 태양광 직물로 방문객용 버기를 충전합니다.",
-          "url": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/orbit-loom-guggenheim-abu-dhabi-hella-jongerius-sq-1024x1024.jpg",
+          "title": "미니멀리즘과 공간의 압축 및 확장을 결합한 캘리포니아의 조립식 주택",
+          "url": "https://www.wallpaper.com/architecture/residential/prefab-permanence-hennessey-architecture-usa",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/F7tyy7LwSe8ULv8wUmZzHA-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "성 에릭스플란",
+          "url": "https://leibal.com/interiors/st-eriksplan/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal_st-eriksplan_max-wolstencroft_02.jpg",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "LZA가 중국의 호수 옆에 설계한 미니멀리즘 카페를 감싸는 곡선형 유리 벽",
+          "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
         },
         {
-          "title": "V&A 바이오컬러 전시회는 유해한 산업용 염료에 대한 천연 대안을 기념합니다.",
-          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "메이크업 브랜드 Zaiie는 팔레스타인 뷰티의 생동감 넘치는 태피스트리입니다.",
-          "url": "https://www.dazeddigital.com/beauty/article/71510/1/make-up-brand-zaiie-is-a-vibrant-tapestry-of-palestinian-beauty-reema-shihadeh?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=make-up-brand-zaiie-is-a-vibrant-tapestry-of-palestinian-beauty",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461352.jpg",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "상민 오의 기념비적인 직물 설치 작품이 룩셈부르크의 숨겨진 노동을 조명하다",
-          "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
-          "source_name": "This Is Colossal"
+          "title": "더 렌즈 하우스 / MU Architecture",
+          "url": "https://www.archdaily.com/1189827/the-lens-house-mu-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b13/2a1a/1c13/4b00/01b8/7edf/large_jpg/0010_L-H_07389_Raphael-Thibodeau_copie.jpg?1796418115",
+          "source_name": "ArchDaily"
         }
       ]
     }
@@ -217,7 +217,6 @@
   "notable_names": [
     "Guggenheim Abu Dhabi",
     "Dezeen Showroom",
-    "Kengo Kuma",
     "Frank Gehry",
     "Virgil Abloh",
     "La Maison",
