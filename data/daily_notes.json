@@ -5203,12 +5203,12 @@
  },
  "2026-12-14": {
   "date": "2026-12-14",
-  "headline": "사디야트의 원추형 통풍구와 오악사카의 노출된 안뜰",
-  "editorial": "구겐하임 아부다비는 사디야트의 기후를 품는 10개의 원추형 환기 장치로 거대 예술을 지탱한다. 이와 유사하게 다마주아나 호텔은 바다가 없는 대지에서 노출 콘크리트와 안뜰을 인공 지형 삼아 내부의 풍경을 밀어 올린다. 반면 플라우드 원은 일상의 대화를 데이터로 치환하여 인간의 모든 언어적 상호작용을 기록의 밀도로 압축한다.",
+  "headline": "사막의 원추형 환기구와 거실을 가로지르는 목재의 결",
+  "editorial": "구겐하임 아부다비의 거대한 원추형 환기 장치는 사막의 기후를 조율하며 건축이 단순한 그릇이 아님을 증명한다. 바르다 아파트와 베를린 펜트하우스는 거주자의 시선과 지붕의 경사를 공간의 리듬으로 치환하여 일상을 영화처럼 연출한다. 코트 오브 암즈가 요요의 궤적으로 모션 디자인의 층위를 쌓아 올리듯, 오늘 소개한 건축들은 물리적 조건을 정교하게 엮어 인간의 시간을 확장한다.",
   "threads": [
    {
-    "name": "지형과 콘크리트",
-    "note": "자연의 조건과 인공의 콘크리트가 만나 내부의 풍경을 밀어 올린다.",
+    "name": "환경을 길들이는 물리적 장치",
+    "note": "기후와 지형이라는 외부 조건을 건물 내부로 끌어들여 조율하는 건축적 시도다.",
     "items": [
      {
       "title": "구겐하임 아부다비, 거대 서사를 수용하는 10개의 원추형 환기 장치",
@@ -5217,23 +5217,53 @@
      {
       "title": "오악사카의 콘크리트 풍경을 품은 다마주아나 호텔",
       "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/"
+     },
+     {
+      "title": "미국 북서부의 거친 자연과 목공예 전통을 잇는 현대 주거 건축",
+      "url": "https://www.wallpaper.com/architecture/residential/book-new-northwest-tide-pool-house-usa"
      }
     ]
    },
    {
-    "name": "일상의 데이터와 기록",
-    "note": "대화와 언어적 상호작용을 데이터베이스화하여 기록한다.",
+    "name": "일상의 움직임을 담는 단차",
+    "note": "천장의 높낮이나 지형의 낙차를 활용해 거주자의 시선을 유도하고 리듬을 만드는 설계 방식이다.",
     "items": [
      {
-      "title": "플라우드 원: 일상의 대화를 데이터로 치환하는 에이전트형 AI 이어버드",
-      "url": "https://www.wallpaper.com/tech/plaudits-for-the-plaud-one-we-give-the-companys-wearable-ai-earbuds-a-try"
+      "title": "느슨한 일요일의 미학: SNL 출연진이 제안하는 테이크아웃의 시노그래피",
+      "url": "https://www.architecturaldigest.com/story/sarah-sherman-ashley-padilla-table-mates"
+     },
+     {
+      "title": "지붕 경사에 맞춘 목공과 가족의 기억이 만든 베를린 펜트하우스",
+      "url": "https://leibal.com/interiors/berlin-penthouse/"
+     },
+     {
+      "title": "밥스 벙갈로: 1930년대 목조 주택에 삽입된 곡선의 빛과 수직적 확장",
+      "url": "https://www.yellowtrace.com.au/blair-smith-bobs-bungalow-renovation-melbourne-australian-architecture/"
+     }
+    ]
+   },
+   {
+    "name": "경험을 번역하는 공간의 틀",
+    "note": "거주자의 시청각적 취향이나 서사를 공간의 동선과 구조에 투영하여 집을 하나의 이야기로 만든다.",
+    "items": [
+     {
+      "title": "요요의 궤적: 코트 오브 암즈가 재구성한 어도비 크리에이티브 클라우드",
+      "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/"
+     },
+     {
+      "title": "영화감독의 시선을 거실에 이식한 브라질리아의 바르다 아파트",
+      "url": "https://www.archdaily.com/1189824/varda-apartment-esquadra-arquitetos"
+     },
+     {
+      "title": "에릭슨 게스트하우스: 스웨덴 아베코스의 사적인 휴식처",
+      "url": "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson"
      }
     ]
    }
   ],
-  "based_on": 9,
+  "based_on": 13,
   "v": 3,
-  "model": "gemini-3.5-flash-lite",
-  "written_at": "2026-12-14 01:26"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-14 07:50"
  }
 }
