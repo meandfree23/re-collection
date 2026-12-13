@@ -5200,5 +5200,40 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-13 18:08"
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "headline": "사디야트의 원추형 통풍구와 오악사카의 노출된 안뜰",
+  "editorial": "구겐하임 아부다비는 사디야트의 기후를 품는 10개의 원추형 환기 장치로 거대 예술을 지탱한다. 이와 유사하게 다마주아나 호텔은 바다가 없는 대지에서 노출 콘크리트와 안뜰을 인공 지형 삼아 내부의 풍경을 밀어 올린다. 반면 플라우드 원은 일상의 대화를 데이터로 치환하여 인간의 모든 언어적 상호작용을 기록의 밀도로 압축한다.",
+  "threads": [
+   {
+    "name": "지형과 콘크리트",
+    "note": "자연의 조건과 인공의 콘크리트가 만나 내부의 풍경을 밀어 올린다.",
+    "items": [
+     {
+      "title": "구겐하임 아부다비, 거대 서사를 수용하는 10개의 원추형 환기 장치",
+      "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/"
+     },
+     {
+      "title": "오악사카의 콘크리트 풍경을 품은 다마주아나 호텔",
+      "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/"
+     }
+    ]
+   },
+   {
+    "name": "일상의 데이터와 기록",
+    "note": "대화와 언어적 상호작용을 데이터베이스화하여 기록한다.",
+    "items": [
+     {
+      "title": "플라우드 원: 일상의 대화를 데이터로 치환하는 에이전트형 AI 이어버드",
+      "url": "https://www.wallpaper.com/tech/plaudits-for-the-plaud-one-we-give-the-companys-wearable-ai-earbuds-a-try"
+     }
+    ]
+   }
+  ],
+  "based_on": 9,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-14 01:26"
  }
 }
