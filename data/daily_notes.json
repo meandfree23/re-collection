@@ -5203,16 +5203,20 @@
  },
  "2026-12-14": {
   "date": "2026-12-14",
-  "headline": "사막의 원추형 환기구와 거실을 가로지르는 목재의 결",
-  "editorial": "구겐하임 아부다비의 거대한 원추형 환기 장치는 사막의 기후를 조율하며 건축이 단순한 그릇이 아님을 증명한다. 바르다 아파트와 베를린 펜트하우스는 거주자의 시선과 지붕의 경사를 공간의 리듬으로 치환하여 일상을 영화처럼 연출한다. 코트 오브 암즈가 요요의 궤적으로 모션 디자인의 층위를 쌓아 올리듯, 오늘 소개한 건축들은 물리적 조건을 정교하게 엮어 인간의 시간을 확장한다.",
+  "headline": "사막을 통과하는 원추형 바람과 거실에 들이는 영화의 각도",
+  "editorial": "구겐하임 아부다비는 사막의 기후를 수용하는 원추형 환기 장치를 통해 거대 예술의 물리적 질량을 조율한다. 이처럼 건축은 외부 환경을 단순히 차단하는 그릇이 아니라, 시선을 굴절시키거나 지형의 낙차를 이용해 내부의 풍경을 밀어 올리는 능동적인 장치로 작동한다. 바르다 아파트가 거주자의 취향을 영화적 동선으로 이식하듯, 공간은 거주자의 시간과 기억을 감싸 안는 구체적인 무대가 된다. 우리는 오늘 외부와 내부가 교차하며 일상의 리듬을 만드는 건축적 장치들에 주목한다.",
   "threads": [
    {
-    "name": "환경을 길들이는 물리적 장치",
-    "note": "기후와 지형이라는 외부 조건을 건물 내부로 끌어들여 조율하는 건축적 시도다.",
+    "name": "외부를 들이는 장치",
+    "note": "지형과 기후라는 외부 조건을 실내로 끌어들여 공간의 감각을 확장하는 건축적 전략을 살핀다.",
     "items": [
      {
       "title": "구겐하임 아부다비, 거대 서사를 수용하는 10개의 원추형 환기 장치",
       "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/"
+     },
+     {
+      "title": "후지와라 무로 건축의 곡선 벽 주택: 밀집 지역의 시선 차단과 개방적 평면",
+      "url": "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects"
      },
      {
       "title": "오악사카의 콘크리트 풍경을 품은 다마주아나 호텔",
@@ -5225,34 +5229,20 @@
     ]
    },
    {
-    "name": "일상의 움직임을 담는 단차",
-    "note": "천장의 높낮이나 지형의 낙차를 활용해 거주자의 시선을 유도하고 리듬을 만드는 설계 방식이다.",
+    "name": "거주자의 영화적 동선",
+    "note": "개인의 취향과 일상의 밀착된 기억을 공간의 구조와 동선으로 번역해내는 방식이다.",
     "items": [
      {
       "title": "느슨한 일요일의 미학: SNL 출연진이 제안하는 테이크아웃의 시노그래피",
       "url": "https://www.architecturaldigest.com/story/sarah-sherman-ashley-padilla-table-mates"
      },
      {
-      "title": "지붕 경사에 맞춘 목공과 가족의 기억이 만든 베를린 펜트하우스",
-      "url": "https://leibal.com/interiors/berlin-penthouse/"
-     },
-     {
-      "title": "밥스 벙갈로: 1930년대 목조 주택에 삽입된 곡선의 빛과 수직적 확장",
-      "url": "https://www.yellowtrace.com.au/blair-smith-bobs-bungalow-renovation-melbourne-australian-architecture/"
-     }
-    ]
-   },
-   {
-    "name": "경험을 번역하는 공간의 틀",
-    "note": "거주자의 시청각적 취향이나 서사를 공간의 동선과 구조에 투영하여 집을 하나의 이야기로 만든다.",
-    "items": [
-     {
-      "title": "요요의 궤적: 코트 오브 암즈가 재구성한 어도비 크리에이티브 클라우드",
-      "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/"
-     },
-     {
       "title": "영화감독의 시선을 거실에 이식한 브라질리아의 바르다 아파트",
       "url": "https://www.archdaily.com/1189824/varda-apartment-esquadra-arquitetos"
+     },
+     {
+      "title": "지붕 경사에 맞춘 목공과 가족의 기억이 만든 베를린 펜트하우스",
+      "url": "https://leibal.com/interiors/berlin-penthouse/"
      },
      {
       "title": "에릭슨 게스트하우스: 스웨덴 아베코스의 사적인 휴식처",
@@ -5261,9 +5251,9 @@
     ]
    }
   ],
-  "based_on": 13,
+  "based_on": 16,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-14 07:50"
+  "written_at": "2026-12-14 12:58"
  }
 }

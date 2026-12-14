@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14 07:50 KST",
+  "generated_at": "2026-12-14 12:58 KST",
   "period": "2026.12.07 - 2026.12.14",
-  "total_articles": 422,
+  "total_articles": 425,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 232
+      "count": 235
     },
     {
       "genre": "동시대 미술",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 33,
+      "count": 34,
       "previous_count": 26,
       "trend": "rising",
       "items": [
+        {
+          "title": "미완성이지만 정교한: Mountain Soil이 상하이 공장을 하이브리드 다기능 공간으로 탈바꿈시키다.",
+          "url": "https://www.yellowtrace.com.au/mountain-soil-design-sans-raison-shanghai-multi-functional-hybrid-space/",
+          "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/11/30195234/Yellowtrace-Mountain-Soil-Design-Sans-Raison-multi-functional-hybrid-space-Shanghai-Photo-Wen-Studio-15_opt80.jpg",
+          "source_name": "Yellowtrace"
+        },
         {
           "title": "구겐하임 아부다비가 현대 미술의 규모에 부응하기 위해 어떻게 성장하고 있는지",
           "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/",
@@ -44,12 +50,6 @@
           "url": "https://www.artforum.com/news/emmanuel-macron-sacks-president-of-marseille-mucem-1234765769/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/08/GettyImages-2036328763.jpg?w=650",
           "source_name": "Artforum"
-        },
-        {
-          "title": "뉴욕에서 McIntosh MT5 턴테이블의 새로운 Virgil Abloh 에디션이 전시됩니다.",
-          "url": "https://www.wallpaper.com/tech/mcintosh-mt5-virgil-abloh-precision-turntable",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/dJJfiRSVpstarWDokU8vVj-1920-80.jpg",
-          "source_name": "Wallpaper*"
         }
       ]
     },
