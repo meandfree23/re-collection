@@ -603111,5 +603111,1294 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1190213/jiang-deng-lu-house-shisuo-design-office": {
+  "title_ko": "장등루: 공장의 자투리 금속이 빚어낸 안후이의 초현실적 풍경",
+  "summary_ko": "중국 안후이성 우후에 위치한 장등루 주택은 건축주의 공장에서 발생한 스테인리스 스틸 자투리와 폐기된 창문을 재조합해 완성했다. 시스오 디자인 오피스(SHISUO design office)는 이 산업 유산의 물리적 치수에 맞춰 건물의 기하학적 구조와 지붕 경사를 결정했다. 강변 경사지에 파일로 건물을 띄워 수면 위에 부유하는 듯한 인상을 연출한다.",
+  "lens": "산업 폐기물의 물리적 한계를 구조적 특징으로 역설계하여, 재료의 치수가 곧 건축의 기하학적 문법이 되는 과정을 증명한다.",
+  "why_now": "무분별한 신축 대신 기존 자재를 해체하고 전유하여, 물질의 수명을 연장하는 생태적 공생 모델이 건축의 새로운 윤리가 되고 있다.",
+  "mechanism": "공장에서 수집한 자투리 강철의 규격에 맞춰 구조를 설계하고, 강변 경사지에 파일을 박아 건물을 지면에서 띄우는 방식으로 지형의 물리적 제약을 극복했다.",
+  "sensory": "산화된 금속의 차가운 질감과 폐기된 창문의 불규칙한 패턴이 강변의 자연광을 반사하며, 수면 위로 투영되는 금속의 무게감이 시각적 긴장감을 만든다.",
+  "transfer": "금속 자재의 규격에 맞춰 프레임의 간격을 결정하고, 강변의 반사광을 활용해 금속 외벽에 일렁이는 물결의 잔상을 담아내는 미장센을 구성한다.",
+  "context": "시스오 디자인 오피스는 전통 종이 오리기 기법을 도시 설치물로 치환하거나, 수목을 건축의 지지 구조로 전유하는 등 재료와 환경의 물리적 성질을 공간의 문법으로 번역하는 작업을 지속해 왔다. 이번 프로젝트는 이러한 태도를 산업 유산의 재활용 영역으로 확장한 사례다.",
+  "findings": [
+   {
+    "text": "시스오 디자인 오피스는 고객의 공장에서 나온 스테인리스 스틸 자투리와 창문을 활용해 주택을 설계했다.",
+    "s": 2,
+    "quote": "중국 시스오 디자인 오피스가 안후이성 시골 지역에 고객의 공장에서 나온 스테인리스 스틸 자투리와 창문을 활용해 주택을 설계했다."
+   },
+   {
+    "text": "강변 경사지에 파일 자재를 사용하여 건물을 일부 띄워 물 위에 떠 있는 듯한 인상을 준다.",
+    "s": 2,
+    "quote": "건물은 강변 경사지에 파일 자재로 일부 띄워져 물 위에 떠 있는 듯한 인상을 준다."
+   },
+   {
+    "text": "버려진 공장 자재의 치수가 건물의 기하학과 지붕 경사를 결정했다.",
+    "s": 2,
+    "quote": "버려진 공장 자재의 치수가 건물의 기하학과 지붕 경사를 결정해 물질의 물리적 제약을 곧바로 건축적 문법으로 바꾼다."
+   }
+  ],
+  "keywords": [
+   "산업유산",
+   "역설계",
+   "금속외관",
+   "지형순응"
+  ],
+  "evidence": "The starting point of a house is not always a site or a functional requirement. Sometimes, it begins with a collection of leftover materials.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "자투리 자재의 물성을 건축적 구조로 치환하는 명확한 방법론을 제시하며, 리서치 자료를 통해 해당 스튜디오의 일관된 작업 맥락까지 확인 가능하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190213/jiang-deng-lu-house-shisuo-design-office",
+  "original_title": "Jiang Deng Lu House / SHISUO design office",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1116,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:32",
+  "research": {
+   "entities": [
+    "SHISUO design office"
+   ],
+   "questions": [
+    "장등루(Jiang Deng Lu House) 프로젝트가 남은 자재의 수집에서 시작되었다는 것은 어떤 의미인가요?",
+    "SHISUO design office는 이번 주택 설계에서 지속 가능성을 어떻게 구현했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "2026 디진 어워즈: 자연을 지지대로 삼은 다이치 사일런트 리버 트리 사우나",
+     "url": "https://www.dezeen.com/2026/11/16/dezeen-awards-2026-architecture-project-of-the-year-revealed/"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "공장의 자투리 강철을 역설계해 세운 안후이성의 초현실적 전원주택",
+     "url": "https://www.dezeen.com/2026/11/16/shisuo-design-office-jiang-deng-lu/"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상하이 현대미술관의 달과 토끼: 종이 오리기로 빚은 중추절의 도시 구조",
+     "url": "https://www.archdaily.com/1036780/the-full-moon-shisuo-design-office"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 1141
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/alastair-philip-wiper-photographing-machinery-human-life-guest-essay": {
+  "title_ko": "기계의 질서 속에 숨겨진 인류의 무게: 알래스터 필립 와이퍼의 산업 현장 기록",
+  "summary_ko": "사진가 알래스터 필립 와이퍼는 공장, 실험실, 원자력 발전소 등 인간이 만든 거대 인프라 내부를 탐구한다. 그는 산업 현장의 기하학적 대칭과 색채를 통해 인간의 필요를 충족시키는 시스템의 복잡성을 시각화하며, 그 이면에 담긴 사회적 서사를 포착한다. 볼프강 지버스와 모리스 브룸필드의 산업 사진 미학을 계승하여 기계적 구조를 조각적으로 재해석하는 작업을 지속하고 있다.",
+  "lens": "차가운 산업 현장의 반복적 패턴에서 인간의 욕망과 성취라는 형이상학적 무게를 끌어내는 시각적 조율사다.",
+  "why_now": "디지털 가상 현실이 범람하는 시대에 인간이 구축한 거대 인프라의 물리적 실체와 그 속에 담긴 노동의 궤적을 응시하는 태도가 필요하다.",
+  "mechanism": "기능을 위해 설계된 파이프, 케이블, 기계 부품의 대칭적 배열을 정면에서 포착하여 구조물을 하나의 추상적 조각으로 치환한다.",
+  "sensory": "분홍빛 육체와 차가운 산업용 금속의 대비, 반복되는 기계 부품의 차가운 질감과 거대한 공간이 주는 압도적 스케일이 공존한다.",
+  "transfer": "콘티 구성 시 기하학적 반복이 돋보이는 산업 공간을 배경으로 설정하고, 인물을 배치할 때 전체 구조의 대칭축을 활용해 인간을 거대 시스템의 일부로 시각화한다.",
+  "context": "알래스터 필립 와이퍼는 1950~60년대 산업 사진의 선구자인 볼프강 지버스와 모리스 브룸필드의 기록 방식에서 영감을 받았다. 그는 단순한 기록을 넘어 핵 에너지, 섹슈얼리티 등 금기시되거나 감정을 자극하는 주제를 산업 현장과 결합하여 작업 영역을 확장하고 있다.",
+  "findings": [
+   {
+    "text": "알래스터 필립 와이퍼는 1980년에 태어났다.",
+    "s": 1,
+    "quote": "Alastair Philip Wiper. Year/Founded: 1980"
+   },
+   {
+    "text": "볼프강 지버스는 건축 및 산업 사진을 전문으로 한 호주 사진가였다.",
+    "s": 3,
+    "quote": "Wolfgang Georg Sievers, AO (18 September 1913 – 7 August 2007) was an Australian photographer who specialised in architectural and industrial photography."
+   },
+   {
+    "text": "모리스 브룸필드의 영국 산업 사진은 전후 시대의 낙관적 정신을 포착했다는 평가를 받는다.",
+    "s": 4,
+    "quote": "Maurice William Broomfield (2 February 1916 – 4 October 2010) was an English photographer whose images of post-war British industry were credited with capturing the optimistic spirit of the time."
+   }
+  ],
+  "keywords": [
+   "산업 사진",
+   "기하학적 대칭",
+   "인프라",
+   "물리적 실체",
+   "알래스터 필립 와이퍼"
+  ],
+  "evidence": "I think of my work as trying to explain humans by looking at the machines and infrastructure we build",
+  "kind": "작가·인터뷰",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "산업 사진의 계보를 잇는 작가의 철학과 시각적 방법론이 구체적이며, 실제 촬영 현장의 맥락이 충분히 제시되어 작업에 즉각 적용 가능한 통찰을 제공한다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/alastair-philip-wiper-photographing-machinery-human-life-guest-essay/",
+  "original_title": "alastair philip wiper on photographing the machinery of human life",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Alastair Philip Wiper",
+    "Wolfgang Sievers",
+    "Maurice Broomfield",
+    "Large Hadron Collider",
+    "ITER"
+   ],
+   "questions": [
+    "알라스테어 필립 와이퍼가 산업 현장을 촬영할 때 미학적 요소와 기록적 가치 사이에서 어떤 균형을 추구하는가?",
+    "그가 언급한 볼프강 지버스와 모리스 브룸필드의 사진 스타일이 현대 산업 사진에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Alastair Philip Wiper",
+     "url": "https://www.wikidata.org/wiki/Q137308041"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Wolfgang Sievers",
+     "url": "https://www.wikidata.org/wiki/Q2591448"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Wolfgang Sievers",
+     "url": "https://en.wikipedia.org/wiki/Wolfgang%20Sievers"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Maurice Broomfield",
+     "url": "https://en.wikipedia.org/wiki/Maurice%20Broomfield"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알래스터 필립 와이퍼: 산업 현장의 거대한 대칭을 포착하는 시각적 리듬",
+     "url": "https://www.designboom.com/art/designboom-listens-sounds-alastair-philip-wiper-industrial-visions-interview/"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chars": 865
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "archdaily.com/1190036/interstice-house-core-design-workshop": {
+  "title_ko": "쿠알라룸푸르의 경사를 가로지르는 틈새의 건축, 인터스티스 하우스",
+  "summary_ko": "말레이시아 쿠알라룸푸르 다만사라 하이츠의 가파른 언덕에 위치한 인터스티스 하우스는 코어 디자인 워크숍이 설계한 420㎡ 규모의 주택이다. 유리 벽과 독립형 벽체 사이에 긴 수영장을 배치하고, 천공된 금속 베일과 세 개의 안뜰을 활용해 주변의 거대한 주택들 사이에서 고유한 시야를 확보했다.",
+  "lens": "거대한 주변 주택들 사이에서 금속 베일과 안뜰이라는 틈새를 만들어 시선을 분산하고 내부의 개방감을 확보한 전략이 돋보인다.",
+  "why_now": "고밀도 주거 환경에서 외부 시선을 차단하면서도 자연광을 실내로 깊숙이 끌어들이는 안뜰 설계가 다시금 주목받고 있다.",
+  "mechanism": "천공된 금속 베일은 외부의 시선을 걸러내는 막으로 작동하며, 세 개의 안뜰에 심은 나무는 수직적인 채광 장치이자 내부 동선의 중심축 역할을 수행한다.",
+  "sensory": "금속 베일 사이로 쏟아지는 불규칙한 빛의 파편과 안뜰의 나무가 만드는 그림자가 실내의 정적인 공간에 시간의 흐름을 투영한다.",
+  "transfer": "금속 망을 활용해 외부 시야를 조절하는 파사드 기법이나, 작은 안뜰에 단일 수종을 배치해 시각적 초점을 만드는 방식을 공간 연출에 도입해 보라.",
+  "context": "코어 디자인 워크숍은 말레이시아의 지형적 제약을 건축적 장치로 번역하는 작업을 주로 수행하며, 이번 프로젝트에서는 다만사라 하이츠의 지형을 수평적 틈새로 해석했다.",
+  "findings": [],
+  "keywords": [
+   "안뜰",
+   "천공금속",
+   "지형순응",
+   "쿠알라룸푸르"
+  ],
+  "evidence": "a long pool held between glass and a freestanding wall, a veil of perforated metal, and three courtyards",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "건축적 장치에 대한 설명은 명확하나, 지형 순응에 대한 구체적인 도면이나 상세한 기술적 데이터가 부족하여 중급 수준으로 평가한다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190036/interstice-house-core-design-workshop",
+  "original_title": "Interstice House / Core Design Workshop",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1338,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Core Design Workshop",
+    "Damansara Heights",
+    "Kuala Lumpur",
+    "Chun Hooi TAN"
+   ],
+   "questions": [
+    "인터스티스 하우스(Interstice House)의 세 개의 안뜰과 천공된 금속 베일은 거주자의 프라이버시와 채광에 어떤 영향을 주는가?",
+    "말레이시아 쿠알라룸푸르의 가파른 언덕 지형에서 코어 디자인 워크숍(Core Design Workshop)이 적용한 구체적인 건축적 해결책은 무엇인가?"
+   ],
+   "sources": [],
+   "used": [],
+   "chars": 0
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/design-events/wallpaper-design-awards-2027-meet-the-judges": {
+  "title_ko": "월페이퍼 디자인 어워드 2027, 경계를 넘나드는 4인의 심사위원단",
+  "summary_ko": "월페이퍼가 2027년 디자인 어워드 심사위원으로 프레데릭 빌레 브라헤, 리나 고트메, 이사마야 프렌치, 윌로 페론을 선정했다. 이들은 올해의 디자이너, 최고의 도시, 최고의 신규 개인 주택, 올해의 런칭 등 4개 부문을 심사한다. 결과는 내년 2월호에 공개될 예정이다.",
+  "lens": "산업의 경계를 지우고 미식, 건축, 뷰티, 공간 디자인의 교차점에서 창작의 본질을 묻는 4인의 시선.",
+  "why_now": "기술적 완결성보다 창작자의 고유한 물성과 태도가 중요해진 시기, 서로 다른 영역에서 활동하는 심사위원들의 협업은 디자인 어워드의 새로운 기준을 제시한다.",
+  "mechanism": "심사위원 각자의 전문 분야인 미식의 경험, 건축의 생태적 구축, 신체의 물성, 공간의 서사를 결합해 다각도로 디자인을 평가한다.",
+  "sensory": "프레데릭 빌레 브라헤의 공간처럼 산업적 골조 위에 정교한 재료를 얹은 미학, 리나 고트메의 저탄소 건축이 보여주는 대지의 질감과 빛의 투과를 주목한다.",
+  "transfer": "공간 설계 시 기존 건물의 뼈대를 박제하기보다 그 위에 새로운 기능을 얹는 리나 고트메의 방식을 참조하고, 윌로 페론처럼 익숙하지 않은 매체로 영역을 확장하는 기획을 콘티에 반영한다.",
+  "context": "리나 고트메는 에르메스 공방과 서펜타인 파빌리온을 통해 저탄소 건축의 가능성을 증명했다. 프레데릭 빌레 브라헤는 다프네 레스토랑을 통해 산업 유산과 미식의 결합을 시도하며 공간의 서사를 구축해왔다.",
+  "findings": [
+   {
+    "text": "리나 고트메는 레바논 출신의 프랑스 건축가로, 자연과 역사, 재료의 물성을 강조하는 저탄소 건축 프로젝트로 잘 알려져 있다.",
+    "s": 2,
+    "quote": "Lina Ghotmeh is a Lebanese-born architect and founder of Lina Ghotmeh Architecture in Paris. Raised in Beirut, her work emphasizes sustainability, history, and materiality, integrating traditional techniques with contemp"
+   },
+   {
+    "text": "이사마야 프렌치는 뷰티와 패션, 예술을 넘나들며 신체 장식과 미적 규범에 도전하는 작업을 선보이는 영국 출신 크리에이티브 디렉터다.",
+    "s": 3,
+    "quote": "Isamaya Ffrench is a British make-up artist and creator of wearable art. Her principal focus is on facial art and decoration that challenges beauty norms."
+   }
+  ],
+  "keywords": [
+   "월페이퍼",
+   "디자인어워드",
+   "리나고트메",
+   "윌로페론",
+   "공간서사"
+  ],
+  "evidence": "Our judging quartet, comprising Frederik Bille-Brahe, Isamaya Ffrench, Lina Ghotmeh and Willo Perron, helped us decide on the Designer of the Year 2027",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "심사위원들의 이력과 디자인 철학을 구체적으로 다루고 있으나, 어워드 선정의 세부 기준은 아직 공개 전 단계라 정보가 제한적이다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/design-events/wallpaper-design-awards-2027-meet-the-judges",
+  "original_title": "Meet the Wallpaper* Design Awards 2027 Judges",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4623,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Frederik Bille Brahe",
+    "Lina Ghotmeh",
+    "Isamaya Ffrench",
+    "Willo Perron",
+    "Wallpaper*"
+   ],
+   "questions": [
+    "2027년 Wallpaper* 디자인 어워드의 심사위원들은 어떤 기준으로 선정되었으며, 올해 신설되거나 협업 중심인 4개 카테고리의 세부 내용은 무엇인가?",
+    "요식업, 건축, 뷰티, 무대 및 공간 디자인 등 서로 다른 분야에서 활동하는 4명의 심사위원들이 올해 어워드의 주요 부문(Designer of the Year, Best City 등) 선정에 어떻게 기여했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Lina Ghotmeh",
+     "url": "https://www.wikidata.org/wiki/Q48760066"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Lina Ghotmeh",
+     "url": "https://en.wikipedia.org/wiki/Lina%20Ghotmeh"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Isamaya Ffrench",
+     "url": "https://en.wikipedia.org/wiki/Isamaya%20Ffrench"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에스 데블린: 30년의 작업 궤적을 관통하는 시노그래피의 서사",
+     "url": "https://www.wallpaper.com/design-interiors/es-devlin-guest-edits-wallpaper"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "제프리 바와: 열대 모더니즘이라는 낡은 수식어를 넘어",
+     "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코펜하겐 다프네: 출판사 골조 위로 얹은 미식의 레이어",
+     "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "600만 개의 수제 벽돌로 빚은 항구의 랜드마크, 케이프타운 에디션",
+     "url": "https://www.wallpaper.com/travel/hotels/the-cape-town-edition-review"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    6
+   ],
+   "chars": 2989
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/14/fisher-paykel-minimal-style-fabric-care-collection": {
+  "title_ko": "피셔앤파이켈, 침실로 들어온 세탁 가전의 건축적 재구성",
+  "summary_ko": "피셔앤파이켈(Fisher & Paykel)이 세탁기, 건조기, 의류 관리 캐비닛으로 구성된 '시리즈 11 미니멀 스타일(Series 11 Minimal Style)' 컬렉션을 공개했다. 이 시스템은 회색 유리와 알루마이트 처리된 알루미늄 핸들로 마감되어 세탁실을 넘어 침실이나 드레스룸 등 주거 공간 어디든 배치할 수 있는 모듈형 가전이다.",
+  "lens": "가전을 다용도실의 부속품이 아닌, 침실의 가구와 결합하는 건축적 오브제로 치환하여 가사 노동의 동선을 단축한다.",
+  "why_now": "주방과 드레스룸이 거실과 통합되는 주거 구조의 변화에 따라, 가전은 감추는 도구가 아닌 공간의 미학을 완성하는 조형적 요소로 진화하고 있다.",
+  "mechanism": "전체 높이의 회색 유리 패널과 알루미늄 핸들을 적용해 가전의 기계적 느낌을 지웠으며, 15종의 섬유를 감지하는 센서와 마찰 없는 의류 관리 캐비닛을 통해 전문적인 케어를 일상 공간으로 이식한다.",
+  "sensory": "매끄러운 유리 표면과 차가운 금속 핸들의 대비가 주는 정밀한 물성이 침실의 부드러운 패브릭 질감과 대조를 이루며 시각적 정돈감을 제공한다.",
+  "transfer": "콘티 작업 시 세탁기를 다용도실이 아닌 드레스룸이나 침실의 붙박이장 옆에 배치하여, 옷을 갈아입고 관리하는 일련의 과정을 하나의 연속된 공간으로 연출할 수 있다.",
+  "context": "1934년 뉴질랜드에서 설립된 피셔앤파이켈은 상업용 주방의 정밀함을 가정용으로 이식한 프로페셔널 스타일 라인업을 통해 가전을 건축적 요소로 격상시켜 왔다. 이번 시리즈 11은 기존의 주방 중심 가전 철학을 의류 관리 영역으로 확장한 결과물이다.",
+  "findings": [
+   {
+    "text": "피셔앤파이켈은 1934년 뉴질랜드에서 설립된 가전 제조사로, 현재 전 세계 50개국에서 운영 중이다.",
+    "s": 4,
+    "quote": "The company was founded in 1934 and is based in Auckland, New Zealand. Fisher & Paykel has grown into a global company operating in 50 countries"
+   },
+   {
+    "text": "의류 관리 캐비닛은 진동과 마찰 없는 방식을 사용하여 섬유의 구조와 형태를 보존한다.",
+    "s": 1,
+    "quote": "The new Fabric Care Cabinet uses motionless, friction-free care to Refresh, Deodorise, Sanitise and Dry garments with exceptional gentleness, helping preserve their structure, softness and shape for longer."
+   }
+  ],
+  "keywords": [
+   "피셔앤파이켈",
+   "모듈형가전",
+   "공간설계",
+   "의류관리",
+   "건축적가전"
+  ],
+  "evidence": "The flexible ecosystem can be composed as a complete laundry solution or distributed through the home according to where different forms of fabric care are required",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "가전의 배치와 기능을 건축적 관점에서 재해석하여 주거 공간의 동선과 미학을 구체적으로 변화시키는 선례를 제시한다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/14/fisher-paykel-minimal-style-fabric-care-collection/",
+  "original_title": "Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4742,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Fisher & Paykel",
+    "Series 11 Minimal Style Fabric Care"
+   ],
+   "questions": [
+    "Fisher & Paykel의 Series 11 컬렉션이 기존 세탁 가전과 차별화되는 디자인 및 기능적 특징은 무엇인가요?",
+    "가전제품을 다용도실이 아닌 침실이나 드레스룸에 배치하는 주거 공간 설계의 변화가 사용자 경험에 어떤 영향을 미치나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Fisher & Paykel",
+     "url": "https://www.fisherpaykel.com/uk/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Flagship Luxury Appliances | State of the Art Collection",
+     "url": "https://www.fisherpaykel.com/eu/state-of-the-art-collection/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Fisher & Paykel",
+     "url": "https://www.wikidata.org/wiki/Q3073026"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Fisher & Paykel",
+     "url": "https://en.wikipedia.org/wiki/Fisher%20%26%20Paykel"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "가정 주방에 이식된 상업용 주방의 밀도, 피셔앤파이켈 프로페셔널 스타일",
+     "url": "https://www.dezeen.com/2026/09/29/fisher-paykel-professional-style-appliances/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "농경지 풍경 속으로 숨어드는 창고 형태의 선형 주택",
+     "url": "https://www.archdaily.com/1029675/shed-house-side-angle-side"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "chars": 6149
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "neural.it/2026/12/vanessa-chang-the-body-digital-a-brief-history-of-humans-and-machines-from-cuckoo-clocks-to-chatgpt": {
+  "title_ko": "디지털 신체: 뻐꾸기 시계에서 ChatGPT까지, 기술과 인간의 얽힌 역사",
+  "summary_ko": "바네사 창(Vanessa Chang)은 신간 ‘디지털 신체(The Body Digital)’를 통해 기술이 단순히 도구가 아닌 인간의 신체를 시공간 속에서 조직하는 건축임을 논한다. 손, 목소리, 눈 등 신체 부위별로 기술과의 관계를 추적하며, 표준화된 디지털 입력 방식이 인간의 표현을 어떻게 제약하는지 분석한다. 기술과 환경을 하나의 상호 연결된 생태계로 바라볼 것을 제안한다.",
+  "lens": "디지털 기술을 신체를 규격화하는 물리적 건축으로 재정의하고, 그 안에서 인간이 어떻게 저항하고 재구성되는지를 살핀다.",
+  "why_now": "자동 완성된 문장과 표준화된 키보드 입력이 인간의 고유한 표현을 제약하는 시대, 기술적 매끄러움 뒤에 숨은 신체의 구속력을 직시해야 한다.",
+  "mechanism": "필기라는 자유로운 행위가 키보드와 자동 완성이라는 표준화된 인터페이스로 대체될 때, 인간의 신체적 움직임이 어떻게 획일적인 패턴으로 고착되는지 경로를 추적한다.",
+  "sensory": "디지털 인터페이스의 매끄러운 표면 아래, 반복적인 클릭과 탭으로 마모되어 가는 인간의 신체적 감각과 그에 따른 물리적 제약을 강조한다.",
+  "transfer": "콘티 작업 시, 인물의 움직임을 표준화된 UI의 격자 구조에 가두는 샷을 배치하여 기술이 신체를 조직하는 방식을 시각화한다. 키보드 타이핑이나 마우스 클릭을 기계적이고 반복적인 리듬의 사운드 디자인으로 치환해 디지털 피로를 구현한다.",
+  "context": "바네사 창은 오클랜드 대학교에서 박사 학위를 받은 연구자이다. 앤디 워홀이 매킨토시를 통해 디지털 드로잉을 시도했던 초기 사례는 기술이 예술가의 신체적 숙련도를 어떻게 재조정했는지 보여주는 역사적 지표이다. 이는 기존에 다룬 기술과 신체의 상호 의존적 관계를 탐구하는 아카이빙 작업들과 맥을 같이 한다.",
+  "findings": [
+   {
+    "text": "바네사 창은 2022년 오클랜드 대학교에서 박사 학위를 취득한 연구자이다.",
+    "s": 2,
+    "quote": "researcher with 2022 doctoral thesis at University of Auckland"
+   },
+   {
+    "text": "고토80은 2016년 스웨덴 바르베리에서 아미가 폰트를 활용한 ASCII 그래피티 작업을 수행했다.",
+    "s": 1,
+    "quote": "Spraypainted ASCII-graffiti in Varberg, Sweden, 2016. Thanks to Karin Andersson for helping out!"
+   }
+  ],
+  "keywords": [
+   "디지털 신체",
+   "인터페이스",
+   "기술 건축",
+   "미디어 고고학"
+  ],
+  "evidence": "Technologies, she argues, ‘are not simply objects but architectures that organise our bodies in space and time’.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "기술과 신체의 관계를 건축적 구조로 해석하는 명확한 관점과, 역사적 사례를 현대적 이론으로 연결하는 깊이 있는 분석을 담고 있다.",
+  "v": 3,
+  "url": "https://neural.it/2026/12/vanessa-chang-the-body-digital-a-brief-history-of-humans-and-machines-from-cuckoo-clocks-to-chatgpt/",
+  "original_title": "Vanessa Chang – The Body Digital, A Brief History of Humans and Machines from Cuckoo Clocks to ChatGPT",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8250,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Vanessa Chang",
+    "Graham Dunning",
+    "GOTO80",
+    "Andy Warhol",
+    "Timo Kahlen"
+   ],
+   "questions": [
+    "바네사 창의 저서 'The Body Digital'에서 기술과 신체의 관계를 어떻게 정의하고 있는가?",
+    "앤디 워홀과 초기 개인용 컴퓨터(Amiga, Macintosh)의 만남이 예술적 실험에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "ASCII-graffiti again",
+     "url": "http://goto80.com/blog/ascii-graffiti-again"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Vanessa Chang",
+     "url": "https://www.wikidata.org/wiki/Q141206669"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Graham Dunning",
+     "url": "https://www.wikidata.org/wiki/Q108540891"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Victor Chang",
+     "url": "https://en.wikipedia.org/wiki/Victor%20Chang"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Goto80",
+     "url": "https://en.wikipedia.org/wiki/Goto80"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "프로메테우스의 메아리: 구리판 위에서 타오르는 기술의 모호한 진보",
+     "url": "https://neural.it/2026/12/the-echoes-of-prometheus-progress-ambiguity-left-lying-within-fire/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "샤리프 베이: 고통의 파편을 엮어 빚은 기념비적 인류학",
+     "url": "https://www.thisiscolossal.com/2026/10/sharif-bey-homecoming-ceramic-sculptures/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "사회적 공상과학의 아카이브: 로버트 니데퍼가 MMORPG에서 추출한 12년의 기록",
+     "url": "https://neural.it/2026/12/12-years-in-azeroth-the-journey-begins-social-science-fiction/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간의 뼈대와 예술의 무게: 조셉 디랑이 재구성한 팜 비치의 역사적 저택",
+     "url": "https://www.architecturaldigest.com/story/joseph-dirand-joins-forces-with-peter-brant-and-stephanie-seymour-brant-to-reconstruct-addison-mizner-house"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chars": 3636
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft-and-why-suddenly-wanted-a-strategist-this-year": {
+  "title_ko": "2026년 크리에이티브 결산: 조직 통합과 수공예적 실재감으로의 회귀",
+  "summary_ko": "2026년 크리에이티브 산업은 잦은 인수합병과 조직 통합 속에서도 인간의 판단력과 수공예적 물성을 강조하는 흐름을 보였다. 티비더블유에이 미디어 아츠 랩(TBWA\\Media Arts Lab)은 공동 최고창의책임자 체제를 도입했고, 아드만(Aardman)을 비롯한 스튜디오들은 디지털 범람 시대에 대응해 물리적 질감을 지닌 작업에 집중하고 있다.",
+  "lens": "디지털 피로가 극에 달한 시기, 정교한 공동 창작 체제와 손으로 빚은 물성이 브랜드의 신뢰를 구축하는 핵심 전략으로 등극했다.",
+  "why_now": "생성형 AI가 범용화되면서 인간의 고유한 판단력과 물리적 실재감이 담긴 제작 과정이 브랜드의 차별화된 자산으로 재평가받고 있다.",
+  "mechanism": "공동 최고창의책임자(CCO) 체제를 통해 기획의 다각화를 꾀하고, 클레이 애니메이션이나 물리적 음파 실험처럼 대체 불가능한 제작 방식을 고수하여 시각적 밀도를 높인다.",
+  "sensory": "디지털의 매끄러운 평면성 대신 클레이의 지문, 오일 수조의 파문 등 물리적 저항감이 느껴지는 질감과 입체적인 빛의 산란이 화면을 채운다.",
+  "transfer": "콘티 기획 시 AI 생성물에 의존하기보다 실제 재료를 활용한 물성 테스트를 선행하고, 크리에이티브 디렉팅을 단일 체제가 아닌 이인조(Double Act) 체제로 구성해 관점의 균형을 유지하라.",
+  "context": "아드만은 50년간 축적된 클레이 애니메이션 기법을 통해 정서적 안정감을 제공하며, 티비더블유에이 미디어 아츠 랩은 물리적 실험을 통해 브랜드 정체성을 구축해왔다. 디자인 위원회 보고서에 따르면 영국 디자인 산업은 2019년 대비 40% 성장하며 경제적 위상을 공고히 했다.",
+  "findings": [
+   {
+    "text": "아드만 애니메이션은 2000년 개봉한 치킨 런을 통해 역대 최고 수익을 기록한 스톱모션 영화 제작사로 자리 잡았다.",
+    "s": 4,
+    "quote": "Their stop-motion films are among the highest-grossing produced, with their 2000 debut, Chicken Run, being their top-grossing film, as well as the highest-grossing stop-motion film of all time."
+   }
+  ],
+  "keywords": [
+   "수공예적물성",
+   "조직통합",
+   "공동창작",
+   "물리적실재감"
+  ],
+  "evidence": "craft matters more than ever",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "산업 전반의 흐름을 데이터와 구체적인 사례를 통해 분석하며, 창작 현장에 적용 가능한 실무적 통찰을 제공한다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft-and-why-suddenly-wanted-a-strategist-this-year/",
+  "original_title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Thirst",
+    "TBWA\\Media Arts Lab",
+    "Aardman",
+    "Territory Studio",
+    "Design Council"
+   ],
+   "questions": [
+    "2026년 크리에이티브 산업에서 나타난 '통합(consolidation)'과 '장인정신(craft)'의 강조는 구체적으로 어떤 비즈니스 변화를 의미하는가?",
+    "디자인 산업의 경제적 가치가 상승함에 따라 에이전시들이 AI 기술과 인간의 전문성을 어떻게 조화시키고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "GUT - A brave agency for brave clients",
+     "url": "https://www.gut.agency/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Thirst",
+     "url": "https://thirstcraft.com"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "European Space Agency",
+     "url": "https://en.wikipedia.org/wiki/European%20Space%20Agency"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Aardman Animations",
+     "url": "https://en.wikipedia.org/wiki/Aardman%20Animations"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고정된 편집에 리듬을 맞추다: 젤리그 사운드의 청각적 강제성",
+     "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "미네랄 오일 수조와 음파로 빚어낸 애플 뮤직의 물리적 파문",
+     "url": "https://www.itsnicethat.com/features/apple-music-rebrand-graphic-design-spotlight-281026"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아드만 애니메이션 50주년, BBC 아이덴티티로 재현한 영국의 풍경",
+     "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "영국 디자인 산업, 소매업 제치고 경제 기여도 1위 등극",
+     "url": "https://www.dezeen.com/2026/09/07/design-council-economy-report/"
+    }
+   ],
+   "used": [
+    4,
+    6,
+    8
+   ],
+   "chars": 8259
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "flash---art.com/2026/12/transience-and-memory-jingyi-zhang": {
+  "title_ko": "장징이의 비포 잇 디스어피어스: 기억과 성장의 경계에 놓인 양",
+  "summary_ko": "장징이(Jingyi Zhang)의 영상 설치 작업 '비포 잇 디스어피어스(Before It Disappears, 2025)'는 어린 소녀와 성인 여성, 그리고 그 사이를 매개하는 양을 통해 여성의 성장과 내면의 변화를 다룬다. 작가는 먼지 날리는 들판과 낡은 교실이라는 공간적 배경 속에서, 과거의 순수함을 놓아주고 성인기의 현실을 마주하는 심리적 통과 의례를 시각화한다.",
+  "lens": "양의 부드러운 털을 현실의 가혹한 변화를 견디게 하는 갑옷이자, 사회적 기대치로부터 자신을 보호하는 가면으로 치환하여 여성의 내면을 투영한다.",
+  "why_now": "디지털 환경에서 기억의 휘발성이 강해지는 가운데, 물리적 사물인 양을 통해 과거와 현재를 잇는 심리적 완충 지대를 설정하는 방식이 유효하다.",
+  "mechanism": "들판에 흩어진 육면체와 울타리라는 기하학적 구조물을 통해 어린 시절의 무의식적 공간과 성인기의 경직된 현실을 대비시키고, 양을 통해 두 세계를 잇는 문턱을 형성한다.",
+  "sensory": "먼지 섞인 들판의 건조한 질감과 찢겨진 공책 페이지 위 낙서의 아날로그적 흔적이 대조를 이루며, 양의 부드러운 털과 낡은 방의 폐허가 대비되는 촉각적 긴장감을 준다.",
+  "transfer": "성장 서사를 연출할 때 특정 사물(양)을 시간의 흐름을 상징하는 매개체로 활용하고, 공간의 온도를 필름 입자와 먼지 섞인 빛으로 설정해 심리적 거리감을 표현한다.",
+  "context": "작가는 여성의 경험을 관찰하고 내면화된 시선이 신체에 미치는 영향을 탐구해 왔으며, 이번 작업은 티치아노(Titian)와 프리드리히(Caspar David Friedrich)로 이어지는 생애 주기 알레고리 전통을 현대적으로 재해석한다.",
+  "findings": [],
+  "keywords": [
+   "영상설치",
+   "성장서사",
+   "심리적통과의례",
+   "여성경험"
+  ],
+  "evidence": "Zhang, however, also views its soft, malleable coat as a kind of armour for resisting harsh changes between physical and temporal environments.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "영상 설치 작품의 서사와 상징 체계를 구체적으로 분석했으나, 작가의 기존 작업 목록이나 선례와의 연결 고리가 원문 내 서술에 국한됨.",
+  "v": 3,
+  "url": "https://flash---art.com/2026/12/transience-and-memory-jingyi-zhang/",
+  "original_title": "Transience and Memory. Jingyi Zhang",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4587,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Jingyi Zhang",
+    "Before It Disappears"
+   ],
+   "questions": [
+    "장징이(Jingyi Zhang) 작가가 영상 설치 작품을 통해 탐구하는 여성의 경험과 내면화된 시선은 구체적으로 어떤 의미인가요?",
+    "작품 속에서 양(sheep)이라는 매개체가 어린 시절의 순수함과 성인기의 현실 사이를 어떻게 연결하고 상징하나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Jingyi Zhang",
+     "url": "https://www.wikidata.org/wiki/Q103330309"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Zhang Jingyi",
+     "url": "https://en.wikipedia.org/wiki/Zhang%20Jingyi"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "Textual Research and Explanation of Related Issues in Zhang Ruocheng's \"Twenty-eight Scene",
+     "url": "https://doi.org/10.54691/bcpssh.v15i.370"
+    }
+   ],
+   "used": [],
+   "chars": 1058
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/former-quarrys-swedish-summer-houses": {
+  "title_ko": "폐채석장의 산업적 기억을 잇는 스웨덴 고틀란드의 주거군",
+  "summary_ko": "스웨덴 고틀란드 북동부의 폐채석장 부지에 올손 리케포스 아키텍처가 다섯 채의 여름 별장을 설계했다. 베른트와 힐라 베허의 산업 사진에서 영감을 받아 주거지라기보다 미지의 산업 구조물처럼 보이도록 형태를 구성했다. 모든 건물은 고틀란드산 심재 소나무를 외장재로 사용하여 주변 지형과 시간의 흐름을 공유한다.",
+  "lens": "주거의 기능을 감추고 산업적 폐허의 형태를 빌려와, 자연과 인공이 충돌하는 지형에 이질적인 기념비성을 세운다.",
+  "why_now": "디지털 피로도가 높은 시대에 기능성을 극단적으로 단순화하고, 시간의 궤적을 머금은 재료를 통해 공간의 물성을 강조하는 흐름이 뚜렷하다.",
+  "mechanism": "베른트와 힐라 베허의 산업 사진 속 유형학적 구성을 차용해 각기 다른 볼륨을 배치하고, 이를 동일한 고틀란드산 심재 소나무로 마감하여 전체적인 응집력을 확보한다.",
+  "sensory": "건조한 기후에서 천천히 산화하며 짙은 색으로 변하는 소나무의 거친 질감과, 폐채석장의 척박한 회색 석회암 지형이 만드는 대비가 시각적 무게감을 더한다.",
+  "transfer": "콘티 구성 시 주거 공간의 전형적인 창문이나 장식을 배제하고, 기하학적인 볼륨의 배열만으로 공간의 목적성을 모호하게 만드는 연출을 시도할 것.",
+  "context": "올손 리케포스 아키텍처는 예테보리 미술관 증축 등 공공 프로젝트와 주거 작업을 병행하며 장소의 맥락을 해체하는 설계를 지속해 왔다. 이 프로젝트는 사진가 요한 헬스트룀이 운영하는 호텔 파브리켄 푸릴렌 인근의 산업 유산 부지를 재해석한 결과물이다.",
+  "findings": [
+   {
+    "text": "베른트와 힐라 베허는 산업 구조물을 체계적으로 기록한 유형학적 사진 작업으로 20세기 가장 중요한 사진가 중 하나로 평가받는다.",
+    "s": 3,
+    "quote": "Acclaimed as among the most important photographers of the 20th century, they are best known for their extensive series of photographic images, or \"typologies\", of industrial buildings and structures."
+   }
+  ],
+  "keywords": [
+   "산업 건축",
+   "고틀란드",
+   "심재 소나무",
+   "유형학",
+   "올손 리케포스"
+  ],
+  "evidence": "The formal language is inspired by Bernd and Hilla Becher’s iconic photographs of industrial buildings",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "산업 사진의 유형학적 기법을 건축적 볼륨 구성으로 구체적으로 번역해낸 과정이 선명하고, 재료의 물성 활용이 논리적이다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/former-quarrys-swedish-summer-houses",
+  "original_title": "A former quarry is the unlikely inspiration for a series of Swedish summer houses",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4017,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Olsson Lyckefors Architecture",
+    "Fabriken Furillen",
+    "Johan Hellström",
+    "Bernd and Hilla Becher",
+    "Aminata Sambe"
+   ],
+   "questions": [
+    "베른트와 힐라 베허의 산업 사진이 건축 디자인의 형태적 언어에 구체적으로 어떤 영향을 미쳤는가?",
+    "고틀란드 지역의 심재 소나무(heartwood pine)가 건축 자재로서 가지는 환경적, 미학적 이점은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Home - Olsson LyckeforsOlsson Lyckefors",
+     "url": "https://olssonlyckefors.se/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Johan Hellström",
+     "url": "https://www.wikidata.org/wiki/Q104975426"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Bernd and Hilla Becher",
+     "url": "https://en.wikipedia.org/wiki/Bernd%20and%20Hilla%20Becher"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 1122
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head": {
+  "title_ko": "엘렌 핸슨: 신축성 있는 직물과 왜곡된 캔버스로 구축하는 불안정한 시각",
+  "summary_ko": "멕시코시티를 기반으로 활동하는 엘렌 핸슨(Ellen Hanson)은 저지와 라이크라 원단 위에 유화로 인물을 그린다. 그는 캔버스를 강제로 늘리고 비트는 물리적 조작을 통해 회화 속 이미지를 의도적으로 왜곡하며, 관람객이 시각적 균형을 잃고 현기증을 느끼도록 유도한다.",
+  "lens": "고정된 평면을 물리적으로 잡아당겨 비틀어버림으로써, 회화의 재현적 기능을 해체하고 관람객의 지각을 교란한다.",
+  "why_now": "디지털 보정으로 매끈하게 다듬어진 이미지에 피로를 느끼는 시대에, 직물의 탄성과 물리적 왜곡을 활용해 회화에 불확실한 생동감을 부여한다.",
+  "mechanism": "캔버스 틀에 원단을 고정하기 전, 잉크로 밑그림을 그리고 틀에 씌운 뒤 이미지가 원하는 만큼 왜곡될 때까지 천을 잡아당겨 고정한다. 이후 15겹의 젤 미디엄을 도포해 질감을 굳히고 유화 물감을 덧칠해 왜곡된 형태를 입체적으로 강조한다.",
+  "sensory": "신축성 있는 원단이 팽팽하게 당겨진 긴장감과 함께, 산성 그린과 마젠타 색상이 뒤섞여 몽환적이고 환각적인 시각적 무게감을 전달한다.",
+  "transfer": "인물의 움직임을 표현할 때 캔버스를 이중으로 겹쳐 스트레칭하거나, 특정 피사체 대신 그 주변의 빈 공간을 반복 배치하여 관람객의 시선이 머물 곳을 잃게 만드는 동선 연출에 활용한다.",
+  "context": "엘렌 핸슨은 베닝턴 대학교(Bennington College)에서 수학하며 회화의 형상성을 탐구했다. 2019년 버지니아 커먼웰스 대학교(Virginia Commonwealth University) 진학 후 원단과 페인트를 결합하는 실험을 시작했으며, 현재 멕시코시티의 갤러리 제너럴 익스펜시스(General Expenses)와 협업 중이다.",
+  "findings": [
+   {
+    "text": "베닝턴 대학교는 1932년 여성 대학으로 설립되었으며 1969년 남녀 공학으로 전환되었다.",
+    "s": 4,
+    "quote": "Founded as a women’s college in 1932, it became co-educational in 1969."
+   }
+  ],
+  "keywords": [
+   "캔버스 왜곡",
+   "물리적 회화",
+   "저지 원단",
+   "시각적 교란"
+  ],
+  "evidence": "I want my viewers to be sucked-in but disoriented. I want them to be drawn in by the glitter and the softness of the figures but lose their balance once they enter the piece.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "캔버스의 물리적 왜곡을 회화의 핵심 기법으로 정립하고, 이를 통해 관람객의 지각을 조작하는 구체적인 프로세스를 제시함.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
+  "original_title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 8326,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Ellen Hanson",
+    "Bennington College",
+    "Virginia Commonwealth University",
+    "General Expenses"
+   ],
+   "questions": [
+    "엘렌 핸슨이 캔버스 대신 저지나 라이크라 같은 신축성 있는 원단을 사용하여 회화의 왜곡을 표현하는 구체적인 기술적 과정은 무엇인가?",
+    "엘렌 핸슨의 작품에서 나타나는 '이중 노출' 효과와 같은 시각적 왜곡이 관람객의 지각에 어떤 심리적 영향을 미치도록 의도되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Bennington College",
+     "url": "https://www.bennington.edu/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Bennington College",
+     "url": "https://www.wikidata.org/wiki/Q817902"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Pauline Hanson",
+     "url": "https://en.wikipedia.org/wiki/Pauline%20Hanson"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Bennington College",
+     "url": "https://en.wikipedia.org/wiki/Bennington%20College"
+    }
+   ],
+   "used": [
+    4
+   ],
+   "chars": 4159
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "dazeddigital.com/music/article/71508/1/black-women-saved-pop-music-in-2026": {
+  "title_ko": "2026년, 팝 음악의 문법을 다시 쓴 흑인 여성 아티스트들의 르네상스",
+  "summary_ko": "티나셰(Tinashe), 켈렐라(Kelela), 라빈 레네(Ravyn Lenae) 등 흑인 여성 아티스트들이 2026년 독창적인 앨범을 잇달아 발표하며 팝 음악의 지형을 재편했다. 이들은 기존 음악 산업이 흑인 여성에게 강요하던 장르적 규격과 인종적 편견을 해체하며, 스스로 음악적 주도권을 확보하는 새로운 팝스타의 모델을 제시했다.",
+  "lens": "장르의 경계를 넘어 자신의 서사를 직접 통제하는 흑인 여성 아티스트들이 팝의 규격을 해체하고 새로운 감각의 표준을 세운다.",
+  "why_now": "디지털 모노컬처 속에서 아티스트가 자신의 공적 이미지를 재구성하고, 산업적 관습에 저항하며 독자적인 미학을 구축하는 메타팝적 태도가 절실한 시점이기 때문이다.",
+  "mechanism": "일렉트로닉 기반의 클럽 사운드와 실험적인 프로덕션을 결합해, 기존의 R&B나 소울로 제한되던 흑인 여성 음악의 장르적 틀을 의도적으로 이탈한다.",
+  "sensory": "디지털 피로를 돌파하는 날카로운 신시사이저 질감과, 스타덤의 명암을 가감 없이 드러내는 건조하고 직설적인 보컬의 대비가 돋보인다.",
+  "transfer": "공간 연출 시, 정형화된 산업적 장식 대신 거친 산업 골조와 매끄러운 디지털 사운드를 병치하여 아티스트의 다층적인 정체성을 시각화하는 동선을 설계한다.",
+  "context": "티나셰는 2019년 독립 아티스트로 전향한 후 자신의 예술적 주도권을 되찾았으며, 켈렐라는 산업 유산 공간을 활용한 페스티벌에서 장르를 넘나드는 실험을 지속해왔다. 이들의 행보는 과거 RE:COLLECTION이 조명한 메타팝의 맥락 안에서 아티스트가 자신의 경력 궤적을 직접 해체하고 재구성하는 흐름과 맞닿아 있다.",
+  "findings": [
+   {
+    "text": "켈렐라는 2013년 믹스테이프 'Cut 4 Me'로 데뷔한 뒤 2023년 두 번째 정규 앨범 'Raven'을 발매했다.",
+    "s": 4,
+    "quote": "She made her debut in the music industry with the release of her 2013 mixtape Cut 4 Me. After a 5-year hiatus, Kelela released her second album, Raven, in February 2023."
+   },
+   {
+    "text": "티나셰의 여덟 번째 정규 앨범 'Popstar'는 그녀의 커리어 사상 처음으로 미국 빌보드 200 차트 톱 10에 진입했다.",
+    "s": 5,
+    "quote": "Her eighth studio album, Popstar, became her first to reach the top ten in the United States."
+   }
+  ],
+  "keywords": [
+   "메타팝",
+   "장르해체",
+   "아방팝",
+   "주체적서사"
+  ],
+  "evidence": "Black women released a wealth of new projects in 2026 that not only marked some of the year’s biggest music moments, but also reimagined the genre labels",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "동시대 팝 음악계의 인종적 편견과 장르적 한계를 아티스트의 실제 커리어와 연결하여 분석한 깊이 있는 비평이다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/music/article/71508/1/black-women-saved-pop-music-in-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=black-women-saved-pop-music-in-2026",
+  "original_title": "Black women saved pop music in 2026",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Kelela",
+    "Tinashe",
+    "Ravyn Lenae",
+    "RCA Records"
+   ],
+   "questions": [
+    "2026년 대중음악계에서 흑인 여성 아티스트들이 주도한 '팝 르네상스'의 구체적인 음악적 특징은 무엇인가?",
+    "음악 산업 내에서 흑인 여성 아티스트들이 겪는 인종적 편견과 성공을 위한 진입 장벽은 어떻게 구조화되어 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "The Future of Pop Music Is Approaching and Black Women Are Leading the Charge — Why Aren’t",
+     "url": "https://www.billboard.com/music/features/tinashe-ravyn-lenae-tyla-flo-black-pop-girl-renaissance-1236359009/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Kelela",
+     "url": "https://www.wikidata.org/wiki/Q17306137"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Tinashe",
+     "url": "https://www.wikidata.org/wiki/Q434745"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Kelela",
+     "url": "https://en.wikipedia.org/wiki/Kelela"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Tinashe",
+     "url": "https://en.wikipedia.org/wiki/Tinashe"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "토리노의 산업 유산을 무대로: C2C 페스티벌이 증명한 아방팝의 공명",
+     "url": "https://www.dazeddigital.com/music/article/71305/1/c2c-yung-lean-kelela-robyn-bladee-portraits?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-yung-lean-kelela-and-robyn-land-in-turin-for-c2c-festival"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "쥐 경주를 탈출한 팝스타, 티나셰가 완성한 앨범 팝스타의 기록",
+     "url": "https://www.anothermag.com/design-living/17581/tinashe-interview-popstar-20-questions?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=20-questions-with-tinashe"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "팝스타들이 자신의 이름을 가사로 분해하는 메타팝의 시대",
+     "url": "https://www.dazeddigital.com/music/article/71310/1/meta-pop-why-are-so-many-artists-singing-about-fame-tinashe-adela-charli-xcx?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=why-is-pop-so-meta-right-now"
+    }
+   ],
+   "used": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "chars": 5566
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia": {
+  "title_ko": "라켓 매거진의 밤, 테니스의 정형을 깨는 회화적 시선",
+  "summary_ko": "일러스트레이터 루카스 도라도가 미국 오픈 테니스 챔피언십 기간 운영된 '시포트 라켓 클럽'의 비주얼 아이덴티티를 구축했다. 그는 테니스의 전형적인 상징을 배제하고, 밤의 고요함과 내면의 성찰을 담은 회화적 언어로 공간과 디지털 디스플레이를 채웠다. 기존의 밝고 경쾌한 스포츠 이미지 대신, 깊은 어둠 속의 정적인 에너지를 시각화하는 데 집중했다.",
+  "lens": "스포츠의 역동성을 지우고 밤의 정적인 밀도를 회화로 치환해 공간의 분위기를 압도한다.",
+  "why_now": "디지털 화면의 매끄러운 속도감에 피로를 느끼는 관객에게, 밤이라는 시간적 배경을 빌려 멈춰진 순간의 사유를 제안한다.",
+  "mechanism": "밤의 색조를 활용한 일러스트를 디지털 스크린과 인쇄물에 배치하여, 공간 전체를 하나의 정적인 캔버스로 변환한다.",
+  "sensory": "어둠이 내린 테니스 코트의 서늘한 공기와 묵직한 고요함이 화면의 색채와 질감으로 전달된다.",
+  "transfer": "공간 연출 시 특정 시간대의 빛과 색감을 일러스트로 구현하여, 물리적 조명 없이도 공간의 시간성을 규정할 수 있다.",
+  "context": "루카스 도라도는 라켓 매거진과 협업해 라파엘 나달의 초상을 다룬 바 있으며, 이번 프로젝트에서는 건축적 환경을 밤의 정서로 재해석했다. 테니스라는 스포츠를 매개로 한 시각적 실험은 이전의 플립북 패키징 사례와 같이 스포츠의 서사를 새롭게 해체하는 맥락을 잇는다.",
+  "findings": [
+   {
+    "text": "라파엘 나달은 2025년 캐나다 오픈에서 우승한 빅토리아 음보코와 함께 라켓 매거진 커버의 주인공으로 등장했다.",
+    "s": 3,
+    "quote": "Mboko has won two WTA Tour singles titles, including a WTA 1000 event at the 2025 Canadian Open."
+   }
+  ],
+  "keywords": [
+   "나이트필링",
+   "회화적아이덴티티",
+   "스포츠시노그래피",
+   "공간브랜딩"
+  ],
+  "evidence": "What I’m chasing is something people online have started calling ‘the night feeling’, a mix of nostalgia, calm, introspection and a bit of melancholy.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "테니스의 전형성을 회화적 밤의 정서로 전환한 독창적인 비주얼 전략이 명확히 드러난다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia/",
+  "original_title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8300,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Lucas Dorado",
+    "Racquet Magazine",
+    "Victoria Mboko",
+    "Rafael Nadal",
+    "US Open"
+   ],
+   "questions": [
+    "루카스 도라도가 추구하는 '나이트 필링(night feeling)'이라는 예술적 개념은 그의 작품에서 어떻게 시각적으로 구현되는가?",
+    "라켓 매거진(Racquet Magazine)이 테니스라는 스포츠의 전통적인 이미지를 탈피하기 위해 루카스 도라도와 협업한 전략적 이유는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Lucas Dorado",
+     "url": "https://www.wikidata.org/wiki/Q88540632"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Cabo San Lucas",
+     "url": "https://en.wikipedia.org/wiki/Cabo%20San%20Lucas"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Victoria Mboko",
+     "url": "https://en.wikipedia.org/wiki/Victoria%20Mboko"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "60개의 병으로 분할한 4초의 랠리: 윔블던 결승전의 플립북 패키징",
+     "url": "https://www.itsnicethat.com/articles/studio-hono-temper-branding-project-261026"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고와너스 오픈 스튜디오: 공단 미로 속에 남긴 기록",
+     "url": "https://hyperallergic.com/gowanus-open-studios-turns-30/"
+    }
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "chars": 2175
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign": {
+  "title_ko": "불완전한 주방의 무질서를 축복하는 루어팍의 소셜 캠페인",
+  "summary_ko": "하우스 오브 오디티(House of Oddities)가 제작한 루어팍(Lurpak)의 '메이크 잇 유어스(Make It Yours)' 캠페인은 명절 요리의 완벽주의적 압박을 해체한다. 30초 분량의 히어로 필름과 소셜 시리즈를 통해 실수와 혼돈이 섞인 실제 요리 과정을 조명하며, 요리법의 유일한 정답 대신 개인의 취향과 실험을 독려한다.",
+  "lens": "완벽하게 연출된 이미지 대신, 요리 과정의 비정형적 사고와 무질서를 전면에 내세워 디지털 피로를 걷어낸다.",
+  "why_now": "고화질 스트리밍과 정제된 콘텐츠가 범람하는 시대에, 의도된 불완전함과 실제적인 거친 질감은 오히려 시청자에게 강력한 정서적 신뢰를 구축한다.",
+  "mechanism": "하이 플래시(high-flash) 사진 기법과 자연스러운 인물 연출을 통해 스튜디오의 조작된 미학을 걷어내고, 소셜 피드의 끊임없는 스크롤 환경에 최적화된 즉각적인 몰입감을 설계한다.",
+  "sensory": "번들거리는 버터의 물성, 엉망이 된 주방의 스케일, 그리고 실제 요리 과정에서 발생하는 소음과 긴박함이 날것의 시각적 질감으로 전달된다.",
+  "transfer": "콘티 작업 시, 완벽한 결과물보다 조리 도구의 흔적, 튀어 오른 소스, 당황하는 요리사의 표정 등 '실패한 과정'을 클로즈업 샷으로 배치하여 서사의 진정성을 확보한다.",
+  "context": "1901년 설립된 덴마크 버터 브랜드 루어팍은 악기 '루(lur)'를 형상화한 로고와 은색 패키지로 알려져 있다. 1980년대 아드만 애니메이션(Aardman Animations)이 제작한 광고 캠페인을 통해 독창적이고 해학적인 영상 유산을 구축해 왔으며, 이번 캠페인은 그 계보를 이어받아 소셜 미디어 시대의 관계 맺기 방식을 재해석한다.",
+  "findings": [
+   {
+    "text": "루어팍은 1901년 덴마크 낙농가 협동조합이 판매 증진을 위해 설립한 버터 브랜드이다.",
+    "s": 3,
+    "quote": "Lurpak came into existence in October 1901 after a cooperative of several Danish dairy farmers decided to create and register a common brand and mark for butter to increase sales."
+   },
+   {
+    "text": "아드만 애니메이션은 월리스와 그로밋 등 클레이 애니메이션 기법으로 유명한 영국 스튜디오이다.",
+    "s": 4,
+    "quote": "Aardman Animations Limited, known simply as Aardman, is a British animation studio and media company based in Bristol, England with its headquarters in Gas Ferry Road and its studios in Aztec West."
+   },
+   {
+    "text": "하우스 오브 오디티는 편집 분야 출신 인력들이 주축이 되어 기존 광고 제작의 관습을 타파하는 전략을 취한다.",
+    "s": 1,
+    "quote": "I originally worked in editorial – like the majority of the HOO team – which has been pretty useful. Not following the status quo means we’re free to break the rules."
+   }
+  ],
+  "keywords": [
+   "루어팍",
+   "하우스오브오디티",
+   "소셜캠페인",
+   "비정형미학",
+   "브랜딩"
+  ],
+  "evidence": "Designed as a social-first campaign that lives inside people’s endlessly scrolling feeds, Make It Yours invites audiences to take the pressure off themselves and revel in the happy accidents that make every kitchen different.",
+  "kind": "브랜드·캠페인",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "브랜드의 역사적 맥락과 소셜 미디어 시대의 시각 전략을 구체적으로 연결하여 실무적인 연출 아이디어를 제시한다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
+  "original_title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 8038,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Lurpak",
+    "House of Oddities",
+    "Aardman"
+   ],
+   "questions": [
+    "Lurpak의 과거 광고 캠페인들은 어떤 시각적 특징과 서사를 가지고 있었나요?",
+    "House of Oddities가 추구하는 크리에이티브 전략과 이번 'Make It Yours' 캠페인의 핵심 메시지는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "House of Oddities",
+     "url": "https://hoodares.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Lurpak",
+     "url": "https://www.wikidata.org/wiki/Q4117206"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Lurpak",
+     "url": "https://en.wikipedia.org/wiki/Lurpak"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Aardman Animations",
+     "url": "https://en.wikipedia.org/wiki/Aardman%20Animations"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아드만 애니메이션 50주년, BBC 아이덴티티로 재현한 영국의 풍경",
+     "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "창작의 의무감에서 벗어나기 위한 시간 설계",
+     "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-121026"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "대성당과 라이브 오케스트라로 확장되는 고전 애니메이션의 공간 연출",
+     "url": "https://www.creativeboom.com/news/film-is-breaking-out-of-its-box-and-this-cathedral-tour-is-showing-the-way/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "월리스와 그로밋, 바버와 다시 빚어낸 스톱모션의 온기",
+     "url": "https://www.stashmedia.tv/more-holiday-warmth-and-wit-from-wallace-gromit/"
+    }
+   ],
+   "used": [
+    1,
+    3,
+    4
+   ],
+   "chars": 4481
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/art-photography/article/71516/1/horniest-photos-of-2026-bob-carlos-clark-erotica-photography-nudes": {
+  "title_ko": "신체적 친밀함과 페티시즘: 2026년 에로틱 사진 10선",
+  "summary_ko": "디지털 피로와 가상 아바타가 지배하는 시대에 인간의 성적 욕망과 신체적 친밀함을 기록한 2026년 주요 사진 스토리 열 편을 조명한다. 밥 카를로스 클라크의 암암리 에로틱한 스튜디오 작업부터 도쿄의 페티시 나이트, 베를린의 파티 씬까지 아날로그 필름과 수동 인화를 통해 물질적 감각을 복원한다.",
+  "lens": "디지털 시대의 파편화된 소외감에 맞서 아날로그 필름과 거친 물성으로 날것의 신체적 접촉을 복원한다.",
+  "why_now": "가상 소통이 일상화된 시점에서 인간의 생물학적 욕망과 육체적 실존을 기록하는 사진 작업은 인공지능과 차별화되는 인간 고유의 감각을 증명한다.",
+  "mechanism": "아날로그 필름의 입자와 수동 암실 인화 과정을 통해 디지털 이미지의 매끈함을 거부하고 촉각적 질감을 극대화한다.",
+  "sensory": "흑백과 천연색을 오가는 필름의 입자감, 암실에서 손으로 빚어낸 인화지의 거친 표면, 그리고 도쿄와 베를린의 밤거리가 주는 날것의 열기.",
+  "transfer": "인간의 신체적 접촉을 포착할 때 매끄러운 디지털 렌즈 대신 16mm 필름의 입자와 거친 암실 인화 방식을 사용하여 현장감과 물질적 무게를 강조한다.",
+  "context": "런던 아틀라스 갤러리는 영국의 사진작가 밥 카를로스 클라크의 유산을 기념하며 그의 어둡고 에로틱한 스튜디오 작업을 선보였다. 영국-아일랜드 사진작가인 밥 카를로스 클라크는 데뷔 이후 신체와 기계 장치를 결합한 독창적인 에로틱 사진으로 주목받았다.",
+  "findings": [
+   {
+    "text": "Robert Carlos Clarke was a British-Irish photographer who made erotic images of women as well as documentary, portrait, and commercial photography.",
+    "s": 2,
+    "quote": "Robert Carlos Clarke (24 June 1950 – 25 March 2006) was a British-Irish photographer who made erotic images of women as well as documentary, portrait, and commercial photography."
+   },
+   {
+    "text": "Carlos Clarke produced six books during his career: The Illustrated Delta of Venus (1980), Obsession (1981), The Dark Summer (1985), White Heat (1990), Shooting Sex (2002), Love Dolls Never Die (2004), and one DVD, Too Many Nights (2006).",
+    "s": 2,
+    "quote": "Carlos Clarke produced six books during his career: The Illustrated Delta of Venus (1980), Obsession (1981), The Dark Summer (1985), White Heat (1990), Shooting Sex (2002), Love Dolls Never Die (2004), and one DVD, Too M"
+   }
+  ],
+  "keywords": [
+   "에로티시즘",
+   "아날로그필름",
+   "신체적친밀함",
+   "페티시즘",
+   "물성"
+  ],
+  "evidence": "Sexual urges are simply a part of what it means to be human – something worth celebrating in an era in which we’re feeling more disembodied than ever.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "여러 사진 프로젝트를 나열한 라운드업 기사이나 각 작업의 물성과 사회적 맥락이 선명하다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/art-photography/article/71516/1/horniest-photos-of-2026-bob-carlos-clark-erotica-photography-nudes?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-horniest-photos-stories-of-2026",
+  "original_title": "The horniest photos stories of 2026",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 6038,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-14 18:33",
+  "research": {
+   "entities": [
+    "Bob Carlos Clarke",
+    "Atlas Gallery",
+    "Department H",
+    "Bob Mizer Foundation",
+    "Lin Zhipeng"
+   ],
+   "questions": [
+    "2026년 사진 예술계에서 성적 담론을 다루는 방식이 과거의 에로티시즘 사진과 어떻게 차별화되는가?",
+    "디지털 시대의 소외감에 대한 반작용으로서 신체적 친밀함을 기록하는 사진 작업들이 갖는 사회적 의미는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Bob Carlos Clarke",
+     "url": "https://www.wikidata.org/wiki/Q887830"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Bob Carlos Clarke",
+     "url": "https://en.wikipedia.org/wiki/Bob%20Carlos%20Clarke"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Atlas (mythology)",
+     "url": "https://en.wikipedia.org/wiki/Atlas%20%28mythology%29"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간의 무게와 일상의 파편: 데이즈드가 포착한 8월의 사진 궤적",
+     "url": "https://www.dazeddigital.com/art-photography/article/70870/1/most-loved-photo-stories-from-august-2026-nick-haymes-bob-carlos-clarke?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-most-loved-photo-stories-from-august-2026"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    4
+   ],
+   "chars": 2307
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
