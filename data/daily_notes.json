@@ -5294,5 +5294,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-15 02:56"
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "headline": "지면 아래 숨긴 수조의 산호석과 손끝에 닿는 타일의 격자",
+  "editorial": "알 파히디 요새는 지표면을 비우고 지면 아래로 전시를 밀어 넣어 건축의 무게를 덜어낸다. 이처럼 기능의 핵심을 가시적인 영역 너머로 숨기거나 물리적 질감으로 치환하려는 시도가 잇따른다. 타일의 표면은 단순한 마감을 넘어 공간의 구조를 규정하고, 스마트 홈 장치는 조명과 동선 뒤로 완전히 은폐되어 공간의 본질을 보존한다. 눈에 보이는 화려함 대신 재료의 물성과 은밀한 동선으로 건축의 밀도를 채우는 일에 주목한다.",
+  "threads": [
+   {
+    "name": "건축의 무게를 덜어내는 방식",
+    "note": "건물의 물리적 존재감을 지우거나 은폐하여 공간의 기능을 극대화하는 전략이다.",
+    "items": [
+     {
+      "title": "알 파히디 요새, 지형과 시간을 잇는 지하의 투명한 기록",
+      "url": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration/"
+     },
+     {
+      "title": "보이지 않는 기술, 건축의 일부가 된 스마트 홈 장치들",
+      "url": "https://www.architecturaldigest.com/story/the-home-tech-ad100-designers-actually-specify"
+     }
+    ]
+   },
+   {
+    "name": "표면이 규정하는 물리적 질감",
+    "note": "타일과 같은 재료의 질감을 통해 공간에 실재감을 부여하고 심리적 온도를 결정한다.",
+    "items": [
+     {
+      "title": "욕실의 전면화, 타일로 빚어낸 총체적 예술 공간",
+      "url": "https://www.architecturaldigest.com/story/bathroom-tile-is-entering-a-bold-new-era"
+     },
+     {
+      "title": "색채의 심리학: 공간의 온도와 리듬을 바꾸는 5가지 컬러 팔레트",
+      "url": "https://www.architecturaldigest.com/story/the-color-palettes-5-ad100-designers-swear-by"
+     },
+     {
+      "title": "표면의 서사: 공간의 표정을 바꾸는 6가지 타일 컬렉션",
+      "url": "https://www.architecturaldigest.com/story/6-new-tile-collections-ad-pro-loves"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-16 00:30"
  }
 }
