@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15 02:52 KST",
+  "generated_at": "2026-12-15 12:34 KST",
   "period": "2026.12.08 - 2026.12.15",
-  "total_articles": 394,
+  "total_articles": 412,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 217
+      "count": 226
     },
     {
       "genre": "동시대 미술",
-      "count": 115
+      "count": 122
     },
     {
       "genre": "아방가르드 패션",
-      "count": 46
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "사진",
-      "count": 18,
+      "count": 19,
       "previous_count": 13,
       "trend": "rising",
       "items": [
+        {
+          "title": "디지털이 넘쳐나고 AI가 대두하는 시대에 '아날로그'는 필름으로 돌아가는 사진작가들을 따라갑니다.",
+          "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/analog-1.jpg",
+          "source_name": "This Is Colossal"
+        },
         {
           "title": "올해의 풍경 사진작가와 함께 지구상에서 가장 인상적인 지형을 둘러보세요",
           "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
@@ -44,12 +50,6 @@
           "url": "https://www.nowness.com/films/desk-distractions-sam-nicklin/",
           "image_url": "https://www.nowness.com/media/gsaih3d0/still-2026-12-09-092052_515.jpg",
           "source_name": "NOWNESS"
-        },
-        {
-          "title": "Photographer Elizaveta Porodina shoots Longchamp’s arthouse SS27 collection",
-          "url": "https://www.dazeddigital.com/fashion/article/71504/1/photographer-elizaveta-porodina-shoots-longchamp-arthouse-ss27-collection?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photographer-elizaveta-porodina-shoots-longchamp-s-arthouse-ss27-collection",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461300.jpg",
-          "source_name": "Dazed"
         }
       ]
     },
@@ -182,40 +182,43 @@
       ]
     },
     {
-      "keyword": "가구 디자인",
-      "count": 6,
-      "previous_count": 6,
+      "keyword": "박물관·전시",
+      "count": 31,
+      "previous_count": 31,
       "trend": "steady",
       "items": [
         {
-          "title": "Programa 소프트웨어를 사용하는 Dezeen Award 최종 후보 및 지역 우승 스튜디오 6곳",
-          "url": "https://www.dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/Programa_dezeen_2364_col_6-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "브루너 이노베이션 팩토리 / HENN",
-          "url": "https://www.archdaily.com/930899/brunner-innovation-factory-henn-architekten",
-          "image_url": "https://images.adsttc.com/media/images/5e02/64fd/3312/fd5a/4f00/00f9/large_jpg/1324_N122.jpg?1577215222",
+          "title": "지진 박물관 / 프라그멘토스",
+          "url": "https://www.archdaily.com/1190126/quake-museum-fragmentos",
+          "image_url": "https://images.adsttc.com/media/images/6b1b/02f3/1c13/4b00/01b8/9e20/large_jpg/Fragmentos_Quake_Museum__Francisco_Nogueira_013.jpg?1796932470",
           "source_name": "ArchDaily"
         },
         {
-          "title": "킹리빙은 소장 가치가 있는 가구를 디자인합니다.",
-          "url": "https://design-milk.com/king-living-designs-furniture-worth-keeping/",
-          "image_url": "https://design-milk.com/images/2026/11/1977-DK-PKG-B-1705-reduced-1280x900-1.jpg",
-          "source_name": "Design Milk"
+          "title": "구겐하임, 뉴욕 본관에 투자 아끼고 아부다비 신규 지점에 과감한 투자",
+          "url": "https://www.artforum.com/news/guggenheim-skimped-on-nyc-to-splurge-on-abu-dhabi-outpost-1234765840/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/07/Hero-Shot-4-Courtesy-of-Guggenheim-Abu-Dhabi.jpg?w=650",
+          "source_name": "Artforum"
         },
         {
-          "title": "2,000달러 미만의 가성비 좋은 소파 8선(2026)",
-          "url": "https://www.architecturaldigest.com/story/best-affordable-couch",
-          "image_url": "https://media.architecturaldigest.com/photos/6740ef91e06ebed16937df9d/master/pass/1012-AD-KAYN-08.jpg",
-          "source_name": "Architectural Digest"
+          "title": "'Make Room' 전시회, 런던의 \"청소년 노숙자 문제의 심각성과 현실\" 강조",
+          "url": "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/make-room-exhibition-london-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "VOLSEM - 브뤼셀의 한 가족 주택에 더해진 새로운 공간 / NOTAN OFFICE",
+          "url": "https://www.archdaily.com/1189720/volsem-a-new-layer-for-a-brussels-family-home-notan-office",
+          "image_url": "https://images.adsttc.com/media/images/6b11/91b7/1c13/4b00/01b8/780e/large_jpg/NO-VOLS-0118-_StijnBollaert-HR.jpg?1796313545",
+          "source_name": "ArchDaily"
         }
       ]
     }
   ],
   "notable_names": [
     "Guggenheim Abu Dhabi",
+    "Art Week",
+    "Canoa Arquitetura",
+    "AnOther Loves",
     "Architecture Gardera",
     "Mexico City",
     "Dezeen Showroom",
