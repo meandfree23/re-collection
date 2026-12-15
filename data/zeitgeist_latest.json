@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15 12:34 KST",
+  "generated_at": "2026-12-15 19:17 KST",
   "period": "2026.12.08 - 2026.12.15",
-  "total_articles": 412,
+  "total_articles": 437,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 226
+      "count": 240
     },
     {
       "genre": "동시대 미술",
-      "count": 122
+      "count": 130
     },
     {
       "genre": "아방가르드 패션",
-      "count": 48
+      "count": 51
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "사진",
-      "count": 19,
+      "count": 20,
       "previous_count": 13,
       "trend": "rising",
       "items": [
+        {
+          "title": "더파운틴",
+          "url": "https://www.nowness.com/films/the-fountain-edmund-fraser-liam-john-saul-nash/",
+          "image_url": "https://www.nowness.com/media/xrjemjtg/screenshot-2026-12-14-at-175723.png",
+          "source_name": "NOWNESS"
+        },
         {
           "title": "디지털이 넘쳐나고 AI가 대두하는 시대에 '아날로그'는 필름으로 돌아가는 사진작가들을 따라갑니다.",
           "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
@@ -44,12 +50,6 @@
           "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
           "image_url": "https://m.itsnicethat.com/original_images/meta_images-01.png?class=w1440",
           "source_name": "It's Nice That"
-        },
-        {
-          "title": "책상 주변의 방해 요소",
-          "url": "https://www.nowness.com/films/desk-distractions-sam-nicklin/",
-          "image_url": "https://www.nowness.com/media/gsaih3d0/still-2026-12-09-092052_515.jpg",
-          "source_name": "NOWNESS"
         }
       ]
     },
