@@ -618354,5 +618354,709 @@
   },
   "depth_raw": 5,
   "depth_v": 2
+ },
+ "archdaily.com/1029961/magarola-house-raul-sanchez-architects": {
+  "title_ko": "마가롤라 하우스: 경사 100% 지형에 띄운 콘크리트의 부유",
+  "summary_ko": "스페인 산트 쿠가트 델 발레스에 완공된 마가롤라 하우스는 100% 경사지의 슬레이트 암반을 굴착하지 않고 지형을 보존한다. 건축가 라울 산체스는 콘크리트 스크린을 구조적 지지대로 활용해 건물을 지면에서 띄워 올렸다. 자연스러운 지형의 윤곽을 훼손하지 않고 환경과 결합한 175㎡ 규모의 주거 공간이다.",
+  "lens": "지형을 깎아내지 않고 콘크리트 스크린으로 건물을 부유시켜, 척박한 암반 지대와 건축물이 물리적으로 충돌하지 않는 시노그래피를 완성했다.",
+  "why_now": "지형을 정복의 대상으로 보던 과거의 건축 문법에서 벗어나, 생태적 장소성을 훼손하지 않고 구조적 최소 개입으로 공존하는 태도가 유효하다.",
+  "mechanism": "수직의 콘크리트 스크린이 지면과 건물을 연결하는 유일한 접점이 되어, 경사면의 원형을 유지하면서도 건축물의 하중을 지탱하는 수평적 레이어를 구현한다.",
+  "sensory": "거친 슬레이트 암반의 질감과 매끄러운 콘크리트 면이 대비되며, 공중에 띄워진 건축물 아래로 흐르는 그림자와 지형의 깊이감이 시각적 긴장감을 만든다.",
+  "transfer": "경사지 촬영 시 카메라를 지면과 평행하게 유지하되, 하부 지지대인 콘크리트 스크린을 프레임 하단에 배치하여 건물이 떠 있는 부유감을 강조하는 샷을 설계하라.",
+  "context": "건축가 라울 산체스는 과거 바르셀로나의 유서 깊은 세탁부 주거지를 복원하며 지대 차이를 수직 채광 장치로 해결하는 등 지형과 기능의 서사를 재해석해왔다. 이번 작업은 험준한 자연 지형을 대상으로 구조적 개입을 최소화하는 방식으로 그의 공간 전략을 확장했다.",
+  "findings": [
+   {
+    "text": "라울 산체스는 바르셀로나의 빨래꾼 주거지를 복원하며 1.5미터의 지대 차이를 해결하기 위해 층별 동선을 재구성했다.",
+    "s": 6,
+    "quote": "1.5미터의 지대 차이를 해결하기 위해 층별 동선을 재구성하고, 건물 중앙에 원형 타공이 뚫린 코발트 블루 색상의 채광창을 설치해 반지하 공간까지 빛을 끌어들였다."
+   }
+  ],
+  "keywords": [
+   "지형 순응",
+   "구조적 최소 개입",
+   "콘크리트 스크린",
+   "라울 산체스"
+  ],
+  "evidence": "Situated on an extreme 100% slope, the house rises while respecting the terrain and preserving the natural profile, avoiding major excavations into the slate rock.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "경사지 건축의 구조적 해법을 구체적인 재료와 방식으로 설명하며, 건축가의 이전 작업과 연결된 맥락이 명확하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
+  "original_title": "Magarola House / Raúl Sánchez",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1487,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "Raúl Sánchez",
+    "Magarola House",
+    "BD Barcelona Design",
+    "Cassina",
+    "Santa and Cole"
+   ],
+   "questions": [
+    "경사도가 100%인 지형에서 건축물의 구조적 안정성을 확보하기 위해 어떤 공학적 접근을 사용했는가?",
+    "지형을 훼손하지 않고 자연스러운 경관을 유지하기 위해 적용된 건축적 설계 전략은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Raúl Sánchez",
+     "url": "https://www.wikidata.org/wiki/Q2463508"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Cassina (company)",
+     "url": "https://en.wikipedia.org/wiki/Cassina%20%28company%29"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Cole Hauser",
+     "url": "https://en.wikipedia.org/wiki/Cole%20Hauser"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "카사 카반 하야마: 직조의 문법으로 엮어낸 해안의 은신처",
+     "url": "https://www.wallpaper.com/travel/hotels/casa-caban-hayama-review"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "바르셀로나의 세탁부 주거지, 코발트 블루 채광창으로 노동의 시간을 잇다",
+     "url": "https://www.wallpaper.com/architecture/residential/washerwomens-house-raul-sanchez-barcelona-spain"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "바르셀로나 빨래터의 기억, 푸른 빛의 수직 통로로 재해석하다",
+     "url": "https://www.architecturaldigest.com/story/this-historic-home-is-built-around-a-spectacular-light-well-that-looks-like-a-connect-four-game"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "하늘의 질감을 지상으로 옮긴 플렉스젯의 판버러 전용 터미널",
+     "url": "https://www.wallpaper.com/transportation/flexjets-new-uk-hub-for-high-flyers-marks-a-welcome-design-departure"
+    }
+   ],
+   "used": [
+    5,
+    6
+   ],
+   "chars": 2264
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190204/curacavi-house-gitc-arquitectura": {
+  "title_ko": "쿠라카비 하우스: 반건조 지형 위로 띄운 기하학적 그늘",
+  "summary_ko": "칠레 쿠라카비에 위치한 249㎡ 규모의 주택으로, GITC 아키텍투라가 설계했다. 유기적인 주변 환경과 대비되는 명확한 기하학적 형태를 취하며, 지면과 분리된 가벼운 구조를 통해 대지와의 접촉을 최소화했다. 반건조 기후 특성에 맞춰 그늘을 적극적으로 활용해 거주자의 쾌적함을 확보한다.",
+  "lens": "지형의 유기적 굴곡 위에 인위적인 기하학적 질서를 얹어, 자연과 건축 사이의 긴장감을 명확한 물리적 거리로 치환한다.",
+  "why_now": "기후 위기 시대에 대지를 훼손하지 않고 부유하는 듯한 건축 방식은 환경에 대한 책임 있는 태도를 보여주는 중요한 지표가 된다.",
+  "mechanism": "지면에서 건물을 띄우는 필로티 구조를 통해 지표면의 열기를 차단하고, 깊은 처마와 그늘을 형성해 반건조 기후의 직사광선을 제어한다.",
+  "sensory": "산화된 대지 위로 떠 있는 건물의 가벼운 무게감과, 칠레의 강렬한 햇빛이 만들어내는 날카롭고 깊은 그림자의 대비가 두드러진다.",
+  "transfer": "공간 연출 시 지면과 닿는 부분을 최소화하는 부유형 구조를 도입해 경량감을 극대화하고, 조명 설계 시 인위적인 빛보다 구조물이 만드는 그림자의 깊이를 활용한다.",
+  "context": "GITC 아키텍투라는 칠레를 기반으로 활동하며 기하학적 정밀함과 환경에 대한 최소한의 개입을 주요 설계 원칙으로 삼는다.",
+  "findings": [],
+  "keywords": [
+   "기하학적 건축",
+   "필로티 구조",
+   "반건조 기후",
+   "지형 순응"
+  ],
+  "evidence": "A clear geometry establishes identity and orientation in an environment characterized by organic forms. Likewise, lightness fosters a responsible sense of respect for the surroundings",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "건축적 의도와 기후 대응 방식은 명확하나, 구조적 상세나 재료의 물성에 대한 구체적인 정보가 부족하여 3점을 부여한다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190204/curacavi-house-gitc-arquitectura",
+  "original_title": "Curacaví House / GITC arquitectura",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 963,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "GITC arquitectura",
+    "Nicolas Saieh"
+   ],
+   "questions": [
+    "GITC arquitectura는 어떤 디자인 철학을 가진 건축 스튜디오인가요?",
+    "칠레 쿠라카비 지역의 반건조 기후 특성이 이 주택의 설계에 어떻게 반영되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Baxter, GITC Puerta de Hierro (2026)",
+     "url": "https://openalex.org/W7242032281"
+    }
+   ],
+   "used": [],
+   "chars": 1100
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190255/heinemann-house-fgmf": {
+  "title_ko": "상파울루의 좁은 대지를 가로지르는 선형 정원의 확장, 하이네만 하우스",
+  "summary_ko": "브라질 상파울루에 위치한 285제곱미터 규모의 하이네만 하우스는 280제곱미터의 협소한 대지를 효율적으로 활용한 주거 프로젝트다. 건축가 그룹 에프지엠에프(FGMF)는 건물을 대지 왼쪽 벽면에 붙여 배치하고, 오른쪽에 긴 선형 정원을 조성해 외부와 내부 공간의 경계를 지웠다.",
+  "lens": "좁은 대지의 측면을 정원으로 비워내어, 시각적 깊이와 물리적 개방감을 동시에 확보하는 영리한 배치 전략이다.",
+  "why_now": "도시 밀도가 높아짐에 따라 건물의 외벽을 활용해 내부 공간의 체감 면적을 극대화하는 설계 방식이 중요해지고 있다.",
+  "mechanism": "건물을 대지 좌측 경계면에 밀착시켜 배치하고 우측에 긴 선형 정원을 배치해, 거주자가 진입로에서 후면의 소셜 공간까지 자연스럽게 이어지는 동선을 구축했다.",
+  "sensory": "벽면을 따라 길게 뻗은 정원의 녹색 식생이 실내의 투명한 창을 통해 확장되며, 좁은 대지라는 감각적 한계를 정원의 깊이로 돌파한다.",
+  "transfer": "좁은 공간을 촬영할 때 인물이나 오브제를 한쪽 벽면으로 밀착시키고, 반대편에 깊이 있는 배경을 배치해 공간의 개방감을 연출하는 샷에 적용 가능하다.",
+  "context": "에프지엠에프는 브라질 상파울루를 거점으로 활동하며 도시 주거의 밀도 문제를 건축적 해법으로 풀어내는 작업을 지속하고 있다. 이번 프로젝트는 협소한 대지의 한계를 정원이라는 생태적 장치로 번역한 사례다.",
+  "findings": [
+   {
+    "text": "하이네만 하우스는 상파울루의 좁고 긴 직사각형 부지를 완전히 활용하여 설계되었다.",
+    "s": 1,
+    "quote": "该项目位于圣保罗一个绿意盎然的街区，其狭长的矩形基地得到了充分的利用。"
+   },
+   {
+    "text": "건물을 대지 왼쪽으로 집중 배치하여 오른쪽 공간을 선형 정원으로 확보했다.",
+    "s": 1,
+    "quote": "我们将建筑集中在基地左侧，与邻近建筑相连，从而将右侧释放出来，形成一个线性花园"
+   }
+  ],
+  "keywords": [
+   "협소주택",
+   "선형정원",
+   "상파울루건축",
+   "공간배치"
+  ],
+  "evidence": "An open house integrated with the garden, featuring fluid and generous spaces.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "좁은 대지에서의 공간 효율적 배치라는 명확한 전략이 있으나, 재료나 디테일 측면의 정보가 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190255/heinemann-house-fgmf",
+  "original_title": "Heinemann House / FGMF",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1297,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "FGMF",
+    "Fernando Forte",
+    "Lourenço Gimenes",
+    "Rodrigo Marcondes Ferraz",
+    "Heinemann House"
+   ],
+   "questions": [
+    "280제곱미터의 좁은 대지에서 개방감을 확보하기 위해 FGMF가 사용한 건축적 전략은 무엇인가?",
+    "상파울루의 주거 환경에서 측면 정원을 활용한 배치가 거주자의 생활 방식에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Heinemann 住宅 / FGMF",
+     "url": "https://www.archdaily.cn/1190257/heinemann-zhu-zhai-fgmf?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Fernando Fortes",
+     "url": "https://www.wikidata.org/wiki/Q10281354"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 496
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing": {
+  "title_ko": "토요타 가주 레이싱: AI와 전통 VFX로 구현한 모터스포츠의 한계 돌파",
+  "summary_ko": "올레 페터스(Ole Peters) 감독이 연출하고 사치 앤 사치(Saatchi & Saatchi) 호주가 기획한 토요타 가주 레이싱(Toyota GAZOO Racing) 캠페인은 속도와 힘이라는 기존 자동차 광고의 문법에서 벗어난다. 더 가드닝 클럽(The Gardening Club)은 AI와 전통 VFX를 결합한 하이브리드 워크플로우를 통해 모터스포츠의 철학인 '한계에 대한 도전'을 시각화했다.",
+  "lens": "자동차 광고의 익숙한 속도감 대신, 기술적 결함과 한계를 노출하며 '더 나은 방법'을 찾는 모터스포츠의 집요한 과정을 시각적 서사로 치환했다.",
+  "why_now": "디지털 피로도가 높은 자동차 광고 시장에서, AI를 단순 자동화 도구가 아닌 감독의 비전을 확장하는 하이브리드 제작 공정으로 활용하는 사례가 늘고 있다.",
+  "mechanism": "더 가드닝 클럽은 AI를 프로젝트의 10%에서 90%까지 유연하게 배치하는 생성적 워크플로우를 구축한다. 전통적인 VFX 제작 방식에 AI를 부분적으로 통합해, 감독의 의도에 따라 시각적 밀도를 정교하게 제어한다.",
+  "sensory": "매끄러운 금속 광택 대신 거칠고 투박한 질감을 강조하며, 극한의 주행 환경에서 발생하는 기계적 마모와 파편의 물리적 무게감을 화면에 투영한다.",
+  "transfer": "광고 콘티 작성 시, 매끄러운 3D 렌더링 대신 AI를 활용해 질감의 불완전성을 의도적으로 생성하고, 이를 실제 촬영된 레이싱 푸티지와 섞어 현장감을 극대화한다.",
+  "context": "토요타 가주 레이싱은 2007년 설립된 토요타의 모터스포츠 부문으로, '도로가 사람을 만들고 사람이 차를 만든다'는 철학을 바탕으로 기술을 개발한다. 더 가드닝 클럽은 스위트숍(The Sweetshop)의 자매 회사로, 감독 중심의 제작 철학을 고수하며 생성적 워크플로우를 도입해 전통적인 포스트 프로덕션의 경계를 확장한다.",
+  "findings": [
+   {
+    "text": "더 가드닝 클럽은 AI를 프로젝트의 비중과 필요에 따라 10%에서 90%까지 유연하게 사용하는 생성적 제작 방식을 취한다.",
+    "s": 1,
+    "quote": "We design the best workflow for each project — which might be 10% AI or 90% AI, depending on the brief."
+   },
+   {
+    "text": "토요타 가주 레이싱은 2007년에 설립된 토요타의 모터스포츠 및 성능 부문이다.",
+    "s": 3,
+    "quote": "Toyota Gazoo Racing (토요타 가주 레이싱). motorsport/performance division of the Japanese automaker Toyota. Year/Founded: 2007."
+   },
+   {
+    "text": "토요타 가주 레이싱의 모터스포츠 활동은 단순한 엔터테인먼트를 넘어 극한 조건에서 차량 성능을 시험하고 혁신을 발견하는 필수적인 과정이다.",
+    "s": 7,
+    "quote": "car racing is not merely a form of entertainment but an essential means to test vehicle performance under extreme conditions while simultaneously discovering new innovations"
+   }
+  ],
+  "keywords": [
+   "모터스포츠",
+   "하이브리드 워크플로우",
+   "생성적 제작",
+   "가주 레이싱",
+   "VFX"
+  ],
+  "evidence": "Moving beyond the performance vehicle category’s familiar focus on speed and power, the new campaign brings GAZOO Racing’s motorsport mindset to life",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "자동차 광고의 전형적인 문법을 탈피한 기획 의도와 AI를 활용한 구체적인 하이브리드 제작 공정이 명확하게 제시됨.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
+  "original_title": "Ole Peters & The Gardening Club Go Gonzo for GAZOO",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2575,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "Toyota GAZOO Racing",
+    "The Sweetshop",
+    "Saatchi & Saatchi",
+    "Ole Peters",
+    "The Gardening Club"
+   ],
+   "questions": [
+    "Toyota GAZOO Racing의 브랜드 철학인 '더 나은 방법(better way)'이 이번 광고 캠페인의 시각적 연출에 어떻게 반영되었는가?",
+    "The Gardening Club이 이번 프로젝트에서 AI와 CG/VFX 기술을 결합하여 기존 자동차 광고와 차별화한 지점은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "HOME | The Gardening.Club",
+     "url": "https://www.thegardening.club/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "GAZOO Racing",
+     "url": "https://toyotagazooracing.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Toyota Gazoo Racing",
+     "url": "https://www.wikidata.org/wiki/Q22956043"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "The Sweetshops of Kolkata",
+     "url": "https://www.wikidata.org/wiki/Q56553599"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Toyota Gazoo Racing",
+     "url": "https://en.wikipedia.org/wiki/Toyota%20Gazoo%20Racing"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Saatchi & Saatchi",
+     "url": "https://en.wikipedia.org/wiki/Saatchi%20%26%20Saatchi"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Elemen Sinematografi Dalam Iklan Toyota Gazoo Racing Versi Wild Moment (2025)",
+     "url": "https://doi.org/10.32664/mavis.v7i02.1481"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "chars": 4940
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "elephant.art/bianca-censori-second-skin": {
+  "title_ko": "비앙카 센소리: 10피트 애니마트로닉스가 설계한 가두어둔 신성",
+  "summary_ko": "건축가이자 예술가 비앙카 센소리는 뉴욕 바워리의 옛 은행 홀에서 7부작 연작 '바이오 팝(BIO POP)'의 두 번째 설치물인 10피트 높이의 애니마트로닉스 자화상을 선보인다. 관객은 양털 러그와 마이크 앞에 무릎을 꿇고 기계화된 자아와 대면하며, 가사 노동과 신체 구속이 결합된 현대적 우상의 실체를 마주한다.",
+  "lens": "가사 노동을 신성한 의례로 치환한 애니마트로닉스 조각을 통해, 관객을 무릎 꿇게 함으로써 이미지의 소유권과 통제력을 역설적으로 증명한다.",
+  "why_now": "디지털 보정된 이미지와 실재 사이의 간극이 사라진 시대, 예술가가 자신의 신체를 기계적 우상으로 박제하여 이미지의 작가성을 직접 점유하는 전략을 제시한다.",
+  "mechanism": "스콜피온 자세와 스핑크스 자세를 반복하는 기계적 움직임과 웅장한 아치형 건축 공간의 결합이 관객에게 복종의 심리적 압박을 가한다. 입은 움직이지 않으나 음성이 흘러나오는 장치는 고대 석상의 신비주의를 재현하여 관객의 경외심을 유도한다.",
+  "sensory": "차가운 대리석 홀의 울림, 기계의 낮은 구동음, 그리고 인조 양털 러그의 촉감이 대비를 이룬다. 완벽하게 정돈된 페이지보이 헤어스타일과 립글로스의 질감은 생명체와 인형 사이의 기묘한 불쾌감을 극대화한다.",
+  "transfer": "공간 연출 시 바닥 높이를 낮추거나 관객이 고개를 숙여야만 피사체를 정면으로 볼 수 있는 시선 설계를 도입한다. 영상 콘티에서는 피사체의 입술은 고정하되 내레이션이 흐르는 기법을 사용하여 권위적인 화자의 이미지를 구축한다.",
+  "context": "비앙카 센소리의 '바이오 팝' 시리즈는 가사 노동의 공간인 부엌을 제단으로, 가구를 신체 구속 장치로 재해석하여 국내적 영역이 어떻게 개인의 정체성을 규정하는지 탐구한다. 이는 작가가 이전부터 지속해 온 신체와 사물, 그리고 그 사이의 구속 관계에 대한 연작의 일환이다.",
+  "findings": [
+   {
+    "text": "비앙카 센소리의 바이오 팝 연작은 부엌을 기점으로 가사 노동과 의례가 결합된 신체 구속의 언어를 탐구한다.",
+    "s": 1,
+    "quote": "The kitchen becomes an alter, the cake a symbolic relic, and the furniture the first shrine in a cycle that will expand into reliquaries, confessions, sacrifices, and rebirth"
+   },
+   {
+    "text": "센소리는 2022년 12월 칸예 웨스트와 결혼한 호주 출신의 건축가이자 퍼포먼스 아티스트이다.",
+    "s": 3,
+    "quote": "Bianca Censori (born 5 January 1995) is an Australian performance artist, known for her relationship with American rapper Kanye West, whom she married in a private ceremony in December 2022."
+   }
+  ],
+  "keywords": [
+   "애니마트로닉스",
+   "바이오팝",
+   "가사노동",
+   "신체구속",
+   "이미지권력"
+  ],
+  "evidence": "I stage confinement so you recognize your own. The cruelty is the mirror, not the voice behind it.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "전시의 물리적 공간과 기계적 메커니즘, 작가의 철학적 의도가 구체적으로 연결되어 창작자의 실무적 적용점이 명확하다.",
+  "v": 3,
+  "url": "https://elephant.art/bianca-censori-second-skin/",
+  "original_title": "Bianca Censori: Second Skin",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 7022,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "Bianca Censori",
+    "BIO POP",
+    "Elephant"
+   ],
+   "questions": [
+    "비앙카 센소리의 BIO POP 시리즈가 탐구하는 예술적 주제와 기계적 자아의 의미는 무엇인가?",
+    "이 전시가 관객에게 '무릎을 꿇게' 함으로써 전달하고자 하는 현대 사회의 이미지와 권력에 대한 메시지는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "The Bio Pop Cycle",
+     "url": "https://biancacensori.com/pages/work/bio-pop-cycle"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Bianca Censori",
+     "url": "https://www.wikidata.org/wiki/Q121878254"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Bianca Censori",
+     "url": "https://en.wikipedia.org/wiki/Bianca%20Censori"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "미국 전역의 쇠락한 성인용품점에서 길어 올린 아카이브의 시학",
+     "url": "https://elephant.art/a-wildflower-grows-in-an-adult-store/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지형에 순응하는 부유하는 텐트, 잠비아 카푸에 강변의 새로운 사파리",
+     "url": "https://www.wallpaper.com/travel/hotels/anantara-tented-camp-kafue-river-zambia-review"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지니 유: 모델링의 얼굴로 회화의 시간을 사다",
+     "url": "https://elephant.art/crying-with-jeanie-yoo/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "소체와 기네스 길러의 대담: 통제를 거부하고 신비와 우연을 수집하는 법",
+     "url": "https://elephant.art/surrendering-to-sotce/"
+    },
+    {
+     "n": 8,
+     "type": "학술·비평",
+     "title": "Interventi censori nell’Anthologia Planudea (2021)",
+     "url": "https://doi.org/10.1515/bz-2021-0056"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 4109
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/best-trinket-dishes": {
+  "title_ko": "일상의 파편을 담는 그릇, 공간의 서사를 완성하는 8가지 오브제",
+  "summary_ko": "아키텍처럴 다이제스트(Architectural Digest)가 일상의 소지품을 정돈하며 공간의 마침표가 될 트링킷 디쉬 8종을 선정했다. 콤플리트웍스(CompletedWorks)의 구겨진 종이 형상부터 이스트 포크(East Fork)의 벌집 대리석까지, 각 오브제는 고유한 물성과 서사를 통해 평범한 표면을 입체적으로 전환한다.",
+  "lens": "작은 그릇은 공간의 밀도를 결정하는 최후의 디테일로, 사물의 질감과 비정형의 형태를 통해 일상적 동선에 물리적 무게를 더한다.",
+  "why_now": "디지털로 정제된 매끈한 환경이 범람하는 시대, 손끝에 닿는 사물의 거친 질감과 서사가 담긴 비정형 오브제는 공간의 온도를 조절하는 핵심 변수다.",
+  "mechanism": "손으로 빚은 도자기의 불균일한 유약, 산화된 금속의 표면, 석재의 천연 결을 활용해 시각적 모호함과 촉각적 깊이를 생성한다.",
+  "sensory": "차가운 금속의 무게감, 유리의 투명한 꽃무늬, 대리석의 미세한 구멍과 줄무늬가 만드는 거친 촉감이 손끝에 고스란히 전달된다.",
+  "transfer": "공간 연출 시 매끈한 테이블 위에 의도적으로 비정형의 트레이를 배치하여, 정제된 면과 거친 물성의 대비를 통해 공간의 시각적 긴장감을 조절한다.",
+  "context": "콤플리트웍스는 주얼리에서 가구로 영역을 확장하며 리사이클 소재와 비정형 조형물을 통해 아날로그적 경험을 설계한다. 이스트 포크와 앤트로폴로지는 각각 석기의 물리적 깊이와 일상적 서사를 결합하여 공간에 고유한 층위를 더하는 작업을 지속해왔다.",
+  "findings": [
+   {
+    "text": "콤플리트웍스의 브라스 디쉬는 찢기고 구겨진 일기장 페이지에서 형태적 영감을 받았다.",
+    "s": 1,
+    "quote": "Dear Diary: today’s entry was ripped up, crunched up into a ball and thrown onto the floor where it was left to slowly uncrumple."
+   },
+   {
+    "text": "이스트 포크의 테오 캐치올은 인도 라자스탄의 장인들이 벌집 대리석을 손으로 직접 깎아 제작한다.",
+    "s": 2,
+    "quote": "Each piece is one-of-a-kind, shaped by hand from natural stone by skilled artisans in Rajasthan, India."
+   },
+   {
+    "text": "이보 엔젤의 링 플레이트는 토스카나와 움브리아 지역의 세라믹 장인들이 수작업으로 완성한다.",
+    "s": 3,
+    "quote": "For that special somebody that loves to surround themselves with beautiful things made with heart and soul by the top ceramic artisans in Tuscany and Umbria."
+   }
+  ],
+  "keywords": [
+   "트링킷 디쉬",
+   "오브제",
+   "물성",
+   "공간 스타일링"
+  ],
+  "evidence": "A trinket dish is a finishing touch that can subtly elevate a space’s design.",
+  "kind": "제품·오브제",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "일상적 소품을 공간의 서사를 완성하는 오브제로 재정의하고, 각 제품의 물성과 제작 맥락을 구체적으로 분석했다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/best-trinket-dishes",
+  "original_title": "8 Best Trinket Dishes That Double as Decor, Vetted by AD (2026)",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 5150,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "CompletedWorks",
+    "Anthropologie",
+    "East Fork",
+    "CB2"
+   ],
+   "questions": [
+    "트링킷 디쉬(trinket dish)를 활용한 인테리어 스타일링의 핵심 요소는 무엇인가요?",
+    "밀레피오리(Millefiori) 기법은 유리 공예에서 어떤 특징을 가지며, 현대 디자인 제품에 어떻게 적용되나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Crumpled - Dish in Brushed Brass",
+     "url": "https://cna.st/p/5HJzsPvR3PTqsNDCdBQRd7bDaj5fQDyQXMegemdKm8e6SsnhBAJVADcWxoEdjc3kc1YaU6WJ3QiuAkvkgMUDPz8rmbH1F64YBvEZeB3NCutvXb9RsPNtahwFNWcni56MW8Gq21XM2SdCQ3V8D4WuSg1S4qhNTSh9J7FumpyxHtUFuWYDeDfAuGQFRF6AfAshBrbTydqPPyoGSehd7P2gtuUHkZj8JWVc6Wf8oc6ZRv2By4CdLhjt46hWXf3J3Fydakb816g4wsUy7gRrXuNQGBBFq9EUm42U42V3sDhLjJenKMksn4163z51FGoBeH4J9JehMa57kaCxxiNM3hh7j32WyXvBJddAH6za5VTc2E2ToU6QhHt2HkbqCMMxpwSiQz6DQrkM45g4nU4aUJDtZ6rHbTDXUJWgDWWsriiRLTLhTv6SXN4ZmhFGWwaFoTLRCxRenVN"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Teo Catch-All - Default Title",
+     "url": "https://cna.st/p/QPMvWKG1iXb9gSX3wuMN7eWuMzYfuiTUa6LaMQtxRYsLBszjU7bru6ibMBqVbbD2BVoJNbu5KF4N2ZpVBHguxxfpkp2tDgYzJiFB2qpXpE7DvRjmcBkvAZaGEXKnQoo6Qp5WyvJZPvkWPdVHfXAbvDfietmuBrUJRge1ddreJ7mx6R3QAXzNZXTCFpP22geZ1GrYmayZFdTqV22LYGYMYwqkijxyBTbQCiJb1iP2Pre6iAozvxZUwYggu5Sy21oC8Y67y8pMZR1fpm2pAss62iTZjgqVKuWo6TvWJvQpSFTM1Som8Cy2PAgaBrg8zyjtCuRbEPHyQp3cm8j6UkEG1EXic8DM61mjWp4GrvbxAWiXm2xUTeGMpVMZFJt9NGUVKqTgEaSQbq3PJCfPsrY6LerxwdAQ7KCd6U1rgcEwn7L7kU"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "The Ring Flower Plate – Handcrafted Italian Ceramic Ring Dish | Ivo Angel",
+     "url": "https://cna.st/p/4GP5W8kUDRgsR8vmA5G8qhEsnsWZhGUhrNMAijMJgf5M69MK9cHpyg44ZtrM3RmMMrpPnjGwRDQCvZJg6jGZpQbx6fHWdfzhjgRRtso85h2xqFCkBTVitsfbLKg2rzmRenqudWUuAdE8uf5d69QEPc3LJJcPymE4zcuCX992YwoBpJCRXS4Vqdi7qiBxoQxZJgzbTif87TU9a7nrJZBJpUcvsPzpAcVj1bRYZC2qS5HpFZPfb8WVRLx2ZTBVe16UKhK8ALrC2fQTmMii4ZyuvUa6Xh2Jp9WS2TkQGggarDNPeHuVw4VGJoxg2nAsw159EYxKyjKwMz3KUmQZpcaUNd6JAMMbDQEsscxx3AApvykm69y4xaWLAn9P2tGiLCs8hxNMJBsWuU7pC7qDyBGvuVoXk4"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Anthropologie",
+     "url": "https://www.wikidata.org/wiki/Q4773903"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Anthropologie",
+     "url": "https://en.wikipedia.org/wiki/Anthropologie"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "CB 매스",
+     "url": "https://ko.wikipedia.org/wiki/CB%20%EB%A7%A4%EC%8A%A4"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "존 바티스트와 술레이카 자우아드의 튀니지아나: 기억을 가구로 번역하는 방식",
+     "url": "https://www.architecturaldigest.com/story/jon-batiste-and-suleika-jaouad-anthropologie-collection"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "불완전한 질감의 미학: 식탁 위로 옮겨온 석기 식기의 시간",
+     "url": "https://www.architecturaldigest.com/story/best-stoneware-brands"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 칠턴 스트리트, 콤플리트웍스의 조각적 위트와 흐릿한 풍경",
+     "url": "https://www.wallpaper.com/design-interiors/completedworks-london-flagship-store"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "작은 금속이 공간의 표정을 바꾼다, 앤티크 하드웨어 브랜드",
+     "url": "https://www.architecturaldigest.com/story/best-hardware-brands-interior-monologue"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10
+   ],
+   "chars": 7528
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration": {
+  "title_ko": "역사적 석조 교회와 기계적 운동의 조우, 스파이의 키네틱 조각",
+  "summary_ko": "스페인 작가 스파이(SpY)가 프랑스 페이 드 발루아 지역의 노트르담 드 라 나티비테 교회 옆에 키네틱 조각 '이터레이션(ITERATION)'을 설치했다. 단일 기하학적 요소를 반복하고 회전시키는 기계적 움직임으로, 정적인 석조 건축물과 시각적 대비를 이룬다. 이 작품은 역사적 장소에 현대 미술을 통합하는 '모뉴멘탈 발루아(Monumental Valois)' 프로그램의 일환이다.",
+  "lens": "고정된 석조의 질량감에 기계적 회전이라는 시간성을 덧입혀, 역사적 건축물을 배경으로 한 시각적 불협화음을 창조한다.",
+  "why_now": "디지털 데이터가 공간의 맥락을 압도하는 시대에, 물리적 기계 장치를 통해 장소의 고유한 정적 시간을 변주하는 태도가 필요하다.",
+  "mechanism": "단일 기하학적 요소를 반복 회전시켜 형태를 끊임없이 중첩하고 분리한다. 관람객의 이동 경로에 따라 교회 파사드와 조각 사이의 공간적 관계가 매 순간 재구성된다.",
+  "sensory": "교회의 거친 석조 질감과 조각의 반복적인 금속성 기계 회전이 만드는 극명한 대비가 현장의 공기를 긴장시킨다.",
+  "transfer": "역사적 건축물 촬영 시, 정적인 파사드 앞에 기계적인 반복 운동을 하는 오브제를 배치해 샷의 깊이감과 시간적 층위를 즉각적으로 생성할 수 있다.",
+  "context": "이 작품이 포함된 모뉴멘탈 발루아 프로그램은 이우환, 다니엘 뷔렌, 솔 르윗, 켄고 쿠마 등 현대 미술과 건축의 거장들과 함께 역사적 공간을 재해석한다. 스파이는 이전에도 공공 공간에서 기하학적 형태를 활용해 도시의 정적인 맥락을 비트는 작업을 지속해 왔다.",
+  "findings": [
+   {
+    "text": "스파이는 도시 예술에서 공공 예술로의 진화 과정에서 가장 독창적인 기여를 하는 작가 중 한 명이다.",
+    "s": 1,
+    "quote": "The contextual art projects of Spanish artist SpY are among the most original and talked-about contributions in the evolution from urban art to public art."
+   },
+   {
+    "text": "이우환은 모노하 운동의 주요 이론가로서 재료와 관람객의 경험적 참여를 강조하는 작업을 해왔다.",
+    "s": 6,
+    "quote": "Lee Ufan is a South Korean minimalist painter, sculptor, and academic, known for innovative bodies of work emphasizing process, materials, and the experiential engagement of viewer and site"
+   }
+  ],
+  "keywords": [
+   "키네틱 아트",
+   "공공 예술",
+   "장소 특정적 미술",
+   "기계적 조형"
+  ],
+  "evidence": "ITERATION by SpY is a kinetic sculpture built from the repetition and rotation of a single geometric element.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "역사적 장소와 현대적 키네틱 조각의 대비를 구체적인 기법과 맥락으로 설명하고 있어 실무적 적용 가능성이 높다.",
+  "v": 3,
+  "url": "https://www.designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration/",
+  "original_title": "SpY’s permanent kinetic sculpture contrasts rotating geometry with historic stone church in france",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4640,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-16 11:57",
+  "research": {
+   "entities": [
+    "SpY",
+    "Lee Ufan",
+    "Daniel Buren",
+    "Sol LeWitt",
+    "Kengo Kuma"
+   ],
+   "questions": [
+    "Monumental Valois 프로그램은 역사적 건축물과 현대 미술을 어떻게 결합하고 있나요?",
+    "키네틱 조각 ITERATION이 고전적인 석조 교회 건축과 시각적으로 어떤 대비를 이루나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Urban and Public art",
+     "url": "https://spy-urbanart.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Artworks - SpY",
+     "url": "https://spy-urbanart.com/artworks/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "spy",
+     "url": "https://www.wikidata.org/wiki/Q9352089"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Lee Ufan",
+     "url": "https://www.wikidata.org/wiki/Q399775"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Espionage",
+     "url": "https://en.wikipedia.org/wiki/Espionage"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Lee Ufan",
+     "url": "https://en.wikipedia.org/wiki/Lee%20Ufan"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고요 쿠오의 유언, 베네치아를 감싸는 낮은 음조의 인류학",
+     "url": "https://elephant.art/lessons-in-minor-keys/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "수제 벽돌의 피라미드, 코펜하겐 수변을 재정의한 카이 수문화 센터",
+     "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "페이퍼 아일랜드의 수제 벽돌 탑, 켄고 쿠마가 빚은 카이 수문화 센터",
+     "url": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코펜하겐 페이퍼 아일랜드에 솟은 30만 장의 벽돌, 카이 수문화 센터",
+     "url": "https://www.archdaily.com/1187649/kengo-kuma-and-associates-water-culture-house-to-open-in-copenhagen-on-december-5-2026"
+    }
+   ],
+   "used": [
+    1,
+    6
+   ],
+   "chars": 4710
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
