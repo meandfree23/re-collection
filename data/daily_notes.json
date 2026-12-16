@@ -5337,5 +5337,66 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-16 00:30"
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "headline": "녹슨 산업의 뼈대와 침실의 비트, 옛 폐허의 찰나적 욕망",
+  "editorial": "철거 대신 기존 건물의 골조를 묻고 산업 유산을 마드리드의 주거로 들여오는 태도는 매끄러운 연출을 걷어낸 실재적 작업실을 향한다. 감정적 부유물을 안무와 사운드로 치환하는 창작자들은 인공적 재현 대신 손으로 빚은 3D 가공물과 스테인리스 스틸 주방의 차가운 물성을 붙든다. 고대 폼페이의 폐허와 침실의 프로듀싱 공간은 모두 디지털 유토피아의 허상을 겨누며 물리적 무게를 복원한다.",
+  "threads": [
+   {
+    "name": "오래된 골조와 공간의 재사용",
+    "note": "기존 건물의 철거를 멈추고 산업 유산의 거친 뼈대를 현대적 주거와 작업실의 배경으로 삼는다.",
+    "items": [
+     {
+      "title": "2026년 건축계의 화두: 철거를 멈추고 기존의 뼈대를 다시 묻다",
+      "url": "https://www.archdaily.com/1189816/different-cities-one-conversation-notes-from-the-architecture-events-of-2026"
+     },
+     {
+      "title": "보여주기식 주방의 종말: 2027년, 프로의 작업실이 된 스테인리스 스틸 주방",
+      "url": "https://www.architecturaldigest.com/story/stainless-steel-kitchens-are-so-back-in-2027"
+     },
+     {
+      "title": "JN109 주택: 1970년대 마드리드 산업 골조의 현대적 재해석",
+      "url": "https://www.archdaily.com/1031250/house-jn109-suav"
+     }
+    ]
+   },
+   {
+    "name": "손끝의 노동과 아날로그 물성",
+    "note": "생성형 도구 대신 수작업과 신체적 노동이 깃든 물리적 질감으로 디지털 불안을 돌파한다.",
+    "items": [
+     {
+      "title": "가속화되는 기술과 소멸의 신체: 케니 찬의 '타임'",
+      "url": "https://motionographer.com/quickie/keny-chan-time/"
+     },
+     {
+      "title": "홀리 블레이키, 상실의 틈에서 길어 올린 안무의 기록",
+      "url": "https://www.anothermag.com/design-living/17703/holly-blakey-interview-deep-books-volume-1-choreography"
+     },
+     {
+      "title": "2027년의 인테리어 디자인, 곡선의 퇴장과 아르데코의 귀환",
+      "url": "https://www.architecturaldigest.com/story/the-design-trends-that-defined-2026-and-whats-next-for-2027"
+     }
+    ]
+   },
+   {
+    "name": "폐허와 고립의 사운드",
+    "note": "고대의 거대한 시간 틀과 고립된 침실이라는 극단적 공간에서 압축된 파편들을 길어 올린다.",
+    "items": [
+     {
+      "title": "폼페이의 폐허 속에서 길어 올린 17세의 시간, 마린 아틀랑의 라 그라디바",
+      "url": "https://www.dazeddigital.com/film-tv/article/71535/1/la-gradiva-marine-atlan-interview-new-film-2026-teenage-desire?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=la-gradiva-a-raw-coming-of-age-film-about-teenage-desire"
+     },
+     {
+      "title": "렉스 아마르니: 침실에서 완성한 영국 언더그라운드 음악의 파편들",
+      "url": "https://www.dazeddigital.com/music/article/71528/1/lex-amarni-is-speed-running-the-rap-game-on-single-player?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-lex-amarni-conquered-the-uk-ug-without-leaving-his-house"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-17 03:01"
  }
 }

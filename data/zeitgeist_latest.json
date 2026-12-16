@@ -1,96 +1,44 @@
 {
-  "generated_at": "2026-12-16 22:42 KST",
-  "period": "2026.12.09 - 2026.12.16",
-  "total_articles": 489,
+  "generated_at": "2026-12-17 02:58 KST",
+  "period": "2026.12.10 - 2026.12.17",
+  "total_articles": 413,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 264
+      "count": 220
     },
     {
       "genre": "동시대 미술",
-      "count": 148
+      "count": 121
     },
     {
       "genre": "아방가르드 패션",
-      "count": 58
+      "count": 54
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 19
+      "count": 18
     }
   ],
   "themes": [
     {
-      "keyword": "박물관·전시",
-      "count": 35,
-      "previous_count": 31,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "Inside Museas, the one-man virtual art museum",
-          "url": "https://www.dazeddigital.com/art-photography/article/71543/1/inside-museas-the-one-man-museum-apple-just-named-its-app-of-the-year?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=inside-museas-the-one-man-virtual-art-museum",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461665.jpeg",
-          "source_name": "Dazed"
-        },
-        {
-          "title": "이라크 모술 문화 박물관: 중단과 재건의 역사",
-          "url": "https://www.archdaily.com/1189991/the-mosul-cultural-museum-in-iraq-a-history-of-interruption-and-renewal",
-          "image_url": "https://images.adsttc.com/media/images/6b1a/fc99/205a/8d20/e151/4757/large_jpg/the-mosul-cultural-museum-a-history-of-interruption-and-renewal_4.jpg?1796930717",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "OMA/쇼헤이 시게마츠, 홍콩 K11 MUSEA에서 열리는 루이 비통 '비저너리 저니(Visionary Journeys)' 전시회 디자인",
-          "url": "https://www.archdaily.com/1190329/oma-shohei-shigematsu-designs-the-louis-vuitton-visionary-journeys-exhibition-at-k11-musea-in-hong-kong",
-          "image_url": "https://images.adsttc.com/media/images/6b21/70db/79c5/e801/8ad1/b1cb/large_jpg/oma_7.jpg?1797353745",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "들어와서 앉으세요: DNCO가 Kettle's Yard 70주년을 맞아 따뜻한 분위기의 아이덴티티를 선보입니다",
-          "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
-          "image_url": "https://media.creativeboom.com/800b1ece-0646-4cb8-a7b3-91d0e1957ecd/conversions/4e743610b1f08a0825508b14b6fd8d35e29df18d-medium.webp",
-          "source_name": "Creative Boom"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 20,
-      "previous_count": 13,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "The Fantasy of the Ordinary: Pia Riverola’s Love Letter to the Bed",
-          "url": "https://www.anothermag.com/art-photography/17689/the-fantasy-of-the-ordinary-pia-riverolas-sensual-ode-to-the-bed",
-          "image_url": "https://images-prod.anothermag.com/2850/0-0-2850-1900/azure/another-prod/480/0/480846.jpg",
-          "source_name": "AnOther Magazine"
-        },
-        {
-          "title": "폴 클레멘스가 상하이 황푸강변에 위치한 헤더윅 스튜디오의 웨스트 번드 오빗을 촬영하다",
-          "url": "https://www.archdaily.com/1092350/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river",
-          "image_url": "https://images.adsttc.com/media/images/6a4f/6cf8/3e7a/3201/8af9/c5e6/large_jpg/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river_5.jpg?1783590180",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "더파운틴",
-          "url": "https://www.nowness.com/films/the-fountain-edmund-fraser-liam-john-saul-nash/",
-          "image_url": "https://www.nowness.com/media/xrjemjtg/screenshot-2026-12-14-at-175723.png",
-          "source_name": "NOWNESS"
-        },
-        {
-          "title": "디지털이 넘쳐나고 AI가 대두하는 시대에 '아날로그'는 필름으로 돌아가는 사진작가들을 따라갑니다.",
-          "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/analog-1.jpg",
-          "source_name": "This Is Colossal"
-        }
-      ]
-    },
-    {
       "keyword": "목재 건축",
-      "count": 13,
-      "previous_count": 7,
+      "count": 12,
+      "previous_count": 9,
       "trend": "rising",
       "items": [
+        {
+          "title": "매력적인 탁색: 2027년의 컬러 팔레트는 더 어둡고 탁합니다",
+          "url": "https://www.architecturaldigest.com/story/the-delicious-murk-2027s-color-palette-is-moodier-and-muddier",
+          "image_url": "https://media.architecturaldigest.com/photos/6b218e0fbbb509137811b429/master/pass/EOY2027_murk.jpg",
+          "source_name": "Architectural Digest"
+        },
+        {
+          "title": "2026년을 정의한 디자인 트렌드와 2027년 전망",
+          "url": "https://www.architecturaldigest.com/story/the-design-trends-that-defined-2026-and-whats-next-for-2027",
+          "image_url": "https://media.architecturaldigest.com/photos/6b199b30878dac24c7b23488/master/pass/EOY2027_opener.jpg",
+          "source_name": "Architectural Digest"
+        },
         {
           "title": "ujizono architects, 곡선형 목재 칸막이와 패브릭 커튼을 사용하여 교토 주택을 구역으로 나눔",
           "url": "https://www.designboom.com/architecture/ujizono-architects-curved-timber-partition-fabric-curtains-kyoto-residence-sugi-house/",
@@ -102,25 +50,13 @@
           "url": "https://www.yatzer.com/house-in-nakano-tokyo-hoaa",
           "image_url": "https://media.yatzer.com/26-House-in-Nakano-Tokyo-HOAA-photo-Hiroyuki-Oinuma-yatzer-1400x934.jpg",
           "source_name": "Yatzer"
-        },
-        {
-          "title": "목재 패널이 자연스러운 분위기를 더하는 거실 8곳",
-          "url": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2025/07/YOV5IQN99VZ6PY5_24.015.014A-852x802.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "Espacio 18 Arquitectura가 설계한 멕시코의 콘크리트 호텔에 따뜻함을 더하는 회녹색 벽과 목재 포인트",
-          "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
     {
       "keyword": "빛과 조명",
-      "count": 11,
-      "previous_count": 5,
+      "count": 10,
+      "previous_count": 4,
       "trend": "rising",
       "items": [
         {
@@ -150,81 +86,141 @@
       ]
     },
     {
-      "keyword": "콘크리트 물성",
-      "count": 9,
-      "previous_count": 5,
-      "trend": "rising",
+      "keyword": "기후 순응·적설 지붕",
+      "count": 4,
+      "previous_count": 0,
+      "trend": "new",
       "items": [
         {
-          "title": "The History of Concrete",
-          "url": "https://www.nowness.com/films/the-history-of-concrete-john-wilson/",
-          "image_url": "https://www.nowness.com/media/nekhdhf4/history-of-concrete-still-3.png",
-          "source_name": "NOWNESS"
+          "title": "Zim&Zou, 온통 종이로 만든 눈 덮인 크리스마스 마을을 밝히다",
+          "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
+          "source_name": "This Is Colossal"
         },
         {
-          "title": "마가롤라 하우스 / 라울 산체스",
-          "url": "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
-          "image_url": "https://images.adsttc.com/media/images/681c/f790/2465/c901/8950/0c76/large_jpg/magarola-house-raul-sanchez-architects_10.jpg?1746728891",
+          "title": "기후 대응형 건축의 혜택을 받는 사람은 누구인가요?",
+          "url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
           "source_name": "ArchDaily"
         },
         {
-          "title": "Espacio 18 Arquitectura가 설계한 멕시코의 콘크리트 호텔에 따뜻함을 더하는 회녹색 벽과 목재 포인트",
-          "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
+          "title": "Taiga Nomad와 Envo MoonBike가 스노모빌 시장에 전동화를 가져옵니다.",
+          "url": "https://www.wallpaper.com/transportation/taiga-nomad-and-envo-moonbike-electric-snowmobiles",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/t6GhZdrVn6prDr3NbipQqC-1920-80.jpg",
+          "source_name": "Wallpaper*"
         },
         {
-          "title": "라구나 베이 레지던스 / SAOTA",
-          "url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
-          "image_url": "https://images.adsttc.com/media/images/6b19/bc3e/205a/8d52/a6f6/f34e/large_jpg/laguna-bay-residence-saota_12.jpg?1796848724",
+          "title": "타임스 스퀘어에 거대한 트럼프와 에프스타인의 스노우 글로브가 등장했습니다.",
+          "url": "https://www.artforum.com/news/trump-and-epstein-snow-globe-appears-in-times-square-1234765601/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/6b1978b69862d.image_.webp?w=650",
+          "source_name": "Artforum"
+        }
+      ]
+    },
+    {
+      "keyword": "사진",
+      "count": 17,
+      "previous_count": 16,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
+          "url": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Avenrood1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
+        {
+          "title": "In pictures: The American South’s underground street racing scene",
+          "url": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-american-south-s-underground-street-racing-scene",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "The Fantasy of the Ordinary: Pia Riverola’s Love Letter to the Bed",
+          "url": "https://www.anothermag.com/art-photography/17689/the-fantasy-of-the-ordinary-pia-riverolas-sensual-ode-to-the-bed",
+          "image_url": "https://images-prod.anothermag.com/2850/0-0-2850-1900/azure/another-prod/480/0/480846.jpg",
+          "source_name": "AnOther Magazine"
+        },
+        {
+          "title": "폴 클레멘스가 상하이 황푸강변에 위치한 헤더윅 스튜디오의 웨스트 번드 오빗을 촬영하다",
+          "url": "https://www.archdaily.com/1092350/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river",
+          "image_url": "https://images.adsttc.com/media/images/6a4f/6cf8/3e7a/3201/8af9/c5e6/large_jpg/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river_5.jpg?1783590180",
           "source_name": "ArchDaily"
         }
       ]
     },
     {
-      "keyword": "레스토랑·호스피탈리티",
-      "count": 9,
+      "keyword": "가구 디자인",
+      "count": 5,
       "previous_count": 6,
-      "trend": "rising",
+      "trend": "steady",
       "items": [
         {
-          "title": "잊혀진 영국 요리를 식탁으로 되돌려 놓는 런던의 레스토랑",
-          "url": "https://www.wallpaper.com/travel/restaurants/b-penhale-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/BdYFCG5PRMTWwULEVBHB9A-1920-80.jpg",
-          "source_name": "Wallpaper*"
+          "title": "이 주얼리 디자이너의 첫 번째 홈 액세서리 라인에 영감을 준 아르데코 가구와 오브제",
+          "url": "https://www.architecturaldigest.com/story/jeweler-eddie-borgo-introduces-his-first-collection-of-home-accessories",
+          "image_url": "https://media.architecturaldigest.com/photos/6b1acc9620fad5daa3466af8/master/pass/AD0127_MADHAVI_PUCCI_3%20copy.jpg",
+          "source_name": "Architectural Digest"
         },
         {
-          "title": "크리스티나 담, 코펜하겐에 '세련되고 독특한' 치킨 가게 공개",
-          "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1-1024x1024.jpg",
+          "title": "AD100 디자이너 5명이 극찬하는 컬러 팔레트",
+          "url": "https://www.architecturaldigest.com/story/the-color-palettes-5-ad100-designers-swear-by",
+          "image_url": "https://media.architecturaldigest.com/photos/6b1499e34109bcb46ff22b51/master/pass/JolietGeremiaUnion17399Final.jpg",
+          "source_name": "Architectural Digest"
+        },
+        {
+          "title": "Programa 소프트웨어를 사용하는 Dezeen Award 최종 후보 및 지역 우승 스튜디오 6곳",
+          "url": "https://www.dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/Programa_dezeen_2364_col_6-1024x1024.jpg",
           "source_name": "Dezeen"
         },
         {
-          "title": "멕시코시티의 오스쿠로 라멘(Oscuro Ramen)은 20세기 중반 일본 디자인의 영향을 받았습니다.",
-          "url": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_sq2-1024x1024.jpg",
-          "source_name": "Dezeen"
+          "title": "브루너 이노베이션 팩토리 / HENN",
+          "url": "https://www.archdaily.com/930899/brunner-innovation-factory-henn-architekten",
+          "image_url": "https://images.adsttc.com/media/images/5e02/64fd/3312/fd5a/4f00/00f9/large_jpg/1324_N122.jpg?1577215222",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
+      "keyword": "박물관·전시",
+      "count": 30,
+      "previous_count": 35,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "다양한 도시, 하나의 대화: 2026년 건축 이벤트 소식",
+          "url": "https://www.archdaily.com/1189816/different-cities-one-conversation-notes-from-the-architecture-events-of-2026",
+          "image_url": "https://images.adsttc.com/media/images/6b13/09a1/1c72/c901/8964/501c/large_jpg/twelve-events-one-debate-what-architecture-talked-about-in-2026_9.jpg?1796409769",
+          "source_name": "ArchDaily"
         },
         {
-          "title": "Ralphie's에서 사랑스러운 반려견이 새로운 벨그라비아 비스트로의 영감이 되다",
-          "url": "https://www.wallpaper.com/travel/restaurants/ralphies-london-review",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/bnoJnDVzxZCHWBoiqJoybd-1920-80.jpg",
-          "source_name": "Wallpaper*"
+          "title": "Buildner가 제9회 대회를 시작하며 제8회 감정의 박물관 공모전 수상자 발표",
+          "url": "https://www.archdaily.com/1189828/museum-of-emotions-edition-number-8-winners-revealed-as-buildner-launches-edition-number-9",
+          "image_url": "https://images.adsttc.com/media/images/6b13/e13f/1c72/c901/8964/5192/large_jpg/museum-of-emotions-edition-number-8-winners-revealed-as-buildner-launches-edition-number-9_3.jpg?1796464977",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "뮤지엄리스트 디자인 트렌드 소개",
+          "url": "https://www.architecturaldigest.com/story/meet-the-museumalists",
+          "image_url": "https://media.architecturaldigest.com/photos/6b2180a3a479d6e3bf71ddad/master/pass/EOY2027_museum.jpg",
+          "source_name": "Architectural Digest"
+        },
+        {
+          "title": "Inside Museas, the one-man virtual art museum",
+          "url": "https://www.dazeddigital.com/art-photography/article/71543/1/inside-museas-the-one-man-museum-apple-just-named-its-app-of-the-year?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=inside-museas-the-one-man-virtual-art-museum",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461665.jpeg",
+          "source_name": "Dazed"
         }
       ]
     }
   ],
   "notable_names": [
     "Guggenheim Abu Dhabi",
-    "Venice Biennale",
+    "UK Ug",
     "Art Week",
     "AnOther Loves",
-    "Architecture Gardera",
-    "Mexico City",
-    "Dezeen Showroom",
     "Frank Gehry",
-    "Virgil Abloh",
-    "La Maison"
+    "Virgil Abloh"
   ],
   "has_comparison": true
 }
