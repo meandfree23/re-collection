@@ -1,26 +1,58 @@
 {
-  "generated_at": "2026-12-16 18:32 KST",
+  "generated_at": "2026-12-16 22:42 KST",
   "period": "2026.12.09 - 2026.12.16",
-  "total_articles": 463,
+  "total_articles": 489,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 251
+      "count": 264
     },
     {
       "genre": "동시대 미술",
-      "count": 141
+      "count": 148
     },
     {
       "genre": "아방가르드 패션",
-      "count": 54
+      "count": 58
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 17
+      "count": 19
     }
   ],
   "themes": [
+    {
+      "keyword": "박물관·전시",
+      "count": 35,
+      "previous_count": 31,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Inside Museas, the one-man virtual art museum",
+          "url": "https://www.dazeddigital.com/art-photography/article/71543/1/inside-museas-the-one-man-museum-apple-just-named-its-app-of-the-year?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=inside-museas-the-one-man-virtual-art-museum",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461665.jpeg",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "이라크 모술 문화 박물관: 중단과 재건의 역사",
+          "url": "https://www.archdaily.com/1189991/the-mosul-cultural-museum-in-iraq-a-history-of-interruption-and-renewal",
+          "image_url": "https://images.adsttc.com/media/images/6b1a/fc99/205a/8d20/e151/4757/large_jpg/the-mosul-cultural-museum-a-history-of-interruption-and-renewal_4.jpg?1796930717",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "OMA/쇼헤이 시게마츠, 홍콩 K11 MUSEA에서 열리는 루이 비통 '비저너리 저니(Visionary Journeys)' 전시회 디자인",
+          "url": "https://www.archdaily.com/1190329/oma-shohei-shigematsu-designs-the-louis-vuitton-visionary-journeys-exhibition-at-k11-musea-in-hong-kong",
+          "image_url": "https://images.adsttc.com/media/images/6b21/70db/79c5/e801/8ad1/b1cb/large_jpg/oma_7.jpg?1797353745",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "들어와서 앉으세요: DNCO가 Kettle's Yard 70주년을 맞아 따뜻한 분위기의 아이덴티티를 선보입니다",
+          "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
+          "image_url": "https://media.creativeboom.com/800b1ece-0646-4cb8-a7b3-91d0e1957ecd/conversions/4e743610b1f08a0825508b14b6fd8d35e29df18d-medium.webp",
+          "source_name": "Creative Boom"
+        }
+      ]
+    },
     {
       "keyword": "사진",
       "count": 20,
@@ -28,16 +60,16 @@
       "trend": "rising",
       "items": [
         {
+          "title": "The Fantasy of the Ordinary: Pia Riverola’s Love Letter to the Bed",
+          "url": "https://www.anothermag.com/art-photography/17689/the-fantasy-of-the-ordinary-pia-riverolas-sensual-ode-to-the-bed",
+          "image_url": "https://images-prod.anothermag.com/2850/0-0-2850-1900/azure/another-prod/480/0/480846.jpg",
+          "source_name": "AnOther Magazine"
+        },
+        {
           "title": "폴 클레멘스가 상하이 황푸강변에 위치한 헤더윅 스튜디오의 웨스트 번드 오빗을 촬영하다",
           "url": "https://www.archdaily.com/1092350/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river",
           "image_url": "https://images.adsttc.com/media/images/6a4f/6cf8/3e7a/3201/8af9/c5e6/large_jpg/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river_5.jpg?1783590180",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "남부의 불법 스트리트 레이싱, 아드레날린이 넘치는 세계의 사진",
-          "url": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photos-from-the-illegal-adrenaline-fuelled-world-of-southern-street-racing",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
-          "source_name": "Dazed"
         },
         {
           "title": "더파운틴",
@@ -118,6 +150,38 @@
       ]
     },
     {
+      "keyword": "콘크리트 물성",
+      "count": 9,
+      "previous_count": 5,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "The History of Concrete",
+          "url": "https://www.nowness.com/films/the-history-of-concrete-john-wilson/",
+          "image_url": "https://www.nowness.com/media/nekhdhf4/history-of-concrete-still-3.png",
+          "source_name": "NOWNESS"
+        },
+        {
+          "title": "마가롤라 하우스 / 라울 산체스",
+          "url": "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
+          "image_url": "https://images.adsttc.com/media/images/681c/f790/2465/c901/8950/0c76/large_jpg/magarola-house-raul-sanchez-architects_10.jpg?1746728891",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Espacio 18 Arquitectura가 설계한 멕시코의 콘크리트 호텔에 따뜻함을 더하는 회녹색 벽과 목재 포인트",
+          "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "라구나 베이 레지던스 / SAOTA",
+          "url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
+          "image_url": "https://images.adsttc.com/media/images/6b19/bc3e/205a/8d52/a6f6/f34e/large_jpg/laguna-bay-residence-saota_12.jpg?1796848724",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "레스토랑·호스피탈리티",
       "count": 9,
       "previous_count": 6,
@@ -148,76 +212,11 @@
           "source_name": "Wallpaper*"
         }
       ]
-    },
-    {
-      "keyword": "콘크리트 물성",
-      "count": 8,
-      "previous_count": 5,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "마가롤라 하우스 / 라울 산체스",
-          "url": "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
-          "image_url": "https://images.adsttc.com/media/images/681c/f790/2465/c901/8950/0c76/large_jpg/magarola-house-raul-sanchez-architects_10.jpg?1746728891",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Espacio 18 Arquitectura가 설계한 멕시코의 콘크리트 호텔에 따뜻함을 더하는 회녹색 벽과 목재 포인트",
-          "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "라구나 베이 레지던스 / SAOTA",
-          "url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
-          "image_url": "https://images.adsttc.com/media/images/6b19/bc3e/205a/8d52/a6f6/f34e/large_jpg/laguna-bay-residence-saota_12.jpg?1796848724",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "마이애미의 리프라인(Reefline) 수중 조각상에 서식지가 형성되기 시작했습니다.",
-          "url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
-          "source_name": "Dezeen"
-        }
-      ]
-    },
-    {
-      "keyword": "기후 순응·적설 지붕",
-      "count": 4,
-      "previous_count": 0,
-      "trend": "new",
-      "items": [
-        {
-          "title": "Zim&Zou, 온통 종이로 만든 눈 덮인 크리스마스 마을을 밝히다",
-          "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
-          "source_name": "This Is Colossal"
-        },
-        {
-          "title": "기후 대응형 건축의 혜택을 받는 사람은 누구인가요?",
-          "url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
-          "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Taiga Nomad와 Envo MoonBike가 스노모빌 시장에 전동화를 가져옵니다.",
-          "url": "https://www.wallpaper.com/transportation/taiga-nomad-and-envo-moonbike-electric-snowmobiles",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/t6GhZdrVn6prDr3NbipQqC-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "타임스 스퀘어에 거대한 트럼프와 에프스타인의 스노우 글로브가 등장했습니다.",
-          "url": "https://www.artforum.com/news/trump-and-epstein-snow-globe-appears-in-times-square-1234765601/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/6b1978b69862d.image_.webp?w=650",
-          "source_name": "Artforum"
-        }
-      ]
     }
   ],
   "notable_names": [
     "Guggenheim Abu Dhabi",
     "Venice Biennale",
-    "UK Ug",
     "Art Week",
     "AnOther Loves",
     "Architecture Gardera",
