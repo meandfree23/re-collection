@@ -5398,5 +5398,52 @@
   "v": 3,
   "model": "gemini-3.5-flash-lite",
   "written_at": "2026-12-17 03:01"
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "headline": "태양광을 머금은 거대한 바위와 금지된 책으로 쌓은 계단",
+  "editorial": "건축은 단순한 껍데기가 아니라 에너지를 품고 흐르는 신체와 같다. 엠브이알디브이의 썬 록은 태양광 패널을 암석의 외피로 치환해 물리적 궤적을 실현했고, 카린 올리비에는 금지된 서적을 쌓아 올려 사람들이 딛고 오르는 공공의 계단을 만들었다. 이들은 고정된 형태를 넘어 인간의 움직임과 자연의 순환을 건축의 내부로 불러들인다. 몽루아얄의 웰컴 파빌리온 또한 지형을 가로지르지 않고 파고드는 순례의 동선을 통해 공간이 어떻게 신체적 의식으로 전이될 수 있는지를 증명한다.",
+  "threads": [
+   {
+    "name": "물리적 질량의 개입",
+    "note": "텍스트나 에너지를 단순한 관념에 두지 않고 사람이 딛거나 체감할 수 있는 부피로 치환한다.",
+    "items": [
+     {
+      "title": "태양의 궤적을 조각한 2,270개의 외피, 엠브이알디브이의 썬 록",
+      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/"
+     },
+     {
+      "title": "금지된 서적의 물리적 무게로 쌓아 올린 공공의 계단, 싯 위드 잇",
+      "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/"
+     },
+     {
+      "title": "지형을 파고드는 순례의 동선, 몽루아얄의 웰컴 파빌리온",
+      "url": "https://www.archdaily.com/1190492/saint-josephs-oratory-of-mount-royal-welcome-pavilion-lemay"
+     }
+    ]
+   },
+   {
+    "name": "시간과 빛의 층위",
+    "note": "기존의 물리적 벽체를 보존하거나 변주하며 그 사이로 스며드는 빛과 색채로 공간의 깊이를 만든다.",
+    "items": [
+     {
+      "title": "웨스 앤더슨이 설계한 쿨름 호텔의 살롱: 벨 에포크 기차 칸의 재현",
+      "url": "https://www.wallpaper.com/travel/hotels/kulm-hotel-st-moritz-wes-anderson-salon"
+     },
+     {
+      "title": "지형에 새긴 기하학적 백색 볼륨, 빌라 트룩",
+      "url": "https://www.wallpaper.com/architecture/residential/villa-truc-jaime-prous-architects-spain"
+     },
+     {
+      "title": "스테인드글라스 작가의 빛을 품다, 네덜란드 분더의 옛 스튜디오 개조",
+      "url": "https://www.archdaily.com/1019853/guesthouse-and-national-monument-de-nieuwe-context"
+     }
+    ]
+   }
+  ],
+  "based_on": 22,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-18 03:05"
  }
 }
