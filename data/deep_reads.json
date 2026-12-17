@@ -627500,5 +627500,972 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1190362/luner-coffee-lza": {
+  "title_ko": "루너 커피: 호수 위 섬에서 풍경의 일부로 사라지는 건축",
+  "summary_ko": "중국 청두 럭셀레이크스 에코시티의 섬에 자리 잡은 루너 커피는 주변의 호수와 수목을 내부로 끌어들이는 설계를 선보인다. 건축가 장예(Ye Zhang)가 이끄는 엘지아(LZA)는 건축이 자연 속으로 물러나는 방식을 취하며, 실내외의 경계를 흐려 계절과 빛의 변화를 온전히 감각하게 한다. 208제곱미터 규모의 이 공간은 일상의 쉼터이자 풍경을 관조하는 플랫폼으로 작동한다.",
+  "lens": "건축을 풍경의 배경으로 격하시켜, 실내에 머무는 이가 자연의 미세한 움직임을 더 선명하게 포착하도록 설계했다.",
+  "why_now": "디지털 피로가 극에 달한 시대, 건축의 물성을 지우고 주변 환경의 밀도와 시간성을 강조하는 '비움'의 전략이 공간의 가치를 결정한다.",
+  "mechanism": "아치 형태의 구조적 반복을 통해 실내 시선을 의도적으로 창밖으로 유도하며, 건물과 풍경 사이의 긴밀한 관계를 구축한다.",
+  "sensory": "호수에서 반사된 빛이 내부 벽면에 일렁이고, 창밖으로 보이는 수목의 밀도 변화가 공간의 깊이감을 실시간으로 재구성한다.",
+  "transfer": "공간 연출 시 창을 단순한 개구부가 아닌 외부 풍경을 프레임하는 장치로 활용하여, 조명 대신 자연광의 산란과 그림자의 길이를 활용한 샷을 구성한다.",
+  "context": "본 프로젝트는 청두 럭셀레이크스 에코시티의 생태적 맥락 안에서 자연과 인공물의 공존을 실험한다. 엘지아는 건축이 환경에 압도하지 않고 스며드는 미니멀한 접근을 지속적으로 탐구해왔다.",
+  "findings": [
+   {
+    "text": "루너 커피는 청두 럭셀레이크스 에코시티 A13 구역의 섬에 위치하며, 호수와 식물로 둘러싸인 환경을 적극 활용한다.",
+    "s": 1,
+    "quote": "LUNER Coffee 坐落于成都麓湖生态城 A13 地块内的一座小岛上，四周环绕着湖水、树木与滨水植被。"
+   },
+   {
+    "text": "건축의 핵심 개념은 건축이 주변 환경 속으로 물러나게 하여 자연의 변화를 관찰하게 하는 것이다.",
+    "s": 1,
+    "quote": "室内设计延续了既有建筑与景观之间的紧密联系，并以“让建筑退隐于环境之中”为核心理念。"
+   }
+  ],
+  "keywords": [
+   "럭셀레이크스",
+   "생태건축",
+   "풍경건축",
+   "비움의미학"
+  ],
+  "evidence": "the space draws attention outward, allowing visitors to notice the movement of daylight, the shifting density of foliage and the changing seasons.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "건축의 철학적 배경과 자연과의 관계를 명확히 제시했으나, 상세한 재료 기법이나 구조적 디테일이 보완되면 더 높은 점수가 가능하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190362/luner-coffee-lza",
+  "original_title": "LUNER Coffee / LZA",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1684,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "LZA",
+    "Luxelakes Eco-City"
+   ],
+   "questions": [
+    "LUNER Coffee가 위치한 Luxelakes Eco-City의 건축적 특징과 지속가능성 전략은 무엇인가요?",
+    "LZA가 추구하는 '건축이 주변 환경으로 물러나는(architecture receding into its surroundings)' 디자인 철학은 구체적으로 어떤 공간적 장치로 구현되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "LUNER Coffee / LZA",
+     "url": "https://www.archdaily.cn/1190366/luner-coffee-lza?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "lza",
+     "url": "https://www.wikidata.org/wiki/Q109281687"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 653
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190284/ban-long-school-1-plus-1-2-architects": {
+  "title_ko": "안개 낀 파딘 고갯길의 쉼터, 반롱 학교의 지형적 순응",
+  "summary_ko": "베트남 파딘 고갯길 정상에 들어선 반롱 학교는 연중 안개가 머무는 척박한 기후를 고려해 설계되었다. 386㎡ 규모의 이 공간은 89명의 몽족 유치원생과 초등학생을 위한 교실 4개와 주방, 교직원 휴게실, 위생 시설을 갖추고 있다. 일대일>2 아키텍츠(1+1>2 Architects)가 설계를 맡아 2024년 완공했다.",
+  "lens": "안개와 고산 지대의 기후를 건축의 물리적 경계로 삼아, 고립된 지형을 아이들을 위한 보호소로 치환했다.",
+  "why_now": "기후 변화와 지형적 제약이 극심한 환경에서 건축이 어떻게 최소한의 생존과 교육을 지원하는지 보여주는 사례다.",
+  "mechanism": "고갯길 정상이라는 가혹한 기상 조건을 고려해 폐쇄적이면서도 내부의 온기를 보존하는 매스 배치를 취했다.",
+  "sensory": "연중 짙은 안개로 인해 건물의 외관은 흐릿한 수묵화처럼 보이며, 실내는 외부의 습기와 찬바람을 차단하는 밀도 높은 재료의 질감이 지배한다.",
+  "transfer": "안개나 비가 잦은 공간 연출 시, 빛을 산란시키는 반투명 소재를 활용해 공간의 깊이감을 조절하는 콘티에 적용 가능하다.",
+  "context": "일대일>2 아키텍츠는 베트남의 지역적 맥락과 소수 민족의 문화를 건축에 통합하는 작업을 지속하고 있다.",
+  "findings": [],
+  "keywords": [
+   "지형순응",
+   "고산건축",
+   "지속가능성",
+   "베트남건축"
+  ],
+  "evidence": "Perched on the summit of the Pha Đin Pass, where mist lingers year-round, Ban Long School serves 89 Hmong kindergarten and primary school children.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "partial",
+  "depth_reason": "원문 정보가 제한적이나 지형적 특성과 건축의 대응 관계가 명확히 드러나 있어 3점을 부여한다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190284/ban-long-school-1-plus-1-2-architects",
+  "original_title": "Ban Long School / 1+1>2 Architects",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 527,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "1+1>2 Architects",
+    "Hoang Thuc Hao"
+   ],
+   "questions": [
+    "반龙 학교(Ban Long School) 프로젝트의 건축적 특징과 지역 사회에 미친 영향은 무엇인가?",
+    "1+1>2 Architects는 베트남 지역 건축에서 어떤 지속 가능한 디자인 철학을 적용하고 있는가?"
+   ],
+   "sources": [],
+   "used": [],
+   "chars": 0
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190370/three-clinics-built-out-of-bamboo-in-conflict-blue-temple": {
+  "title_ko": "분쟁 지역의 대나무 클리닉: 미얀마 의료 인프라의 생태적 해법",
+  "summary_ko": "건축 사무소 블루 템플(Blue Temple)과 하우징 나우(Housing NOW)는 미얀마의 세 지역에 대나무를 주재료로 한 진료소를 완공했다. 푸타오, 탄린, 흘라잉타야에 들어선 이 건물들은 연간 총 19만 6천 건의 진료를 지원하며 의료 공백을 메우고 있다. 자재 수급의 용이성과 현지 기술, 낮은 공사비라는 현실적 제약을 건축적 전략으로 치환한 사례다.",
+  "lens": "극한의 제약 속에서 대나무라는 가용 자재를 통해 건축의 본질인 공공 서비스 기능을 확보한 지능적 설계다.",
+  "why_now": "물류망이 붕괴된 분쟁 지역에서 가장 구하기 쉬운 재료를 구조체로 변환하여 영구적 공공 인프라를 구축하는 건축적 실천이 요구되는 시점이다.",
+  "mechanism": "대나무를 구조재로 활용하여 경량화된 골조를 구성하고, 현지 숙련공의 기술을 활용해 최저가 입찰 경쟁에서 우위를 점하며 공기를 단축했다.",
+  "sensory": "대나무 특유의 유연한 선형 구조와 자연스러운 질감이 반복되며, 열대 기후에 적합한 통기성을 확보한 실내외 공간이 형성된다.",
+  "transfer": "현장 조달이 쉬운 천연 재료를 모듈화하여 구조적 안정성을 확보하는 방식은 저예산 프로젝트의 콘티나 가설 건축물 설계에 즉각 적용 가능하다.",
+  "context": "블루 템플은 미얀마의 정치적 불안정 속에서 지속 가능한 의료 인프라를 확충하는 프로젝트를 수행하고 있다.",
+  "findings": [],
+  "keywords": [
+   "대나무건축",
+   "의료시설",
+   "미얀마",
+   "지속가능성",
+   "가용자재"
+  ],
+  "evidence": "Bamboo entered these projects through the practical demands of construction: cost, available materials, local skills, and the requirements of permanent healthcare buildings.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "재료의 선택 이유와 사회적 기능을 명확히 짚었으나, 구체적인 건축적 접합 상세나 구조적 디테일이 부족하여 3점으로 책정함.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190370/three-clinics-built-out-of-bamboo-in-conflict-blue-temple",
+  "original_title": "Three Clinics Built out of Bamboo in Conflict / Blue Temple",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1793,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Blue Temple",
+    "Housing NOW"
+   ],
+   "questions": [
+    "미얀마의 분쟁 상황에서 대나무를 주요 건축 자재로 선택한 기술적, 경제적 이유는 무엇인가?",
+    "이 클리닉들이 제공하는 의료 서비스가 지역 사회의 보건 환경에 구체적으로 어떤 영향을 미치고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Operation Blue Star",
+     "url": "https://en.wikipedia.org/wiki/Operation%20Blue%20Star"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Blue Temples Under Imatinib: Bilateral Symmetrical Facial Hyperpigmentation in Chronic Mye",
+     "url": "https://doi.org/10.36347/sjmcr.2026.v14i08.003"
+    }
+   ],
+   "used": [],
+   "chars": 2485
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/ad100-lighting-under-1000": {
+  "title_ko": "공간의 온도를 바꾸는 1,000달러의 감각적 개입",
+  "summary_ko": "AD100 디자이너들이 1,000달러 이하 예산으로 공간의 분위기를 전환하는 핵심 전략으로 조명을 지목했다. 디머 스위치를 통한 조도 제어, 2700K의 따뜻한 색온도 적용, 그리고 역사적 서사가 담긴 빈티지 조명 한 점을 배치하는 방식을 제안한다. 이는 가구 교체보다 효율적으로 공간의 질감을 재구성하는 물리적 장치다.",
+  "lens": "조명은 가구의 형태를 덮고 있는 시각적 소음을 걷어내고, 재료의 물성을 온전히 드러내는 감정적 온도 조절 장치다.",
+  "why_now": "디지털 피로가 극에 달한 시대, 공간의 물리적 무게감을 결정하는 것은 가구의 배치가 아니라 빛이 닿는 방식의 미세한 조정이다.",
+  "mechanism": "2700K의 낮은 색온도로 가구 표면의 불필요한 그림자를 완화하고, 디머 스위치를 활용해 시간대에 따른 조도를 조절하여 공간의 깊이감을 생성한다.",
+  "sensory": "4000K 이상의 차가운 백색광을 걷어낸 2700K의 온기는 공간에 머무는 사물들에 부드러운 입체감을 부여하며, 빈티지 조명의 산화된 금속과 패브릭 갓은 시각적 안정감을 제공한다.",
+  "transfer": "콘티 작업 시 4000K 이상의 날카로운 조명 대신 2700K의 따뜻한 광원을 사용하여 피사체의 질감을 부드럽게 뭉개고, 공간 내 조명기구의 위치를 낮게 배치해 인물의 시선을 하단으로 유도하라.",
+  "context": "이 리스트는 공간의 기술적 완성도를 중시하는 AD100 디자이너들의 철학을 반영한다. 이들은 기술을 전면에 드러내기보다 루트론과 같은 제어 시스템을 통해 건축적 마감의 일부로 은폐하는 방식을 선호한다. 이사무 노구치의 아카리 조명처럼 시대를 관통하는 아이콘을 선택해 공간에 영속적인 서사를 부여하는 전략 또한 공통된 시각이다.",
+  "findings": [
+   {
+    "text": "이사무 노구치는 1920년대부터 60년간 활동하며 조각, 가구, 그리고 아카리 조명을 디자인했다.",
+    "s": 6,
+    "quote": "Isamu Noguchi (野口 勇, Noguchi Isamu; Japanese: [noꜜgɯtɕi isamɯ], English: ; November 17, 1904 – December 30, 1988) was an American artist, furniture designer and landscape architect whose career spanned six decades from t"
+   },
+   {
+    "text": "조반니 미켈루치는 피렌체 산타 마리아 노벨라 역 등을 설계한 이탈리아의 건축가다.",
+    "s": 5,
+    "quote": "Giovanni Michelucci (2 January 1891 – 31 December 1990) was an Italian architect, urban planner, and designer. He is known for projects such as the Firenze Santa Maria Novella railway station"
+   }
+  ],
+  "keywords": [
+   "조명디자인",
+   "색온도",
+   "디머스위치",
+   "빈티지조명",
+   "공간연출"
+  ],
+  "evidence": "Lighting changes the emotional temperature of a room",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "AD100 디자이너들의 실무적 조언을 바탕으로 조명의 물리적, 감각적 영향력을 구체적으로 분석했다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/ad100-lighting-under-1000",
+  "original_title": "Lighting Purchases Under $1,000, Vetted by AD100 Designers (2026)",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 5214,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Monique Gibson",
+    "Jake Arnold",
+    "Ken Fulk",
+    "Giovanni Michelucci",
+    "Isamu Noguchi"
+   ],
+   "questions": [
+    "인테리어 디자인에서 조명의 색온도(Kelvin)가 공간의 분위기와 가구에 미치는 영향은 무엇인가?",
+    "예산 1,000달러 이하로 집안의 분위기를 가장 극적으로 바꿀 수 있는 디머 스위치나 빈티지 조명 활용의 핵심 팁은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "About | Markham Roberts",
+     "url": "https://www.markhamroberts.com/about/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Home | Ken Fulk",
+     "url": "https://www.kenfulk.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Monique Gibson",
+     "url": "https://www.wikidata.org/wiki/Q55762885"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Jake Arnold",
+     "url": "https://www.wikidata.org/wiki/Q3160615"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Giovanni Michelucci",
+     "url": "https://en.wikipedia.org/wiki/Giovanni%20Michelucci"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Isamu Noguchi",
+     "url": "https://en.wikipedia.org/wiki/Isamu%20Noguchi"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "유타의 메사를 가로지르는 수평적 선, 모카신 플랫 I",
+     "url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "S/S 2027 패션 위크, 공간의 물성과 서사를 구축하는 런웨이 시노그래피",
+     "url": "https://www.wallpaper.com/fashion-beauty/best-runway-show-sets-fashion-week-ss-2027"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "보이지 않는 기술, 건축의 일부가 된 스마트 홈 장치들",
+     "url": "https://www.architecturaldigest.com/story/the-home-tech-ad100-designers-actually-specify"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "도예가 선샤인 사커의 뉴욕 주거, 산업 골조와 기억의 서사",
+     "url": "https://www.architecturaldigest.com/story/artist-sunshine-thacker-builds-her-dream-house-in-the-woods"
+    }
+   ],
+   "used": [
+    5,
+    6,
+    9
+   ],
+   "chars": 4308
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check": {
+  "title_ko": "유리로 박제한 농구의 찰나: 호르헤 마녜스 루비오의 히트 체크",
+  "summary_ko": "네덜란드 국립 유리 박물관에서 열린 호르헤 마녜스 루비오의 개인전 '히트 체크(Heat Check)'는 농구라는 스포츠 문화를 유리와 비즈 공예로 재해석한다. 작가는 24개의 블로운 글라스 농구공과 비즈를 촘촘히 엮은 유니폼을 통해 스포츠의 화려한 결과물 뒤에 숨겨진 반복적 노동과 헌신을 조명한다.",
+  "lens": "깨지기 쉬운 유리라는 물성으로 농구공의 탄성을 부정하며, 스포츠의 역동성과 그 이면의 지난한 연습 시간을 물리적 무게로 대비시킨다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 대중적인 스포츠 서사를 수공예적 유리 공예로 치환해 노동의 가치를 환기한다.",
+  "mechanism": "유리 비즈를 하나씩 엮는 반복적인 수작업을 농구 선수의 훈련 과정과 동일시하고, 이를 농구공과 유니폼이라는 구체적인 기물에 투영하여 구조적 강도를 만든다.",
+  "sensory": "매끄러운 블로운 글라스의 차가운 표면과 수천 개의 비즈가 겹쳐 만들어내는 조밀하고 화려한 질감이 대비를 이룬다.",
+  "transfer": "스포츠 유니폼이나 공과 같은 일상적 오브제를 정교한 수공예 재료로 덮어 가치를 전복시키는 연출을 적용할 수 있다.",
+  "context": "암스테르담 기반의 작가 호르헤 마녜스 루비오(Jorge Mañes Rubio)는 이전 작업에서도 신화적 상징과 의례적 기술을 탐구해 왔다. 이번 전시에서는 알렌 아이버슨의 기자회견에서 영감을 얻은 'We Talking About Practice?'와 같이 스포츠의 서사를 재료의 노동과 연결하는 방식을 확장한다.",
+  "findings": [
+   {
+    "text": "작가는 앨런 아이버슨의 기자회견에서 영감을 얻어 농구 카드와 유리 비즈를 결합한 작업을 선보였다.",
+    "s": 1,
+    "quote": "The title refers to NBA player Allen Iverson’s famous press conference, where reporters questioned his commitment for missing one practice."
+   },
+   {
+    "text": "호르헤 마녜스 루비오는 1984년에 태어났다.",
+    "s": 2,
+    "quote": "Jorge Mañes Rubio. Year/Founded: 1984."
+   }
+  ],
+  "keywords": [
+   "호르헤마녜스루비오",
+   "유리공예",
+   "비즈워크",
+   "농구문화",
+   "물질성"
+  ],
+  "evidence": "Heat Check bridges basketball culture and glassmaking through beadwork, embroidery, sculpture, and blown glass.",
+  "kind": "전시",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "스포츠의 역동성과 수공예의 지난한 노동을 유리라는 물성으로 치환한 독창적인 해석과 시각적 장치가 선명하다.",
+  "v": 3,
+  "url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+  "original_title": "blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6437,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Jorge Mañes Rubio",
+    "National Glass Museum"
+   ],
+   "questions": [
+    "호르헤 마네스 루비오(Jorge Mañes Rubio)가 유리 공예와 비드워크를 농구 문화와 결합하게 된 구체적인 계기는 무엇인가?",
+    "네덜란드 레르담의 국립유리박물관(National Glass Museum)에서 열린 이번 전시 'Heat Check'가 현대 공예 미술계에서 가지는 의미는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "artist",
+     "url": "https://jorgemanesrubio.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Jorge Mañes Rubio",
+     "url": "https://www.wikidata.org/wiki/Q130479019"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "유리로 빚은 농구공, 스포츠의 찰나와 노동을 박제하다",
+     "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/"
+    },
+    {
+     "n": 4,
+     "type": "학술·비평",
+     "title": "MAESTRO JORGE IGNACIO RUBIO MANE (1904-1988) (1988)",
+     "url": "https://openalex.org/W1683410205"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 2312
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "wallpaper.com/art/photography/who-is-dollie-kyarn": {
+  "title_ko": "애팔래치아의 습판 사진, 트랜스젠더 신체의 현존을 증명하다",
+  "summary_ko": "사진작가 돌리 카른은 웨스트버지니아의 고립된 지형에서 19세기 습판 사진 기법으로 퀴어와 트랜스젠더의 초상을 기록한다. 그녀는 디지털 데이터로 치환되지 않는 물리적 매체의 무게를 활용해, 기존 미디어가 착취적으로 다루던 트랜스젠더의 삶을 날것의 친밀함으로 재구성한다.",
+  "lens": "디지털의 가벼움을 거부하고 19세기 금속판에 물리적 시간을 새겨, 대상과의 연대와 신체의 실재를 증명하는 초상 작업이다.",
+  "why_now": "디지털 알고리즘이 신체와 서사를 검열하고 박제하는 시대에, 아날로그 기법은 피사체와 촬영자 사이의 원초적 연대와 진실성을 복원하는 저항적 도구가 된다.",
+  "mechanism": "화학물질을 코팅한 금속판에 상을 맺는 틴타입 기법을 통해, 수정 불가능한 단 한 장의 결과물에 피사체와의 공유된 과거와 긴밀한 관계를 물리적으로 고착시킨다.",
+  "sensory": "디지털 입자의 균일함 대신 금속판 위에서 산화되고 번지는 화학적 흔적, 빛이 닿아 맺힌 거칠고도 깊은 흑백의 질감이 시각적 압박감을 준다.",
+  "transfer": "인물 촬영 시 피사체와의 사적인 공유 경험을 바탕으로, 디지털 보정을 배제하고 조명과 노출 시간을 늘려 대상의 표정에 깃든 서사를 금속적인 물성으로 정착시킨다.",
+  "context": "돌리 카른은 샐리 만의 작업에서 영감을 받아 틴타입과 습판 사진 등 아날로그 공정을 체득했다. 에델 케인은 돌리 카른의 주요 피사체이자 최근 음악계와 패션계에서 주목받는 아이콘으로, 두 사람의 협업은 디지털 피로 시대에 물리적 존재감을 강조하는 흐름과 궤를 같이한다.",
+  "findings": [
+   {
+    "text": "에설 케인은 1998년생 미국 싱어송라이터로 2022년 데뷔 앨범 'Preacher's Daughter'를 발매했다.",
+    "s": 2,
+    "quote": "Hayden Silas Anhedönia (; born March 24, 1998), known professionally as Ethel Cain, is an American singer-songwriter, record producer, and model."
+   },
+   {
+    "text": "샐리 만은 주변 인물과 풍경을 대형 흑백 사진으로 기록하는 것으로 유명하다.",
+    "s": 3,
+    "quote": "Sally Mann (born Sally Turner Munger; May 1, 1951) is an American photographer known for making large format black and white photographs of people and places in her immediate surroundings"
+   }
+  ],
+  "keywords": [
+   "습판사진",
+   "애팔래치아",
+   "퀴어사진",
+   "아날로그물성",
+   "에설케인"
+  ],
+  "evidence": "‘Digital photography is so unattractive to me,’ she says. ‘You lose so much intimacy when it becomes numbers and data on an SD card. I like things I can hold.’",
+  "kind": "작가·인터뷰",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "습판 사진이라는 구체적 기법이 트랜스젠더의 신체를 다루는 윤리적 태도와 어떻게 결합하는지 명확한 논리로 설명하고 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/art/photography/who-is-dollie-kyarn",
+  "original_title": "Who is Dollie Kyarn, the Appalachian photographer whose recent portraits of musician Ethel Cain caused a stir?",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3546,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Dollie Kyarn",
+    "Ethel Cain",
+    "Sally Mann",
+    "Penumbra Foundation",
+    "Lisa Elmaleh"
+   ],
+   "questions": [
+    "돌리 카른이 사용하는 틴타입(tin type)과 습판 사진(wet plate photography) 기법은 현대 디지털 사진과 어떤 미학적 차이를 가지는가?",
+    "돌리 카른의 작품이 트랜스젠더의 삶을 재현하는 방식이 기존의 착취적인 다큐멘터리 방식과 어떻게 다른가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Ethel Cain",
+     "url": "https://www.wikidata.org/wiki/Q105581073"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Ethel Cain",
+     "url": "https://en.wikipedia.org/wiki/Ethel%20Cain"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Sally Mann",
+     "url": "https://en.wikipedia.org/wiki/Sally%20Mann"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 클레어 드 루앙 북스에서 증명한 데이즈드 가을호의 물리적 존재감",
+     "url": "https://www.dazeddigital.com/fashion/article/71142/1/what-went-down-at-dazed-autumn-2026-new-idols-issue-mag-drop?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-went-down-at-dazed-s-new-idols-issue-mag-drop"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    4
+   ],
+   "chars": 1597
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list": {
+  "title_ko": "제이크 포먼, 새벽의 점묘로 구축한 초현실적 서사",
+  "summary_ko": "애들레이드 출신 일러스트레이터 제이크 포먼은 그래피티와 타투, 에이전시 실무를 거쳐 독자적인 작업 세계를 구축했다. 그는 새벽 4시의 스케치 세션을 통해 포화된 디지털 이미지 속에서 입자감 있는 점묘법과 서사적 문구를 결합한 초현실적 포스터를 선보이며 애플, 스포티파이 등 글로벌 브랜드와 협업한다.",
+  "lens": "디지털의 매끄러움을 거부하고 점묘와 질감으로 서사를 구축해, 시각적 과잉 시대에 멈춰 서서 읽게 만드는 아날로그적 힘을 증명한다.",
+  "why_now": "디지털 툴의 자동화가 가속되는 시점에, 과거 인쇄 기법의 물성을 현대적 그래픽으로 재해석하여 시각적 차별성을 확보하려는 시도가 유효하다.",
+  "mechanism": "포토샵 플러그인으로 수작업 점묘와 해칭의 불규칙한 질감을 정교하게 모사하고, 채도가 높은 색감과 간결한 문구를 배치해 시각적 밀도를 조절한다.",
+  "sensory": "거친 입자가 살아있는 점묘의 질감과 채도 높은 색면이 충돌하며, 마치 종이 위에 인쇄된 빈티지 포스터 같은 촉각적 무게감을 전달한다.",
+  "transfer": "콘티 작업 시, 화면 전체를 채우는 디지털 효과 대신 점묘나 수작업 텍스처를 레이어링하여 정적인 이미지에 물리적 시간의 깊이를 부여할 수 있다.",
+  "context": "알렉산더 스티트, 밀턴 글레이저 등 과거 거장들의 인쇄 기법과 페이스트업 방식을 연구하며 디지털의 과잉을 피하는 방법론을 체득했다. 제이크 포먼은 에이전시의 시스템에서 벗어나 프로젝트 관리와 마케팅을 직접 통제하는 독립적 창작자로 전환하며 작업의 일관성을 강화했다.",
+  "findings": [],
+  "keywords": [
+   "점묘법",
+   "초현실주의",
+   "그래픽디자인",
+   "물성"
+  ],
+  "evidence": "They’re built from saturated colour, grainy stipple and cheerfully odd characters",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "작가의 작업 기법과 철학이 구체적으로 제시되었으며, 디지털 과잉 시대의 대안적 방법론을 명확히 보여준다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/",
+  "original_title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Jake Foreman",
+    "Jacky Winter",
+    "Apple",
+    "Wieden+Kennedy",
+    "Milton Glaser"
+   ],
+   "questions": [
+    "Jake Foreman이 에이전시 생활을 그만두고 독립적인 일러스트레이터로 전향하게 된 결정적 계기는 무엇인가요?",
+    "그의 독특한 스팁플(stipple) 기법과 서사적 포스터 스타일은 어떤 역사적 예술가들의 영향을 받았나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Jake Foreman | Advertising Illustrator & 3D Artist",
+     "url": "https://www.jakeforeman.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Jacky Winter",
+     "url": "https://www.wikidata.org/wiki/Q1033170"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Apple Inc.",
+     "url": "https://en.wikipedia.org/wiki/Apple%20Inc."
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Wieden+Kennedy",
+     "url": "https://en.wikipedia.org/wiki/Wieden%2BKennedy"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아이폰 듀오: 접는 방식의 재해석과 티타늄 프레임의 물성",
+     "url": "https://www.wallpaper.com/tech/apple-iphone-duo-18-pro-max"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스탠리 스텔라, 1970년대 뉴욕 퀴어의 거리와 부두를 기록하다",
+     "url": "https://www.anothermag.com/art-photography/17545/stanley-stellar-dont-worry-boys-interview-new-york-gay-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=there-we-were-and-we-could-be-naked-stanley-stellar-s-gay-new-york"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스탠리 스텔라, 뉴욕 퀴어 커뮤니티의 해방과 상실을 기록한 20년의 아카이브",
+     "url": "https://www.yatzer.com/dont-worry-boys-stanley-stellar-loose-joints"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간을 조각하고 빛으로 채색한 연출가, 로버트 윌슨의 회고록",
+     "url": "https://www.wallpaper.com/design-interiors/robert-wilson-memoir-the-space-behind-the-face"
+    },
+    {
+     "n": 9,
+     "type": "학술·비평",
+     "title": "Briegel, Jake (audio interview #3 of 3) (2020)",
+     "url": "https://openalex.org/W7208876706"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 4692
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/fashion-beauty/fashion-interviews-that-tell-the-story-of-style-2026": {
+  "title_ko": "2026년 스타일의 지형도: 건축적 신체와 해체된 유산의 재구성",
+  "summary_ko": "월페이퍼가 선정한 2026년 패션계 주요 인물 10인의 인터뷰를 통해 동시대 스타일의 흐름을 조명한다. 킴 카다시안의 건축적 공간 철학부터 시모네 벨로티의 질샌더 재해석, 글렌 마틴스의 메종 마르지엘라 실용주의까지, 각 디자이너가 브랜드의 본질을 어떻게 현대적 감각으로 번역했는지 다룬다.",
+  "lens": "패션의 외피를 신체라는 건축적 구조로 정의하고, 브랜드의 유산을 물리적 실재감으로 치환하는 디자이너들의 전략적 결단이다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 의복의 구조를 해체하고 물리적 공간을 확장하여 관람객이 스스로를 직시하게 만드는 연출이 핵심이다.",
+  "mechanism": "킴 카다시안은 악셀 베르보르트의 주거 공간에서 차용한 모노크롬 미학을 스킴스의 매장 동선에 이식하며, 질샌더의 시모네 벨로티는 브랜드의 핵심인 '환원'을 새로운 조형적 언어로 변주한다.",
+  "sensory": "단순한 표면 아래 숨겨진 핀칭과 정교한 가공이 만드는 긴장감, 그리고 신체 곡선을 따라 흐르는 모노크롬 소재의 물리적 무게감이 현장을 지배한다.",
+  "transfer": "공간 연출 시 특정 건축가의 주거 철학을 매장 동선에 투영하고, 의상 촬영 시 시폰과 산업용 웨빙 같은 상반된 물성을 대비시켜 신체를 기념비적인 조각품으로 세우는 방식을 적용하라.",
+  "context": "질샌더는 최근 미니멀리즘의 해체와 거울을 활용한 공간 시노그래피로 주목받았으며, 킴 카다시안의 스킴스는 기능성 아웃도어의 하드웨어를 신체 밀착형 패턴으로 치환하는 실험을 지속해왔다. 릭 오웬스 등 동시대 디자이너들은 산업용 자재와 연약한 직물을 결합해 신체를 건축적 조각으로 다루는 엄격한 태도를 유지한다.",
+  "findings": [
+   {
+    "text": "스킴스는 2019년 설립되었으며 2025년 11월 기준 50억 달러의 기업 가치를 평가받았다.",
+    "s": 5,
+    "quote": "She founded the shaping underwear and foundation garment company Skims in 2019, which was valued at $5 billion in November 2025."
+   }
+  ],
+  "keywords": [
+   "건축적미학",
+   "브랜드유산",
+   "시노그래피",
+   "물리적실재감"
+  ],
+  "evidence": "I want people to feel like this is their safe space",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "2026년 패션계의 주요 흐름을 인물별로 정리하고, 브랜드 철학을 공간 및 구조와 연결하는 구체적인 해석을 담고 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/fashion-beauty/fashion-interviews-that-tell-the-story-of-style-2026",
+  "original_title": "Kim Kardashian to Thom Browne: these Wallpaper* interviews tell the story of style in 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8905,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Kim Kardashian",
+    "Skims",
+    "Jil Sander",
+    "Thom Browne",
+    "Jean Paul Gaultier"
+   ],
+   "questions": [
+    "2026년 패션 산업에서 '건축적 미학'이 브랜드 공간 디자인과 제품 철학에 어떻게 투영되고 있는가?",
+    "전통적인 패션 하우스들이 새로운 크리에이티브 디렉터를 영입하며 브랜드의 본질과 혁신 사이에서 어떤 균형을 찾고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "SKKN BY KIM",
+     "url": "http://www.kkwbeauty.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Kim Kardashian",
+     "url": "https://www.wikidata.org/wiki/Q186304"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "SKIMS | Solutions For Every Body",
+     "url": "https://skims.com"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "SKIMS",
+     "url": "https://www.wikidata.org/wiki/Q110778161"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Kim Kardashian",
+     "url": "https://en.wikipedia.org/wiki/Kim%20Kardashian"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Skims",
+     "url": "https://en.wikipedia.org/wiki/Skims"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "르네 샤이벤바우어, 신체의 해방과 감각적 여름의 재구성",
+     "url": "https://www.anothermag.com/fashion-beauty/17678/rene-scheibenbauer-spring-summer-2027-ss27-interview"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "밀라노 패션 위크 SS27: 미니멀리즘의 해체와 거울이 만든 시노그래피",
+     "url": "https://www.dazeddigital.com/fashion/article/71061/1/everything-you-missed-from-milan-fashion-week-ss27-highlights-round-up?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=everything-you-missed-from-milan-fashion-week-ss27"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "릭 오웬스 SS27: 산업용 폐기물과 결합한 중후한 오트 쿠튀르의 해체",
+     "url": "https://www.anothermag.com/fashion-beauty/17539/rick-owens-spring-summer-2027-ss27-womenswear-review?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=rick-owens-couture-state-of-mind"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알파인의 거친 외피와 스킴스의 신체 조형이 빚는 하이브리드 아웃도어",
+     "url": "https://www.dazeddigital.com/fashion/article/71511/1/kim-kardashian-skims-the-north-face-new-collection?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=skiwear-for-baddies-the-north-face-and-skims-drop-their-latest-collab"
+    }
+   ],
+   "used": [
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "chars": 3938
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art": {
+  "title_ko": "사진의 평면을 뚫고 나오는 실의 입체감, 발레리아 두케의 자수 사진",
+  "summary_ko": "콜롬비아 메데인에서 활동하는 사진작가 발레리아 두케(Valeria Duque)는 인화된 사진 위에 실로 자수를 놓아 평면 이미지에 촉각적 깊이를 더한다. 십자수 기법으로 수놓은 실은 디지털 픽셀처럼 작용하며, 자연과 물을 주제로 한 이미지에 새로운 물성을 부여한다. 2020년 팬데믹 기간 중 본격화된 이 작업은 사진을 단순한 기록이 아닌 만질 수 있는 오브제로 변모시킨다.",
+  "lens": "디지털 이미지의 평면성을 실의 물리적 무게로 돌파하며, 픽셀의 기능을 바느질로 치환해 관람객의 시각적 거리에 따라 이미지를 재구성한다.",
+  "why_now": "이미지가 범람하는 시대에 인화지라는 물리적 매체에 직접 구멍을 내고 실을 엮는 행위는 이미지에 고유한 시간성과 무게를 되돌려준다.",
+  "mechanism": "십자수를 픽셀 단위로 활용해 근거리에서는 추상적 점묘로, 원거리에서는 구상적 이미지로 보이게 하는 시각적 위계를 설계한다.",
+  "sensory": "종이를 뚫고 나온 실의 팽팽한 장력과 거친 질감이 사진의 매끄러운 표면과 대비되며, 빛을 받았을 때 실의 결이 만드는 미세한 그림자가 깊이감을 더한다.",
+  "transfer": "공간 연출 시 평면적인 벽면 그래픽 위에 실제 텍스처가 있는 오브제를 덧대어 시선이 머무는 깊이를 조절하거나, 영상 콘티에서 픽셀이 흩어지고 모이는 과정을 바느질의 궤적으로 치환하여 연출한다.",
+  "context": "발레리아 두케는 20년 경력의 상업 사진작가로, 팬데믹 기간 동안 사진과 자수라는 두 가지 사랑을 결합하며 개인적인 실험을 예술적 작업으로 발전시켰다.",
+  "findings": [],
+  "keywords": [
+   "자수 사진",
+   "물리적 매체",
+   "시각적 위계",
+   "촉각적 이미지"
+  ],
+  "evidence": "First, there’s the moment she captures through her camera; then, sometimes months later, she returns to the image with a needle and thread, stitching into its surface until something new begins to take shape.",
+  "kind": "작가·인터뷰",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "사진과 자수를 결합한 독창적인 기법을 제시하지만, 기술적 실험의 구체적 데이터보다 작가의 개인적 서사에 집중하고 있다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+  "original_title": "How Valeria Duque turns photographs into embroidered works of art",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 8323,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Valeria Duque"
+   ],
+   "questions": [
+    "사진 위에 자수를 놓는 기법이 종이의 질감과 내구성에 어떤 영향을 미치는지 궁금합니다.",
+    "작가의 프로젝트 'Apa'와 'Nativa'가 자연 보호와 생태적 가치를 어떻게 시각적으로 전달하고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Modern Subject in a Countercultural Key: the \"Child\" in the Work of Valeria Correa Fiz (20",
+     "url": "https://doi.org/10.17951/lsmll.2025.49.3.33-44"
+    }
+   ],
+   "used": [],
+   "chars": 749
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language": {
+  "title_ko": "외계인의 시선으로 구축하는 서사의 물성: 북 디자이너 에비 오의 방법론",
+  "summary_ko": "시드니 기반의 디자이너 에비 오(Evi O)는 대상과 처음 조우하는 외계인의 관점으로 프로젝트에 접근한다. 그는 토니 앨버트, 차오 페이 등 아티스트의 철학을 타이포그래피와 지면 구성으로 치환하며, 인쇄 매체의 물리적 한계를 넘어 독자와 저자 사이의 경계를 해체하는 북 디자인을 선보인다.",
+  "lens": "디자인 대상의 맥락을 완전히 소거하고 백지상태에서 질문을 던져, 그 결과물에 가장 적합한 고유의 시각적 언어를 도출한다.",
+  "why_now": "디지털 피로가 극에 달한 시대에 출판물을 단순한 정보 전달 매체가 아닌, 작가의 철학을 응축한 물리적 오브제로 재정의해야 하기 때문이다.",
+  "mechanism": "내용의 성격에 따라 메탈릭 포일, 6개의 리본, 흑지 인쇄와 스팟 UV 등 상이한 후가공을 결합해 대상의 정체성을 촉각화한다.",
+  "sensory": "자동차의 광택을 재현한 글로스 지면의 빛 반사, 손으로 만졌을 때 느껴지는 거친 텍스처와 다채로운 인쇄 잉크의 층위가 공감각적 경험을 만든다.",
+  "transfer": "공간이나 영상 콘티를 짤 때, 프로젝트의 핵심 키워드를 한 단어의 폰트나 특정 재료의 질감으로 치환하여 시각적 정체성을 구축하는 방식을 차용하라.",
+  "context": "테임즈 앤 허드슨(Thames & Hudson)과 협업하며 예술적 서사를 물리적 물성으로 박제하는 작업을 지속해왔다. 이는 가상 세계의 기록을 건축적 도면과 픽셀의 기억으로 환원하는 최근의 출판 흐름과 궤를 같이한다.",
+  "findings": [],
+  "keywords": [
+   "북 디자인",
+   "물성",
+   "타이포그래피",
+   "시각적 언어",
+   "오브제"
+  ],
+  "evidence": "I strip myself of all I have known about a subject and obsessively inquire into the why to get to the how to create the most fitting solution for the mission.",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "디자이너의 구체적인 방법론과 실제 작업 사례에서의 적용 방식이 명확하게 제시되어 실무적 참고 가치가 높다.",
+  "v": 3,
+  "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/",
+  "original_title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [
+   "공감각적 경험"
+  ],
+  "read_at": "2026-12-17 17:45",
+  "research": {
+   "entities": [
+    "Evi O",
+    "Penguin Books",
+    "Tony Albert",
+    "Cao Fei",
+    "Thames & Hudson"
+   ],
+   "questions": [
+    "Evi O가 언급한 'Alien philosophy'가 구체적으로 디자인 프로세스에서 어떻게 적용되는가?",
+    "Evi O의 북 디자인에서 타이포그래피와 레이아웃이 저자의 철학을 시각화하는 방식은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Evi Oberkofler",
+     "url": "https://www.wikidata.org/wiki/Q51981877"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Welcome to Penguin: We Are What You Read",
+     "url": "https://penguin.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Penguin Books",
+     "url": "https://www.wikidata.org/wiki/Q1336200"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Eva Mattes",
+     "url": "https://en.wikipedia.org/wiki/Eva%20Mattes"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Penguin Books",
+     "url": "https://en.wikipedia.org/wiki/Penguin%20Books"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "메이크업 아티스트 루시 브릿지의 대담한 색채 실험, 포토북 '컬러 모드'",
+     "url": "https://www.anothermag.com/fashion-beauty/17609/lucy-bridge-colour-mode-makeup-artist-interview-book-thames-and-hudson?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=lucy-bridge-wants-to-bring-colour-back-to-beauty"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브루탈리즘 콘크리트의 눈, 산업용 메쉬로 투과시키는 형광의 레이어",
+     "url": "https://www.dazeddigital.com/art-photography/article/71238/1/renee-levi-interview-audemars-piguet-dazed-club?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=renee-levi-on-the-importance-of-play-and-working-with-audemars-piguet"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "기록의 물성으로 재구성한 패션의 연대기: 90년대 뉴욕부터 루이비통의 런웨이까지",
+     "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-books-winter-2026-gifts"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "가상 도시의 골조와 아케이드의 유산, 디지털 세계 구축을 기록한 세 권의 신간",
+     "url": "https://www.wallpaper.com/tech/three-new-titles-explore-the-art-of-digital-world-building-in-cult-computers-and-early-arcades"
+    }
+   ],
+   "used": [],
+   "chars": 4093
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/17/downloadable-timber-sauna-tekla": {
+  "title_ko": "텍라가 공개한 오픈소스 사우나, 엔조 마리의 DIY 철학을 건축으로 옮기다",
+  "summary_ko": "덴마크 홈웨어 브랜드 텍라(Tekla)가 건축 스튜디오 멘츠 오텐슈타인(Mentze Ottenstein)과 협업해 누구나 복제 가능한 목재 사우나를 선보였다. 표준화된 목재 규격을 사용하고 복잡한 결구 없이 나사만으로 조립하도록 설계했으며, 상세한 건축 매뉴얼을 무료로 배포해 건축의 민주화를 꾀한다.",
+  "lens": "엔조 마리의 자가 조립 철학을 건축 단위로 확장해, 누구나 물리적 공간을 소유하고 재해석할 수 있는 오픈소스 시노그래피를 구축했다.",
+  "why_now": "디지털 피로가 극에 달한 시대에, 규격화된 재료를 직접 조립하며 얻는 물리적 성취감과 공동체적 경험을 되살리려는 흐름이다.",
+  "mechanism": "표준 목재 규격을 활용한 십자형 평면 구조로 특수 공구 없이 조립이 가능하다. 지면에서 띄운 베이스와 일본 파빌리온에서 착안한 돌출형 지붕이 외부 파티오를 형성하며 공간의 문턱을 낮춘다.",
+  "sensory": "균일하게 마감된 목재의 질감이 내부 시야를 가득 채우며, 돌출된 오리엘 창을 통해 외부 자연 경관이 액자처럼 담긴다.",
+  "transfer": "공간 연출 시 표준화된 모듈형 목재 프레임을 활용해 현장 조립이 가능한 가변적 파빌리온을 구성하라. 나사 결합부의 노출을 디자인 요소로 삼아 날것의 물성을 강조하는 샷을 설계할 수 있다.",
+  "context": "텍라는 일상의 안락함을 위해 원재료의 물성을 강조해왔으며, 이번 프로젝트는 멘츠 오텐슈타인과 함께 북유럽의 목욕 문화를 건축적으로 번역한 결과물이다. 엔조 마리의 자가 조립 철학을 계승하여, 과거 롤 디자인(Loll Designs)이 알도 레오폴드의 벤치를 재해석했던 방식처럼 구조적 간결함과 현대적 실용성을 결합했다.",
+  "findings": [
+   {
+    "text": "엔조 마리는 1974년 발표한 'Autoprogettazione'를 통해 누구나 쉽게 가구를 만들 수 있는 설계도를 제공하며 디자인의 민주화를 주장했다.",
+    "s": 4,
+    "quote": "Enzo Mari was an Italian modernist artist and furniture designer who is known to have influenced many generations of industrial designers."
+   }
+  ],
+  "keywords": [
+   "오픈소스건축",
+   "엔조마리",
+   "목재사우나",
+   "멘츠오텐슈타인",
+   "텍라"
+  ],
+  "evidence": "The sauna is intentionally simple, its design driven by the constraints of re-creation – of making something that can be assembled without specialist tools or complex joinery",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "엔조 마리의 철학을 건축으로 전이시킨 구체적 기법과 오픈소스 매뉴얼이라는 사회적 시노그래피 장치가 명확히 제시됨.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/17/downloadable-timber-sauna-tekla/",
+  "original_title": "Downloadable timber sauna by Tekla is intended to be \"recreated or reinterpreted\"",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4040,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-17 17:46",
+  "research": {
+   "entities": [
+    "Tekla",
+    "Mentze Ottenstein",
+    "Dinesen",
+    "Enzo Mari"
+   ],
+   "questions": [
+    "엔조 마리의 'Autoprogettazione' 철학이 이 사우나 설계에 어떤 방식으로 반영되었는가?",
+    "오픈 소스 건축 매뉴얼을 배포하는 것이 브랜드의 지속 가능성이나 커뮤니티 구축 전략과 어떤 연관이 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Welcome to Tekla's Official Website | Tekla Fabrics",
+     "url": "https://teklafabrics.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Tekla",
+     "url": "https://www.wikidata.org/wiki/Q1317613"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Tekla",
+     "url": "https://en.wikipedia.org/wiki/Tekla"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Enzo Mari",
+     "url": "https://en.wikipedia.org/wiki/Enzo%20Mari"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던에 이식된 베네치아의 톱, 물리적 복제로 구현한 전시의 서사",
+     "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코펜하겐 다프네: 출판사 골조 위로 얹은 미식의 레이어",
+     "url": "https://www.wallpaper.com/travel/restaurants/daphne-restaurant-copenhagen-review"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스칸디나비아의 겨울을 입는 법, 텍라와 오라리의 두 번째 조우",
+     "url": "https://www.wallpaper.com/fashion-beauty/auralee-tekla-collaboration"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알도 레오폴드의 벤치, 고밀도 폴리에틸렌으로 재해석한 히어 앤 데어 컬렉션",
+     "url": "https://design-milk.com/loll-designs-launches-the-here-and-there-collection/"
+    }
+   ],
+   "used": [
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "chars": 3869
+  },
+  "depth_raw": 5,
+  "depth_v": 2
  }
 }
