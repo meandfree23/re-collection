@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17 06:22 KST",
+  "generated_at": "2026-12-17 10:49 KST",
   "period": "2026.12.10 - 2026.12.17",
-  "total_articles": 427,
+  "total_articles": 432,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 227
+      "count": 230
     },
     {
       "genre": "동시대 미술",
-      "count": 127
+      "count": 128
     },
     {
       "genre": "아방가르드 패션",
@@ -17,7 +17,7 @@
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 18
+      "count": 19
     }
   ],
   "themes": [
@@ -118,6 +118,38 @@
       ]
     },
     {
+      "keyword": "박물관·전시",
+      "count": 34,
+      "previous_count": 35,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "프랑스에 있는 시게루 반의 자체 박물관에서 그가 직접 설계한 회고전 내부",
+          "url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-01.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "콜비 칼리지 미술관, 신임 관장으로 맥스 와인트라우브(Max Weintraub) 임명",
+          "url": "https://www.artforum.com/news/colby-college-museum-of-art-new-director-max-weintraub-1234766048/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/20261214_weintraub_1.jpg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "완벽한 조립식 주택? 102세의 그리스 건축가가 이 도전에 나섭니다.",
+          "url": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece-designboom-8.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "인도, 루브르 박물관보다 큰 박물관 건립 계획",
+          "url": "https://www.artforum.com/news/india-plans-to-build-a-museum-larger-than-louvre-1234766019/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-1354501547.jpg?w=650",
+          "source_name": "Artforum"
+        }
+      ]
+    },
+    {
       "keyword": "사진",
       "count": 17,
       "previous_count": 16,
@@ -178,38 +210,6 @@
           "url": "https://www.yellowtrace.com.au/tabitha-isobel-tottenham-hale-apartment-north-london-renovation/",
           "image_url": "https://assets.yellowtrace.com.au/wp-content/uploads/2026/12/01110255/Yellowtrace-Tabitha-Isobel-Tottenham-Hale-Apartment-North-London-Photo-Milo-Hutchins-03_opt80.jpg",
           "source_name": "Yellowtrace"
-        }
-      ]
-    },
-    {
-      "keyword": "가구 디자인",
-      "count": 5,
-      "previous_count": 6,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "이 주얼리 디자이너의 첫 번째 홈 액세서리 라인에 영감을 준 아르데코 가구와 오브제",
-          "url": "https://www.architecturaldigest.com/story/jeweler-eddie-borgo-introduces-his-first-collection-of-home-accessories",
-          "image_url": "https://media.architecturaldigest.com/photos/6b1acc9620fad5daa3466af8/master/pass/AD0127_MADHAVI_PUCCI_3%20copy.jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "AD100 디자이너 5명이 극찬하는 컬러 팔레트",
-          "url": "https://www.architecturaldigest.com/story/the-color-palettes-5-ad100-designers-swear-by",
-          "image_url": "https://media.architecturaldigest.com/photos/6b1499e34109bcb46ff22b51/master/pass/JolietGeremiaUnion17399Final.jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "Programa 소프트웨어를 사용하는 Dezeen Award 최종 후보 및 지역 우승 스튜디오 6곳",
-          "url": "https://www.dezeen.com/2026/12/11/dezeen-award-regional-winning-studios-programa-software/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/Programa_dezeen_2364_col_6-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "브루너 이노베이션 팩토리 / HENN",
-          "url": "https://www.archdaily.com/930899/brunner-innovation-factory-henn-architekten",
-          "image_url": "https://images.adsttc.com/media/images/5e02/64fd/3312/fd5a/4f00/00f9/large_jpg/1324_N122.jpg?1577215222",
-          "source_name": "ArchDaily"
         }
       ]
     }
