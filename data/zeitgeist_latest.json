@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18 22:51 KST",
-  "period": "2026.12.11 - 2026.12.18",
-  "total_articles": 461,
+  "generated_at": "2026-12-19 02:51 KST",
+  "period": "2026.12.12 - 2026.12.19",
+  "total_articles": 411,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 253
+      "count": 222
     },
     {
       "genre": "동시대 미술",
-      "count": 134
+      "count": 122
     },
     {
       "genre": "아방가르드 패션",
-      "count": 55
+      "count": 48
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,7 +23,7 @@
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 16,
+      "count": 14,
       "previous_count": 9,
       "trend": "rising",
       "items": [
@@ -55,8 +55,8 @@
     },
     {
       "keyword": "빛과 조명",
-      "count": 12,
-      "previous_count": 8,
+      "count": 11,
+      "previous_count": 9,
       "trend": "rising",
       "items": [
         {
@@ -88,7 +88,7 @@
     {
       "keyword": "설치 미술",
       "count": 7,
-      "previous_count": 4,
+      "previous_count": 1,
       "trend": "rising",
       "items": [
         {
@@ -118,9 +118,41 @@
       ]
     },
     {
-      "keyword": "미니멀리즘",
-      "count": 6,
+      "keyword": "리노베이션·재생",
+      "count": 7,
       "previous_count": 7,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "Programa, 하바드 쿠퍼가 그린위치 빌리지의 유서 깊은 메조네트 주택을 리노베이션할 수 있도록 지원",
+          "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "로마 사그라다 하우스 / 살라그낙 건축사무소",
+          "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/65ce/5bc1/b451/ce25/8c47/2a52/large_jpg/casa-loma-sagrada-salagnac-arquitectos_1.jpg?1708022781",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "카사 WO",
+          "url": "https://leibal.com/interiors/casa-wo/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-transformation-house-wo-wespi-de-meuron-romeo-architects-30.jpg",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "후이저우 스타일의 시골 건축물 리노베이션 / Qing Studio",
+          "url": "https://www.archdaily.com/1190271/huizhou-style-rural-architecture-renovation-qing-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b20/b5b2/6815/5500/01df/f16d/large_jpg/_____9_.jpg?1797305807",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
+      "keyword": "미니멀리즘",
+      "count": 5,
+      "previous_count": 6,
       "trend": "steady",
       "items": [
         {
@@ -150,75 +182,35 @@
       ]
     },
     {
-      "keyword": "박물관·전시",
-      "count": 34,
-      "previous_count": 40,
-      "trend": "falling",
+      "keyword": "기후 순응·적설 지붕",
+      "count": 3,
+      "previous_count": 2,
+      "trend": "steady",
       "items": [
         {
-          "title": "자이츠 MOCAA에서 여섯 명의 예술가가 아프리카 영화의 과거와 미래에 대해 성찰합니다",
-          "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-03.jpg",
-          "source_name": "Designboom Art"
+          "title": "Inside A Cozy Northern California Ski House—Accessible Only by Gondola",
+          "url": "https://www.architecturaldigest.com/story/geremia-design-ono-cozy-california-ski-house",
+          "image_url": "https://media.architecturaldigest.com/photos/6b218710eb34e11c6b879b9a/master/pass/IR%20-%20Geremia%20Design%20-%20Norden%20-%20Photographer%20Eric%20Petschek17.jpg",
+          "source_name": "Architectural Digest"
         },
         {
-          "title": "London, City of Stone | Maurizio Mucciola",
-          "url": "https://www.archdaily.com/1190449/london-city-of-stone-maurizio-mucciola",
-          "image_url": "https://images.adsttc.com/media/images/6b23/dec5/3da7/2700/0111/11b3/large_jpg/London-City-of-Stone.jpg?1797512910",
+          "title": "Zim&Zou, 온통 종이로 만든 눈 덮인 크리스마스 마을을 밝히다",
+          "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
+          "source_name": "This Is Colossal"
+        },
+        {
+          "title": "기후 대응형 건축의 혜택을 받는 사람은 누구인가요?",
+          "url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "Former Fighter Pilot Appointed Acting Secretary of the Smithsonian",
-          "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/christopher_browne.jpeg?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "Patrick Charpenel to Depart El Museo del Barrio",
-          "url": "https://www.artforum.com/news/patrick-charpenel-depart-el-museo-del-barrio-1234766153/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-1910651940.jpg?w=650",
-          "source_name": "Artforum"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 14,
-      "previous_count": 16,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "최근 뮤지션 에델 케인의 초상 사진으로 화제를 모은 애팔래치아 출신 사진작가 돌리 카른은 누구일까요?",
-          "url": "https://www.wallpaper.com/art/photography/who-is-dollie-kyarn",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/U3Zg97oYSzDGkdfrmAYMPf-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "발레리아 두케가 사진을 자수 예술 작품으로 바꾸는 방법",
-          "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
-          "image_url": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
-          "source_name": "Creative Boom"
-        },
-        {
-          "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
-          "url": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
-          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Avenrood1.jpg",
-          "source_name": "BOOOOOOOM"
-        },
-        {
-          "title": "In pictures: The American South’s underground street racing scene",
-          "url": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-american-south-s-underground-street-racing-scene",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
-          "source_name": "Dazed"
         }
       ]
     }
   ],
   "notable_names": [
     "Dezeen Showroom",
-    "AnOther Loves",
-    "Guggenheim Abu Dhabi",
-    "Art Week"
+    "AnOther Loves"
   ],
   "has_comparison": true
 }
