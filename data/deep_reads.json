@@ -633388,5 +633388,1411 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune": {
+  "title_ko": "지하의 미술관: 뉴욕 지하철 200개 역을 관통하는 공공 예술의 궤적",
+  "summary_ko": "저널리스트 에이드리언 마거릿 브룬의 신간 '뉴욕 지하철의 예술'은 1904년부터 현재까지 뉴욕 지하철역에 설치된 400여 점의 공공 예술을 기록한다. 초기 테라코타 장식부터 쿠사마 야요이, 닉 케이브 등 현대 작가의 모자이크와 설치 작업까지, 이동 공간을 거대한 공공 미술관으로 변모시킨 궤적을 추적한다.",
+  "lens": "이동의 찰나를 점유하는 지하철역을 공공적 시노그래피로 치환하여, 익명의 대중에게 일상적 예술 경험을 강제하는 공간 설계의 힘이다.",
+  "why_now": "디지털 화면으로 파편화된 시각 경험 속에서, 수천 명의 보행자가 매일 마주치는 물리적 모자이크와 금속 설치물은 도시의 공공적 실재감을 회복하는 장치다.",
+  "mechanism": "역사적 건축 양식인 비자르트(Beaux-Arts)와 아츠 앤 크래프츠(Arts & Crafts)의 기하학적 모티프를 현대 작가들이 세라믹 타일과 금속이라는 물성으로 재해석하여 공간의 시간적 레이어를 겹친다.",
+  "sensory": "차가운 콘크리트와 금속 벽면 위로 펼쳐진 세라믹 모자이크의 거친 질감, 그리고 지하의 인공 조명 아래 반사되는 유리와 에나멜의 빛이 공간의 스케일을 압도한다.",
+  "transfer": "지하철역의 타일 그리드를 캔버스로 삼아 픽셀 단위의 모자이크를 구성하거나, 금속 구조물을 벽면에 매립하여 건축적 마감재와 예술적 장식의 경계를 지우는 연출을 제안한다.",
+  "context": "MTA 아츠 앤 디자인(MTA Arts & Design)은 1985년부터 260개 이상의 역에 장소 특정적 예술을 설치하며 뉴욕의 도시 정체성을 구축해 왔다. 미칼린 토마스(Mickalene Thomas)와 같은 작가는 기존의 회화적 기법을 넘어 타일이라는 건축적 매체로 자신의 작업을 확장한다.",
+  "findings": [
+   {
+    "text": "MTA 아츠 앤 디자인 프로그램은 1985년부터 260개 이상의 대중교통 역에 장소 특정적 예술을 설치해 왔다.",
+    "s": 4,
+    "quote": "Since 1985, the program has installed art in more than 260 transit stations. The art is intended to be site-specific and to improve the journey for New Yorkers and visitors alike."
+   },
+   {
+    "text": "미칼린 토마스는 라인스톤, 아크릴, 에나멜을 활용한 복합적인 회화 작업으로 잘 알려진 현대 미술가다.",
+    "s": 5,
+    "quote": "Mickalene Thomas (born January 28, 1971) is an African-American contemporary visual artist best known as a painter of complex works using rhinestones, acrylic, and enamel."
+   }
+  ],
+  "keywords": [
+   "공공예술",
+   "지하철역",
+   "모자이크",
+   "장소특정성",
+   "MTA"
+  ],
+  "evidence": "Art of the New York Subway, new from Quarto, explores installations in nearly 200 stations.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "뉴욕 지하철이라는 구체적 공간의 역사와 예술적 개입을 기록한 프로젝트로, 공공 디자인의 실천적 사례를 풍부하게 담고 있다.",
+  "v": 3,
+  "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+  "original_title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2919,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "MTA Arts & Design",
+    "Mickalene Thomas",
+    "Yayoi Kusama",
+    "Heins & LaFarge",
+    "Squire Vickers"
+   ],
+   "questions": [
+    "MTA Arts & Design 프로그램은 뉴욕 지하철의 공공 예술 설치를 어떤 기준으로 선정하고 관리하나요?",
+    "뉴욕 지하철의 초기 건축 양식인 Beaux-Arts와 Arts & Crafts 스타일이 현대 예술가들의 작품에 어떤 영향을 미쳤나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Adrian Brune.com",
+     "url": "https://adrianbrune.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "MTA Arts & Design",
+     "url": "https://www.wikidata.org/wiki/Q19865515"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Mickalene Thomas",
+     "url": "https://www.wikidata.org/wiki/Q3311753"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "MTA Arts & Design",
+     "url": "https://en.wikipedia.org/wiki/MTA%20Arts%20%26%20Design"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Mickalene Thomas",
+     "url": "https://en.wikipedia.org/wiki/Mickalene%20Thomas"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "무한의 점과 거울: 쿠사마 야요이가 남긴 자기 소멸의 미학",
+     "url": "https://www.dazeddigital.com/art-photography/article/70866/1/yayoi-archive-pull-march-2000-issue-art-polka-dots?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=revisit-this-memorable-conversation-with-yayoi-kusama-from-march-2000"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "쿠사마 야요이: 점과 거울로 무한의 지평을 긋고 떠난 예술가",
+     "url": "https://www.designboom.com/art/yayoi-kusama-japanese-artist-infinity-single-dot-97/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "9월의 시선: 집의 기억을 재배열하는 웬델 캐슬과 서도호의 공간 미학",
+     "url": "https://www.designboom.com/art/exhibition-radar-september-2026/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "양자역학의 불확정성을 공간의 물리적 파열로 번역하다: OGR 토리노의 ‘양자 효과’",
+     "url": "https://www.designboom.com/art/primate-quantum-mechanics-conversation-daniel-birnbaum-jacqui-davies/"
+    },
+    {
+     "n": 10,
+     "type": "학술·비평",
+     "title": "Kamusal Sanat Bağlamında New York Metrosu (MTA) ve Mozaik Pano Örnekleri (2022)",
+     "url": "https://openalex.org/W4318753045"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "chars": 6554
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190449/london-city-of-stone-maurizio-mucciola": {
+  "title_ko": "런던, 석재의 도시: 마우리치오 무치올라가 포착한 6개의 돌 건축",
+  "summary_ko": "마우리치오 무치올라(Maurizio Mucciola)는 스톤 콜렉티브(Stone Collective)의 세 번째 저서와 연계된 전시를 통해 1960년대 중반부터 2000년대까지 런던의 석조 건축을 기록한다. 바프스 슈리 스와미나라얀 만디르(BAPS Shri Swaminarayan Mandir)부터 포트컬리스 하우스(Portcullis House)까지, 작가는 도시 곳곳의 공공·상업 건축물을 통해 석재가 어떻게 공동체의 일상을 지탱하는지 증명한다.",
+  "lens": "도시의 익숙한 풍경을 6개의 석조 건축으로 환원하여, 재료가 가진 시간의 무게와 사회적 기능을 해부한다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 수십 년간 도시의 뼈대로 기능해 온 석재의 물리적 실재감을 환기한다.",
+  "mechanism": "도시 조직 속에 섞인 건축물을 '소박한 아이콘'으로 재정의하고, 작가의 렌즈를 통해 석재가 각기 다른 용도의 공간에서 어떻게 변주되는지 대비시킨다.",
+  "sensory": "수십 년의 시간을 견뎌온 석재의 거친 질감과 그 표면에 맺히는 빛의 농도를 통해 도시의 견고한 물성을 드러낸다.",
+  "transfer": "공간 연출 시 석조 구조물을 배경이 아닌 서사의 주체로 설정하고, 근접 촬영을 통해 재료의 침식과 결을 강조하는 숏을 구성하라.",
+  "context": "전시된 니즈덴 사원(Neasden Temple)은 1995년 완공된 유럽 최초의 전통 석조 힌두 사원으로, 현대의 석조 건축이 지닌 상징성을 보여주는 대표적 사례다.",
+  "findings": [
+   {
+    "text": "니즈덴 사원은 1995년 프라무크 스와미 마하라지에 의해 개관했으며, 유럽 최초의 전통 석조 힌두 사원으로 기록된다.",
+    "s": 2,
+    "quote": "It was also Europe's first traditional Hindu stone temple, as distinct from converted secular buildings. It is a part of the Bochasanwasi Shri Akshar Purushottam Swaminarayan Sanstha (BAPS) organisation and was inaugurat"
+   }
+  ],
+  "keywords": [
+   "석조 건축",
+   "마우리치오 무치올라",
+   "런던 건축",
+   "물성",
+   "도시 기록"
+  ],
+  "evidence": "explore stone-built London from the mid-1960s to the new millennium",
+  "kind": "전시",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "석조 건축의 사회적 기능과 재료적 가치를 구체적인 사례를 통해 조망했으나, 프로젝트 자체의 기법적 혁신보다는 기록적 측면이 강하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190449/london-city-of-stone-maurizio-mucciola",
+  "original_title": "London, City of Stone | Maurizio Mucciola",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1447,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Maurizio Mucciola",
+    "BAPS Shri Swaminarayan Mandir",
+    "Economist Building",
+    "Sainsbury Wing",
+    "Portcullis House"
+   ],
+   "questions": [
+    "Stone Collective이 기획한 'London, City of Stone' 프로젝트가 건축 재료로서의 석재를 조명하는 방식은 무엇인가요?",
+    "1960년대부터 2000년대까지 런던의 건축물에서 석재 사용 방식이 어떻게 변화했는지 그 맥락은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "BAPS Shri Swaminarayan Mandir Toronto",
+     "url": "https://www.wikidata.org/wiki/Q4834612"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "BAPS Shri Swaminarayan Mandir London",
+     "url": "https://en.wikipedia.org/wiki/BAPS%20Shri%20Swaminarayan%20Mandir%20London"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "The Economist",
+     "url": "https://en.wikipedia.org/wiki/The%20Economist"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 2205
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons": {
+  "title_ko": "모리슨스 크리스마스 광고: 애니메트로닉스와 시각 효과의 정교한 접합",
+  "summary_ko": "영국 슈퍼마켓 체인 모리슨스(Morrisons)의 크리스마스 광고를 위해 닉 볼(Nick Ball) 감독과 언톨드 스튜디오(Untold Studios)가 협업했다. 애니메트로닉스 스튜디오인 애니메이티드 엑스트라(Animated Extras)가 제작한 실물 곰 인형의 질감을 시각 효과(VFX)로 보완하여 생동감 넘치는 캐릭터를 완성했다.",
+  "lens": "디지털의 매끄러움 대신 실물 인형의 불완전한 질감을 선택해, 관객에게 물리적 온기를 전달하는 전략적 선택이다.",
+  "why_now": "생성형 인공지능이 범람하는 시기에 실물 제작물과 디지털 기술을 결합해 브랜드의 물리적 진정성을 증명하려는 시도다.",
+  "mechanism": "애니메트로닉스로 구현된 실물 캐릭터의 표면 질감을 디지털로 스캔하고, 이를 VFX로 정교하게 보완하여 애니메트로닉스 특유의 매력을 유지하면서도 서사에 필요한 연기력을 확보했다.",
+  "sensory": "털의 거친 질감과 인형 특유의 무게감이 느껴지는 움직임이 화면에 담겨, 디지털 피로를 덜어내는 따뜻하고 묵직한 촉각적 경험을 제공한다.",
+  "transfer": "광고 콘티 제작 시 캐릭터의 움직임을 100% 디지털로 생성하기보다, 실물 모델을 먼저 제작해 조명과 질감의 기준점을 잡고 이를 VFX로 확장하는 하이브리드 워크플로우를 적용한다.",
+  "context": "언톨드 스튜디오는 최근 루카 마차리니를 영입하며 패션과 뷰티를 넘어 영화적 기술력을 브랜드 서사에 결합하는 행보를 보이고 있다. 본 프로젝트는 이러한 기술적 숙련도를 활용해 대중적인 광고 캠페인에서 캐릭터의 감정적 깊이를 구현한 사례다.",
+  "findings": [
+   {
+    "text": "언톨드 스튜디오는 패션과 뷰티 분야의 입지를 강화하기 위해 루카 마차리니를 영입했다.",
+    "s": 5,
+    "quote": "언톨드 스튜디오(Untold Studios)가 패션과 뷰티 분야에서의 입지를 강화하기 위해 루카 마차리니(Luca Mazzarini)를 총괄 프로듀서로 영입했다."
+   },
+   {
+    "text": "모리슨스는 1899년 윌리엄 모리슨이 설립한 영국 슈퍼마켓 체인이다.",
+    "s": 3,
+    "quote": "Founded in 1899 by William Morrison, it began as an egg and butter stall in Rawson Market, Bradford."
+   }
+  ],
+  "keywords": [
+   "애니메트로닉스",
+   "실물 효과",
+   "시각 효과",
+   "하이브리드 제작",
+   "브랜드 광고"
+  ],
+  "evidence": "The bears were already brilliant characters thanks to Animated Extras, so our job was to honor that craft, not replace it.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "실물과 디지털의 결합 과정을 구체적인 스튜디오 협업 사례를 통해 명확히 제시했으나, 새로운 기술적 발명보다는 기존 방식의 정교한 운용에 가깝다.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
+  "original_title": "BTS Bears: Here’s how Nick Ball & Untold Studios Made Christmas Just Right for Morrisons",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3920,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Untold Studios",
+    "Morrisons",
+    "Leo Burnett UK",
+    "MJZ",
+    "Nick Ball"
+   ],
+   "questions": [
+    "모리스ons(Morrisons)의 크리스마스 광고 속 곰 캐릭터 제작에 실물 효과(Practical FX)와 CGI가 어떻게 결합되었나요?",
+    "언톨드 스튜디오(Untold Studios)는 애니메트로닉스의 질감과 매력을 디지털 VFX로 구현하기 위해 어떤 기술적 과정을 거쳤나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Morrisons - Groceries, Offers, Recipes & More",
+     "url": "https://www.morrisons.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Morrisons",
+     "url": "https://www.wikidata.org/wiki/Q922344"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Morrisons",
+     "url": "https://en.wikipedia.org/wiki/Morrisons"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Leo Burnett",
+     "url": "https://en.wikipedia.org/wiki/Leo%20Burnett"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "언톨드 스튜디오, 루카 마차리니 영입으로 패션·뷰티 크리에이티브 확장",
+     "url": "https://www.stashmedia.tv/luca-mazzarini-joins-untold-studios-as-executive-producer/"
+    },
+    {
+     "n": 6,
+     "type": "학술·비평",
+     "title": "The Untold Story of Inuit Printed Fabrics from Kinngait Studios, Kinngait (Cape Dorset), N",
+     "url": "https://doi.org/10.32873/unl.dc.tsasp.0013"
+    }
+   ],
+   "used": [
+    3,
+    5
+   ],
+   "chars": 4337
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192": {
+  "title_ko": "국가 소장품을 둘러싼 행정 권력의 압박과 스미스소니언의 방어선",
+  "summary_ko": "스미스소니언 협회가 로널드 레이건 워싱턴 국립공항과 워싱턴 덜레스 국제공항 관리자를 거친 크리스토퍼 브라운 국립항공우주박물관장을 임시 사무총장으로 임명한다. 브라운은 2025년 '오 원 뷰티풀 빌 법안'을 통해 우주왕복선 디스커버리를 휴스턴으로 이전하려는 시도를 거부한 바 있다. 이번 인선은 트럼프 행정부의 예산 삭감 압박과 전시 내용 통제 시도 속에서 기관의 독립성을 가늠할 시험대가 된다.",
+  "lens": "정치적 압력 속에서 공공 자산의 물리적 이동을 막아내는 행정가의 방어적 결단이다.",
+  "why_now": "행정 권력이 문화 기관의 예산과 프로그램을 직접 통제하려는 시도가 이어지는 국면에서, 기관의 물리적 소장품을 지켜온 인물이 최고 책임자로 임명되었기 때문이다.",
+  "mechanism": "항공우주박물관장 재임 시절 법적 근거를 앞세워 소장품 반출 요구를 거부했던 것처럼, 조례와 소유권을 방패 삼아 행정부의 개입을 차단하는 구조다.",
+  "sensory": "거대한 공항 시설과 군용기 갑판을 관리하던 인물의 이력이 보여주는 냉정하고 건조한 물리적 통제감이다.",
+  "transfer": "국가 권력이나 거대 자본의 통제에 맞서는 공간 관리자의 팽팽한 대치 상황을 묘사하는 콘티에 적용할 수 있다.",
+  "context": "스미스소니언 협회는 21개의 박물관과 국립 동물원을 운영하며 예산의 삼분의 일을 연방 기금에 의존하는 독립 기관이다. 전임 사무총장인 로니 펀치 3세가 비판적이고 사실에 기반한 프로그래밍을 유지하려 애쓴 데 이어, 브라운이 새로운 리더십을 맡게 되었다.",
+  "findings": [
+   {
+    "text": "스미스소니언 협회는 21개의 박물관과 교육 및 연구 센터 등을 운영하며 연간 예산의 약 3분의 2를 연방정부의 연례 세출에 의존한다.",
+    "s": 4,
+    "quote": "The Smithsonian's annual budget is around $1.25 billion, with two-thirds coming from annual federal appropriations."
+   },
+   {
+    "text": "로니 펀치 3세는 스미스소니언 협회의 첫 아프리카계 미국인이자 역사가 출신 사무총장으로 재임했다.",
+    "s": 5,
+    "quote": "Bunch is the fourteenth secretary of the Smithsonian Institution, the first African American and first historian to serve as head of the Smithsonian."
+   },
+   {
+    "text": "오 원 뷰티풀 빌 법안은 버지니아주에 있는 우주왕복선 디스커버리를 휴스턴의 NASA 산하 존슨 우주 센터로 이전하기 위해 8,500만 달러를 배정했다.",
+    "s": 1,
+    "quote": "The One Big Beautiful Bill Act, signed into law by President Donald Trump at the White House last week, sets aside $85 million to relocate the space shuttle Discovery from its current home at the National Air and Space M"
+   }
+  ],
+  "keywords": [
+   "스미스소니언",
+   "크리스토퍼브라운",
+   "국가소장품",
+   "행정권력",
+   "공공기관"
+  ],
+  "evidence": "The Smithsonian Institution has tapped Christopher Browne, a onetime fighter pilot and the director of the National Air and Space Museum (NASM) in Washington, DC, as its acting secretary.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "문화 기관 수장의 교체와 정치적 외압이라는 거시적 갈등을 다루나, 구체적인 디자인이나 공간 창작 과정보다는 행정·정치적 뉴스에 가깝다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192/",
+  "original_title": "Former Fighter Pilot Appointed Acting Secretary of the Smithsonian",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2903,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Christopher Browne",
+    "Smithsonian Institution",
+    "Lonnie G. Bunch III",
+    "National Air and Space Museum",
+    "National Museum of African American History and Culture"
+   ],
+   "questions": [
+    "크리스토퍼 브라운의 스미스소니언 임시 사무총장 취임이 기관의 향후 정치적 독립성에 어떤 영향을 미칠 것인가?",
+    "스미스소니언 소장품 이전 압박과 관련된 최근의 법적·정치적 갈등은 어떻게 전개되고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Smithsonian Pushing Back on Plans to Relocate Space Shuttle",
+     "url": "https://www.flyingmag.com/smithsonian-pushing-back-on-plans-to-relocate-space-shuttle/?ref=hyperallergic.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Christopher Browne",
+     "url": "https://www.wikidata.org/wiki/Q75509576"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Smithsonian Institution",
+     "url": "https://www.wikidata.org/wiki/Q131626"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Smithsonian Institution",
+     "url": "https://en.wikipedia.org/wiki/Smithsonian%20Institution"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Lonnie Bunch",
+     "url": "https://en.wikipedia.org/wiki/Lonnie%20Bunch"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스미소니언 이사회 인선을 둘러싼 의회 승인과 정치적 지형",
+     "url": "https://www.artforum.com/news/smithsonian-looks-to-congress-for-approval-of-board-1234765480/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스타 시스템의 그늘을 넘어: 스미스소니언을 만든 제이 맥스 본드 주니어",
+     "url": "https://hyperallergic.com/the-overlooked-black-architect-who-shaped-a-landmark-smithsonian-museum/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스타 시스템의 그늘: 제이 맥스 본드 주니어와 스미스소니언의 기록",
+     "url": "https://hyperallergic.com/the-resistance-is-not-dead/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "정치적 선전과 권위주의의 기록: 스미스소니언을 향한 제이미 래스킨의 입법 제안",
+     "url": "https://hyperallergic.com/congressman-calls-on-smithsonian-to-document-trumps-narcissistic-self-worship/"
+    }
+   ],
+   "used": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9
+   ],
+   "chars": 4840
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas": {
+  "title_ko": "성 요한 대성당의 진동하는 제단, 과달루페 마라비야의 치유 공간",
+  "summary_ko": "과달루페 마라비야(Guadalupe Maravilla)가 뉴욕 성 요한 대성당의 시노드 홀에 100여 개의 조각과 직물, 해체된 스쿨버스를 배치한 설치 작업 '별들의 조언(Consejos de las Estrellas)'을 선보인다. 암 투병 경험을 바탕으로 한 이 작업은 사운드 배스와 진동 바닥을 결합하여 소리의 파동을 신체적으로 전달하며, 관람객과 함께하는 공동체적 치유를 지향한다.",
+  "lens": "질병의 고통을 비정형 알루미늄 조각으로 형상화하고, 진동 바닥과 공명하는 사운드 배스를 통해 공간 전체를 하나의 거대한 치유 장치로 변모시킨다.",
+  "why_now": "디지털 피로가 극에 달한 시대에, 신체적 진동과 물리적 오브제를 통해 고통을 공론화하고 치유의 공동체를 구축하는 방식이 주목받는다.",
+  "mechanism": "특수 설계된 진동 바닥이 징에서 발생하는 소리의 파동을 관람객의 신체로 직접 전달하며, 해체된 스쿨버스는 빛나는 제단으로 재구성되어 공간의 중심을 잡는다.",
+  "sensory": "불규칙한 알루미늄 조각이 암세포의 질감을 암시하며, 천장에 매달린 해먹과 징의 울림이 공간의 거대한 고딕 건축과 대비되어 묵직한 물리적 무게감을 형성한다.",
+  "transfer": "공간의 소리 파동을 시각화하기 위해 바닥재의 물리적 진동을 활용하거나, 파편화된 기성품을 조명과 결합해 제단처럼 연출하는 레이아웃을 구성한다.",
+  "context": "마라비야는 엘살바도르 내전의 난민 출신이자 암 생존자로, 자신의 서사를 예술적 치유 과정으로 치환하는 작업을 지속해 왔다. 이번 전시는 공공 예술 단체 크리에이티브 타임(Creative Time)의 커미션으로 진행되며, 작가는 이전 작업에서부터 폐차된 스쿨버스를 사운드 배스를 위한 조각적 공간으로 활용해 왔다.",
+  "findings": [
+   {
+    "text": "성 요한 대성당은 북미에서 가장 큰 교회이자 세계에서 네 번째로 큰 기독교 교회로, 고딕 리바이벌 양식으로 설계되었다.",
+    "s": 1,
+    "quote": "Despite being incomplete, the Cathedral of St. John the Divine is the largest church in North America, by some definitions the world's largest Protestant cathedral, and is the fourth-largest church by area among all Chri"
+   },
+   {
+    "text": "크리에이티브 타임은 1974년에 설립되어 지난 50년간 뉴욕을 중심으로 350개 이상의 공공 예술 프로젝트를 기획한 비영리 예술 단체다.",
+    "s": 2,
+    "quote": "Over nearly 50 years, Creative Time has commissioned and presented over 350 public art projects throughout NYC, across the country, internationally—even in outer space."
+   },
+   {
+    "text": "과달루페 마라비야는 1976년생으로, 엘살바도르 내전 당시 미국 국경에 도착한 최초의 비동반 아동 중 한 명이었다.",
+    "s": 5,
+    "quote": "At the age of eight, Maravilla was part of the first wave of unaccompanied children to arrive at the United States border in the 1980s as a result of the Salvadoran Civil War."
+   }
+  ],
+  "keywords": [
+   "과달루페 마라비야",
+   "사운드 배스",
+   "공공 예술",
+   "치유 공간",
+   "진동 조각"
+  ],
+  "evidence": "Consejos de las Estrellas is the latest project by Guadalupe Maravilla, who taps the restorative powers of sound and community for healing.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "구체적인 치유 기법인 진동 바닥과 사운드 배스를 건축적 공간에 결합한 독창적인 연출 방식이 돋보이며, 작가의 서사와 공간의 맥락이 긴밀하게 연결되어 있다.",
+  "v": 3,
+  "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+  "original_title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3202,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Guadalupe Maravilla",
+    "Creative Time",
+    "Cathedral of St. John the Divine",
+    "Mariposa Relámpago",
+    "Consejos de las Estrellas"
+   ],
+   "questions": [
+    "과달루페 마라비야가 암 투병 경험을 예술적 치유 과정으로 승화시키는 방식은 무엇인가요?",
+    "사운드 배스(sound bath)와 진동 바닥이 관람객의 신체적, 정신적 치유에 어떤 영향을 미치나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Cathedral of St. John the Divine - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cathedral_of_St._John_the_Divine"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Home - Creative Time",
+     "url": "https://creativetime.org/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Guadalupe Maravilla",
+     "url": "https://www.wikidata.org/wiki/Q107436373"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Creative Time",
+     "url": "https://www.wikidata.org/wiki/Q5183551"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Guadalupe Maravilla",
+     "url": "https://en.wikipedia.org/wiki/Guadalupe%20Maravilla"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Creative Time",
+     "url": "https://en.wikipedia.org/wiki/Creative%20Time"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Healing in Transdisciplinary Art by Guadalupe Maravilla (2023)",
+     "url": "https://doi.org/10.1525/azt.2023.48.2.195"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "chars": 5658
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "artforum.com/news/patrick-charpenel-depart-el-museo-del-barrio-1234766153": {
+  "title_ko": "패트릭 샤르페넬, 10년의 여정 끝에 엘 무세오 델 바리오 떠난다",
+  "summary_ko": "엘 무세오 델 바리오(El Museo del Barrio)의 상임 이사 패트릭 샤르페넬(Patrick Charpenel)이 10년의 임기를 마치고 물러난다. 그는 재임 기간 중 라틴계 현대미술을 조명하는 '라 트리엔날레(La Trienal)'를 창설하고 450여 점의 컬렉션을 확충하며 기관의 학술적 위상을 공고히 했다. 후임자가 결정될 때까지 현직을 유지하며, 퇴임 후에는 2028년 예정된 두 전시의 객원 큐레이터로 참여할 예정이다.",
+  "lens": "제도권 밖의 목소리를 제도 안으로 안착시킨 10년, 그 퇴장의 동선이 기관의 다음 서사를 어떻게 재편할지 살핀다.",
+  "why_now": "민족 국가의 경계가 흐려진 동시대 미술계에서, 이주와 기억을 관통하는 디아스포라적 시선이 기관 운영의 핵심 동력으로 작동했음을 증명한다.",
+  "mechanism": "라틴계 작가들의 모노그래픽 전시와 대규모 서베이인 라 트리엔날레를 통해, 파편화된 지역 미술사를 거대한 관계망으로 재구성하는 큐레이토리얼 전략을 취했다.",
+  "sensory": "456점의 신규 소장품이 축적된 수장고의 물리적 밀도와, 이스트 할렘이라는 지역적 토양 위에서 발화된 라틴계 예술의 생동하는 서사가 교차한다.",
+  "transfer": "공간의 역사성을 재매핑할 때, 특정 지역성을 고립시키지 않고 전 지구적 이주 경로와 연결하는 다층적 전시 동선을 설계할 것.",
+  "context": "1969년 설립된 엘 무세오 델 바리오는 뉴욕 이스트 할렘에 위치한 라틴계 미술 전문 기관이다. 패트릭 샤르페넬은 멕시코 출신의 큐레이터로, 과거 90년대 멕시코 현대미술 담론을 주도한 이력이 있다.",
+  "findings": [
+   {
+    "text": "엘 무세오 델 바리오는 1969년 뉴욕 이스트 할렘에 설립되었으며 라틴 아메리카와 카리브해 미술을 전문으로 다룬다.",
+    "s": 2,
+    "quote": "El Museo del Barrio, often known simply as El Museo (the museum), is a museum at 1230 Fifth Avenue in Upper Manhattan, New York City. Founded in 1969, El Museo specializes in Latin American and Caribbean art"
+   },
+   {
+    "text": "설립자 라파엘 몬타녜스 오티즈는 브루클린 출신의 예술가이자 교육자이다.",
+    "s": 3,
+    "quote": "Raphael Montañez Ortiz (born in Brooklyn, New York January 30, 1934) is an American artist, educator, and founder of El Museo del Barrio"
+   }
+  ],
+  "keywords": [
+   "엘무세오델바리오",
+   "패트릭샤르페넬",
+   "라틴계현대미술",
+   "큐레이토리얼",
+   "디아스포라"
+  ],
+  "evidence": "Patrick Charpenel is leaving El Museo del Barrio after a decade at the helm of the East Harlem institution.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "기관장의 퇴임이라는 사건을 통해 지난 10년간의 큐레이토리얼 성과와 기관의 정체성을 요약했으나, 후임자 선정 등 구체적인 미래 전략은 아직 미정이다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/patrick-charpenel-depart-el-museo-del-barrio-1234766153/",
+  "original_title": "Patrick Charpenel to Depart El Museo del Barrio",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 2520,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Patrick Charpenel",
+    "El Museo del Barrio",
+    "Raphael Montañez Ortiz"
+   ],
+   "questions": [
+    "패트릭 샤르페넬이 엘 무세오 델 바리오 재임 기간 동안 거둔 가장 핵심적인 기획 전시와 성과는 무엇인가?",
+    "엘 무세오 델 바리오의 후임 관장 선임 과정과 향후 박물관의 운영 방향은 어떻게 전개될 예정인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "El Museo del Barrio",
+     "url": "https://www.wikidata.org/wiki/Q1061142"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "El Museo del Barrio",
+     "url": "https://en.wikipedia.org/wiki/El%20Museo%20del%20Barrio"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Raphael Montañez Ortiz",
+     "url": "https://en.wikipedia.org/wiki/Raphael%20Monta%C3%B1ez%20Ortiz"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "영토를 탈주한 추상: 푸에르토리코 미술의 지형을 재편하는 디아스포라적 시선",
+     "url": "https://hyperallergic.com/diasporican-abstraction-a-cross-border-cartography-of-puerto-rican-abstraction/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "엘 무세오 델 바리오, 공간 대관 검증 실패에 따른 공식 사과",
+     "url": "https://hyperallergic.com/el-museo-del-barrio-apologizes-for-renting-space-for-9-11-conspiracy-event/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브루어 빌딩의 시간적 레이어와 뉴욕 아트 페어의 풍경",
+     "url": "https://hyperallergic.com/should-you-sit-out-the-armory-show/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "원주민 예술의 거점이 마주한 270억 원의 조건 없는 사유지",
+     "url": "https://www.artforum.com/news/heard-museum-receives-20-million-gift-from-mackenzie-scott-1234764914/"
+    },
+    {
+     "n": 8,
+     "type": "학술·비평",
+     "title": "EL ARTE DE LOS AÑOS 90, ENERGÍA DESBORDADA (2011)",
+     "url": "https://openalex.org/W2244704569"
+    }
+   ],
+   "used": [
+    2,
+    3
+   ],
+   "chars": 3390
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190456/trazados-omitidos-three-women-architects-who-shaped-modern-chillan": {
+  "title_ko": "지워진 선들: 칠란의 근대 건축을 구축한 여성 건축가들",
+  "summary_ko": "칠레 크레아도라스 칠레는 칠란의 근대 건축을 형성한 세 여성 건축가의 궤적을 조명하는 전시를 카페 라 실비아에서 개최한다. 마리아 루이사와 베르타 시푸엔테스 부렐, 마리아 크리스티나 알바라도 울로아의 작품 세계를 다룬다.",
+  "lens": "역사에서 지워진 여성 건축가의 궤적을 기록하며 도시와 공간의 주체를 다시 쓴다.",
+  "why_now": "근대 건축사에서 가려졌던 비주류 행적을 발굴하고 지형적 기억을 복원하는 시도가 이어지고 있다.",
+  "mechanism": "아카이브 문서와 실제 공간의 도면을 교차하여 일상적인 주거와 학업 공간에 스며든 설계 구조를 드러낸다.",
+  "sensory": "칠란의 카페 공간과 아카이브 사진을 통해 드러나는 콘크리트와 종이 아카이브의 물성.",
+  "transfer": "공간 아카이브 전시를 기획할 때 인물의 궤적을 따라 동선을 짜고 기록물을 공간 중앙에 배치한다.",
+  "context": "크레아도라스 칠레는 2024년 칠란 지역 여성 건축가 가이드를 출판하며 아카이브 조사를 진행해 왔다.",
+  "findings": [],
+  "keywords": [
+   "근대건축",
+   "여성건축가",
+   "칠란",
+   "아카이브전시"
+  ],
+  "evidence": "This exhibition follows the careers of María Luisa Montecino Montalva, Berta Cifuentes Burrel and María Cristina Alvarado Ulloa through the spaces where people study, live and gather.",
+  "kind": "전시",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "전시 개최 안내 공고문 형태의 원문으로 구체적인 설계 도면이나 세부 기법에 대한 정보가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190456/trazados-omitidos-three-women-architects-who-shaped-modern-chillan",
+  "original_title": "Trazados Omitidos: Three Women Architects Who Shaped Modern Chillán",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1345,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "María Luisa Montecino Montalva",
+    "Berta Cifuentes Burrel",
+    "María Cristina Alvarado Ulloa",
+    "Creadoras"
+   ],
+   "questions": [
+    "칠레 칠란(Chillán)의 근대 건축 역사에서 여성 건축가들의 역할과 기여도는 어떠한가?",
+    "Trazados Omitidos 전시가 조명하는 세 건축가의 주요 건축적 특징과 그들이 남긴 유산은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Ideologemas de género y memoria de la represión: Putas asesinas de Roberto Bolaño y Carne ",
+     "url": "https://doi.org/10.7764/tl6495-110"
+    }
+   ],
+   "used": [],
+   "chars": 953
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1190445/2027-designto-festival": {
+  "title_ko": "토론토를 거대한 디자인 캔버스로 바꾸는 10일, 2027 디자인TO 페스티벌",
+  "summary_ko": "캐나다 최대 규모의 디자인 축제인 제17회 디자인TO(DesignTO) 페스티벌이 2027년 1월 22일부터 31일까지 토론토 전역에서 개최된다. 도시 곳곳의 베뉴를 활용해 전시, 윈도우 설치 작업, 토크 등 100개 이상의 무료 프로그램을 운영하며 신진과 기성 작가의 작업을 선보인다.",
+  "lens": "도시를 물리적 전시장으로 전유하여 일상적 공간의 문턱을 낮추고, 디자인이 도시의 구조와 사회적 관계를 어떻게 재편하는지 증명한다.",
+  "why_now": "디자인을 특정 갤러리에 가두지 않고 도시의 일상적 동선 속으로 이식해 시민의 참여를 유도하는 공공적 시노그래피의 전형을 보여준다.",
+  "mechanism": "도시 전역에 흩어진 100개 이상의 전시를 동시다발적으로 배치하여 관람객이 도시를 이동하며 자연스럽게 디자인을 경험하게 하는 동선 설계 방식을 취한다.",
+  "sensory": "윈도우 설치물과 거리 곳곳의 작업물이 도시의 차가운 가로 경관과 대비되며 일시적인 시각적 파열과 활력을 만들어낸다.",
+  "transfer": "특정 공간에 국한되지 않고 도시의 유휴 공간이나 상점가를 활용한 전시 기획 시, 장소의 맥락과 디자인 오브제를 직관적으로 결합하는 팝업적 연출을 참고할 수 있다.",
+  "context": "2019년까지 토론토 디자인 오프사이트 페스티벌로 불렸던 비영리 예술 조직의 연례 행사다. 2013년에는 클라우드 소싱(Cloud Sourcing)과 같이 종이와 같은 가벼운 물성을 활용한 설치 작업이 베스트 인 페스티벌로 선정되는 등 실험적인 시도를 지속해 왔다.",
+  "findings": [
+   {
+    "text": "디자인TO는 2019년까지 토론토 디자인 오프사이트 페스티벌이라는 명칭으로 운영되었다.",
+    "s": 1,
+    "quote": "DesignTO (known as the Toronto Design Offsite Festival until 2019) is a nonprofit arts organization"
+   },
+   {
+    "text": "2013년 메이슨 스튜디오의 클라우드 소싱은 티슈 페이퍼를 활용한 구름 형태의 설치물로 베스트 인 페스티벌에 선정되었다.",
+    "s": 1,
+    "quote": "The juror's choice for \"Best in Festival\" that year went to Mason Studio for \"Cloud Sourcing\", a design installation that consisted of cloud-like objects made from tissue paper."
+   }
+  ],
+  "keywords": [
+   "도시설계",
+   "공공미술",
+   "디자인페스티벌",
+   "토론토"
+  ],
+  "evidence": "The 17th annual DesignTO Festival returns January 22–31, 2027, bringing 10 days of creativity, inspiration, and new perspectives to venues across the city.",
+  "kind": "행사·공모",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "연례 행사의 개요와 성격을 명확히 전달하나, 특정 설치 작업의 구체적 기법보다는 행사 자체의 소개에 집중되어 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190445/2027-designto-festival",
+  "original_title": "2027 DesignTO Festival",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1152,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "DesignTO"
+   ],
+   "questions": [
+    "DesignTO 페스티벌이 토론토의 도시 디자인과 문화에 미치는 영향은 무엇인가요?",
+    "DesignTO 페스티벌에서 다루는 주요 디자인 분야와 전시의 특징은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "DesignTO",
+     "url": "https://en.wikipedia.org/wiki/DesignTO"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Development of measures to reduce noise pollution during highway designto increase through",
+     "url": "https://openalex.org/W7219231448"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 2236
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura": {
+  "title_ko": "브라질 구조 공학의 유산, 마리오 프랑코 하우스의 재구성",
+  "summary_ko": "1960년 구조 엔지니어 마리오 프랑코가 직접 설계한 상파울루의 자택을 아나 사와이아 아키테투라가 리노베이션했다. 브라질 근대 건축의 핵심 엔지니어였던 프랑코의 구조적 미학을 보존하며 현대적 주거 기능에 맞게 재해석했다. 304㎡ 규모의 공간은 구조와 건축의 긴밀한 관계를 증명한다.",
+  "lens": "구조 공학자의 자택을 리노베이션하며 보와 기둥이 만드는 공간의 골격을 원형 그대로 드러내어 건축의 본질을 환기한다.",
+  "why_now": "근대 건축 유산이 급격히 사라지는 도시에서, 구조적 원형을 보존하며 현대적 삶의 층위를 얹는 리노베이션의 가치가 재조명된다.",
+  "mechanism": "건물의 하중을 지탱하는 구조 프레임을 공간의 조형 요소로 활용하여 내부 벽체와 동선을 정렬했다.",
+  "sensory": "노출된 콘크리트와 정교한 목재 마감이 대비를 이루며, 구조체가 만드는 직선적인 그림자가 실내에 깊은 입체감을 부여한다.",
+  "transfer": "공간의 구조적 뼈대를 가리지 않고 노출하여 공간의 깊이를 강조하는 미장센을 구성하고, 빛이 구조체에 닿아 만드는 명암의 대비를 영상의 핵심 샷으로 활용한다.",
+  "context": "마리오 프랑코는 빌라노바 아르티가스(Vilanova Artigas)의 멘데스 앙드레 하우스 등 브라질 근대 건축의 기념비적 프로젝트에 참여한 구조 엔지니어다. 아나 사와이아 아키테투라는 이전 프로젝트에서 폐쇄적 상업 공간을 도시와 연결하는 사회적 시노그래피를 선보인 바 있다.",
+  "findings": [],
+  "keywords": [
+   "근대건축",
+   "구조미학",
+   "리노베이션",
+   "상파울루",
+   "마리오프랑코"
+  ],
+  "evidence": "the house reflects the close relationship between structure and architecture that characterized his professional career.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "건축가의 리노베이션 태도는 명확하나, 내부 공간의 구체적 변화 양상에 대한 정보가 부족하여 평이한 수준에 머무른다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
+  "original_title": "Mario Franco House / Ana Sawaia Arquitetura",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1814,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Mario Franco",
+    "Ana Sawaia Arquitetura",
+    "Vilanova Artigas",
+    "Paulo Mendes da Rocha",
+    "Brazilian Museum of Sculpture"
+   ],
+   "questions": [
+    "마리오 프랑코(Mario Franco)가 설계한 이 주택의 구조적 특징은 무엇인가요?",
+    "아나 사와이아 아키테투라(Ana Sawaia Arquitetura)는 이 리노베이션 프로젝트에서 어떤 부분을 보존하고 개선했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Mario Franco",
+     "url": "https://www.wikidata.org/wiki/Q1898780"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Vilanova Artigas",
+     "url": "https://en.wikipedia.org/wiki/Vilanova%20Artigas"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Paulo Mendes da Rocha",
+     "url": "https://en.wikipedia.org/wiki/Paulo%20Mendes%20da%20Rocha"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상파울루 카사 파파야, 폐쇄된 와인숍에서 열린 커뮤니티 공간으로",
+     "url": "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura"
+    }
+   ],
+   "used": [
+    2,
+    4
+   ],
+   "chars": 1681
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1025046/yvyrupa-cabins-for-a-hotel-in-cerrito-sd-plus-a": {
+  "title_ko": "파라과이 체리토의 이비루파, 엠비아 과라니의 건축을 현대적으로 재해석하다",
+  "summary_ko": "파라과이 벤하민 아세발에 위치한 이비루파(Yvyrupa)는 엠비아 과라니(Mbya Guaraní) 부족의 전통 건축에서 영감을 받아 완성된 숙박 시설이다. 자연을 정복의 대상이 아닌 존중의 동반자로 정의하며, 원시적인 주변 환경과의 연결을 회복하는 건축적 태도를 견지한다. 총면적 838제곱미터 규모로 2024년 완공되었다.",
+  "lens": "자연을 통제하지 않고 그 곁에 머무는 엠비아 과라니의 태도를 건축적 구조로 번역하여, 인간과 환경의 위계 없는 관계를 공간화한다.",
+  "why_now": "디지털 피로도가 높은 현대인에게 자연의 원형적 질서를 회복하려는 건축적 시도는 공간 설계의 새로운 기준점이 된다.",
+  "mechanism": "자연을 지배하는 대신 수용하는 배치 방식을 취하며, 원주민 건축의 구조적 지혜를 현대적인 숙박 시설의 기능과 결합했다.",
+  "sensory": "주변 지형과 밀착된 낮은 스케일, 토착 재료가 빚어내는 거친 질감이 시각적 평온함을 제공한다.",
+  "transfer": "자연 경관을 훼손하지 않고 구조물을 앉히는 저영향 개발 방식을 도입하여, 외부 환경과 내부 실내의 시각적 경계를 지우는 동선을 설계한다.",
+  "context": "이 프로젝트는 파라과이의 건축가 세바스티안 도마니츠키(Sebastián Domaniczky)가 이끄는 SD+A의 작업이다. 원주민의 전통적 주거 방식을 현대 건축 언어로 치환하여 지역적 맥락과 생태적 책임을 동시에 수행하는 데 집중한다.",
+  "findings": [],
+  "keywords": [
+   "엠비아과라니",
+   "생태건축",
+   "파라과이건축",
+   "지형순응"
+  ],
+  "evidence": "The architecture of Yvyrupa seeks to reconnect humanity with its primal surroundings.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원주민 건축의 구체적인 구조적 디테일이나 재료의 물성에 관한 정보가 부족하여 일반적인 프로젝트 소개 수준에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1025046/yvyrupa-cabins-for-a-hotel-in-cerrito-sd-plus-a",
+  "original_title": "Yvyrupa Cabins for a Hotel in Cerrito / SD+A",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1105,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "SD+A",
+    "Sebastián Domaniczky",
+    "Mbya Guaraní"
+   ],
+   "questions": [
+    "Mbya Guaraní의 전통 건축 방식이 현대적인 숙박 시설 설계에 어떻게 반영되었는가?",
+    "Yvyrupa 프로젝트가 추구하는 자연과의 공존을 위한 구체적인 건축적 전략은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "SD 카드",
+     "url": "https://ko.wikipedia.org/wiki/SD%20%EC%B9%B4%EB%93%9C"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Subgroup Discovery with CN2-SD (2004)",
+     "url": "https://openalex.org/W2113340410"
+    }
+   ],
+   "used": [],
+   "chars": 1520
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "design-milk.com/most-read-home-tours-2026": {
+  "title_ko": "2026년 디자인 밀크가 주목한 주거 공간: 일상의 행위를 물리적 동선으로 번역하다",
+  "summary_ko": "디자인 밀크(Design Milk)가 2026년 가장 주목받은 주거 공간 5곳을 선정했다. 상파울루의 가변형 테이블, 뉴저지의 기능적 머드룸 등 거주자의 구체적인 일상과 동선을 공간의 핵심 구조로 치환한 사례들이 주를 이룬다. 셰드 아키텍처 앤드 디자인(SHED Architecture & Design)의 시애틀 주택부터 스튜디오 파파야(Studio Papaya)의 소형 아파트까지, 공간의 물리적 효율을 극대화한 설계 방식을 제시한다.",
+  "lens": "화려한 시각적 장식보다 거주자의 반복적인 일상 동선을 공간의 물리적 골조로 치환하여 삶의 밀도를 조절하는 설계 능력이 돋보인다.",
+  "why_now": "디지털 과잉 시대에 주거 공간은 겉모습보다 실제 삶의 무게를 견디는 내구성과 기능적 정직함으로 회귀하고 있다.",
+  "mechanism": "가변형 가구와 바닥 마감의 변화를 통해 물리적 벽체 없이도 공간의 기능을 분리하거나, 머드룸과 팬트리처럼 수납과 이동을 통합한 동선 설계로 공간의 효율을 높인다.",
+  "sensory": "Walnut, unlacquered brass, oak herringbone floors 등 자연적인 물성이 주는 온기와, 빛의 변화를 투과하는 steel frame의 차가운 선이 대비를 이룬다.",
+  "transfer": "공간 콘티 작업 시, 벽체를 세우는 대신 바닥재의 패턴 변화나 슬라이딩 가구의 위치 이동만으로 촬영 앵글 내 기능 구역을 명확히 구분하는 연출을 시도할 것.",
+  "context": "본 리스트는 디자인 밀크가 매년 선정하는 주거 공간 투어의 일환으로, 과거 소개된 조 플라코의 주택 설계 사례나 셰드 아키텍처의 리노베이션 방식과 맥을 같이 한다. 이는 단순한 심미적 나열을 넘어, 거주자의 일상적 행위가 어떻게 건축적 해답으로 변주되는지를 추적하는 디자인 밀크의 편집 방향을 보여준다.",
+  "findings": [
+   {
+    "text": "셰드 아키텍처 앤드 디자인은 기존 건물의 가치를 인식하고 이를 지속가능한 디자인 프로세스의 시작점으로 삼는다.",
+    "s": 1,
+    "quote": "Our design process always begins with a thorough understanding of existing resources. Whether it’s a piece of land, piece of history, or an existing structure, we do the hard work required to recognize the value of what "
+   },
+   {
+    "text": "조 플라코의 뉴저지 주택은 5명의 자녀를 둔 대가족의 동선을 최우선으로 고려하여 머드룸과 학습실을 배치했다.",
+    "s": 7,
+    "quote": "5명의 자녀를 둔 대가족의 동선을 최우선으로 고려하여, 현관과 연결된 머드룸, 학습실, 다용도실을 중심으로 실용적인 미니멀리즘 공간을 구축했다."
+   }
+  ],
+  "keywords": [
+   "주거 동선",
+   "가변형 가구",
+   "기능적 미니멀리즘",
+   "공간 효율"
+  ],
+  "evidence": "Both solve the problem of what happens when everyone comes home and needs to do something different.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "독자적인 공간 설계의 장치를 분석했으나, 원문이 5개 사례를 나열하는 라운드업 형식이라 깊이 있는 개별 분석에는 한계가 있다.",
+  "v": 3,
+  "url": "https://design-milk.com/most-read-home-tours-2026/",
+  "original_title": "Design Milk’s 5 Most-Read Home Tours of 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 5145,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Design Milk",
+    "Shed Architecture & Design",
+    "Joe Flacco"
+   ],
+   "questions": [
+    "2026년 디자인 밀크가 선정한 최고의 홈 투어에 공통적으로 나타나는 인테리어 트렌드는 무엇인가요?",
+    "대형 가족의 일상을 수용하기 위해 뉴저지 주택의 머드룸과 팬트리는 어떤 방식으로 설계되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "SHED Architecture & Design | Seattle Modern Architects",
+     "url": "https://www.shedbuilt.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Home - Design Milk",
+     "url": "http://design-milk.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Design Milk",
+     "url": "https://www.wikidata.org/wiki/Q96688444"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Milk",
+     "url": "https://en.wikipedia.org/wiki/Milk"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Joe Flacco",
+     "url": "https://en.wikipedia.org/wiki/Joe%20Flacco"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "일상의 사물을 재해석하는 2026년의 오브제 리스트",
+     "url": "https://design-milk.com/editors-picks-holiday-gift-ideas/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "조 플라코의 뉴저지 주택: 대가족의 일상을 지탱하는 미니멀리즘의 구조",
+     "url": "https://design-milk.com/joe-flacco-new-jersey-home-bergman-vass/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "글로벌 디자인의 향방을 가르는 iF 디자인 어워드 2027의 기준",
+     "url": "https://design-milk.com/what-the-if-design-award-reveals-about-where-global-design-is-heading-next/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "1910년의 통나무집, 채도 높은 서프 팔레트로 채우다",
+     "url": "https://design-milk.com/alki-lookout-seattle-beach-house/"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    7
+   ],
+   "chars": 8711
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "design-milk.com/angies-pizza-bar-angie-gin-design-group": {
+  "title_ko": "두 가지 층위의 시간, 1950년대 골조에 얹은 큐비즘의 색채",
+  "summary_ko": "휴스턴에 위치한 앤지스 피자(Angie’s Pizza)는 셰프 안젤로 에밀리아니의 조부가 그린 큐비즘 회화에서 영감을 받아 기획되었다. 마이클 슈 오피스 오브 아키텍처가 1950년대 건물을 개조하고 진 디자인 그룹이 내부를 설계했다. 1층 피자 레스토랑은 활기찬 일상성을, 2층 바 앤지(Bar Angie)는 이탈리안 아르데코 기반의 밀도 높은 사적 공간을 연출한다.",
+  "lens": "큐비즘 회화의 파편화된 색채를 물리적 공간의 마감재로 치환하여, 시간의 층위가 다른 두 공간을 하나의 골조 안에 병치했다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 브랜드의 서사를 낡은 건물의 뼈대와 개인적 취향이 담긴 수집품으로 구축해 공간의 고유성을 확보하는 방식이 유효하다.",
+  "mechanism": "유리 블록으로 만든 곡선 벽체가 외부의 열기를 차단하는 전이 공간을 만들고, 1층의 스테인리스 부스와 2층의 유칼립투스 패널링이 각기 다른 조도와 질감으로 공간의 밀도를 조절한다.",
+  "sensory": "1층은 지알로 레알레 대리석의 노란 빛과 붉은색 타일이 만드는 경쾌한 파동을, 2층은 청동 거울의 반사와 아피온 바이올렛 대리석의 서늘한 보랏빛이 만드는 침잠하는 분위기를 제공한다.",
+  "transfer": "공간의 성격에 따라 조명을 달리 배치하라. 1층은 피자 오븐의 화력을 강조하는 확산광을, 2층은 선형 조명으로 마감재의 깊이감을 극대화하는 직접광을 사용하여 동선마다 다른 심리적 온도를 설계한다.",
+  "context": "진 디자인 그룹의 진 브래버먼은 영화 세트 디자인과 골동품 복원 이력을 바탕으로 서사적인 공간을 구축한다. 마이클 슈 오피스 오브 아키텍처는 굽 키친 등 다수의 프로젝트에서 기존 구조의 기억을 보존하며 브랜드의 물리적 언어를 정교하게 번역해왔다.",
+  "findings": [
+   {
+    "text": "진 브래버먼은 디자인 스튜디오를 설립하기 전 뉴욕에서 영화 및 텔레비전 세트 디자인을 수행하며 공간의 서사와 속도감을 익혔다.",
+    "s": 2,
+    "quote": "Early work in film and television production, including set design in New York City and a lead designer role on HGTV’s first full-home remodel show, Home Rules, shaped her instinct for storytelling, atmosphere, pace, and"
+   },
+   {
+    "text": "진 브래버먼은 휴스턴의 골동품 상점에서 수년간 근무하며 금속 세공, 목재 마감, 가구 제작 등 실무적인 제작 기술을 습득했다.",
+    "s": 2,
+    "quote": "Returning to Houston, she apprenticed at Installations Antiques, where she spent years learning specialized finishes, antique restoration, metalwork, wood finishes, custom lighting, and furniture fabrication."
+   }
+  ],
+  "keywords": [
+   "공간서사",
+   "큐비즘",
+   "마감재",
+   "골조보존",
+   "시노그래피"
+  ],
+  "evidence": "Gin Design Group in collaboration with Emiliani, the pizzeria and its upstairs counterpart, Bar Angie, express two unique environments under one roof.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "건축적 골조의 재사용과 회화적 모티프를 공간의 물성으로 번역하는 기법이 구체적이며, 두 층의 대비를 조명과 재료로 명확히 설계했다.",
+  "v": 3,
+  "url": "https://design-milk.com/angies-pizza-bar-angie-gin-design-group/",
+  "original_title": "Two Moods, One Roof: Inside Angie’s Pizza and Bar Angie",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6803,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Angie's Pizza",
+    "Gin Design Group",
+    "Michael Hsu Office of Architecture",
+    "Angelo Emiliani",
+    "Gin Braverman"
+   ],
+   "questions": [
+    "Angie's Pizza의 인테리어 디자인에서 큐비즘 회화가 구체적으로 어떤 색감과 형태적 요소로 반영되었는가?",
+    "1950년대 건물을 리모델링할 때 Gin Design Group이 '키치하지 않으면서도 향수를 불러일으키는' 분위기를 조성하기 위해 사용한 핵심 디자인 전략은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Angie’s Pizza",
+     "url": "https://www.angiespizzapies.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Gin Design Group | Hospitality Interior Design Firm",
+     "url": "https://www.gindesigngroup.com/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Michael Hsu Office of Architecture | Homepage",
+     "url": "https://hsuoffice.com/"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "굽 키친의 첫 오프라인 매장, 클리셰를 지운 파리지앵 뉴욕의 물성",
+     "url": "https://www.architecturaldigest.com/story/gwyneth-paltrow-gives-ad-a-peek-into-goop-kitchens-first-sit-down-location"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고스트 키친의 물리적 안착, 굽 키친의 첫 다이닝 공간",
+     "url": "https://design-milk.com/goop-kitchen-del-mar-restaurant/"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "chars": 4505
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/geremia-design-ono-cozy-california-ski-house": {
+  "title_ko": "곤돌라로만 닿는 설산의 은신처, 슈가볼의 기후 순응 건축",
+  "summary_ko": "캘리포니아 슈가볼의 기록적인 적설량을 견디기 위해 제레미아 디자인과 오바타 노블린 오피스가 설계한 가족 별장이다. 곤돌라로만 접근 가능한 고립된 지형에서, 건축가는 눈이 쉽게 흘러내리는 단순한 지붕 구조와 보드폼 콘크리트 및 삼나무 외장재를 활용해 기후에 순응하는 공간을 완성했다.",
+  "lens": "눈의 무게를 구조적 장식으로 치환하고, 혹독한 기후를 건축의 설계 원칙으로 삼아 자연과 거주자의 물리적 거리를 좁힌다.",
+  "why_now": "기후 위기와 고립된 환경에서 건축이 어떻게 수동적이고 생태적인 방어 기제로 작동할 수 있는지 보여주는 사례다.",
+  "mechanism": "눈이 자연스럽게 낙하하도록 경사 지붕을 단순화하고, 보드폼 콘크리트 하부 구조를 통해 설선과 거주 공간의 밀도를 조절한다.",
+  "sensory": "깊이 3피트의 육중한 보드폼 콘크리트 보 아래에서 느껴지는 설산의 압도적 무게감과, 실내에 투입된 삼나무의 부드러운 질감이 대비된다.",
+  "transfer": "콘티 연출 시, 창밖으로 쌓인 눈의 높이를 실내 가구의 배치와 연동해 계절감을 시각화하고, 고립된 공간의 정적인 분위기를 조명으로 강조한다.",
+  "context": "오바타 노블린 오피스는 윌리엄 워스터의 베이 에어리어 모더니즘이 지닌 간결한 형태와 정직한 재료 사용을 계승했다. 올라푸르 엘리아손의 작품을 실내 조명과 함께 배치해 빛의 변화를 공간의 핵심 요소로 활용했다.",
+  "findings": [
+   {
+    "text": "윌리엄 워스터는 캘리포니아 주거 건축으로 잘 알려진 미국 건축가이자 교육자였다.",
+    "s": 2,
+    "quote": "William Wilson Wurster was an American architect and architectural teacher at the University of California, Berkeley, and at the Massachusetts Institute of Technology, best known for his residential designs in California"
+   },
+   {
+    "text": "올라푸르 엘리아손은 빛, 물, 공기 온도 등 원소적 재료를 사용하여 관람객의 경험을 확장하는 예술가다.",
+    "s": 3,
+    "quote": "Olafur Eliasson is an Icelandic–Danish artist known for sculptured and large-scaled installation art employing elemental materials such as light, water, and air temperature to enhance the viewer's experience."
+   }
+  ],
+  "keywords": [
+   "기후순응건축",
+   "베이에어리어모더니즘",
+   "보드폼콘크리트",
+   "설산건축"
+  ],
+  "evidence": "a house designed by its season",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "혹독한 기후에 대응하는 건축적 장치와 재료 선택이 명확하며, 지역적 맥락을 현대적으로 재해석한 설계 과정이 구체적이다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/geremia-design-ono-cozy-california-ski-house",
+  "original_title": "Inside A Cozy Northern California Ski House—Accessible Only by Gondola",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8627,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Sugar Bowl",
+    "Obata Noblin Office",
+    "William Wurster",
+    "Olafur Eliasson",
+    "Teresa Lanceta"
+   ],
+   "questions": [
+    "슈가볼(Sugar Bowl) 지역의 혹독한 기후 조건이 건축 설계와 지붕 형태 결정에 어떤 영향을 미쳤는가?",
+    "오바타 노블린 오피스(ONO)가 추구한 '조용한' 디자인 미학은 윌리엄 워스터의 베이 에어리어 모더니즘과 어떻게 연결되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "William Wurster",
+     "url": "https://www.wikidata.org/wiki/Q8020605"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "William Wurster",
+     "url": "https://en.wikipedia.org/wiki/William%20Wurster"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Olafur Eliasson",
+     "url": "https://en.wikipedia.org/wiki/Olafur%20Eliasson"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상하이 징안 공원, 관람객의 에너지를 동력으로 삼는 키네틱 조각 놀이터",
+     "url": "https://www.thisiscolossal.com/2026/11/wade-leta-catching-feelings-shanghai/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상하이 징안 공원에 세워진 신체 동력 키네틱 놀이 풍경",
+     "url": "https://www.designboom.com/art/wade-leta-human-powered-kinetic-landscape-play-shanghai-sculpture-park-catching-feelings/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "COP31 무대에 선 현대미술, 기후 정책의 언어로 침투하다",
+     "url": "https://www.designboom.com/art/united-artists-climate-art-culture-stronger-role-climate-action-cop31-artofchange21/"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 2818
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/best-napkin-rings": {
+  "title_ko": "식탁 위의 작은 건축, 테이블의 결을 완성하는 냅킨 링 7선",
+  "summary_ko": "아키텍처럴 다이제스트가 일상적인 식사 환경에 물리적 깊이와 시각적 자극을 더하는 냅킨 링 7종을 선정했다. 런던의 조형적 진주 장식부터 콜롬비아 장인들의 구슬 세공까지, 테이블 세팅의 규칙을 깨고 발견의 시간을 설계하는 오브제들을 소개한다.",
+  "lens": "작은 장식물로 식탁의 밀도를 완성하며 정형화된 일상적 동선에 물리적 무게를 더한다.",
+  "why_now": "디지털로 정제된 매끈한 환경이 범람하는 시대, 손끝에 닿는 사물의 거친 질감과 서사가 담긴 오브제는 공간의 온도를 조절하는 핵심 변수다.",
+  "mechanism": "진주, 유리, 대리석, 원목 등 이질적인 물성의 재료를 활용해 중립적인 테이블 표면에 시각적 리듬을 만든다.",
+  "sensory": "손으로 빚은 구슬의 요철과 금속의 산화된 질감이 테이블 위에 미세한 음영과 촉각적 긴장을 만든다.",
+  "transfer": "소품 촬영이나 공간 연출 시 중심 피사체가 아닌 주변부 디테일의 질감을 강조하는 클로즈업 샷에 활용한다.",
+  "context": "컴플리트웍스는 런던 메릴본 플래그십 스토어와 주얼리 작업에서 보여준 비정형 조형 언어를 홈 굿즈 라인까지 확장하고 있다.",
+  "findings": [
+   {
+    "text": "에이치앤엠은 스웨덴 스톡홀름에 본사를 둔 글로벌 기업으로 의류 외에도 홈웨어를 유통한다.",
+    "s": 2,
+    "quote": "H & M Hennes & Mauritz AB, commonly known by its brand name H&M, is a Swedish multinational clothing company headquartered in Stockholm. Built on a fast fashion business model, the retailer sells apparel, accessories, an"
+   }
+  ],
+  "keywords": [
+   "냅킨링",
+   "테이블세팅",
+   "오브제",
+   "물성"
+  ],
+  "evidence": "Even though napkin rings can feel fancy on a dining table, you don’t have to mentally categorize these accent pieces as luxuries",
+  "kind": "리스트·라운드업",
+  "depth": 2,
+  "grounding": "partial",
+  "depth_reason": "단순 제품 소개와 라운드업 성격의 기사로 디자인적 깊이가 제한적이다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/best-napkin-rings",
+  "original_title": "7 Best Napkin Rings for a Well-Dressed Table, Vetted by AD (2026)",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4287,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Completedworks",
+    "MoMA",
+    "Oblist",
+    "H&M",
+    "Casa Latina"
+   ],
+   "questions": [
+    "컴플리티드웍스(Completedworks)의 홈 굿즈 라인은 어떤 예술적 영감을 바탕으로 제작되나요?",
+    "오블리스트(Oblist)에서 선보인 앤틱 스타일 백조 냅킨 링의 디자인적 특징과 브랜드 철학은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Museum of Modern Art",
+     "url": "https://en.wikipedia.org/wiki/Museum%20of%20Modern%20Art"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "H&M",
+     "url": "https://en.wikipedia.org/wiki/H%26M"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 칠턴 스트리트, 콤플리트웍스의 조각적 위트와 흐릿한 풍경",
+     "url": "https://www.wallpaper.com/design-interiors/completedworks-london-flagship-store"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "일상의 파편을 담는 그릇, 공간의 서사를 완성하는 8가지 오브제",
+     "url": "https://www.architecturaldigest.com/story/best-trinket-dishes"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "일상의 틈을 파고드는 조형적 식기: 테이블 위 오브제 9선",
+     "url": "https://www.architecturaldigest.com/story/best-decorative-plates"
+    }
+   ],
+   "used": [
+    2,
+    3
+   ],
+   "chars": 3050
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda": {
+  "title_ko": "브르노의 겨울: 붉은 커튼과 모듈러 트러스로 구축한 비알코올 크리스마스 광장",
+  "summary_ko": "체코 브르노의 리메스케 광장에서 열린 '나쁜 습관의 크리스마스 축제'는 모듈러 무대 트러스와 적백 커튼을 활용해 2,202제곱미터의 공간을 16개의 독립된 방으로 분할했다. 예술가 카테리나 셰다의 참여형 프로젝트와 피어 콜렉티브의 건축적 장치가 결합하여, 기존의 상업적 마켓 대신 심리적 치유와 익명의 대화가 오가는 공공의 장을 조성했다.",
+  "lens": "고정된 건축물 대신 트러스와 패브릭으로 광장의 밀도를 조절하며, 익명성을 보장하는 가변적 시노그래피로 공공 공간의 사회적 기능을 재정의한다.",
+  "why_now": "디지털 피로가 극에 달한 시대에 물리적 거리와 시선을 차단하는 가변적 칸막이로 고립된 개인에게 안전한 대화의 장을 제공한다.",
+  "mechanism": "관절형 경첩을 적용한 고해소 도어는 오전에는 V자 형태로 확장해 휠체어 사용자를 수용하고, 오후에는 원형으로 닫혀 개인의 사색을 돕는 가변적 구조를 취한다.",
+  "sensory": "와인색 목재와 조명 타워의 빛이 붉고 흰 커튼과 대비를 이루며, 밤이 되면 커튼은 익명의 고백을 투사하는 스크린으로 변모해 공간의 질감을 바꾼다.",
+  "transfer": "공간의 물리적 경계를 고정하지 말고, 무대용 트러스와 커튼을 활용해 필요에 따라 밀도를 조절하는 가변적 파티션 시스템을 도입해 볼 것.",
+  "context": "카테리나 셰다는 일상적 공간에서의 인간관계 회복을 주제로 활동하는 체코의 개념 미술가다. 피어 콜렉티브는 '동등한 사람'이라는 이름의 의미처럼, 건축을 통해 사람과 삶을 연결하는 평등한 공간 구조를 지향한다.",
+  "findings": [
+   {
+    "text": "카테리나 셰다는 일상적인 공간에서 사람 간의 교류를 이끌어내는 사회적 예술 프로젝트에 집중한다.",
+    "s": 4,
+    "quote": "In all my public actions, I try to create an exchange between people in their everyday spaces"
+   },
+   {
+    "text": "피어 콜렉티브는 사람과 그들의 삶을 위한 새로운 건축적 해결책을 제시하는 스튜디오다.",
+    "s": 1,
+    "quote": "brněnské architektonické studio přinášející nová architektonická řešení pro lidi a jejich životy"
+   }
+  ],
+  "keywords": [
+   "가변적 구조",
+   "공공 시노그래피",
+   "참여형 예술",
+   "사회적 건축"
+  ],
+  "evidence": "The suspended textiles divide the square into sixteen interconnected rooms, creating semi-private pockets for reflection amid public circulation.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "모듈러 트러스와 가변적 고해소 등 건축적 장치가 사회적 상호작용을 유도하는 방식이 구체적이며, 공간 설계에 즉각 적용 가능한 기술적 해법을 제시한다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
+  "original_title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 7303,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-18 09:39",
+  "research": {
+   "entities": [
+    "Kateřina Šedá",
+    "Peer Collective",
+    "Church of St. Mary Magdalene",
+    "Římské náměstí"
+   ],
+   "questions": [
+    "Kateřina Šedá의 'The National Collection of Bad Habits' 프로젝트는 어떤 방식으로 시민들의 참여를 이끌어내나요?",
+    "Peer Collective가 디자인한 이동식 고해소와 조명 타워는 알코올 프리 크리스마스 마켓의 공간적 경험을 어떻게 확장하나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "HP - peer.archi",
+     "url": "https://peer.archi/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Kateřina Šedá",
+     "url": "https://www.wikidata.org/wiki/Q1303769"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "PEER COLLECTIVE",
+     "url": "https://www.wikidata.org/wiki/Q135843149"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Kateřina Šedá",
+     "url": "https://en.wikipedia.org/wiki/Kate%C5%99ina%20%C5%A0ed%C3%A1"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chars": 1269
+  },
+  "depth_raw": 5,
+  "depth_v": 2
  }
 }
