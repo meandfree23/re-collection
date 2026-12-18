@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18 09:39 KST",
+  "generated_at": "2026-12-18 17:38 KST",
   "period": "2026.12.11 - 2026.12.18",
-  "total_articles": 421,
+  "total_articles": 435,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 227
+      "count": 236
     },
     {
       "genre": "동시대 미술",
-      "count": 125
+      "count": 127
     },
     {
       "genre": "아방가르드 패션",
-      "count": 52
+      "count": 53
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 17
+      "count": 19
     }
   ],
   "themes": [
@@ -55,10 +55,16 @@
     },
     {
       "keyword": "빛과 조명",
-      "count": 10,
+      "count": 11,
       "previous_count": 8,
       "trend": "rising",
       "items": [
+        {
+          "title": "CHRYSALIS 심포지엄, 소리, 지각 및 인간을 초월한 생태계 탐구",
+          "url": "https://clotmag.com/biomedia/chrysalis-symposium-exploring-sound-perception-the-more-than-human-ecologies",
+          "image_url": "https://clotmag.com/wp-content/uploads/2026/10/ArtLab_Vernisage_CHRYSALIS_Exhibition-7237_LR.jpg",
+          "source_name": "CLOT Magazine"
+        },
         {
           "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
           "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
@@ -75,12 +81,6 @@
           "title": "AD100 디자이너가 검증한 $1,000 미만의 조명 구매(2026)",
           "url": "https://www.architecturaldigest.com/story/ad100-lighting-under-1000",
           "image_url": "https://media.architecturaldigest.com/photos/6b22ac94778525e5f0fe221b/master/pass/AD100_lighting.jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "안정감을 주는 최고의 자판디 침대 프레임 8가지(2026)",
-          "url": "https://www.architecturaldigest.com/story/japandi-bed-frame",
-          "image_url": "https://media.architecturaldigest.com/photos/69b8546a45ba6934c4a077b3/master/pass/AD1124_ADIY_3.png",
           "source_name": "Architectural Digest"
         }
       ]
@@ -118,28 +118,28 @@
       ]
     },
     {
-      "keyword": "기후 순응·적설 지붕",
+      "keyword": "해변·리조트 건축",
       "count": 3,
-      "previous_count": 2,
+      "previous_count": 4,
       "trend": "steady",
       "items": [
         {
-          "title": "Inside A Cozy Northern California Ski House—Accessible Only by Gondola",
-          "url": "https://www.architecturaldigest.com/story/geremia-design-ono-cozy-california-ski-house",
-          "image_url": "https://media.architecturaldigest.com/photos/6b218710eb34e11c6b879b9a/master/pass/IR%20-%20Geremia%20Design%20-%20Norden%20-%20Photographer%20Eric%20Petschek17.jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "Zim&Zou, 온통 종이로 만든 눈 덮인 크리스마스 마을을 밝히다",
-          "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
-          "source_name": "This Is Colossal"
-        },
-        {
-          "title": "기후 대응형 건축의 혜택을 받는 사람은 누구인가요?",
-          "url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
-          "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
+          "title": "산 브루노 비치 하우스 / reyesrios+larraín arquitectos",
+          "url": "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/6761/6519/40f1/5700/0198/8c91/large_jpg/RRL-MER-_Edmund_Sumner_-_001_-_copia.jpg?1734436184",
           "source_name": "ArchDaily"
+        },
+        {
+          "title": "바닷가에 위치한 Reef Shore 서점 & 카페 / B.L.U.E. Architecture Studio",
+          "url": "https://www.archdaily.com/1190267/reef-shore-bookstore-and-cafe-by-the-sea-blue-architecture-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b20/a6e9/79c5/e801/8ad1/aeee/large_jpg/reef-shore-bookstore-and-cafe-by-the-sea-blue-architecture-studio_68.jpg?1797302008",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "움직이지 않고 움직이는 건축: 파리의 콘스탄스 기세(Constance Guisset)의 영화관 인테리어",
+          "url": "https://www.designboom.com/architecture/constance-guisset-cinema-paris-mk2-bibliotheque-france/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/constance-guisset-mk2-bibliotheque-cinema-paris-france-designboom-01.jpg",
+          "source_name": "Designboom Architecture"
         }
       ]
     },
