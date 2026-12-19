@@ -5492,5 +5492,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-19 09:34"
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "headline": "회전하는 식탁의 빛과 일직선으로 뻗은 버건디 테이블",
+  "editorial": "회전과 빛으로 식탁을 무대화하는 시노그래피는 음식을 먹는 행위를 신체적 개입으로 바꾼다. 이 역동성은 7.3미터의 버건디 테이블로 공간의 동선을 제압하는 토론토 뉴키드 오피스, 벽체와 가구를 일직선으로 정렬해 시선을 강변으로 유도하는 브이비엘알 레지던스와 맞닿아 있다. 고정된 벽을 넘어 건물의 흐름을 만드는 가변적 장치들 또한 일상의 동선을 조율하는 환대의 기술을 실현한다.",
+  "threads": [
+   {
+    "name": "동선을 결정하는 가구와 선",
+    "note": "가구와 벽체의 배치를 통해 공간의 위계와 이동 경로를 설계하는 방식에 주목한다.",
+    "items": [
+     {
+      "title": "회전과 빛의 서사: 파인 다이닝의 새로운 시노그래피",
+      "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining"
+     },
+     {
+      "title": "토론토 뉴키드 오피스: 7.3미터 테이블로 긋는 공간의 경계",
+      "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/"
+     },
+     {
+      "title": "브이비엘알 레지던스: 정렬과 연속된 선으로 짠 개방형 거주 공간",
+      "url": "https://leibal.com/interiors/residence-vblr/"
+     }
+    ]
+   },
+   {
+    "name": "멈추지 않는 공간의 흐름",
+    "note": "고정된 상태에 머물지 않고 거주자와 사용자의 움직임에 따라 변화하는 공간의 태도를 다룬다.",
+    "items": [
+     {
+      "title": "회전과 빛의 서사: 파인 다이닝의 새로운 시노그래피",
+      "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining"
+     },
+     {
+      "title": "고정된 벽을 넘어: 2026년 인테리어 디자인이 주목하는 5가지 공간 전략",
+      "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026"
+     }
+    ]
+   }
+  ],
+  "based_on": 6,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-20 02:16"
  }
 }

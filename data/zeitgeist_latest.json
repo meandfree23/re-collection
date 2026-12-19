@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19 22:13 KST",
-  "period": "2026.12.12 - 2026.12.19",
-  "total_articles": 444,
+  "generated_at": "2026-12-20 02:16 KST",
+  "period": "2026.12.13 - 2026.12.20",
+  "total_articles": 431,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 242
+      "count": 237
     },
     {
       "genre": "동시대 미술",
-      "count": 134
+      "count": 127
     },
     {
       "genre": "아방가르드 패션",
-      "count": 48
+      "count": 47
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 18,
-      "previous_count": 9,
+      "count": 17,
+      "previous_count": 11,
       "trend": "rising",
       "items": [
+        {
+          "title": "레지던스 VBLR",
+          "url": "https://leibal.com/interiors/residence-vblr/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "이사이 바인펠트(Isay Weinfeld)가 설계한 롱아일랜드의 휴양지에서 석재, 목재, 유리가 완벽하게 어우러집니다.",
           "url": "https://www.wallpaper.com/architecture/residential/long-island-retreat-isay-weinfeld-usa",
@@ -44,21 +50,21 @@
           "url": "https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/12/ARCA_dezeen_2364_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "2026 L A M P 공모전 수상자를 만나보세요",
-          "url": "https://design-milk.com/2026-lamp-winners/",
-          "image_url": "https://design-milk.com/images/2026/12/PR_TA_Lupinus_PH_2-e1797638436819-1500x999.jpg",
-          "source_name": "Design Milk"
         }
       ]
     },
     {
       "keyword": "빛과 조명",
       "count": 12,
-      "previous_count": 9,
+      "previous_count": 10,
       "trend": "rising",
       "items": [
+        {
+          "title": "회전식, 궤도식 또는 내부 조명식 등 체험형 테이블은 파인 다이닝의 차세대 트렌드입니다.",
+          "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/y3sb8gZjfuwTZyMY8v2tj7-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "2026 L A M P 공모전 수상자를 만나보세요",
           "url": "https://design-milk.com/2026-lamp-winners/",
@@ -76,12 +82,6 @@
           "url": "https://clotmag.com/biomedia/chrysalis-symposium-exploring-sound-perception-the-more-than-human-ecologies",
           "image_url": "https://clotmag.com/wp-content/uploads/2026/10/ArtLab_Vernisage_CHRYSALIS_Exhibition-7237_LR.jpg",
           "source_name": "CLOT Magazine"
-        },
-        {
-          "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
-          "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/gardner-8.jpeg",
-          "source_name": "This Is Colossal"
         }
       ]
     },
@@ -119,10 +119,16 @@
     },
     {
       "keyword": "리노베이션·재생",
-      "count": 7,
+      "count": 8,
       "previous_count": 7,
       "trend": "steady",
       "items": [
+        {
+          "title": "레지던스 VBLR",
+          "url": "https://leibal.com/interiors/residence-vblr/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "Programa, 하바드 쿠퍼가 그린위치 빌리지의 유서 깊은 메조네트 주택을 리노베이션할 수 있도록 지원",
           "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
@@ -140,53 +146,21 @@
           "url": "https://leibal.com/interiors/casa-wo/",
           "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-transformation-house-wo-wespi-de-meuron-romeo-architects-30.jpg",
           "source_name": "Leibal"
-        },
-        {
-          "title": "후이저우 스타일의 시골 건축물 리노베이션 / Qing Studio",
-          "url": "https://www.archdaily.com/1190271/huizhou-style-rural-architecture-renovation-qing-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b20/b5b2/6815/5500/01df/f16d/large_jpg/_____9_.jpg?1797305807",
-          "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "미니멀리즘",
-      "count": 5,
-      "previous_count": 6,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "쇠데르말름 아파트",
-          "url": "https://leibal.com/interiors/sodermalm-apartment/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal_sodermalm-apartment_studio-escapist_01.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "AnOther Loves: Lii의 조각적 미니멀리즘",
-          "url": "https://www.anothermag.com/fashion-beauty/17692/lii-zane-li-interview-autumn-winter-2026-aw26-lvmh-prize",
-          "image_url": "https://images-prod.anothermag.com/948/0-0-948-632/azure/another-prod/480/0/480943.jpg",
-          "source_name": "AnOther Magazine"
-        },
-        {
-          "title": "하우스 JN109 / SUAV",
-          "url": "https://www.archdaily.com/1031250/house-jn109-suav",
-          "image_url": "https://images.adsttc.com/media/images/6850/8d04/2d5d/8901/7dbf/ac0a/large_jpg/casa-jn109-suav_4.jpg?1750109478",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Fisher & Paykel, 미니멀 스타일 컬렉션으로 세탁을 넘어 의류 관리를 제공합니다.",
-          "url": "https://www.dezeen.com/2026/12/14/fisher-paykel-minimal-style-fabric-care-collection/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/Fisher-Paykel_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
     {
       "keyword": "박물관·전시",
-      "count": 30,
+      "count": 31,
       "previous_count": 35,
       "trend": "falling",
       "items": [
+        {
+          "title": "오픈 아카이브 / 스튜디오 푸글리시",
+          "url": "https://www.archdaily.com/1190299/an-open-archive-studio-puglisi",
+          "image_url": "https://images.adsttc.com/media/images/6b21/1ee5/6815/5500/01df/f3b1/large_jpg/ArchMemory_Domus_006_exW.jpg?1797332771",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "자이츠 MOCAA에서 여섯 명의 예술가가 아프리카 영화의 과거와 미래에 대해 성찰합니다",
           "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
@@ -204,12 +178,38 @@
           "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/christopher_browne.jpeg?w=650",
           "source_name": "Artforum"
+        }
+      ]
+    },
+    {
+      "keyword": "사진",
+      "count": 13,
+      "previous_count": 16,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "최근 뮤지션 에델 케인의 초상 사진으로 화제를 모은 애팔래치아 출신 사진작가 돌리 카른은 누구일까요?",
+          "url": "https://www.wallpaper.com/art/photography/who-is-dollie-kyarn",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/U3Zg97oYSzDGkdfrmAYMPf-1920-80.png",
+          "source_name": "Wallpaper*"
         },
         {
-          "title": "Patrick Charpenel to Depart El Museo del Barrio",
-          "url": "https://www.artforum.com/news/patrick-charpenel-depart-el-museo-del-barrio-1234766153/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-1910651940.jpg?w=650",
-          "source_name": "Artforum"
+          "title": "발레리아 두케가 사진을 자수 예술 작품으로 바꾸는 방법",
+          "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+          "image_url": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
+          "source_name": "Creative Boom"
+        },
+        {
+          "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
+          "url": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
+          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Avenrood1.jpg",
+          "source_name": "BOOOOOOOM"
+        },
+        {
+          "title": "In pictures: The American South’s underground street racing scene",
+          "url": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-american-south-s-underground-street-racing-scene",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
+          "source_name": "Dazed"
         }
       ]
     }
