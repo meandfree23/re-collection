@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19 17:20 KST",
+  "generated_at": "2026-12-19 22:13 KST",
   "period": "2026.12.12 - 2026.12.19",
-  "total_articles": 438,
+  "total_articles": 444,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 237
+      "count": 242
     },
     {
       "genre": "동시대 미술",
-      "count": 133
+      "count": 134
     },
     {
       "genre": "아방가르드 패션",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 17,
+      "count": 18,
       "previous_count": 9,
       "trend": "rising",
       "items": [
+        {
+          "title": "이사이 바인펠트(Isay Weinfeld)가 설계한 롱아일랜드의 휴양지에서 석재, 목재, 유리가 완벽하게 어우러집니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/long-island-retreat-isay-weinfeld-usa",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/TDz46a4Y4e7tNmG7qnQ98V-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "JPG.Arq, 상파울루의 컴팩트한 호숫가 주택을 골판지 금속으로 마감",
           "url": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/",
@@ -44,12 +50,6 @@
           "url": "https://design-milk.com/2026-lamp-winners/",
           "image_url": "https://design-milk.com/images/2026/12/PR_TA_Lupinus_PH_2-e1797638436819-1500x999.jpg",
           "source_name": "Design Milk"
-        },
-        {
-          "title": "PUP Architects, 목재로 마감한 컨테이너로 자체 설계한 스튜디오를 선보이다",
-          "url": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/pup-hq-pup-architects-london-sq_dezeen_2364_col_1-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
@@ -182,28 +182,34 @@
       ]
     },
     {
-      "keyword": "기후 순응·적설 지붕",
-      "count": 3,
-      "previous_count": 2,
-      "trend": "steady",
+      "keyword": "박물관·전시",
+      "count": 30,
+      "previous_count": 35,
+      "trend": "falling",
       "items": [
         {
-          "title": "Inside A Cozy Northern California Ski House—Accessible Only by Gondola",
-          "url": "https://www.architecturaldigest.com/story/geremia-design-ono-cozy-california-ski-house",
-          "image_url": "https://media.architecturaldigest.com/photos/6b218710eb34e11c6b879b9a/master/pass/IR%20-%20Geremia%20Design%20-%20Norden%20-%20Photographer%20Eric%20Petschek17.jpg",
-          "source_name": "Architectural Digest"
+          "title": "자이츠 MOCAA에서 여섯 명의 예술가가 아프리카 영화의 과거와 미래에 대해 성찰합니다",
+          "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-03.jpg",
+          "source_name": "Designboom Art"
         },
         {
-          "title": "Zim&Zou, 온통 종이로 만든 눈 덮인 크리스마스 마을을 밝히다",
-          "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
-          "source_name": "This Is Colossal"
-        },
-        {
-          "title": "기후 대응형 건축의 혜택을 받는 사람은 누구인가요?",
-          "url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
-          "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
+          "title": "London, City of Stone | Maurizio Mucciola",
+          "url": "https://www.archdaily.com/1190449/london-city-of-stone-maurizio-mucciola",
+          "image_url": "https://images.adsttc.com/media/images/6b23/dec5/3da7/2700/0111/11b3/large_jpg/London-City-of-Stone.jpg?1797512910",
           "source_name": "ArchDaily"
+        },
+        {
+          "title": "Former Fighter Pilot Appointed Acting Secretary of the Smithsonian",
+          "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/christopher_browne.jpeg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "Patrick Charpenel to Depart El Museo del Barrio",
+          "url": "https://www.artforum.com/news/patrick-charpenel-depart-el-museo-del-barrio-1234766153/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-1910651940.jpg?w=650",
+          "source_name": "Artforum"
         }
       ]
     }
