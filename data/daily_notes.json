@@ -5495,13 +5495,17 @@
  },
  "2026-12-20": {
   "date": "2026-12-20",
-  "headline": "회전하는 식탁의 궤적과 산악 지형을 가르는 콘크리트 매스",
-  "editorial": "디지털 과잉 시대의 파인 다이닝은 회전하는 식탁을 통해 관객의 신체적 참여를 끌어내며 식탁을 고정된 가구에서 상호작용하는 무대로 바꾼다. 오만의 알칼릴리 콘크리트 하우스는 매스를 산악 지형에 순응시켜 경관과 하나가 되는 요새를 세웠다. 두 사례 모두 건물의 고정된 틀을 벗어나 주변 환경과 거주자의 움직임을 건축의 중심에 둔다. 우리는 이제 건축이 완성된 상태가 아닌, 매 순간 흐르는 시간과 물리적 관계망을 어떻게 품어내는지를 지켜보고 있다.",
+  "headline": "엇갈려 쌓은 금속 상자와 요루바의 가구 구조",
+  "editorial": "아타나시우스 존슨은 요루바의 철학을 가구의 뼈대로 옮기며 전통과 현대의 공존을 꾀한다. 도심의 밀도를 통제하는 아이지아키텍츠의 어셈블드 박스 역시 매스를 엇갈리게 배치해 시선을 구조적으로 제어하며 장소와 조응한다. 이처럼 물리적 볼륨을 정교하게 다루는 행위는 단순히 공간을 채우는 일을 넘어, 그 안에서 발생하는 관계와 일상을 조율하는 방식이 된다.",
   "threads": [
    {
-    "name": "환경과 맞물리는 건축적 볼륨",
-    "note": "지형과 식생의 틈에 건축물을 안착시켜 자연과 일체화된 공간을 만드는 방식이다.",
+    "name": "매스의 적층과 틈",
+    "note": "부피가 다른 매스를 엇갈려 배치하거나 지형의 틈에 안착시켜 공간의 밀도와 시선을 제어하는 설계 방식이다.",
     "items": [
+     {
+      "title": "도쿄의 밀도에 응답하는 방식, 금속 상자를 엇갈려 쌓아 올린 주택 '어셈블드 박스'",
+      "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/"
+     },
      {
       "title": "알칼릴리 콘크리트 하우스: 오만 산악 지형에 세운 현대적 요새",
       "url": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour"
@@ -5517,27 +5521,31 @@
     ]
    },
    {
-    "name": "움직임이 만드는 공간의 위계",
-    "note": "가구와 동선 설계로 공간을 구획하고 사용자 간의 상호작용을 유도하는 디자인 전략이다.",
+    "name": "구조를 잇는 조형",
+    "note": "전통 철학이나 역사적 문법을 가구와 건축적 뼈대로 번역하여 새로운 질서를 세우는 시도들이다.",
     "items": [
      {
-      "title": "회전과 빛의 서사: 파인 다이닝의 새로운 시노그래피",
-      "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining"
+      "title": "아타나시우스 존슨: 요루바의 공동체 철학을 직조하는 공간과 가구",
+      "url": "https://www.wallpaper.com/design-interiors/athanasius-johnson-wallpaper-future-icons-2027"
+     },
+     {
+      "title": "그레고리오 데 라 레빌라: 마카엘 대리석과 참나무로 잇는 시간의 레이어",
+      "url": "https://leibal.com/interiors/gregorio-de-la-revilla/"
+     },
+     {
+      "title": "베를린 SCH33, 역사적 아파트의 문법을 비트는 위트 있는 재료와 스투코",
+      "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/"
      },
      {
       "title": "토론토 뉴키드 오피스: 7.3미터 테이블로 긋는 공간의 경계",
       "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/"
-     },
-     {
-      "title": "브이비엘알 레지던스: 정렬과 연속된 선으로 짠 개방형 거주 공간",
-      "url": "https://leibal.com/interiors/residence-vblr/"
      }
     ]
    }
   ],
-  "based_on": 14,
+  "based_on": 21,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-20 17:35"
+  "written_at": "2026-12-20 22:17"
  }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20 17:35 KST",
+  "generated_at": "2026-12-20 22:17 KST",
   "period": "2026.12.13 - 2026.12.20",
-  "total_articles": 439,
+  "total_articles": 446,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 244
+      "count": 249
     },
     {
       "genre": "동시대 미술",
-      "count": 128
+      "count": 130
     },
     {
       "genre": "아방가르드 패션",
@@ -87,10 +87,16 @@
     },
     {
       "keyword": "리노베이션·재생",
-      "count": 9,
+      "count": 10,
       "previous_count": 7,
       "trend": "rising",
       "items": [
+        {
+          "title": "그레고리오데라레비야",
+          "url": "https://leibal.com/interiors/gregorio-de-la-revilla/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-gregorio-de-la-revilla-donezar-lara-2.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "Batek Architekten, 베를린 아파트 리노베이션에 당근 패턴의 스투코와 메탈릭 캐비닛 추가",
           "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
@@ -108,12 +114,6 @@
           "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "로마 사그라다 하우스 / 살라그낙 건축사무소",
-          "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/65ce/5bc1/b451/ce25/8c47/2a52/large_jpg/casa-loma-sagrada-salagnac-arquitectos_1.jpg?1708022781",
-          "source_name": "ArchDaily"
         }
       ]
     },
@@ -216,6 +216,7 @@
   ],
   "notable_names": [
     "Dezeen Showroom",
+    "Jonathan Bell",
     "AnOther Loves"
   ],
   "has_comparison": true
