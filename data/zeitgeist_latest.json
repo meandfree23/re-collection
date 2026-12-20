@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20 08:54 KST",
+  "generated_at": "2026-12-20 17:35 KST",
   "period": "2026.12.13 - 2026.12.20",
-  "total_articles": 435,
+  "total_articles": 439,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 241
+      "count": 244
     },
     {
       "genre": "동시대 미술",
-      "count": 127
+      "count": 128
     },
     {
       "genre": "아방가르드 패션",
@@ -86,6 +86,38 @@
       ]
     },
     {
+      "keyword": "리노베이션·재생",
+      "count": 9,
+      "previous_count": 7,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Batek Architekten, 베를린 아파트 리노베이션에 당근 패턴의 스투코와 메탈릭 캐비닛 추가",
+          "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "레지던스 VBLR",
+          "url": "https://leibal.com/interiors/residence-vblr/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "Programa, 하바드 쿠퍼가 그린위치 빌리지의 유서 깊은 메조네트 주택을 리노베이션할 수 있도록 지원",
+          "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "로마 사그라다 하우스 / 살라그낙 건축사무소",
+          "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/65ce/5bc1/b451/ce25/8c47/2a52/large_jpg/casa-loma-sagrada-salagnac-arquitectos_1.jpg?1708022781",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
       "keyword": "설치 미술",
       "count": 9,
       "previous_count": 1,
@@ -114,38 +146,6 @@
           "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
           "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
           "source_name": "This Is Colossal"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 8,
-      "previous_count": 7,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "레지던스 VBLR",
-          "url": "https://leibal.com/interiors/residence-vblr/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "Programa, 하바드 쿠퍼가 그린위치 빌리지의 유서 깊은 메조네트 주택을 리노베이션할 수 있도록 지원",
-          "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "로마 사그라다 하우스 / 살라그낙 건축사무소",
-          "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/65ce/5bc1/b451/ce25/8c47/2a52/large_jpg/casa-loma-sagrada-salagnac-arquitectos_1.jpg?1708022781",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "카사 WO",
-          "url": "https://leibal.com/interiors/casa-wo/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-transformation-house-wo-wespi-de-meuron-romeo-architects-30.jpg",
-          "source_name": "Leibal"
         }
       ]
     },
