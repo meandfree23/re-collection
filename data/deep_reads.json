@@ -645661,5 +645661,290 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays": {
+  "title_ko": "줄리앙 발레와 이브 뒤아멜의 인공지능 기반 애니메이션 스트레이츠",
+  "summary_ko": "감독 줄리앙 발레와 이브 뒤아멜이 개발 중인 신작 시리즈 '더 스트레이츠'는 가면을 쓴 여덟 명의 이방인이 규칙을 모른 채 상황에 던져지는 실험적인 서사다. 제작진은 인공지능을 보조 수단으로 활용한 로토스코핑 기법을 적용해 원본 움직임의 생동감을 유지하면서도 회화적인 질감을 구현했다.",
+  "lens": "인공지능을 정교한 통제 도구로 삼아 전통적인 로토스코핑의 질감을 디지털 공간에 재구축한다.",
+  "why_now": "생성형 인공지능이 단순한 결과물 산출을 넘어 프레임 단위의 애니메이션 공정에 개입해 작가의 통제력을 유지하는 방식을 보여준다.",
+  "mechanism": "초기 실사 스타일로 촬영된 시퀀스를 24프레임으로 추출한 뒤 이미지 생성 모델을 통해 붓질과 색감을 재가공하고, 전통적인 2프레임 애니메이션의 리듬감을 재현한다.",
+  "sensory": "기억의 단편을 다루는 서사에 맞춰 의도적으로 번지듯 흐려진 시각적 질감과 불완전한 윤곽이 화면을 채운다.",
+  "transfer": "인물 푸티지를 프레임 단위로 추출해 생성형 모델로 브러시 질감을 입히는 로토스코핑 공정을 뮤직비디오나 타이틀 시퀀스에 적용한다.",
+  "context": "캐나다의 스튜디오 발레 뒤아멜은 물질적 공예와 디지털 애니메이션을 결합한 독창적인 조형 언어를 발전시켜 왔다.",
+  "findings": [],
+  "keywords": [
+   "인공지능",
+   "로토스코핑",
+   "애니메이션",
+   "발레뒤아멜"
+  ],
+  "evidence": "It’s essentially a form of AI-assisted rotoscoping, which gave us a great deal of control over the final aesthetic while retaining the spontaneity of the original movement.",
+  "kind": "영상·필름",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "AI와 로토스코핑의 공정을 구체적으로 밝혔으나 기획 단계의 시리즈 소개에 해당한다.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
+  "original_title": "Take a Peek at Vallée Duhamel’s New Series THE STRAYS",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 3604,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 02:29",
+  "research": {
+   "entities": [
+    "Vallée Duhamel",
+    "Julien Vallée",
+    "Eve Duhamel",
+    "THE STRAYS"
+   ],
+   "questions": [
+    "AI를 활용한 로토스코핑 기법이 기존의 전통적인 애니메이션 제작 방식과 비교했을 때 어떤 시각적 차이를 만들어내는가?",
+    "관객이 에피소드의 규칙을 결정하는 인터랙티브한 구조가 영상의 서사적 몰입감에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Julien Vallée",
+     "url": "https://www.wikidata.org/wiki/Q109736807"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "立体造型在动态语境下的新面貌——以Vallee Duhamel工作室作品为例的立体构成教学思考 (2015)",
+     "url": "https://openalex.org/W2339016629"
+    }
+   ],
+   "used": [],
+   "chars": 194
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh": {
+  "title_ko": "프랑크푸르트의 관문, 계단식 볼륨으로 도시 규모를 조율하다",
+  "summary_ko": "아키텐콘토어 팔러 + 크뤽(Architektenkontor Faller + Krück)이 설계한 네슬레 독일 신사옥 '크라이슬러 프랑크푸르트'가 완공되었다. 12층 규모의 이 건물은 프랑크푸르트 반호프비어텔 지구 남쪽 관문에 위치하며, 계단식 입면을 통해 상이한 두 도시적 스케일을 중재한다. 내부에는 조각적인 DNA 계단을 배치해 소통 중심의 유연한 업무 환경을 구축했다.",
+  "lens": "단순한 오피스 빌딩을 넘어 계단식 매스와 조각적 동선으로 도시의 물리적 층위와 내부의 사회적 상호작용을 동시에 엮어낸다.",
+  "why_now": "고밀도 도시에서 기업 사옥이 주변 맥락과 어떻게 물리적 거리를 조절하며 공존할 수 있는지에 대한 해법을 제시한다.",
+  "mechanism": "12층의 계단식 외관은 주변 건물들과의 높이 차이를 완충하며, 중심부의 DNA 계단은 층간 이동을 넘어 구성원 간의 우연한 마주침을 유도하는 수직적 커뮤니티 장치로 작동한다.",
+  "sensory": "계단식 볼륨이 만드는 입체적인 그림자가 도시의 빛과 반응하며, 내부의 조각적 구조물은 수직적 동선에 리듬감을 부여한다.",
+  "transfer": "공간 연출 시 계단실을 단순 이동 통로가 아닌, 조각적 오브제로 설정하여 시각적 중심점과 대화의 거점으로 활용하는 방식을 차용할 수 있다.",
+  "context": "본 프로젝트는 네슬레 독일의 새로운 거점으로, 프랑크푸르트의 도시적 맥락을 고려한 환경 친화적 건축을 지향한다. 아키텐콘토어 팔러 + 크뤽은 기존 도시 조직과 사옥의 기능 사이에서 형태적 균형을 찾으려 시도했다.",
+  "findings": [],
+  "keywords": [
+   "계단식건축",
+   "도시맥락",
+   "오피스설계",
+   "네슬레독일"
+  ],
+  "evidence": "The new Nestlé Germany headquarters, named the \"Kreisler Frankfurt,\" represents contemporary and environmentally responsible corporate architecture at the southern gateway to Frankfurt's Bahnhofsviertel district.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "도시적 맥락과 내부 동선 설계의 논리가 명확하며 공간적 장치가 구체적으로 제시되어 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh",
+  "original_title": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1526,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 02:29",
+  "research": {
+   "entities": [
+    "Architektenkontor Faller + Krück works GmbH",
+    "Nestlé",
+    "Kreisler Frankfurt"
+   ],
+   "questions": [
+    "Kreisler Frankfurt 건물이 프랑크푸르트의 도시 맥락과 어떻게 조화를 이루고 있나요?",
+    "Nestlé 독일 본부의 업무 공간 설계에서 'DNA Staircase'가 가지는 건축적 의미는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Nestlé",
+     "url": "https://www.wikidata.org/wiki/Q160746"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Nestlé",
+     "url": "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+    }
+   ],
+   "used": [],
+   "chars": 1523
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview": {
+  "title_ko": "젤라틴의 투명한 층위에 박제된 서사, 마리 셰모랭의 식용 설치 예술",
+  "summary_ko": "프랑스 예술가 마리 셰모랭(Marie Chemorin)은 젤라틴, 꽃, 유골, 발견된 오브제를 층층이 쌓아 요리를 일시적인 설치 작품으로 변환한다. 고고학과 민속학을 전공한 그는 식사 의식을 역사적 서사와 연결하며, 관객이 직접 음식을 소비하게 함으로써 기억과 죽음의 제의를 완성한다.",
+  "lens": "음식을 단순한 소비재가 아닌, 젤라틴이라는 투명한 매질에 봉인된 고고학적 유물로 치환하여 시간의 부패를 미학적 장치로 활용한다.",
+  "why_now": "디지털 피로도가 높은 환경에서, 3~4일 후 사라지는 젤라틴의 덧없음과 물리적 부패는 역설적으로 강렬한 현장성을 구축한다.",
+  "mechanism": "젤라틴을 틀에 붓고 층을 나누어 오브제를 배치하는 적층 기법을 사용하며, 온수로 틀을 분리하는 순간 재료의 불안정한 변형을 유도하여 통제 불가능한 서사를 생성한다.",
+  "sensory": "투명한 젤라틴 내부의 식물과 뼈가 굴절되어 보이는 시각적 깊이감과, 젤라틴이 녹아내리는 매끄럽고 서늘한 질감이 공존한다.",
+  "transfer": "공간 연출 시 투명한 레진이나 젤라틴 블록 내부에 오브제를 배치하여 빛의 굴절을 활용한 디스플레이를 구성하거나, 퍼포먼스에서 파괴 가능한 구조물을 사용하여 관객의 직접적인 개입을 유도한다.",
+  "context": "고고학을 전공한 배경은 그의 작업 전반에 흐르는 유물론적 시각의 근간이 되었다. 에르메스(Hermès)와의 협업에서 보여준 미니어처 조형물 제작은 키네틱 프로토타입의 정밀함과는 다른, 유기적이고 일시적인 물성의 극치를 보여준다.",
+  "findings": [
+   {
+    "text": "마리 셰모랭은 15년간 젤라틴을 살아있는 재료로 다루며 본래의 기능에서 벗어나게 하는 작업을 지속했다.",
+    "s": 1,
+    "quote": "Depuis 15 ans, je travaille la gelée, comme une matière vivante en la détournant de sa fonction première."
+   },
+   {
+    "text": "그는 영화 촬영용 케이크를 위해 석고, 나무, 수지 등으로 제작된 영구적인 모형 컬렉션을 별도로 운영한다.",
+    "s": 1,
+    "quote": "Une collection de pâtisserie en plâtre, bois et résine a ainsi vu le jour."
+   }
+  ],
+  "keywords": [
+   "젤라틴",
+   "식용설치",
+   "제의적공간",
+   "일시성",
+   "고고학적미학"
+  ],
+  "evidence": "For the past 15 years, I have worked with gelatin as though it were a living material, diverting it from its primary function.",
+  "kind": "작가·인터뷰",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "고고학적 배경과 젤라틴이라는 재료의 물성을 결합한 독창적인 방법론이 명확하며, 실제 연출에 적용 가능한 구체적 기법이 제시됨.",
+  "v": 3,
+  "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+  "original_title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 02:29",
+  "research": {
+   "entities": [
+    "Marie Chemorin",
+    "Herm&egrave;s",
+    "Centre culturel de Reims"
+   ],
+   "questions": [
+    "Marie Chemorin은 고고학과 민속학을 공부한 경험을 어떻게 요리 예술에 녹여내고 있는가?",
+    "젤라틴을 주재료로 사용하여 일시적인(ephemeral) 예술 작품을 만드는 이유는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Marie Chemorin - Scénographie culinaire",
+     "url": "https://mariechemorin.com/"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "구슬과 날개가 만드는 기계적 생명력, 이사벨과 헬렌의 키네틱 프로토타입",
+     "url": "https://www.dezeen.com/2026/09/21/isabel-helen-showcase-their-obsession-with-movement-with-kinetic-models-at-the-conran-shop/"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "L’identification des ateliers de production céramique par la toponymie dans le département",
+     "url": "https://openalex.org/W3122581387"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2673
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027": {
+  "title_ko": "2027 1.4 어워드, 애니메이션과 VFX 부문 신설하며 출품작 모집",
+  "summary_ko": "단편 영화 제작을 조명하는 1.4 어워드(1.4 Awards)가 2027년 출품작 접수를 시작했다. 올해는 애니메이션 및 시각 효과 부문을 신설하고 감독의 경력에 따라 세 단계로 참가자를 구분한다. 최종 후보작은 2027년 4월 29일 런던 BFI 사우스뱅크에서 발표된다.",
+  "lens": "숏폼 영상의 서사적 깊이와 기술적 정교함을 경력 단계별로 분리하여 동시대 영상 제작의 기술적 표준을 제시한다.",
+  "why_now": "상업 광고와 독립 영화의 경계가 희미해지는 흐름 속에서, 제작자의 숙련도에 따른 세분화된 평가 기준을 통해 영상 산업의 내일을 가늠한다.",
+  "mechanism": "제작자의 경험치를 기준으로 참가 레벨을 나누고, 개별 작품뿐만 아니라 캠페인 단위의 총체적 역량을 평가하는 방식으로 감독의 포트폴리오를 입체적으로 읽어낸다.",
+  "sensory": "1920x1080 이상의 해상도와 H264 코덱으로 압축된 디지털 영상의 질감, 그리고 정교하게 설계된 애니메이션과 시각 효과의 물리적 완성도에 집중한다.",
+  "transfer": "포트폴리오 구성 시 단일 영상의 미학을 넘어 캠페인 전체를 관통하는 감독의 일관된 시각적 문법을 강조하는 방식으로 콘티를 설계한다.",
+  "context": "1.4 어워드는 단편 영화 제작자를 발굴하는 국제적인 플랫폼으로, 매년 창의적인 영상 작업을 기념한다. 이번 2027년 에디션에서는 기존의 장르 구분을 넘어 애니메이션과 시각 효과 등 기술적 전문성을 요하는 부문을 대폭 강화했다.",
+  "findings": [
+   {
+    "text": "참가자는 경력에 따라 4년 이상의 숙련된 전문가는 Flying High, 1~4년 차는 On The Cusp of Greatness, 1년 이하의 학생 및 신인은 In The Making으로 구분된다.",
+    "s": 1,
+    "quote": "Flying High (Established/more than 4 years professional experience) On the Cusp of Greatness (1 to 4 years professional experience) In the Making (Film students and unsigned young directors with up to 1 year maximum prof"
+   },
+   {
+    "text": "2027년 어워드에는 애니메이션과 시각 효과를 포함하여 총 17개의 카테고리가 마련되었다.",
+    "s": 1,
+    "quote": "The 17 categories for 2027: (In The Making categories are marked with a †) Animation/VFX † For the most ingenious animations in the land."
+   }
+  ],
+  "keywords": [
+   "숏폼영화",
+   "시각효과",
+   "애니메이션",
+   "영상포트폴리오",
+   "글로벌공모"
+  ],
+  "evidence": "Entries are open for the 2027 edition of the 1.4 Awards of Brilliant Filmmaking",
+  "kind": "행사·공모",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "국제적인 영상 어워드의 공모 요강과 구조를 명확히 전달하나, 새로운 예술적 기법에 대한 심층적 분석보다는 정보 전달에 집중하고 있다.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/",
+  "original_title": "1.4 Awards for Global Short Form Films is Open for 2027",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3337,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 02:29",
+  "research": {
+   "entities": [
+    "1.4 Awards",
+    "BFI Southbank"
+   ],
+   "questions": [
+    "1.4 Awards는 어떤 성격의 영화제이며, 주로 어떤 분야의 단편 영화를 발굴하는가?",
+    "Flying High, On The Cusp of Greatness, In The Making 등 참가자 레벨을 구분하는 기준은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Onepointfour | Awards 2027",
+     "url": "https://www.onepointfour.co/awards/awards-2027/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "1.4 AWARDS OF BRILLIANT FILMMAKING 2027 | 1.4 Show 2027",
+     "url": "https://onepointfour.awardsengine.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "1.4 Awards",
+     "url": "https://www.wikidata.org/wiki/Q125737196"
+    },
+    {
+     "n": 4,
+     "type": "학술·비평",
+     "title": "Halifax doctor awarded $1.4 million in damages (2016)",
+     "url": "https://doi.org/10.1503/cmaj.109-5297"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 3103
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }

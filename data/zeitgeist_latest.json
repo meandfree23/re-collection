@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20 22:17 KST",
-  "period": "2026.12.13 - 2026.12.20",
-  "total_articles": 446,
+  "generated_at": "2026-12-21 02:29 KST",
+  "period": "2026.12.14 - 2026.12.21",
+  "total_articles": 420,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 249
+      "count": 231
     },
     {
       "genre": "동시대 미술",
-      "count": 130
+      "count": 123
     },
     {
       "genre": "아방가르드 패션",
-      "count": 47
+      "count": 46
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,8 +23,8 @@
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 17,
-      "previous_count": 11,
+      "count": 15,
+      "previous_count": 12,
       "trend": "rising",
       "items": [
         {
@@ -54,41 +54,9 @@
       ]
     },
     {
-      "keyword": "빛과 조명",
-      "count": 12,
-      "previous_count": 10,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "회전식, 궤도식 또는 내부 조명식 등 체험형 테이블은 파인 다이닝의 차세대 트렌드입니다.",
-          "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/y3sb8gZjfuwTZyMY8v2tj7-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "2026 L A M P 공모전 수상자를 만나보세요",
-          "url": "https://design-milk.com/2026-lamp-winners/",
-          "image_url": "https://design-milk.com/images/2026/12/PR_TA_Lupinus_PH_2-e1797638436819-1500x999.jpg",
-          "source_name": "Design Milk"
-        },
-        {
-          "title": "브라질 집중 조명: 이번 달의 건축, 문화유산 및 기후 회복력",
-          "url": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience",
-          "image_url": "https://images.adsttc.com/media/images/6b24/eeab/5068/a601/8992/d4d3/large_jpg/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience_2.jpg?1797582515",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "CHRYSALIS 심포지엄, 소리, 지각 및 인간을 초월한 생태계 탐구",
-          "url": "https://clotmag.com/biomedia/chrysalis-symposium-exploring-sound-perception-the-more-than-human-ecologies",
-          "image_url": "https://clotmag.com/wp-content/uploads/2026/10/ArtLab_Vernisage_CHRYSALIS_Exhibition-7237_LR.jpg",
-          "source_name": "CLOT Magazine"
-        }
-      ]
-    },
-    {
       "keyword": "리노베이션·재생",
-      "count": 10,
-      "previous_count": 7,
+      "count": 9,
+      "previous_count": 6,
       "trend": "rising",
       "items": [
         {
@@ -150,9 +118,73 @@
       ]
     },
     {
+      "keyword": "빛과 조명",
+      "count": 11,
+      "previous_count": 10,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "회전식, 궤도식 또는 내부 조명식 등 체험형 테이블은 파인 다이닝의 차세대 트렌드입니다.",
+          "url": "https://www.wallpaper.com/design-interiors/experiential-tables-the-next-frontier-in-fine-dining",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/y3sb8gZjfuwTZyMY8v2tj7-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "2026 L A M P 공모전 수상자를 만나보세요",
+          "url": "https://design-milk.com/2026-lamp-winners/",
+          "image_url": "https://design-milk.com/images/2026/12/PR_TA_Lupinus_PH_2-e1797638436819-1500x999.jpg",
+          "source_name": "Design Milk"
+        },
+        {
+          "title": "브라질 집중 조명: 이번 달의 건축, 문화유산 및 기후 회복력",
+          "url": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience",
+          "image_url": "https://images.adsttc.com/media/images/6b24/eeab/5068/a601/8992/d4d3/large_jpg/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience_2.jpg?1797582515",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "CHRYSALIS 심포지엄, 소리, 지각 및 인간을 초월한 생태계 탐구",
+          "url": "https://clotmag.com/biomedia/chrysalis-symposium-exploring-sound-perception-the-more-than-human-ecologies",
+          "image_url": "https://clotmag.com/wp-content/uploads/2026/10/ArtLab_Vernisage_CHRYSALIS_Exhibition-7237_LR.jpg",
+          "source_name": "CLOT Magazine"
+        }
+      ]
+    },
+    {
+      "keyword": "가구 디자인",
+      "count": 5,
+      "previous_count": 6,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "뉴키드의 토론토 사무실에는 길이 7.3미터의 테이블이 있습니다.",
+          "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "사카벰 빌딩 / ÔCO",
+          "url": "https://www.archdaily.com/1190234/sacavem-building-oco",
+          "image_url": "https://images.adsttc.com/media/images/6b1f/ff95/6815/5500/01df/ed9b/large_jpg/O_coEdifi_cioSacave_mLTA0103.jpg?1797259204",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Eureka Ergonomic, Pawlio와 양쪽 사이드 테이블을 가구로 먼저 접근",
+          "url": "https://design-milk.com/eureka-ergonomic-approaches-pawlio-and-two-side-tables-as-furniture-first/",
+          "image_url": "https://design-milk.com/images/2026/12/Eureka-Pets-03-pawlio-cat-on-top-cushion-1500x1500.jpg",
+          "source_name": "Design Milk"
+        },
+        {
+          "title": "이 주얼리 디자이너의 첫 번째 홈 액세서리 라인에 영감을 준 아르데코 가구와 오브제",
+          "url": "https://www.architecturaldigest.com/story/jeweler-eddie-borgo-introduces-his-first-collection-of-home-accessories",
+          "image_url": "https://media.architecturaldigest.com/photos/6b1acc9620fad5daa3466af8/master/pass/AD0127_MADHAVI_PUCCI_3%20copy.jpg",
+          "source_name": "Architectural Digest"
+        }
+      ]
+    },
+    {
       "keyword": "박물관·전시",
-      "count": 31,
-      "previous_count": 35,
+      "count": 29,
+      "previous_count": 34,
       "trend": "falling",
       "items": [
         {
@@ -178,38 +210,6 @@
           "url": "https://www.artforum.com/news/christopher-browne-named-acting-secretary-of-smithsonian-1234766192/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/christopher_browne.jpeg?w=650",
           "source_name": "Artforum"
-        }
-      ]
-    },
-    {
-      "keyword": "사진",
-      "count": 13,
-      "previous_count": 16,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "최근 뮤지션 에델 케인의 초상 사진으로 화제를 모은 애팔래치아 출신 사진작가 돌리 카른은 누구일까요?",
-          "url": "https://www.wallpaper.com/art/photography/who-is-dollie-kyarn",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/U3Zg97oYSzDGkdfrmAYMPf-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "발레리아 두케가 사진을 자수 예술 작품으로 바꾸는 방법",
-          "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
-          "image_url": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
-          "source_name": "Creative Boom"
-        },
-        {
-          "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
-          "url": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
-          "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Avenrood1.jpg",
-          "source_name": "BOOOOOOOM"
-        },
-        {
-          "title": "In pictures: The American South’s underground street racing scene",
-          "url": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-american-south-s-underground-street-racing-scene",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
-          "source_name": "Dazed"
         }
       ]
     }

@@ -5547,5 +5547,44 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-20 22:17"
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "headline": "젤라틴에 봉인된 식재료와 계단식으로 깎아낸 오피스의 단면",
+  "editorial": "마리 셰모랭은 젤라틴 속에 식재료를 가두어 시간의 흐름을 고정하고, 네슬레 독일의 오피스는 계단식 매스를 쌓아 도시의 물리적 높낮이를 조정한다. 두 작업은 서로 다른 재료를 다루지만, 형태를 구축하고 유지하는 독특한 태도를 공유한다. 젤라틴의 투명한 덩어리와 계단식으로 설계된 건물의 볼륨은 모두 무언가를 담아내거나 통과시키는 구체적인 그릇이 된다.",
+  "threads": [
+   {
+    "name": "덩어리를 빚는 방식",
+    "note": "투명한 매질이나 건축적 매스를 활용해 대상을 구획하고 형태를 만든 사례다.",
+    "items": [
+     {
+      "title": "젤라틴의 투명한 층위에 박제된 서사, 마리 셰모랭의 식용 설치 예술",
+      "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/"
+     },
+     {
+      "title": "프랑크푸르트의 관문, 계단식 볼륨으로 도시 규모를 조율하다",
+      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh"
+     }
+    ]
+   },
+   {
+    "name": "기술로 그리는 움직임",
+    "note": "디지털 도구와 시각적 기법을 통해 영상의 질감과 표준을 정의하는 움직임이다.",
+    "items": [
+     {
+      "title": "2027 1.4 어워드, 애니메이션과 VFX 부문 신설하며 출품작 모집",
+      "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/"
+     },
+     {
+      "title": "줄리앙 발레와 이브 뒤아멜의 인공지능 기반 애니메이션 스트레이츠",
+      "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/"
+     }
+    ]
+   }
+  ],
+  "based_on": 4,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-21 02:29"
  }
 }
