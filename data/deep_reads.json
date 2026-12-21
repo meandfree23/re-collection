@@ -645946,5 +645946,208 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "archdaily.com/1190575/bossa-building-architects-office": {
+  "title_ko": "브라질 헤시피, 바다를 향해 비틀린 보사 빌딩의 입체적 제스처",
+  "summary_ko": "브라질 헤시피에 완공된 보사 빌딩(Bossa Building)은 인접 건물의 매스를 피하기 위해 타워의 볼륨을 의도적으로 이동시켰다. 이러한 구조적 변위는 대서양을 향한 시야를 극대화하며, 주변 건축 환경과 향을 형태 결정의 핵심 요소로 삼아 구축되었다. 연면적 7,700제곱미터 규모의 주거 프로젝트다.",
+  "lens": "주변 건물의 간섭을 물리적 회피의 동기로 삼아, 도시의 틈새에서 바다라는 조망권을 확보하는 영리한 볼륨 설계다.",
+  "why_now": "밀집된 도시 환경에서 건축물의 형태를 내부 기능이 아닌 주변 맥락과의 물리적 관계 맺기라는 생존 전략으로 도출했다.",
+  "mechanism": "인접한 건물의 매스를 피하기 위해 타워의 수직 구조를 비대칭으로 이동시켜, 결과적으로 바다를 향한 시각적 개방성을 확보하는 동선을 설계했다.",
+  "sensory": "주변 건물에 가로막히지 않고 대서양의 수평선과 빛이 실내로 깊숙이 들어오는 개방적인 공간감을 형성한다.",
+  "transfer": "콘티 작업 시, 피사체가 가려진 상황에서 카메라 앵글을 강제로 비틀어 공간의 틈을 찾는 방식처럼, 건축적 배치를 시각적 프레임의 확장 도구로 활용한다.",
+  "context": "아키텍츠 오피스(Architects Office)는 재료의 우연성을 구조적 언어로 치환하거나(S1), 수공예 타일로 공간의 문턱을 해체하는 등 물질과 환경의 관계를 예민하게 다뤄왔다. 이번 프로젝트 역시 고정된 형태가 아닌 주변 컨텍스트에 반응하는 가변적 태도를 일관되게 보여준다.",
+  "findings": [],
+  "keywords": [
+   "헤시피",
+   "볼륨 설계",
+   "건축적 제스처",
+   "조망권"
+  ],
+  "evidence": "The Bossa Building is born from a direct volumetric gesture: the tower shifts to bypass the mass of the neighboring building and open up views toward the ocean.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "주변 상황에 반응하는 볼륨 설계의 논리는 명확하나, 상세한 평면도나 내부 재료의 물성이 구체적으로 제시되지 않아 일반적인 프로젝트 수준에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190575/bossa-building-architects-office",
+  "original_title": "Bossa Building / ARCHITECTS OFFICE",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1427,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-21 09:25",
+  "research": {
+   "entities": [
+    "ARCHITECTS OFFICE",
+    "Greg Bousquet",
+    "Rio Ave"
+   ],
+   "questions": [
+    "Bossa Building은 주변 건축물과 조화를 이루기 위해 어떤 볼륨적 변화를 거쳤는가?",
+    "이 건축물의 디자인이 대서양 조망과 향(orientation)에 미친 영향은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "상파울루의 목재 퍼즐: 버려진 집성재로 구축한 가변적 파빌리온",
+     "url": "https://www.dezeen.com/2026/10/07/architects-office-brazilian-pavilion-glulam-scrap/"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "단 하나의 수공예 세라믹 벽으로 공적 공간과 사적 공간의 문턱을 지우다",
+     "url": "https://leibal.com/interiors/samanea-apartment/"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 702
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190057/pavilion-of-memory-sthapotik": {
+  "title_ko": "찬드푸르 레지던스: 벵골 전통 주거의 공간 이원론을 파빌리온으로 재해석하다",
+  "summary_ko": "방글라데시 찬드푸르에 위치한 찬드푸르 레지던스는 벵골 전통 주거의 공간 구분인 바히르 바리와 비토르 바리를 현대적 파빌리온 형식으로 재구성한 은퇴 주택이다. 중앙의 우탄이라 불리는 안뜰을 중심으로 4개의 건물이 배치되었으며, 경사진 찰라 지붕이 이를 하나로 묶어 기후 대응과 가족 간의 유대감을 동시에 확보한다.",
+  "lens": "전통 주거의 이원적 공간 위계를 하나의 파빌리온 구조로 통합해 사적 영역과 공적 영역의 밀도를 조율한다.",
+  "why_now": "기후 위기 시대에 지역 고유의 지붕 구조와 안뜰을 현대적 주거의 생태적 장치로 복원하는 시도가 주목받고 있다.",
+  "mechanism": "중앙 안뜰인 우탄을 중심으로 4개의 건물을 배치해 자연 환기를 유도하고, 경사진 찰라 지붕이 직사광선을 차단하며 내부 공간에 일정한 그늘을 형성한다.",
+  "sensory": "안뜰에서 쏟아지는 빛과 베란다를 거쳐 들어오는 바람의 흐름이 겹쳐지며, 전통적인 찰라 지붕이 만드는 깊은 그림자가 공간의 무게감을 더한다.",
+  "transfer": "공간의 이원적 성격을 구분할 때 벽체가 아닌 베란다와 문턱의 층위를 활용해 시각적 개방감을 유지하며 동선을 분리하는 연출을 적용한다.",
+  "context": "스타포틱은 무자룰 이슬람의 유산을 계승하여 방글라데시의 지형과 기후적 맥락을 현대 건축 언어로 번역하는 작업을 지속한다. 이들은 건축적 형태와 자연의 빛 사이의 긴장을 조율하는 연구를 이어오고 있다.",
+  "findings": [
+   {
+    "text": "스타포틱은 건축물과 주변 환경, 테크토닉 논리와 자연광 사이의 끊임없는 대화를 추구한다.",
+    "s": 1,
+    "quote": "By fostering an uninterrupted dialogue between artifact and its surroundings, between tectonic logic and lights - of sun, moon, star, candles"
+   }
+  ],
+  "keywords": [
+   "벵골건축",
+   "파빌리온",
+   "기후대응",
+   "주거설계",
+   "안뜰"
+  ],
+  "evidence": "The traditional Bengali uthan (courtyard) forms the conceptual and environmental core of the residence.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전통 주거의 공간 구조를 현대적 파빌리온으로 재해석하는 논리가 명확하며 기후 대응 장치가 구체적으로 제시되었다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik",
+  "original_title": "Pavilion of Memory / Sthapotik",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1604,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 09:25",
+  "research": {
+   "entities": [
+    "Sthapotik",
+    "Md. Sharif Uddin Ahammed"
+   ],
+   "questions": [
+    "벵골 전통 건축의 'Bahir Bari'와 'Vitor Bari' 공간 개념이 현대 주거 설계에 어떻게 적용되었는가?",
+    "기후 대응형 건축으로서 'chala' 지붕과 중앙 안뜰(uthan)이 어떤 환경적 역할을 수행하는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Sthapotik - Mausoleo Shah Muhammad Mohshin Khan (2025)",
+     "url": "https://doi.org/10.36253/fia-16108"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 1100
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190607/mezquite-apartments-void-studio": {
+  "title_ko": "치와와 구도심의 변화를 품은 메스키테 아파트먼트",
+  "summary_ko": "멕시코 치와와시의 유서 깊은 구도심에서 단독주택 부지를 전환해 조성한 480제곱미터 규모의 메스키테 아파트먼트다. 젊은 부부와 도시로 유입되는 새로운 거주자를 맞이하며 기존 가로의 풍경 뒤로 일상의 변화를 만들어낸다. 보이드 스튜디오가 설계를 맡았고 인터케라믹의 자재를 적용했다.",
+  "lens": "오래된 가로의 외피를 유지한 채 내부의 주거 프로그램만 교체해 도시의 시간적 레이어를 포개다.",
+  "why_now": "단독주택 중심의 구도심으로 젊은 세대와 유턴 인구가 유입되면서 전통적인 주거 필지가 밀도 높은 다가구 형태로 진화하는 방식을 보여준다.",
+  "mechanism": "기존 주거지의 단층적 스케일을 보존하면서 내부 구조를 다세대 거주에 맞게 재편하여 외부 거리의 맥락과 내부의 새로운 삶을 충돌시킨다.",
+  "sensory": "오래된 골목의 건조한 외벽과 대비되는 정돈된 내부 마감재가 거주자의 이동에 따라 밀도 높은 시각적 리듬을 만든다.",
+  "transfer": "도시 도심 속 오래된 파사드를 그대로 유지한 채 내부 세트나 공간 구성을 완전히 개조하는 롱테이크 오프닝 시퀀스 콘티에 적용한다.",
+  "context": "멕시코 치와와시의 유서 깊은 도심에서 진행된 프로젝트로 보이드 스튜디오가 설계하고 프라그마가 사진을 기록했다.",
+  "findings": [],
+  "keywords": [
+   "구도심 재생",
+   "아파트먼트",
+   "멕시코 건축",
+   "주거 밀도"
+  ],
+  "evidence": "In a central, long-established neighborhood of Chihuahua City, houses built for a single family are changing hands.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 분량이 짧고 설계의 구체적인 도면이나 구조적 상세가 생략되어 단순 프로젝트 소개에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
+  "original_title": "Mezquite Apartments / VOID Studio",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1027,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-21 09:25",
+  "research": {
+   "entities": [
+    "VOID Studio",
+    "Interceramic",
+    "Joel A Martinez Valdez",
+    "Luisa Fernanda Rodriguez Uranga"
+   ],
+   "questions": [
+    "치와와 시의 주거 환경 변화가 Mezquite Apartments의 설계 방향에 어떤 영향을 미쳤는가?",
+    "VOID Studio가 추구하는 건축적 특징과 이번 프로젝트에서 강조한 지속 가능성 요소는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "VOID Studios | Estúdio de jogos em São Paulo",
+     "url": "http://voidstudios.com.br/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Void Studios",
+     "url": "https://www.wikidata.org/wiki/Q117408643"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Interceramic",
+     "url": "https://interceramic.com/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Interceramic",
+     "url": "https://www.wikidata.org/wiki/Q113203429"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "ØØ Void",
+     "url": "https://en.wikipedia.org/wiki/%C3%98%C3%98%20Void"
+    }
+   ],
+   "used": [],
+   "chars": 5383
+  },
+  "depth_raw": 2,
+  "depth_v": 2
  }
 }

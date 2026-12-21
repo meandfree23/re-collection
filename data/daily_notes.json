@@ -5550,41 +5550,45 @@
  },
  "2026-12-21": {
   "date": "2026-12-21",
-  "headline": "젤라틴에 봉인된 식재료와 계단식으로 깎아낸 오피스의 단면",
-  "editorial": "마리 셰모랭은 젤라틴 속에 식재료를 가두어 시간의 흐름을 고정하고, 네슬레 독일의 오피스는 계단식 매스를 쌓아 도시의 물리적 높낮이를 조정한다. 두 작업은 서로 다른 재료를 다루지만, 형태를 구축하고 유지하는 독특한 태도를 공유한다. 젤라틴의 투명한 덩어리와 계단식으로 설계된 건물의 볼륨은 모두 무언가를 담아내거나 통과시키는 구체적인 그릇이 된다.",
+  "headline": "젤라틴에 박제된 음식과 계단으로 엮은 건물의 입면",
+  "editorial": "마리 셰모랭은 음식을 젤라틴 속에 가두어 썩지 않는 고고학적 유물로 만든다. 찬드푸르 레지던스는 벵골의 전통적인 안뜰을 파빌리온 구조로 옮겨와 사적인 영역과 공적인 영역을 한데 섞는다. 프랑크푸르트의 오피스 빌딩 역시 계단식 매스를 통해 도시의 틈새를 연결하고 사람들의 움직임을 유도한다. 이들은 모두 멈춰있는 재료나 구조에 물리적인 흐름을 부여하여 주변과 관계를 맺는 방식을 제안한다.",
   "threads": [
    {
-    "name": "덩어리를 빚는 방식",
-    "note": "투명한 매질이나 건축적 매스를 활용해 대상을 구획하고 형태를 만든 사례다.",
+    "name": "구조로 빚은 사이 공간",
+    "note": "건물의 매스를 조절하여 사적인 영역과 공적인 영역, 혹은 도시와 건물 사이의 간극을 조율한다.",
+    "items": [
+     {
+      "title": "찬드푸르 레지던스: 벵골 전통 주거의 공간 이원론을 파빌리온으로 재해석하다",
+      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik"
+     },
+     {
+      "title": "프랑크푸르트의 관문, 계단식 볼륨으로 도시 규모를 조율하다",
+      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh"
+     },
+     {
+      "title": "브라질 헤시피, 바다를 향해 비틀린 보사 빌딩의 입체적 제스처",
+      "url": "https://www.archdaily.com/1190575/bossa-building-architects-office"
+     }
+    ]
+   },
+   {
+    "name": "시간을 멈추는 매질",
+    "note": "젤라틴이라는 물리적 매개체나 전통의 형식을 빌려 찰나의 순간을 고정하고 보존한다.",
     "items": [
      {
       "title": "젤라틴의 투명한 층위에 박제된 서사, 마리 셰모랭의 식용 설치 예술",
       "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/"
      },
      {
-      "title": "프랑크푸르트의 관문, 계단식 볼륨으로 도시 규모를 조율하다",
-      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh"
-     }
-    ]
-   },
-   {
-    "name": "기술로 그리는 움직임",
-    "note": "디지털 도구와 시각적 기법을 통해 영상의 질감과 표준을 정의하는 움직임이다.",
-    "items": [
-     {
-      "title": "2027 1.4 어워드, 애니메이션과 VFX 부문 신설하며 출품작 모집",
-      "url": "https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/"
-     },
-     {
-      "title": "줄리앙 발레와 이브 뒤아멜의 인공지능 기반 애니메이션 스트레이츠",
-      "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/"
+      "title": "찬드푸르 레지던스: 벵골 전통 주거의 공간 이원론을 파빌리온으로 재해석하다",
+      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik"
      }
     ]
    }
   ],
-  "based_on": 4,
+  "based_on": 7,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-21 02:29"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-21 09:25"
  }
 }
