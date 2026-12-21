@@ -5550,45 +5550,41 @@
  },
  "2026-12-21": {
   "date": "2026-12-21",
-  "headline": "젤라틴에 박제된 음식과 계단으로 엮은 건물의 입면",
-  "editorial": "마리 셰모랭은 음식을 젤라틴 속에 가두어 썩지 않는 고고학적 유물로 만든다. 찬드푸르 레지던스는 벵골의 전통적인 안뜰을 파빌리온 구조로 옮겨와 사적인 영역과 공적인 영역을 한데 섞는다. 프랑크푸르트의 오피스 빌딩 역시 계단식 매스를 통해 도시의 틈새를 연결하고 사람들의 움직임을 유도한다. 이들은 모두 멈춰있는 재료나 구조에 물리적인 흐름을 부여하여 주변과 관계를 맺는 방식을 제안한다.",
+  "headline": "유리 계단에 맺힌 굴절된 빛과 경사를 타고 흐르는 흙의 동선",
+  "editorial": "건축은 대지의 한계를 돌파하는 정교한 물리적 장치다. 아카시 하우스는 45도 비틀린 유리 계단을 통해 고립된 대지에 빛을 끌어들이고, 코코넛티는 가파른 경사지를 계단식 논처럼 해석하여 지형과 동선을 일치시킨다. 마리 셰모랭이 젤라틴 속에 박제한 시간의 흔적처럼, 이들은 모두 고정된 형태를 넘어 공간이 어떻게 시간과 빛을 다루어야 하는지를 증명한다.",
   "threads": [
    {
-    "name": "구조로 빚은 사이 공간",
-    "note": "건물의 매스를 조절하여 사적인 영역과 공적인 영역, 혹은 도시와 건물 사이의 간극을 조율한다.",
+    "name": "지형에 순응하는 동선",
+    "note": "지형의 높낮이를 거스르지 않고 건축적 흐름으로 치환하는 설계 전략이다.",
     "items": [
      {
-      "title": "찬드푸르 레지던스: 벵골 전통 주거의 공간 이원론을 파빌리온으로 재해석하다",
-      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik"
+      "title": "고아의 경사지를 타고 흐르는 유기적 파빌리온, 코코넛티",
+      "url": "https://www.wallpaper.com/architecture/residential/goa-holiday-home-shonan-trehan-india"
      },
      {
-      "title": "프랑크푸르트의 관문, 계단식 볼륨으로 도시 규모를 조율하다",
-      "url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh"
-     },
-     {
-      "title": "브라질 헤시피, 바다를 향해 비틀린 보사 빌딩의 입체적 제스처",
-      "url": "https://www.archdaily.com/1190575/bossa-building-architects-office"
+      "title": "사소 네로 하우스: 시포스 고지대 수풀에 안착한 수평적 질량",
+      "url": "https://www.archdaily.com/1190601/sasso-nero-house-buck-and-simple"
      }
     ]
    },
    {
-    "name": "시간을 멈추는 매질",
-    "note": "젤라틴이라는 물리적 매개체나 전통의 형식을 빌려 찰나의 순간을 고정하고 보존한다.",
+    "name": "빛과 굴절의 공간 설계",
+    "note": "단순한 채광을 넘어 유리와 공간의 각도를 조절해 내부의 경험을 확장한다.",
     "items": [
      {
-      "title": "젤라틴의 투명한 층위에 박제된 서사, 마리 셰모랭의 식용 설치 예술",
-      "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/"
+      "title": "아카시 하우스, 45도 회전된 유리 계단으로 분절된 볼륨의 빛을 잇다",
+      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/"
      },
      {
-      "title": "찬드푸르 레지던스: 벵골 전통 주거의 공간 이원론을 파빌리온으로 재해석하다",
-      "url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik"
+      "title": "수직의 물결, 칠모어 우한 톈디 매장의 공간적 조율",
+      "url": "https://www.archdaily.com/1190533/chillmore-wuhan-tiandi-store-think-in-architects"
      }
     ]
    }
   ],
-  "based_on": 7,
+  "based_on": 21,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-21 09:25"
+  "written_at": "2026-12-21 18:27"
  }
 }
