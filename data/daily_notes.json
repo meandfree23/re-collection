@@ -5586,5 +5586,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-21 18:27"
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "headline": "녹슨 철골의 궤적과 카사바의 원형, 빛의 회귀를 잇는 뼈대",
+  "editorial": "건축은 더 이상 완결된 결과물이 아니다. 우간다의 교육 캠퍼스 '무오고'는 지역 작물의 형태를 광장으로 옮겨 공동체의 기억을 결속하며, 멜버른 창고는 낡은 철골을 다시 용접해 새로운 보이드로 거듭난다. 이처럼 기존의 구조를 유지하거나 변주하는 작업은 시스템 건축의 유연성을 증명한다. 동지의 어둠 속에서 빛의 주기를 기다리는 의식처럼, 우리는 파괴된 기억을 수작업 타일로 재봉합하거나 뼈대만 남은 가구로 일상의 시간을 기록한다.",
+  "threads": [
+   {
+    "name": "뼈대를 다시 세우는 법",
+    "note": "기존 구조나 산업 유산을 해체하고 변형하여 새로운 공간적 기능을 부여한다.",
+    "items": [
+     {
+      "title": "형태를 넘어선 건축의 응답: 재난과 일상을 지탱하는 시스템의 미학",
+      "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today"
+     },
+     {
+      "title": "멜버른 창고의 재구성, 뼈대를 해체하고 빛을 심는 법",
+      "url": "https://leibal.com/interiors/tucker/"
+     },
+     {
+      "title": "토니 가르니에의 유산과 접점: 리옹 케네디 학교 복합 단지",
+      "url": "https://www.archdaily.com/1190440/kennedy-school-complex-in-lyon-france-tectoniques"
+     }
+    ]
+   },
+   {
+    "name": "지형과 기억의 물리적 결속",
+    "note": "지역적 맥락과 자연의 형태를 건축적 언어로 번역해 물리적 광장과 의식을 구축한다.",
+    "items": [
+     {
+      "title": "우간다 나비카발라의 교육 캠퍼스, 지역 작물에서 착안한 원형 공공 광장 '무오고'",
+      "url": "https://www.archdaily.com/1190616/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda"
+     },
+     {
+      "title": "동지, 어둠을 응시하며 빛의 회귀를 설계하는 법",
+      "url": "https://www.dazeddigital.com/beauty/article/71570/1/6-witches-on-how-to-celebrate-yule-winter-solstice-pagan-rituals?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=6-witches-on-how-to-survive-the-winter-solstice"
+     }
+    ]
+   }
+  ],
+  "based_on": 24,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-22 01:57"
  }
 }
