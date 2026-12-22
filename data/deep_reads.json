@@ -651937,5 +651937,941 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "elephant.art/alexis-kleshiks-photographs-arent-for-the-faint-of-heart": {
+  "title_ko": "플라스틱 늑대와 대낮의 도로: 날것의 시선으로 빚는 성 노동자의 초상",
+  "summary_ko": "브루클린 기반의 사진가 알렉시스 클레식은 스트립 클럽에서의 노동 경험과 서브컬처를 바탕으로 성 노동자와 소외된 공동체의 일상을 기록한다. 조 로젠탈과의 대담을 통해 그는 연출되지 않은 돌발성과 피사체와의 신뢰를 기반으로 규범에 도전하는 시각적 언어를 구축해 온 여정을 밝힌다.",
+  "lens": "대낮의 도로와 플라스틱 소품을 충돌시켜 완벽하게 연출된 상업 이미지의 매끄러움을 거부한다.",
+  "why_now": "디지털 보정과 필터로 매끈하게 정돈된 이미지의 과잉 속에서, 피사체의 주체성과 날것의 관계를 복원하는 다큐멘터리 태도가 절실한 시점이다.",
+  "mechanism": "대형 스트로보 조명을 아스팔트 바닥에 낮게 설치하고 차량이 질주하는 대낮의 도로 한복판에 피사체를 세워 일상적인 공간을 돌발적인 무대로 전환한다.",
+  "sensory": "화려한 형광 의상과 치타 무늬 소품, 촌스러운 플라스틱 털 늑대가 거친 아스팔트와 자동차 헤드라이트 빛 아래에서 날카로운 시각적 충돌을 일으킨다.",
+  "transfer": "영상 콘티에서 매끄러운 스튜디오 조명 대신 야외 주행 도로의 거친 자연광과 대형 스트로보를 결합해 피사체의 긴장감을 극대화하는 샷으로 활용한다.",
+  "context": "러시아-우크라이나계 미국인 사진가 알렉시스 클레식은 해양생물학을 전공하다 파슨스 디자인대학교(Parsons School of Design)로 전학해 사진을 공부했다.",
+  "findings": [
+   {
+    "text": "파슨스 디자인대학교는 뉴욕시 그리니치 빌리지에 위치한 사립 예술 및 디자인 대학이다.",
+    "s": 1,
+    "quote": "The Parsons School of Design is a private art and design college under The New School located in the Greenwich Village neighborhood of New York City."
+   },
+   {
+    "text": "보그 이탈리아는 1964년부터 발행된 콘데 나스트 인터내셔널 소유의 이탈리아판 보그 매거진이다.",
+    "s": 2,
+    "quote": "Vogue Italia is the Italian edition of Vogue magazine owned by Condé Nast International. In publication since 1964"
+   }
+  ],
+  "keywords": [
+   "알렉시스클레식",
+   "다큐멘터리사진",
+   "스트립클럽",
+   "파슨스디자인대학교",
+   "시각예술"
+  ],
+  "evidence": "Alexis Kleshik’s photographs challenge preconceived notions of sexuality, identity, and what constitutes art.",
+  "kind": "작가·인터뷰",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "작가 인터뷰를 통해 작업의 배경과 태도를 구체적으로 확인했으나 기존 선례와의 차별성은 보통 수준이다.",
+  "v": 3,
+  "url": "https://elephant.art/alexis-kleshiks-photographs-arent-for-the-faint-of-heart/",
+  "original_title": "Alexis Kleshik’s Photographs Aren’t for the Faint of Heart",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Alexis Kleshik",
+    "Jo Rosenthal",
+    "Parsons School of Design",
+    "PhotoVogue"
+   ],
+   "questions": [
+    "알렉시스 클레식의 사진 작업에서 스트립 클럽 경험이 시각적 언어와 주제 의식에 구체적으로 어떤 영향을 미쳤는가?",
+    "그녀의 작업이 사진계와 대중에게 논란을 불러일으키는 핵심적인 미학적, 사회적 이유는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Parsons School of Design",
+     "url": "https://en.wikipedia.org/wiki/Parsons%20School%20of%20Design"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Vogue Italia",
+     "url": "https://en.wikipedia.org/wiki/Vogue%20Italia"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스탠리 스텔라, 1970년대 뉴욕 부두에서 기록한 욕망과 생존의 연대기",
+     "url": "https://www.dazeddigital.com/art-photography/article/71118/1/stanley-stellar-dont-worry-boys-photo-book-interview-new-york-queer?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=loving-lustful-portraits-from-new-york-s-west-village"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스탠리 스텔라, 1970년대 뉴욕 퀴어의 거리와 부두를 기록하다",
+     "url": "https://www.anothermag.com/art-photography/17545/stanley-stellar-dont-worry-boys-interview-new-york-gay-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=there-we-were-and-we-could-be-naked-stanley-stellar-s-gay-new-york"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "조립식 주택의 은밀한 독성, 석유화학 소재가 점령한 일상의 뼈대",
+     "url": "https://www.dezeen.com/2026/09/22/parsons-plastic-toxicity-american-manufactured-homes/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "자넷 베르너: 신체와 풍경의 이음새를 해체하는 회화적 실험",
+     "url": "https://elephant.art/janet-werners-landscape-with-legs/"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2925
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "clotmag.com/interviews/ksawery-komputery-on-the-art-of-programming-the-unexpected": {
+  "title_ko": "크사베리 콤퓨터리: 알고리즘의 경계에서 길어 올린 통제된 우연",
+  "summary_ko": "미디어 아티스트 크사베리 키르클렙스키와 야쿠브 형제가 운영하는 스튜디오 크사베리 콤퓨터리는 코딩, 전자 회로, 물리적 구조물을 결합해 디지털 표현을 화면 밖으로 확장한다. 이들은 제너레이티브 시스템의 규칙을 설계하여 인간의 의도와 기계의 우연이 충돌하고 공명하는 시공간을 구축한다.",
+  "lens": "창작자가 설계한 규칙의 한계 안에서 시스템이 스스로 변주하도록 유도하여, 작가와 관객 모두를 예측 불가능한 결과의 목격자로 만든다.",
+  "why_now": "기술의 작동 원리가 블랙박스처럼 불투명해지는 시대에, 코드와 하드웨어의 물리적 실체를 노출하여 기술과의 관계를 재정립한다.",
+  "mechanism": "정밀하게 설정된 확률과 변수를 통해 시스템이 스스로 데이터를 생성하게 하며, 관객의 움직임이나 실시간 연주를 입력값으로 받아 시각과 빛의 응답을 실시간으로 변환한다.",
+  "sensory": "산화된 전자 부품의 질감과 LED의 차가운 빛이 대조를 이루며, 관객의 개입에 따라 시시각각 변화하는 빛의 파동이 물리적 공간을 채운다.",
+  "transfer": "공간 연출 시 센서와 조명을 연결하여 관객의 동선이 곧 조명 시퀀스를 생성하는 인터랙티브 환경을 설계하라. 영상 콘티 구성 시 수동 애니메이션 대신, 특정 규칙(확률값)을 부여한 시스템이 스스로 결과물을 도출하게 하여 우연한 미장센을 포착하라.",
+  "context": "크사베리 콤퓨터리는 정보 기술과 모션 그래픽 배경을 바탕으로 초기 웹 디자인에서 대규모 인터랙티브 라이트 설치 미술로 영역을 확장했다. 이들은 자체적인 제너레이티브 소프트웨어 도구 개발과 AVX 페스티벌 운영을 통해 실험적 기술을 예술적 맥락으로 치환하는 작업을 지속하고 있다.",
+  "findings": [
+   {
+    "text": "크사베리 콤퓨터리는 페스티벌, 박물관, 공공 장소 등을 위한 대규모 인터랙티브 조명 설치 작업을 수행한다.",
+    "s": 1,
+    "quote": "Interactive, site-specific and large-scale light installations for festivals, museums, galleries, public spaces and events."
+   },
+   {
+    "text": "이들은 독자적인 제너레이티브 소프트웨어 도구를 개발하여 브랜드나 다른 예술가들에게 제공한다.",
+    "s": 1,
+    "quote": "Custom-coded generative software with interactive controls and real-time outputs, created for brands, artists, designers and developers."
+   }
+  ],
+  "keywords": [
+   "제너레이티브 아트",
+   "미디어 파사드",
+   "크리에이티브 코딩",
+   "인터랙티브 설치",
+   "알고리즘"
+  ],
+  "evidence": "In generative art, creation can involve designing the conditions from which something unforeseen might emerge.",
+  "kind": "작가·인터뷰",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "기술적 실체와 예술적 철학이 결합된 구체적인 방법론을 제시하며, 창작자에게 실질적인 연출 도구를 제공한다.",
+  "v": 3,
+  "url": "https://clotmag.com/interviews/ksawery-komputery-on-the-art-of-programming-the-unexpected",
+  "original_title": "KSAWERY KOMPUTERY, on the art of programming the unexpected",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Ksawery Komputery",
+    "Ksawery Kirklewski",
+    "FLUX",
+    "HOLOTRIGGER",
+    "Eterno Gallery"
+   ],
+   "questions": [
+    "제너레이티브 아트에서 작가가 의도한 규칙과 우연성이 어떻게 상호작용하며 예술적 결과물을 만들어내는가?",
+    "Ksawery Komputery가 디지털 기술의 이면을 전시하는 방식은 관객이 기술과 맺는 관계를 어떻게 변화시키는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Ksawery Komputery Studio",
+     "url": "https://ksawerykomputery.com/"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Enough? (2012)",
+     "url": "https://openalex.org/W7139250190"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 2377
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "archdaily.com/1190658/el-jaguar-park-colectivo-c733": {
+  "title_ko": "툴룸의 생태적 방어선, 콜렉티보 C733의 재규어 공원",
+  "summary_ko": "멕시코 툴룸에 조성된 재규어 공원은 도시의 급격한 확장과 사유화로부터 생태계를 보호하기 위해 계획되었다. 콜렉티보 C733은 모르타르를 배제한 18km 길이의 건식 석회암 벽을 구축해 야생동물의 이동을 보장하며, 공중 보행로와 개방형 파빌리온을 배치해 자연과 사람이 공존하는 공유지를 만들었다.",
+  "lens": "모르타르 없는 석회암 벽으로 생태적 경계를 세우고, 인간의 동선과 야생의 흐름을 분리하는 비관습적 공공 인프라의 모델이다.",
+  "why_now": "개발과 관광으로 단절된 생태 지형에서 건축이 토지를 물리적으로 가두는 대신 자연의 흐름을 보존하는 유연한 경계 장치로 진화해야 한다는 요구를 증명한다.",
+  "mechanism": "전통적인 건식 석회암 축조 방식을 통해 인근 개발과 서식지를 물리적으로 분리하되, 야생동물이 자유롭게 이동할 수 있는 간극을 유지한다.",
+  "sensory": "산화된 석회암의 거친 질감과 숲의 습기가 섞인 공기, 지면에서 띄워진 공중 보행로를 따라 걷는 부유하는 감각이 공존한다.",
+  "transfer": "공간의 경계를 설정할 때 물리적 차단 대신 재료의 적층 방식을 달리하여 생태적 투과성을 확보하는 기법을 콘티에 적용한다.",
+  "context": "콜렉티보 C733은 2019년 설립 이후 멕시코의 취약 지역에서 공공 인프라를 구축하며 제1회 시자상 공공 건축 부문을 수상했다. 이들은 사적 소유의 영역을 공공의 공유지로 치환하는 작업을 지속하며 건축의 사회적 실천을 확장하고 있다.",
+  "findings": [
+   {
+    "text": "콜렉티보 C733은 모르타르 없이 쌓아 올린 18킬로미터 길이의 건식 석회암 벽을 통해 1,000헥타르 이상의 숲을 보호한다.",
+    "s": 4,
+    "quote": "멕시코 스튜디오 콜렉티보 C733이 툴룸의 파르케 델 하구아르에서 1,000헥타르가 넘는 숲을 보호하는 18킬로미터 길이의 건식 석회암 벽을 구축했다."
+   },
+   {
+    "text": "이 프로젝트는 멕시코의 토지 및 도시 개발 부처인 SEDATU의 주도로 추진되었다.",
+    "s": 2,
+    "quote": "The Secretariat for Agrarian, Land and Urban Development (Spanish: Secretaría de Desarrollo Agrario, Territorial y Urbano, SEDATU) is the Mexican cabinet agency in charge of agriculture, urban development and living spac"
+   }
+  ],
+  "keywords": [
+   "콜렉티보C733",
+   "생태건축",
+   "석회암벽",
+   "공공인프라",
+   "툴룸"
+  ],
+  "evidence": "The expansion of the city, the fragmentation of ecosystems, the deterioration of mangroves, and the progressive privatization of natural spaces highlight the fragility of a landscape",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "전통적 건식 공법을 생태 보존의 전략적 장치로 치환한 구체적인 방법론이 명확하며, 도시 개발과 생태계 보호의 대안적 모델을 제시한다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190658/el-jaguar-park-colectivo-c733",
+  "original_title": "El Jaguar Park / Colectivo C733",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1453,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Colectivo C733",
+    "El Jaguar Park",
+    "SEDATU"
+   ],
+   "questions": [
+    "엘 재규어 파크(El Jaguar Park)가 툴룸의 생태계 보존을 위해 구체적으로 어떤 건축적 전략을 취했는가?",
+    "멕시코 정부의 SEDATU가 추진하는 도시 개발 프로젝트들이 지역 생태계 보호와 어떻게 조화를 이루고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Colectivo C733",
+     "url": "https://www.wikidata.org/wiki/Q142141129"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Secretariat of Agrarian, Land, and Urban Development",
+     "url": "https://en.wikipedia.org/wiki/Secretariat%20of%20Agrarian%2C%20Land%2C%20and%20Urban%20Development"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "협력의 건축과 공공적 관대함: 2028 리스본 트리엔날레와 멤피스 미술관의 확장",
+     "url": "https://www.archdaily.com/1189276/lisbon-triennale-announces-co-op-and-herzog-and-de-meurons-memphis-museum-opens-this-weeks-review"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마야의 경계를 되살리다: 18km 석회암 벽으로 감싼 툴룸의 재규어 공원",
+     "url": "https://www.dezeen.com/2026/11/14/parque-del-jaguar-colectivo-c733-tulum-mexico-ecological-park/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "멕시코 공공건축의 최전선, 콜렉티보 C733 제1회 시자상 수상",
+     "url": "https://www.archdaily.com/1188983/mexican-studio-colectivo-c733-named-first-recipient-of-the-siza-award-for-public-architecture"
+    }
+   ],
+   "used": [
+    2,
+    4,
+    5
+   ],
+   "chars": 1374
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships": {
+  "title_ko": "블랙 매스(Black Math), 예술과 인공지능의 의도적 결합을 향한 리더십 재편",
+  "summary_ko": "디자인 및 기술 스튜디오 블랙 매스가 알렉산드라 윌리엄스를 상무이사로, 스테파니 라빈스를 파트너십 이사로 승진시키며 내부 리더십을 강화했다. 이들은 15년간 축적한 기술적 역량을 바탕으로 예술적 완성도를 최우선시하며, 단순 프로젝트 수행을 넘어 고객을 위한 생산 파이프라인과 기술 시스템 구축을 주도한다.",
+  "lens": "예술적 의도를 기술적 도구보다 앞세워, 인공지능 시대에도 변치 않는 작업의 본질을 지키는 스튜디오의 운영 철학을 관찰한다.",
+  "why_now": "디지털 도구의 변화 속도가 극심한 시기에, 기술을 수단으로 활용해 창작의 rigor(엄격함)를 유지하려는 스튜디오의 전략적 대응은 시사하는 바가 크다.",
+  "mechanism": "내부 워크플로우를 일종의 실험실처럼 활용하여 맞춤형 제작 파이프라인을 개발하고, 이를 외부 파트너십과 공유하며 창작의 품질과 속도를 동시에 확보한다.",
+  "sensory": "15년간 축적된 애니메이션, 증강현실, 인공지능 기술이 결합된 결과물에서 느껴지는 정밀한 질감과 기술적 도약을 넘어선 서사의 밀도를 주목한다.",
+  "transfer": "기술 도입 시 '도구가 아닌 예술적 목표'를 콘티의 상단에 배치하고, 파이프라인 구축 단계부터 결과물과 동일한 미학적 기준을 적용하여 제작 효율을 높인다.",
+  "context": "블랙 매스는 지난 15년간 애니메이션부터 증강현실, 인공지능까지 기술적 경계를 확장해 온 스튜디오다. 이번 인사는 외부 영입 대신 내부 인재를 승진시켜 스튜디오의 고유한 창작 철학을 계승하고 강화하려는 의도를 담고 있다.",
+  "findings": [],
+  "keywords": [
+   "스튜디오 운영",
+   "기술 파이프라인",
+   "창작 철학",
+   "디자인 기술"
+  ],
+  "evidence": "art leads and tools follow",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "스튜디오의 인사와 철학을 다루고 있으나, 구체적인 작업물보다는 운영 전략에 집중된 보도자료 중심의 내용이다.",
+  "v": 3,
+  "url": "https://www.stashmedia.tv/black-math-promotes-alexandra-williams-to-md-stephanie-rabins-to-director-of-partnerships/",
+  "original_title": "Black Math Promotes Alexandra Williams to MD, Stephanie Rabins to Director of Partnerships",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 5462,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Black Math",
+    "Alexandra Williams",
+    "Stephanie Rabins",
+    "Evan Fellers",
+    "Jeremy Sahlman"
+   ],
+   "questions": [
+    "Black Math 스튜디오가 추구하는 '예술이 앞서고 도구가 뒤따른다(art leads and tools follow)'는 철학은 실제 프로젝트에서 어떻게 구현되는가?",
+    "디자인 스튜디오가 단순한 프로젝트 수행을 넘어 고객을 위한 생산 파이프라인과 기술 시스템을 구축하는 방식은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Black Math",
+     "url": "https://www.wikidata.org/wiki/Q67201023"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Alexandra Williams",
+     "url": "https://www.wikidata.org/wiki/Q112701526"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "Supporting Black Math Educators: A Call to Action (2025)",
+     "url": "https://doi.org/10.5703/1288284317836"
+    }
+   ],
+   "used": [],
+   "chars": 745
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/inside-ads-celebration-of-artemest-and-gachots-new-furniture-collaboration-the-new-york-edit": {
+  "title_ko": "뉴욕 로프트의 기억과 이탈리아 공예의 접점, 가쇼의 가구 컬렉션",
+  "summary_ko": "이탈리아 공예 소매업체 아르테메스트(Artemest)와 디자인 스튜디오 가쇼(Gachot)가 협업한 '더 뉴욕 에디트(The New York Edit)' 컬렉션이 웨스트 첼시 갤러리아에서 공개되었다. 1990년대 뉴욕 로프트의 감도와 이탈리아 장인들과의 교류에서 영감을 얻은 이번 컬렉션은 패션적 요소를 가구의 구조와 마감에 이식했다.",
+  "lens": "패션의 디테일을 가구의 구조적 골조로 치환해, 일상의 물건을 정교한 장신구처럼 재해석하는 시도다.",
+  "why_now": "디지털 피로가 누적된 시대에, 이탈리아의 전통적 공예 기술과 뉴욕의 도시적 감각을 결합하여 아날로그적 물성의 복원을 꾀한다.",
+  "mechanism": "로로피아나(Loro Piana) 캐시미어로 의자를 감싸 촉각적 온기를 더하고, 생 로랑(YSL) 가방이나 스키아파렐리(Schiaparelli) 커프의 비례를 차용해 커피 테이블과 매거진 랙의 금속 베이스를 설계한다.",
+  "sensory": "차가운 크롬 베이스의 단단함과 부드러운 캐시미어의 질감이 대비되며, 이탈리아 음악과 네폴리탄 피자의 향이 어우러진 밀도 높은 환대의 분위기를 조성한다.",
+  "transfer": "가구 디자인 시 패션 아이템의 하드웨어 비례를 차용해 구조를 짜고, 차가운 금속 소재에 최고급 패브릭을 덧대어 시각적 무게감을 조절하는 연출에 활용한다.",
+  "context": "가쇼 스튜디오는 공간을 사적인 환대의 장으로 설계하는 데 탁월한 감각을 보여왔으며, 로로피아나는 공간의 차가운 방송 환경을 온기 있는 주거 공간으로 전복시키는 핵심 소재로 빈번히 활용된다. 아르테메스트는 이탈리아 장인의 기술을 현대 디자인 언어로 번역하여 글로벌 시장에 소개하는 플랫폼 역할을 수행하고 있다.",
+  "findings": [
+   {
+    "text": "이폴리타 로스타뇨는 뉴욕을 기반으로 활동하는 이탈리아계 미국인 주얼리 디자이너다.",
+    "s": 1,
+    "quote": "Ippolita Rostagno (born December 10, 1963) is an Italian-American jewelry designer based in New York City."
+   },
+   {
+    "text": "로로피아나는 1924년 피에트로 로로피아나가 설립한 이탈리아 럭셔리 브랜드로, 캐시미어와 메리노 울 등 고급 직물 제조에 특화되어 있다.",
+    "s": 2,
+    "quote": "It was founded in 1924 by Pietro Loro Piana, an Italian engineer, in the Quarona comune of Piedmont."
+   }
+  ],
+  "keywords": [
+   "아르테메스트",
+   "가쇼스튜디오",
+   "이탈리아공예",
+   "로로피아나",
+   "뉴욕디자인"
+  ],
+  "evidence": "fashion references like YSL bags and Tiffany Schiaparelli cuffs were channeled into the collection's magazine rack and chrome-based coffee table.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "패션 아이템의 조형적 비례를 가구 구조로 치환하는 구체적 설계 방식이 확인되며, 브랜드 간 협업의 맥락이 충분히 드러난다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/inside-ads-celebration-of-artemest-and-gachots-new-furniture-collaboration-the-new-york-edit",
+  "original_title": "Inside AD’s Celebration of Artemest and Gachot’s New Furniture Collaboration The New York Edit",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2982,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Artemest",
+    "Gachot Studios",
+    "Ippolita Rostagno",
+    "John Gachot",
+    "Loro Piana"
+   ],
+   "questions": [
+    "Artemest와 Gachot Studios가 협업한 'The New York Edit' 컬렉션의 디자인적 특징과 영감의 원천은 무엇인가요?",
+    "Artemest가 추구하는 이탈리아 장인 정신과 현대 디자인의 결합 방식은 어떤 전략을 가지고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Ippolita Rostagno",
+     "url": "https://en.wikipedia.org/wiki/Ippolita%20Rostagno"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Loro Piana",
+     "url": "https://en.wikipedia.org/wiki/Loro%20Piana"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스튜디오의 물리적 안식처, 굽 가이드의 공간적 전유",
+     "url": "https://www.architecturaldigest.com/story/gwyneth-paltrow-new-podcast-first-look-inside-the-goop-guide-studio"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "걸프스트림 G550의 재구성, 기내를 주거 공간의 감도로 치환하는 아카이빙",
+     "url": "https://www.wallpaper.com/transportation/yodezeen-gulfstream-g550-private-jet-interior-design"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "호스트의 시노그래피: 크리스틴 가쇼가 제안하는 사적인 환대",
+     "url": "https://www.wallpaper.com/entertaining/hosting/christine-gachot-hosting-tips"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "목화 공장의 유산을 엮은 로로피아나의 정교한 겜메 니트웨어 공장",
+     "url": "https://www.wallpaper.com/fashion-beauty/loro-piana-knitwear-factory-piedmont-italt"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "chars": 2581
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190689/guido-house-masa-plus-ba": {
+  "title_ko": "구조적 엄격함과 기능적 자유의 교차점, 귀도 하우스",
+  "summary_ko": "아르헨티나 비센테 로페스의 카라파차이 교외 지역에 지어진 180제곱미터 규모의 단독 주택이다. 건축 스튜디오 MASA와 BA가 설계를 맡았으며, 전통적인 샬레 주택들이 늘어선 이질적인 풍경 속에서 명확한 건축적 질서를 구축한다. 구조적 틀의 엄격함 속에서 내부 기능의 유연한 자유를 확보했다.",
+  "lens": "단단한 구조 골조 안에서 유연한 기능을 품어내며 교외의 이질적인 맥락을 정돈한다.",
+  "why_now": "전통적 교외 주거의 전형성을 탈피하고 구조적 명확성으로 지역적 맥락에 개입하는 태도가 주목받는 시기이다.",
+  "mechanism": "규칙적인 구조 골조가 공간 전체의 뼈대를 단단하게 지탱하며, 그 내부 레이아웃은 고정된 벽체 대신 기능적 자유를 허용하도록 배치되었다.",
+  "sensory": "가로수가 늘어선 교외의 외부 풍경과 대비되는 정제된 구조체 표면, 그리고 내부에 스며드는 자연광의 선이 공간의 골격을 예리하게 드러낸다.",
+  "transfer": "공간 파트의 콘티 설계 시, 외곽의 철저한 구조적 프레임워크와 내부의 가변적 동선을 이중으로 배치하여 긴장감을 유도한다.",
+  "context": "아르헨티나 카라파차이 마을의 전형적인 교외 주거지에 자리하며 MASA와 BA가 공동으로 설계했다.",
+  "findings": [],
+  "keywords": [
+   "구조적골조",
+   "교외주택",
+   "공간배치",
+   "아르헨티나건축"
+  ],
+  "evidence": "From structural rigor to functional freedom - Guido House is a single-family residence located in a suburban area of the Vicente López municipality",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "구체적인 주택 프로젝트이나 원문 분량이 짧아 설계의 세부 장치까지 충분히 확인되지 않는다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190689/guido-house-masa-plus-ba",
+  "original_title": "Guido House / MASA + BA",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1099,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "MASA",
+    "BA",
+    "Guido House",
+    "Ablak Mobiliario",
+    "Carapachay"
+   ],
+   "questions": [
+    "Guido House 프로젝트에서 구조적 엄격함과 기능적 자유로움은 어떻게 구현되었는가?",
+    "Vicente López의 교외 지역 맥락 속에서 이 주택이 전통적인 샬레 스타일과 어떻게 조화를 이루는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Finite von Neumann Algebras and Masas (2008)",
+     "url": "https://doi.org/10.1017/cbo9780511666230"
+    }
+   ],
+   "used": [],
+   "chars": 1019
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/venice-biennale-2028-roundup-six-countries-1234766306": {
+  "title_ko": "2028 베니스 비엔날레, 6개국 대표 작가 선정으로 본 동시대 예술의 지형",
+  "summary_ko": "제62회 베네치아 비엔날레(2028년 4월 8일~11월 26일)에 참여할 오스트리아, 핀란드, 프랑스, 아이슬란드, 아일랜드, 대만의 대표 작가가 확정되었다. 조셉 다베르니그, 리다 욘슨과 시 사리넨, 클레망 코지토르, 잉골프르 아르나르손, 올라 배리, 장쉬잔이 각국을 대표해 영상, 설치, 회화 등 다학제적 작업을 선보일 예정이다.",
+  "lens": "지형적 기억과 매체의 물성을 통해 국가적 서사를 개인의 미시적 관찰로 치환하는 작가들의 전략적 배치가 돋보인다.",
+  "why_now": "국가관이라는 거대한 틀 안에서 작가들은 지역적 풍경과 민속적 유산을 현대적 매체로 재해석하며 경계에 선 신체를 탐구한다.",
+  "mechanism": "16mm 필름의 입자감, 종이 인형의 수공예적 질감, 콘크리트 회화의 미니멀한 면 분할을 통해 관람객의 시각적 속도를 늦추고 사유의 시간을 강제한다.",
+  "sensory": "산악 지대의 거친 질감, 타오르는 종이의 재와 연기, 정교한 선 드로잉이 빚어내는 공간의 여백이 물리적 스케일과 맞물려 긴장감을 형성한다.",
+  "transfer": "영상 콘티 설계 시 특정 지역의 지형적 특징을 16mm 필름의 질감으로 담아내어 서사의 건조함과 깊이를 동시에 확보할 것.",
+  "context": "각국은 작가의 연구 중심적 태도와 건축적 공간 해석 능력을 최우선으로 고려했다. 조셉 다베르니그와 잉골프르 아르나르손은 1956년생 동년배로, 수십 년간 축적된 조형적 엄격함과 일상 관찰을 기반으로 공간의 시스템을 해체하는 작업을 지속해 왔다.",
+  "findings": [
+   {
+    "text": "조셉 다베르니그는 이탈리아 프리울리 지역의 산악 지대를 배경으로 한 16mm 필름 설치 작업을 준비 중이다.",
+    "s": 1,
+    "quote": "Josef Dabernig is planning a film installation shot on 16mm film on an alpine pasture in Friuli."
+   },
+   {
+    "text": "잉골프르 아르나르손은 1992년 도널드 저드의 초청으로 텍사스 마파의 치나티 재단에서 상설 설치 작업을 수행한 이력이 있다.",
+    "s": 2,
+    "quote": "In 1992, Donald Judd invited him to a residency to work on a permanent installation at the Chinati Foundation in Marfa, Texas, USA."
+   },
+   {
+    "text": "장쉬잔은 대만 전통 장례 의식에서 태우는 종이 공예(joss paper)를 활용해 영성, 정체성, 전통의 연결성을 탐구한다.",
+    "s": 3,
+    "quote": "Inspired by his family’s century-old heritage of crafting joss paper—which is often burned as a ritual offering for the deceased in various Asian cultures—he employs the material along with visual elements from Taiwanese"
+   },
+   {
+    "text": "클레망 코지토르는 영상, 설치, 사진을 통해 의식, 집단 기억, 신성함과 세속의 경계를 탐구한다.",
+    "s": 4,
+    "quote": "Mêlant films, vidéos, installations et photographies, son travail questionne les modalités de cohabitation des hommes avec leurs images. Il y est souvent question de rituels, de mémoire collective, de figuration du sacré"
+   }
+  ],
+  "keywords": [
+   "베니스비엔날레",
+   "매체미학",
+   "지형적기억",
+   "공간설계"
+  ],
+  "evidence": "Austria, Finland, France, Iceland, Ireland, and Taiwan are the latest countries to announce the artists who will be representing them at the Sixty-Second Venice Biennale",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "6개국 대표 작가의 작업 방식과 철학을 구체적인 매체와 연계하여 분석했다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/venice-biennale-2028-roundup-six-countries-1234766306/",
+  "original_title": "Venice Biennale 2028 Roundup: Six Countries Name Participating Artists",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 2426,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Joseph Dabernig",
+    "Clément Cogitore",
+    "Ingólfur Arnarsson",
+    "Orla Barry",
+    "Zhang Xu Zhan"
+   ],
+   "questions": [
+    "2028년 베니스 비엔날레에 참여하는 각국 대표 작가들의 예술적 특징과 그들이 다루는 주요 주제는 무엇인가?",
+    "베니스 비엔날레 국가관 선정 과정에서 작가의 지역적 배경과 연구 기반의 작업 방식이 어떻게 반영되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Josef Dabernig to represent Austria at the Venice Biennale",
+     "url": "https://www.monopol-magazin.de/en/josef-dabernig-represent-austria-venice-biennale"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "ArtDependence | Ingólfur Arnarsson Will Represent Iceland at the 62nd Venice Biennale in 2",
+     "url": "https://artdependence.com/articles/ingolfur-arnarsson-will-represent-iceland-at-the-62nd-venice-biennale-in-2028/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Taiwan Announces Artist for 2028 Venice Biennale",
+     "url": "https://www.artasiapacific.com/news/taiwan-announces-artist-for-2028-venice-biennale/"
+    },
+    {
+     "n": 4,
+     "type": "공식·1차",
+     "title": "Clement Cogitore - Clement Cogitore",
+     "url": "http://clementcogitore.com"
+    },
+    {
+     "n": 5,
+     "type": "Wikidata",
+     "title": "Clément Cogitore",
+     "url": "https://www.wikidata.org/wiki/Q21055548"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Clément Cogitore",
+     "url": "https://en.wikipedia.org/wiki/Cl%C3%A9ment%20Cogitore"
+    },
+    {
+     "n": 7,
+     "type": "위키백과",
+     "title": "Ingólfur Arnarsson",
+     "url": "https://en.wikipedia.org/wiki/Ing%C3%B3lfur%20Arnarsson"
+    },
+    {
+     "n": 8,
+     "type": "학술·비평",
+     "title": "Notes on exhibition history in curatorial discourse (2014)",
+     "url": "https://doi.org/10.5167/uzh-100144"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chars": 8999
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "architecturaldigest.com/story/editor-hotel-favorites-2026": {
+  "title_ko": "2026년, 감각의 지형을 바꾼 16곳의 스테이",
+  "summary_ko": "건축적 야망과 자연과의 조화를 기준으로 선정한 2026년 최고의 호텔 16곳을 소개한다. 프랑스 니스 수녀원의 재생부터 세인트루시아의 중력을 거스르는 유기적 건축까지, 공간이 단순한 숙박을 넘어 목적지의 문화와 생태를 관통하는 방식을 조명한다.",
+  "lens": "건축적 골조가 자연의 지형을 훼손하지 않고, 오히려 그 틈새로 스며들어 풍경을 완성하는 방식에 주목한다.",
+  "why_now": "디지털 피로가 극에 달한 시대, 물리적 환경과 긴밀하게 호흡하며 감각을 회복시키는 공간적 장치가 여행의 핵심 가치로 부상했다.",
+  "mechanism": "현지 화산석과 산호, 콘크리트를 혼합해 지형의 색감을 재현하고, 건물의 축을 자연의 곡선에 맞춰 배치하여 시각적 경계를 지운다.",
+  "sensory": "거친 화산석의 질감과 갓 구운 빵의 온기, 그리고 창밖으로 펼쳐지는 수평선이 만드는 고요한 스케일이 신체적 복원력을 극대화한다.",
+  "transfer": "콘티 연출 시, 광각 렌즈로 담는 파노라마 뷰보다 창틀을 프레임 삼아 인물의 시선과 자연의 일부가 겹쳐지는 클로즈업 샷을 활용해 몰입감을 구성한다.",
+  "context": "프랑스 니스 오텔 뒤 쿠방의 인테리어는 페스텐이 담당했으며, 이들은 스위스 그랜드 호텔 존넨호프 리노베이션에 참여하며 역사적 건물의 골조를 보존하는 현대적 문법을 지속적으로 탐구해왔다.",
+  "findings": [
+   {
+    "text": "페스텐은 스위스 그슈타트의 1914년 설립된 솔사纳 요양원을 그랜드 호텔 존넨호프로 재개발하는 프로젝트에 참여했다.",
+    "s": 6,
+    "quote": "스위스 그슈타트의 언덕에 위치한 1914년 설립된 솔사纳 요양원을 헤르조그 앤드 드 뫼롱, 페스텐, 샬레바우 마티가 협력하여 22,200제곱미터 규모의 그랜드 호텔 존넨호프로 재개발한다."
+   },
+   {
+    "text": "니스 마티스 미술관은 2026년 알렉스 카츠와의 전시를 위해 뉴욕에서 촬영을 진행했다.",
+    "s": 1,
+    "quote": "Exhibition “Henri Matisse–Alex Katz” Filmed in 2026 in Alex Katz's studio, in New York"
+   },
+   {
+    "text": "퐁다시옹 마그는 1964년 설립되어 현대 미술의 다양한 형태를 수용하며, 2024년 기준 1만 3천 점의 소장품을 보유하고 있다.",
+    "s": 5,
+    "quote": "It was established by Marguerite and Aimé Maeght in 1964 and houses paintings, sculptures, collages, ceramics and all forms of modern art. As of 2024, the museum is home to 13,000 objects."
+   }
+  ],
+  "keywords": [
+   "유기적건축",
+   "공간재생",
+   "지형순응",
+   "물성"
+  ],
+  "evidence": "The architecture is itself a feat of eco-friendly construction and engineering, built out of local coral, volcanic stone, and cement mixed on-site using sand and gravel.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "구체적인 호텔 사례와 건축적 기법, 인테리어 디자인 스튜디오의 맥락을 충실히 연결하여 공간 설계에 실질적인 영감을 제공한다.",
+  "v": 3,
+  "url": "https://www.architecturaldigest.com/story/editor-hotel-favorites-2026",
+  "original_title": "16 Best Hotels AD Editors Checked Into in 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Hôtel du Couvent",
+    "Festen",
+    "Jade Mountain",
+    "Nick Troubetzkoy",
+    "Fondation Maeght"
+   ],
+   "questions": [
+    "Hôtel du Couvent과 같은 역사적 건물을 현대적인 호텔로 리모델링할 때 건축가들이 가장 중요하게 고려하는 디자인 요소는 무엇인가요?",
+    "Jade Mountain의 사례처럼 자연 환경과 건축물이 경계 없이 어우러지는 '유기적 건축(Organic Architecture)'의 핵심 철학은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Matisse Museum in Nice | Official website",
+     "url": "https://www.musee-matisse-nice.org/en/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Fondation Maeght - France’s first independent art foundation",
+     "url": "https://www.fondation-maeght.com/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Marc Chagall National Museum",
+     "url": "https://musees-nationaux-alpesmaritimes.fr/chagall/en"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Festen",
+     "url": "https://www.wikidata.org/wiki/Q132899970"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Fondation Maeght",
+     "url": "https://en.wikipedia.org/wiki/Fondation%20Maeght"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "역사적 요양원의 뼈대 위에 얹은 알파인 샬레의 현대적 문법",
+     "url": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알프스의 뼈대를 잇다, 헤르조그 앤 드 뫼롱의 그슈타트 호텔 리노베이션",
+     "url": "https://www.wallpaper.com/travel/hotels/herzog-and-de-meuron-to-reimagine-a-historic-alpine-hotel-above-gstaad"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알프스의 샬레를 해부하다, 헤르조그 & 드 뫼롱의 그랜드 호텔 존넨호프",
+     "url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/"
+    }
+   ],
+   "used": [
+    1,
+    5,
+    6
+   ],
+   "chars": 4850
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/top-10-private-houses-2026": {
+  "title_ko": "농업 폐기물부터 이동식 오두막까지, 2026년 주거 건축 10선",
+  "summary_ko": "디자인붐이 2026년을 빛낸 10개의 주거 프로젝트를 선정했다. 뉴욕의 농업 폐기물 주택, 일본의 해체 및 이동 가능한 오두막, 노르웨이의 전통 조선술을 빌린 오두막 등이 전통적 주거의 개념을 시험한다. 건축가들은 적은 자원으로 지형에 순응하며 실내와 야외의 경계를 재정의한다.",
+  "lens": "영구적인 거주라는 주거 건축의 대전제를 해체하고, 이동과 생태적 순환을 물리적 구조로 번역한다.",
+  "why_now": "기후 위기와 자원 고갈 속에서 건축이 영구적 쉘터라는 기존 통념을 깨고, 해체 가능성과 생태적 재료를 실험하는 태도가 대안으로 부상했다.",
+  "mechanism": "압축 농업 폐기물 블록과 회전식 하중 분산 구조를 도입해 철거 후 재조립과 자연 순환이 가능한 물리적 프레임을 구축한다.",
+  "sensory": "탄화된 목재의 거친 어두운 표면과 짚 압축재의 무기물적 질감이 주변 숲과 지형의 풍경 속으로 시각적으로 가라앉는다.",
+  "transfer": "공간 콘티에서 인물의 이동 경로에 따라 건축적 볼륨이 해체되고 재조립되는 과정을 타임랩스 컷으로 구성한다.",
+  "context": "LTL 아키텍츠(LTL Architects)는 폴 루이스(Paul Lewis), 마크 츠루마키(Marc Tsurumaki), 데이비드 루이스(David J. Lewis)가 1997년에 설립한 뉴욕 기반의 건축 스튜디오다. 몰드 아키텍츠(MOLD Architects)는 2011년에 설립되어 지형과 대지의 물성을 극대화하는 작업을 이어왔다.",
+  "findings": [
+   {
+    "text": "LTL Architects (Lewis.Tsurumaki.Lewis) is a New York-based design intensive architecture firm founded in 1997 by Paul Lewis, Marc Tsurumaki, and David J. Lewis.",
+    "s": 1,
+    "quote": "LTL Architects (Lewis.Tsurumaki.Lewis) is a New York-based design intensive architecture firm founded in 1997 by Paul Lewis, Marc Tsurumaki, and David J. Lewis."
+   },
+   {
+    "text": "Mold Architects. architecture firm. Year/Founded: 2011.",
+    "s": 2,
+    "quote": "Mold Architects. architecture firm. Year/Founded: 2011."
+   }
+  ],
+  "keywords": [
+   "주거건축",
+   "생태재료",
+   "이동식오두막",
+   "농업폐기물"
+  ],
+  "evidence": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "올해의 주요 주거 건축 10선을 묶은 라운드업 기사로 개별 프로젝트의 실험성이 돋보인다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
+  "original_title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 7943,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "MOLD Architects",
+    "LTL Architects",
+    "Minqa Atelier",
+    "Kaushal Tatiya Architects",
+    "Takaaki Fuji and Yuko Fuji"
+   ],
+   "questions": [
+    "지속 가능한 건축을 위해 농업 폐기물이나 이동 가능한 구조와 같은 새로운 재료와 공법이 현대 주거 건축에 어떻게 적용되고 있나요?",
+    "자연 지형을 훼손하지 않고 주변 환경과 조화를 이루는 건축적 전략에는 어떤 것들이 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "LTL Architects",
+     "url": "https://ltlarchitects.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Mold Architects",
+     "url": "https://www.wikidata.org/wiki/Q125507618"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Ltl Architects, Pllc",
+     "url": "https://www.wikidata.org/wiki/Q117114770"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "기후 극한의 시대, 건축이 지형과 호흡하는 방식: 2026년의 회복탄력적 설계",
+     "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "10년의 시간을 품은 절벽 위 모놀리스, 몰드 아키텍츠의 엠 레지던스",
+     "url": "https://www.archdaily.com/1187735/mres-mold-architects"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 979
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289": {
+  "title_ko": "세인트루이스 미술관, 전시실 내 조류 침입으로 인상주의 전시 일시 중단",
+  "summary_ko": "세인트루이스 미술관이 전시실에 새가 들어오면서 인상주의 여성 화가들의 풍경화를 다룬 '여성 인상주의자와 대지' 전시를 일시 중단했다. 미술관은 작품 훼손 방지와 조류의 안전한 퇴거를 위해 조치를 취했으며, 해당 기간 예매자에게는 일정 변경이나 환불을 제공한다.",
+  "lens": "미술관의 아이코닉한 천장 구조가 야생 조류의 은신처가 되는 역설적 상황은 공간의 미학적 설계가 가진 물리적 취약성을 드러낸다.",
+  "why_now": "디지털 보존 기술이 고도화된 시대에도 미술관은 여전히 생물학적 침입이라는 가장 원초적인 물리적 위협에 노출되어 있다.",
+  "mechanism": "미술관은 천장의 복잡한 격자 구조(ceiling coffers)를 조류의 은신처로 지목했다. 작품 보호를 위해 전시실 전체를 폐쇄하고 물리적 퇴거를 진행하는 동선 통제 방식을 택했다.",
+  "sensory": "19세기 여성 인상주의 화가들의 자연 풍경화가 걸린 고요한 전시실에 예상치 못한 야생 조류의 날갯짓과 소음이 개입하며 긴장감이 형성된다.",
+  "transfer": "공간 내 예기치 못한 생명체의 등장을 고려한 비상 대응 시나리오를 콘티에 반영할 것. 천장 구조의 깊이와 복잡도가 조명이나 음향 외에도 공간의 물리적 안정성에 미치는 변수를 검토해야 한다.",
+  "context": "세인트루이스 미술관은 1909년 설립되어 포레스트 파크에 위치하며, 매년 50만 명 이상의 관람객을 수용하는 대규모 기관이다. 이번 전시는 베르트 모리조, 메리 커샛 등 8인의 여성 화가를 통해 기존의 가사 중심적 시선에서 벗어나 자연과 풍경에 집중하는 새로운 예술사적 접근을 시도했다.",
+  "findings": [
+   {
+    "text": "세인트루이스 미술관은 1909년에 설립되었으며 미국 미주리주 세인트루이스의 포레스트 파크에 위치한다.",
+    "s": 2,
+    "quote": "Saint Louis Art Museum (세인트루이스 미술관). art museum in St. Louis, Missouri. Year/Founded: 1909."
+   },
+   {
+    "text": "베르트 모리조는 1874년부터 1886년 사이 열린 8번의 인상주의 전시 중 7번에 참여했다.",
+    "s": 5,
+    "quote": "Morisot went on to participate in all but one of the following eight impressionist exhibitions, between 1874 and 1886."
+   },
+   {
+    "text": "메리 커샛과 마리 브라크몽, 베르트 모리조는 당대 비평가 귀스타브 제프루아로부터 인상주의의 위대한 세 여성으로 불렸다.",
+    "s": 5,
+    "quote": "She was described by art critic Gustave Geffroy in 1894 as one of Les trois grandes dames, 'The three great ladies', of Impressionism alongside Marie Bracquemond and Mary Cassatt."
+   }
+  ],
+  "keywords": [
+   "세인트루이스미술관",
+   "여성인상주의",
+   "공간관리",
+   "물리적위협"
+  ],
+  "evidence": "The Saint Louis Art Museum on Sunday temporarily closed its exhibition “Women Impressionists and the Land” after a bird entered the show’s galleries.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "전시실 내 조류 침입이라는 이례적인 사건을 통해 미술관 공간의 물리적 구조와 관리 체계를 다각도로 조명했다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/bird-intrusion-forces-saint-louis-art-museum-to-close-show-1234766289/",
+  "original_title": "Bird Intrusion Forces Saint Louis Art Museum to Close Impressionism Show",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2086,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-22 11:43",
+  "research": {
+   "entities": [
+    "Saint Louis Art Museum",
+    "Berthe Morisot",
+    "Mary Cassatt",
+    "Marie Bracquemond",
+    "Minneapolis Institute of Art"
+   ],
+   "questions": [
+    "여성 인상주의 화가들이 그동안 주로 다루었던 주제와 이번 전시가 주목하는 '풍경과 자연' 사이에는 어떤 예술사적 차이가 있나요?",
+    "미술관 내부에 침입한 야생 동물이 예술 작품에 미칠 수 있는 구체적인 물리적, 화학적 위험 요소는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Saint Louis Art Museum",
+     "url": "https://www.slam.org/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Saint Louis Art Museum",
+     "url": "https://www.wikidata.org/wiki/Q1760539"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Berthe Morisot",
+     "url": "https://www.wikidata.org/wiki/Q105320"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Saint Louis Art Museum",
+     "url": "https://en.wikipedia.org/wiki/Saint%20Louis%20Art%20Museum"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Berthe Morisot",
+     "url": "https://en.wikipedia.org/wiki/Berthe%20Morisot"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "예일 출판부 2026 가을 라인업: 에드워드 호퍼와 도널드 저드의 기록들",
+     "url": "https://hyperallergic.com/fall-2026-art-and-architecture-books-from-yale-university-press/"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Max Beckmann at the Saint Louis Art Museum: the paintings (2015)",
+     "url": "https://doi.org/10.5860/choice.193370"
+    }
+   ],
+   "used": [
+    2,
+    5
+   ],
+   "chars": 3763
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
