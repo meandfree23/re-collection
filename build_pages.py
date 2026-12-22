@@ -318,6 +318,11 @@ PAGE = """<!DOCTYPE html>
 <body>
 <div class="rc">
   <header class="rc-head">
+    <nav class="rc-sibling" aria-label="연계 사이트">
+      <a href="https://meandfree23.github.io/creative-insight/">CREATIVE INSIGHT</a>
+      <span aria-hidden="true">·</span>
+      <a class="is-current" href="./" aria-current="page">RE:COLLECTION</a>
+    </nav>
     <a class="rc-logo" href="./">RE:COLLECTION</a>
     <p class="rc-sub">공간 · 미술 · 미디어 · 패션을 매일 원문부터 읽습니다</p>
     <nav class="rc-issue" aria-label="호 이동">

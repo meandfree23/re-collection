@@ -20,6 +20,10 @@ button, select, input { font: inherit; color: inherit; }
 
 /* 머리 */
 .rc-head { text-align: center; padding: 72px 0 40px; }
+.rc-sibling { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 11px; letter-spacing: 0.14em; color: var(--mute); }
+.rc-sibling a { text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
+.rc-sibling a:hover { color: var(--ink); }
+.rc-sibling a.is-current { color: var(--ink); border-bottom-color: var(--ink); }
 .rc-logo { font-family: var(--serif); font-size: 30px; font-weight: 500; letter-spacing: 0.22em; text-decoration: none; padding-left: 0.22em; }
 .rc-sub { margin: 10px 0 0; font-size: 13px; color: var(--mute); letter-spacing: 0.02em; }
 .rc-issue { display: inline-flex; align-items: center; gap: 18px; margin-top: 36px; }
