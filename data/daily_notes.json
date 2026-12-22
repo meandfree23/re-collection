@@ -5629,5 +5629,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-22 01:57"
+ },
+ "2026-12-23": {
+  "date": "2026-12-23",
+  "headline": "디지털을 박제한 유리 틀과 7미터 식탁에 놓인 도교의 풍경",
+  "editorial": "중원 후는 풍경을 정적인 배경이 아닌 관람객의 지각을 유도하는 능동적인 장치로 설계한다. 이는 카슨 틸이 디지털 콜라주를 유리와 금속 프레임으로 박제하여 빛의 왜곡을 조형 언어로 치환하는 방식과 맞닿아 있다. 뉴키드 오피스 역시 긴 테이블 하나로 공간의 위계를 단번에 장악하며, 고정된 벽을 넘어 공간의 용도를 시시각각 바꾸는 피벗 도어의 건축적 시도들과 궤를 같이한다. 오늘 우리는 고정된 관념을 밀어내고 공간의 힘을 재배치하는 물리적 장치들에 주목한다.",
+  "threads": [
+   {
+    "name": "공간을 조율하는 구조적 장치",
+    "note": "물리적 형태와 가구 배치를 통해 공간 내 동선과 지각의 방식을 능동적으로 통제하는 사례들이다.",
+    "items": [
+     {
+      "title": "중원 후: 풍경을 지각의 능동적 장치로 전환하는 회화적 시도",
+      "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/"
+     },
+     {
+      "title": "뉴키드 오피스: 7.3미터 테이블로 긋는 공간의 위계",
+      "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid"
+     },
+     {
+      "title": "회전하는 경계: 피벗 도어 스케치 콘테스트가 제안하는 가변적 공간의 미래",
+      "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia"
+     }
+    ]
+   },
+   {
+    "name": "투명함과 단단함으로 빚은 박제",
+    "note": "디지털 이미지나 역사적 유산을 유리와 금속이라는 물리적 틀에 가두어 새로운 형태의 실체로 전환한다.",
+    "items": [
+     {
+      "title": "디지털 레이어를 박제하는 스테인드글라스, 카슨 틸의 조각",
+      "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/"
+     },
+     {
+      "title": "시드니의 유산 위에 얹은 현대적 레이어, 주거로 재해석된 7개의 공간",
+      "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney"
+     }
+    ]
+   }
+  ],
+  "based_on": 15,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-23 04:37"
  }
 }
