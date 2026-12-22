@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22 11:43 KST",
+  "generated_at": "2026-12-22 18:22 KST",
   "period": "2026.12.15 - 2026.12.22",
-  "total_articles": 407,
+  "total_articles": 415,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 235
+      "count": 240
     },
     {
       "genre": "동시대 미술",
-      "count": 108
+      "count": 109
     },
     {
       "genre": "아방가르드 패션",
-      "count": 43
+      "count": 44
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 21
+      "count": 22
     }
   ],
   "themes": [
@@ -118,11 +118,49 @@
       ]
     },
     {
+      "keyword": "리노베이션·재생",
+      "count": 8,
+      "previous_count": 6,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "ARCH & BENCH: 모형 벽의 적응형 재사용 / 2×2 Architecture",
+          "url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/large_jpg/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "그레고리오데라레비야",
+          "url": "https://leibal.com/interiors/gregorio-de-la-revilla/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-gregorio-de-la-revilla-donezar-lara-2.webp",
+          "source_name": "Leibal"
+        },
+        {
+          "title": "Batek Architekten, 베를린 아파트 리노베이션에 당근 패턴의 스투코와 메탈릭 캐비닛 추가",
+          "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "레지던스 VBLR",
+          "url": "https://leibal.com/interiors/residence-vblr/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
+          "source_name": "Leibal"
+        }
+      ]
+    },
+    {
       "keyword": "박물관·전시",
-      "count": 31,
+      "count": 32,
       "previous_count": 31,
       "trend": "steady",
       "items": [
+        {
+          "title": "\"지속 가능성이라는 용어가 유행하기 전에 건축 일을 시작하게 되어 기쁩니다.\"라고 안우파마 군두(Anupama Kundoo)가 말합니다. Museo ICO 전시회가 개막합니다.",
+          "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/anupama-kundoo-exhibition_dezeen_2364_sq_1-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
         {
           "title": "AD가 소개하는 Artemest와 Gachot의 새로운 가구 컬래버레이션 'The New York Edit'",
           "url": "https://www.architecturaldigest.com/story/inside-ads-celebration-of-artemest-and-gachots-new-furniture-collaboration-the-new-york-edit",
@@ -139,12 +177,6 @@
           "title": "MacKenzie Scott Gives $8.5 Million to Oklahoma’s First Americans Museum",
           "url": "https://www.artforum.com/news/mackenzie-scott-gives-8-5-million-first-americans-museum-1234766268/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/ManhattanConstruction_FirstAmericansMuseum_5_abedda.webp?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "Works by Matisse, Picasso Swept Up in International Forgery Network",
-          "url": "https://www.artforum.com/news/works-by-matisse-picasso-international-forgery-network-1234766264/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/1280px-Bretagne_Finistere_hdsr_S5is_KastelPol_832.jpg?w=650",
           "source_name": "Artforum"
         }
       ]
@@ -178,38 +210,6 @@
           "url": "https://design-milk.com/2026-lamp-winners/",
           "image_url": "https://design-milk.com/images/2026/12/PR_TA_Lupinus_PH_2-e1797638436819-1500x999.jpg",
           "source_name": "Design Milk"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 7,
-      "previous_count": 6,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "그레고리오데라레비야",
-          "url": "https://leibal.com/interiors/gregorio-de-la-revilla/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-gregorio-de-la-revilla-donezar-lara-2.webp",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "Batek Architekten, 베를린 아파트 리노베이션에 당근 패턴의 스투코와 메탈릭 캐비닛 추가",
-          "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "레지던스 VBLR",
-          "url": "https://leibal.com/interiors/residence-vblr/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-residence-vblr-ateliers-royer-14.webp",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "Programa, 하바드 쿠퍼가 그린위치 빌리지의 유서 깊은 메조네트 주택을 리노베이션할 수 있도록 지원",
-          "url": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     }
