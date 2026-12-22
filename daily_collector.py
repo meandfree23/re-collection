@@ -180,6 +180,11 @@ def safe_translate(text, is_title=False):
 from video_extractor import extract_video_from_html, normalize_video_url
 
 
+NOT_AN_IMAGE = re.compile(
+    r"(facebook\.com/tr\b|doubleclick\.net|google-analytics\.com|gravatar\.com/avatar|pixel\.wp\.com|stats\.wp\.com|"
+    r"scorecardresearch\.com|\.(mp4|mov|webm|m4v|mp3|m4a|wav|pdf)(\?|#|$))", re.I)
+
+
 def extract_media_from_entry(entry, fallback_url):
     """
     Extracts high-resolution image and potential embedded video url (Nowness/Vimeo/YouTube/Brightcove).
@@ -222,6 +227,9 @@ def extract_media_from_entry(entry, fallback_url):
         if not video_url:
             video_url = extract_video_from_html(summary, fallback_url)
             
+    if img_url and NOT_AN_IMAGE.search(img_url):
+        img_url = ""
+
     # 3. Direct fetch og:image or video from article url
     if fallback_url and (not img_url or not video_url):
         try:
@@ -238,6 +246,8 @@ def extract_media_from_entry(entry, fallback_url):
         except Exception:
             pass
         
+    if img_url and NOT_AN_IMAGE.search(img_url):
+        img_url = ""
     return img_url, video_url
 
 def design_insights(title_ko, snippet_ko, genre):
