@@ -658227,5 +658227,963 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office": {
+  "title_ko": "이 미술관: 항저우 유류 저장소의 구조적 분리와 공생",
+  "summary_ko": "제이케이 디자인 오피스(JK DESIGN OFFICE)가 항저우 샤오허 유류 저장소의 2호 창고를 미술관으로 개조했다. 기존 산업 시설의 뼈대를 보존하면서 새로운 구조물을 삽입하는 '구조적 분리' 기법을 통해 산업 유산을 문화 공간으로 탈바꿈시켰다. 대체가 아닌 공생을 지향하며 도시 산업 유산 재생의 새로운 경로를 제시한다.",
+  "lens": "기존 골조와 신설 구조물 사이의 물리적 간극을 확보해 시간의 층위를 시각화하는 구조적 분리 전략이 핵심이다.",
+  "why_now": "산업 유산의 물리적 박제가 아닌, 신구 구조의 긴장 관계를 통해 장소의 기억과 현대적 기능을 동시에 확보해야 하는 시점이다.",
+  "mechanism": "기존 창고의 외벽과 내부의 새로운 전시 구조체를 독립적으로 설계하여, 두 요소가 서로 맞닿지 않고 시각적·물리적 분리를 유지하게 한다.",
+  "sensory": "거친 산업용 외벽의 질감과 대비되는 매끄럽고 정제된 내부 구조체의 물성이 공존하며, 틈새로 유입되는 빛이 공간의 깊이를 만든다.",
+  "transfer": "광고나 영상 세트 설계 시, 기존 공간의 벽면을 건드리지 않고 독립된 프레임 구조를 삽입해 공간 속에 또 다른 공간을 구축하는 연출에 활용한다.",
+  "context": "항저우 운하변의 산업 유산 재생 프로젝트 중 하나로, 제이케이 디자인 오피스의 저우 준카이(Junkai Zhou)가 주도했다. 이전의 산업적 용도를 문화적 장소로 전환하며 과거와 현재가 충돌하지 않고 공존하는 방식을 실험한다.",
+  "findings": [
+   {
+    "text": "이 미술관은 항저우 샤오허 유류 저장소의 2호 창고를 개조하여 960제곱미터 규모의 문화 공간으로 재탄생했다.",
+    "s": 1,
+    "quote": "易美术馆（Yi Museum）由原小河油库2号库改造而来。作为杭州运河沿线工业遗产活化的典型案例"
+   }
+  ],
+  "keywords": [
+   "산업유산재생",
+   "구조적분리",
+   "적응적재사용",
+   "항저우건축"
+  ],
+  "evidence": "embodies a preservation philosophy of structural detachment",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "산업 유산 재생에서 구조적 분리라는 구체적 설계 철학을 명확히 제시하며 공간의 시간적 층위를 다루는 방식이 선명하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
+  "original_title": "Yi Museum: Warehouse Conversion / JK DESIGN OFFICE",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1193,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "JK DESIGN OFFICE",
+    "Xiaohé Oil Depot",
+    "Junkai Zhou",
+    "XTRUC INSTITUTE"
+   ],
+   "questions": [
+    "건축에서 말하는 '구조적 분리(structural detachment)'란 구체적으로 어떤 설계 방식을 의미하는가?",
+    "항저우의 운하 주변 산업 유산 재생 프로젝트들이 도시 환경에 미치는 영향은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "易美术馆：小河油库二号仓库改造 / JK DESIGN OFFICE",
+     "url": "https://www.archdaily.cn/1190754/yi-yi-zhu-guan-cang-ku-gai-zao-jk-design-office?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Office design and health: a systematic review. (2017)",
+     "url": "https://openalex.org/W2894713263"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 1460
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter": {
+  "title_ko": "크리스마스 선물 더미로 빚은 스웨덴의 일시적 겨울 쉼터",
+  "summary_ko": "울프 메예르그렌 아키텍츠(Ulf Mejergren Architects)는 포장된 크리스마스 선물 상자들을 모듈형 건축 블록으로 활용하여 스웨덴의 설원 위에 임시 쉼터를 구축했다. 크기와 형태가 제각각인 선물들을 포장지와 리본으로 균일하게 마감한 뒤, 하부에서 상부로 갈수록 좁아지는 원뿔 형태로 쌓아 올려 내부 공간을 조각했다.",
+  "lens": "개별 선물의 내용을 지우고 포장지라는 균일한 표피로 묶어, 익숙한 일상 사물을 건축적 질량으로 치환하는 방식이 돋보인다.",
+  "why_now": "디지털 피로가 극에 달한 시기에, 물리적 사물을 반복적으로 쌓아 올리는 원초적 건축 행위는 공간의 실재감을 회복하는 대안적 태도를 제시한다.",
+  "mechanism": "구조적 부재의 조립이 아닌 재료의 물리적 축적 방식을 택했다. 하단에 큰 상자를 배치하고 점차 작은 상자를 쌓아 벽체와 지붕이 하나로 이어지는 연속적인 볼륨을 형성한다.",
+  "sensory": "설원과 대비되는 다채로운 포장지의 패턴이 시각적 밀도를 높이며, 밤에는 내부에서 새어 나오는 빛이 상자 사이의 틈을 통해 은은하게 번져나간다.",
+  "transfer": "광고 콘티 구성 시, 기하학적 형태를 가진 오브제를 반복적으로 쌓아 올려 하나의 거대한 조형물을 만드는 미장센 기법으로 활용 가능하다.",
+  "context": "울프 메예르그렌 아키텍츠는 나무껍질, 목재 등 지역적 재료를 활용해 지형에 순응하거나 기후 변화에 반응하는 일시적 건축 실험을 지속해 왔다.",
+  "findings": [],
+  "keywords": [
+   "재료의 축적",
+   "일시적 건축",
+   "모듈형 구조",
+   "스웨덴 건축"
+  ],
+  "evidence": "repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "재료의 전유 방식은 흥미로우나, 일시적 설치물로서의 구조적 실험이나 사회적 맥락에 대한 깊이 있는 분석은 다소 부족하다.",
+  "v": 3,
+  "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+  "original_title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4810,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Ulf Mejergren Architects"
+   ],
+   "questions": [
+    "Ulf Mejergren Architects가 추구하는 건축적 철학인 '재료의 축적'은 무엇을 의미하나요?",
+    "일시적인 설치 미술로서의 건축물이 환경과 상호작용하는 방식은 무엇인가요?"
+   ],
+   "sources": [],
+   "used": [],
+   "chars": 0
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/best-design-for-music-2026": {
+  "title_ko": "무대 위로 걸어 나온 가구와 거대 유적: 2026년 음악과 디자인의 교차점",
+  "summary_ko": "월페이퍼가 조명한 2026년 음악과 디자인의 협업 순간들을 모았다. 피에르 폴랑의 가구 위에서 녹음된 프레 디게인의 믹스테이프부터 윌로 페론이 설계한 셀린 디온의 석재 모놀리스 무대까지, 대중음악은 공간과 물질성을 적극적으로 전유한다.",
+  "lens": "음악의 무형적 서사를 거친 질감의 가구와 거대 건축적 모놀리스로 물화해 무대 위 영속적인 물리적 장치로 번역한다.",
+  "why_now": "디지털 스트리밍 환경이 일상화된 시점에서 공연과 음악 비주얼은 오히려 무거운 물질성과 건축적 구조를 통해 관객에게 강렬한 현장감을 각인시키려 한다.",
+  "mechanism": "알렉산더 베셀리는 붕괴하는 도시의 4막 구조를 스테디움 스케일에 구현하고, 윌로 페론은 거대한 석재 모놀리스를 움직여 연주자를 가리고 드러낸다.",
+  "sensory": "차가운 스토브 조명 속에서 잿더미로 변해가는 무대의 파편과 마찰하는 음향, 그리고 무대 위를 묵직하게 활주하는 석재의 물성이 시각과 촉각을 동시에 압박한다.",
+  "transfer": "콘티 설계 시 거대한 세트를 장식용 배경으로 쓰지 않고, 이동하는 벽이자 연주자를 가리는 물리적 장벽으로 작동하게 배치하여 공간의 긴장감을 극대화한다.",
+  "context": "프레 디게인은 실제 오디오 샘플과 음성 메모를 협업 다이어리 형식으로 결합하는 방식을 지속해 왔다 [S3]. 비전 팩토리는 퐁텐즈 D.C. 투어에서 두꺼운 산업용 플라스틱 막을 무대에 배치해 물리적 거리감과 심리적 압박감을 동기화한 전력이 있다 [S4].",
+  "findings": [
+   {
+    "text": "프레 디게인은 실제 오디오 샘플과 음성 메모를 협업 다이어리 형식으로 활용해 온 영국의 음악가이자 프로듀서이다.",
+    "s": 3,
+    "quote": "He gained wider recognition for his Actual Life series, which utilizes real-world audio samples and voice memos in a 'collaborative diary' format."
+   },
+   {
+    "text": "비전 팩토리는 퐁텐즈 D.C. 아레나 투어에서 정육점 커튼과 유사한 두꺼운 산업용 플라스틱을 무대 전면에 배치해 폐쇄공포를 유도했다.",
+    "s": 4,
+    "quote": "비전 팩토리(Vision Factory)는 밴드 퐁텐즈 D.C.(Fontaines D.C.)의 아레나 투어를 위해 정육점 커튼과 유사한 두꺼운 산업용 플라스틱을 무대 전면에 배치했다."
+   }
+  ],
+  "keywords": [
+   "무대디자인",
+   "공간건축",
+   "물리적물성",
+   "동시대음악"
+  ],
+  "evidence": "From monumental stage design to furniture icons partaking in pop culture, these are some of our favourite moments where music and designed merged in 2026",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "구체적인 공연 세트와 아티스트 협업 사례가 풍부하며 디자인과 음악의 결합 양상을 날카롭게 분석한다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/best-design-for-music-2026",
+  "original_title": "Best of 2026: our favourite moments where design met music",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Paulin Paulin Paulin",
+    "Fred Again..",
+    "Roche Bobois",
+    "Willo Perron",
+    "Fontaines D.C."
+   ],
+   "questions": [
+    "음악과 디자인의 협업이 현대 공연 예술의 시각적 언어를 어떻게 변화시키고 있는가?",
+    "가구 디자인의 아이콘(예: Mah Jong 소파)이 대중문화와 음악적 서사에 어떻게 투영되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Fred Again",
+     "url": "https://www.wikidata.org/wiki/Q64009886"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Jean-Baptiste Paulin Guérin",
+     "url": "https://en.wikipedia.org/wiki/Jean-Baptiste%20Paulin%20Gu%C3%A9rin"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Fred Again",
+     "url": "https://en.wikipedia.org/wiki/Fred%20Again"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "산업용 비닐의 질감으로 빚은 폐쇄적 무대, 퐁텐즈 D.C. 라이브 연출",
+     "url": "https://www.wallpaper.com/art/music/fontaines-d-c-at-the-o2-intimate-and-daring-set-design-caps-stellar-year-for-the-irish-band"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "야영지와 모듈러 골조로 구축한 스톤 아일랜드의 런던 아카이브 팝업",
+     "url": "https://www.wallpaper.com/fashion-beauty/fashion-beauty-events/stone-island-selfridges-corner-shop-willo-perron"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "월페이퍼 디자인 어워드 2027, 경계를 넘나드는 4인의 심사위원단",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/wallpaper-design-awards-2027-meet-the-judges"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "델리의 언더그라운드 사운드가 만드는 도시의 새로운 균열",
+     "url": "https://www.dazeddigital.com/music/article/71518/1/meet-the-collectives-shaping-delhi-s-underground-scene-indian-electronic-music?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-the-collectives-shaping-delhi-s-underground-music-scene"
+    }
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "chars": 3114
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february": {
+  "title_ko": "런던 왕립 오페라 하우스가 증명한 디진 어워즈의 공간적 위상",
+  "summary_ko": "디진 어워즈(Dezeen Awards) 2027이 2월 출품작 접수를 시작한다. 런던 왕립 오페라 하우스(Royal Ballet and Opera)에서 개최된 지난 시상식은 건축과 디자인의 경계를 넘어선 창의적 담론의 장으로 기능했다. 1858년 완공된 유서 깊은 극장의 구조적 층위 위에서 동시대 디자인의 성과를 조명했다.",
+  "lens": "역사적 극장의 고전적 골조와 당대 디자인의 실험적 결과물이 충돌하며 발생하는 시각적 긴장감을 포착해야 한다.",
+  "why_now": "디지털 설계의 효율이 극대화된 시점에, 물리적 유산이 보존된 공간에서 열리는 시상식은 디자인의 실체적 무게를 환기한다.",
+  "mechanism": "1858년 건립된 Grade I 등재 건축물의 4단 박스 구조와 14.8미터 폭의 프로시니엄 무대를 활용해, 현대 디자인 프로젝트의 서사를 연극적 시노그래피로 치환한다.",
+  "sensory": "19세기 석조 건축의 육중한 질감과 현대적 조명 기술이 빚어내는 빛의 대비, 객석 2,256석 규모의 공간이 주는 물리적 압도감을 체감한다.",
+  "transfer": "공간의 역사적 뼈대를 그대로 노출한 채 현대적 오브제를 배치하여, 시간의 레이어를 시각화하는 전시 및 영상 콘티 설계에 활용한다.",
+  "context": "로열 오페라 하우스는 1732년 설립된 공연장으로 1990년대 재건축을 거쳐 현재의 복합 문화 공간이 되었다. 디진 어워즈는 이곳을 시상식 장소로 활용하며 코르크 소재 트로피 등 디자인의 물성을 강조하는 행보를 이어오고 있다.",
+  "findings": [
+   {
+    "text": "로열 오페라 하우스의 현재 건물은 1858년에 완공되었으며, 1990년대에 대대적인 재건축을 거쳤다.",
+    "s": 3,
+    "quote": "The current building is the third theatre on the site, following disastrous fires in 1808 and 1856 to previous buildings. The façade, foyer, and auditorium date from 1858, but almost every other element of the present co"
+   },
+   {
+    "text": "로열 오페라 하우스의 메인 오디토리움은 4개의 박스 단과 발코니, 원형 극장 갤러리로 구성되어 있다.",
+    "s": 3,
+    "quote": "The main auditorium seats 2,256 people, making it the third largest in London, and consists of four tiers of boxes and balconies and the amphitheatre gallery."
+   }
+  ],
+  "keywords": [
+   "디진어워즈",
+   "로열오페라하우스",
+   "공간유산",
+   "시노그래피"
+  ],
+  "evidence": "Dezeen Awards 2027 set to open for entries in February",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "행사 공지에 해당하나 로열 오페라 하우스의 건축적 맥락을 연결하여 공간적 해석의 단초를 제공했다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/",
+  "original_title": "Dezeen Awards 2027 set to open for entries in February",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Royal Opera House",
+    "Dezeen Awards"
+   ],
+   "questions": [
+    "Dezeen Awards의 심사 기준과 주요 부문은 무엇인가요?",
+    "런던 왕립 오페라 하우스에서 열린 이전 시상식의 주요 수상작은 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Royal Ballet and Opera",
+     "url": "https://www.roh.org.uk/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Royal Opera House",
+     "url": "https://www.wikidata.org/wiki/Q55018"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Royal Opera House",
+     "url": "https://en.wikipedia.org/wiki/Royal%20Opera%20House"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Dezeen",
+     "url": "https://en.wikipedia.org/wiki/Dezeen"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "2026 디진 어워즈: 자연을 지지대로 삼은 다이치 사일런트 리버 트리 사우나",
+     "url": "https://www.dezeen.com/2026/11/16/dezeen-awards-2026-architecture-project-of-the-year-revealed/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "노먼 포스터, AI의 정형화된 압력에 대항하는 창의적 가치",
+     "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지형과 유산을 엮어내는 YSG 스튜디오의 네 가지 공간 연출",
+     "url": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "디진 어워즈 트로피, 코르크의 물성으로 재해석한 D자형 서사",
+     "url": "https://www.dezeen.com/2026/11/09/dezeen-awards-2026-trophy-cork-amorim-corticeira/"
+    }
+   ],
+   "used": [
+    3,
+    5,
+    8
+   ],
+   "chars": 5660
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/residential/top-10-houses-of-2026": {
+  "title_ko": "2026년의 주거, 지형과 기억을 잇는 열 가지 건축적 응답",
+  "summary_ko": "월페이퍼의 건축 디렉터 엘리 스타타키가 2026년 주목해야 할 주택 10곳을 선정했다. 교토의 역사적 문맥을 재해석한 나루타키 주택부터 나이지리아 해안의 OA 하우스까지, 각 프로젝트는 지역의 기후와 지형적 제약을 창의적인 공간 언어로 풀어내며 현대 주거의 가능성을 제시한다.",
+  "lens": "제약이 곧 설계의 논리가 되는 현장들이다. 지형과 규제를 피하지 않고 재료와 매스로 번역해낸 건축적 결단에 주목해야 한다.",
+  "why_now": "도시 밀도와 환경적 제약이 극대화된 시대에, 건축은 주변 환경을 박제하는 대신 그 속으로 깊숙이 침투하거나 지형과 호흡하는 방식으로 진화하고 있다.",
+  "mechanism": "지형을 파고들어 매립되는 하부 구조와 하늘을 향해 열린 상부 층위를 분리하여 공간의 무게감을 조절한다. 엄격한 가이드라인 안에서 재료의 물성을 변주해 파사드의 규격화된 틀을 해체한다.",
+  "sensory": "크라우스 브론테 벽돌과 오크의 거친 질감이 콘크리트의 차가운 매스감과 대비된다. 빛은 투명한 창과 테라스를 통해 내부로 유입되며, 외부의 녹지와 실내 거실의 경계를 무너뜨린다.",
+  "transfer": "콘티 작업 시, 공간의 '닫힌 매스'와 '열린 뷰'를 한 샷에 담기 위해 지형의 단차를 활용한 로우 앵글을 사용하라. 재료의 질감을 강조하려면 자연광이 비스듬히 닿는 시간대를 택해 벽돌의 입체감을 극대화한다.",
+  "context": "사오타(SAOTA)는 열대 기후의 수평적 밀도를 활용해 자연과 주거의 공존을 꾀하며, 제니퍼 보너는 산업적 뼈대를 보존하면서 가변적 장치로 공간을 재정의하는 전략을 구사한다. 스튜디오 상가스(Studio Sangath)는 지형에 건물을 밀착시켜 전통적인 건축 방식을 현대적으로 재해석하는 작업을 이어오고 있다.",
+  "findings": [
+   {
+    "text": "제니퍼 보너는 하버드 디자인 대학원 건축학 석사 프로그램의 공동 디렉터로 재직 중이다.",
+    "s": 2,
+    "quote": "She is an associate professor and Co-Director of the Master in Architecture II Program at Harvard University Graduate School of Design."
+   },
+   {
+    "text": "스튜디오 상가스는 인도 아메다바드에 기반을 두고 지형 순응형 건축을 설계한다.",
+    "s": 5,
+    "quote": "인도 아메다바드의 스튜디오 상가스가 설계한 테라 파빌리온은 자연 지형에 순응하는 두 가지 층위로 구성된다."
+   },
+   {
+    "text": "사오타는 코트디부아르 아비장에서 콘크리트 구조와 테라스를 활용해 저층 밀도 주거 단지를 구현했다.",
+    "s": 3,
+    "quote": "사오타(SAOTA)는 콘크리트 구조와 그늘진 테라스를 활용해 저층 위주의 밀도 높은 정원형 환경을 조성했다."
+   }
+  ],
+  "keywords": [
+   "지형순응",
+   "물성",
+   "도시주거",
+   "건축적결단"
+  ],
+  "evidence": "Residential design flourished in 2026; Wallpaper's resident architecture and environment expert, Ellie Stathaki, brings together the top 10 houses of the year",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "선정된 10개 주택의 맥락과 건축가의 설계 전략이 리서치 자료와 결합되어 구체적으로 제시됨.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/residential/top-10-houses-of-2026",
+  "original_title": "The top 10 houses of 2026, as picked by architecture director Ellie Stathaki",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 7170,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "kooo architects",
+    "Studio Sangath",
+    "SAOTA",
+    "Jennifer Bonner",
+    "MALL"
+   ],
+   "questions": [
+    "2026년 선정된 주택들이 현대 건축의 지속가능성과 지역적 맥락을 어떻게 반영하고 있는가?",
+    "각 건축가가 제약이 많은 환경(역사적 도시, 엄격한 가이드라인 등)에서 어떻게 독창적인 디자인을 구현했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Saota railway station",
+     "url": "https://en.wikipedia.org/wiki/Saota%20railway%20station"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Jennifer Bonner",
+     "url": "https://en.wikipedia.org/wiki/Jennifer%20Bonner"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에브리에 석호를 향한 저층의 응답, 아비장 라구나 베이 레지던스",
+     "url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "애틀랜타 100년 창고를 깨우는 빛의 루프, 예술 공장으로의 전환",
+     "url": "https://www.wallpaper.com/architecture/public-buildings/loop-art-centre-atlanta-georgia-jennifer-bonner-mall"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지형을 파고들고 하늘을 여는 두 개의 층위, 테라 파빌리온",
+     "url": "https://www.archdaily.com/1185995/terra-pavillion-studio-sangath"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에브리에 석호의 수평선을 담은 빌라 N&N, 아비장의 새로운 건축 언어",
+     "url": "https://www.archdaily.com/1188547/villa-n-and-n-saota"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "chars": 1729
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/beauty/article/71475/1/20-important-celebrity-beauty-looks-2026-ranked-doechii-zendaya-alysa-liu": {
+  "title_ko": "2026년 뷰티 씬의 급진적 반전: 클린 뷰티를 밀어낸 맥시멀리즘의 물성",
+  "summary_ko": "AI 생성 이미지의 범람 속에서 2026년 뷰티 트렌드는 획일적인 자연스러움을 거부하고 과감한 색채와 비정형적 장식을 택했다. 젠데이아, 도자 캣 등 주요 아티스트들은 신체를 캔버스 삼아 핑크색 바디 페인팅, 보석 장식, 이마의 골드 포인트 등 물리적 실재감을 극대화하는 맥시멀리즘을 구축했다.",
+  "lens": "디지털 피로를 돌파하기 위해 신체 표면을 텍스처와 원색으로 덮어, 보정 불가능한 물리적 실재감을 전시하는 전략이다.",
+  "why_now": "AI가 생성한 매끄러운 이미지에 대한 반작용으로, 피부 위의 붓 자국과 보석의 무게감이 느껴지는 '불완전한 진정성'이 새로운 권력이 되었다.",
+  "mechanism": "그라데이션 블러셔로 얼굴의 입체감을 왜곡하거나, 얼굴에 보석과 피어싱을 배치해 시선을 고정하는 시각적 장치를 활용한다.",
+  "sensory": "피부에 얹힌 핑크색 안료의 텁텁한 질감, 얼굴에 부착된 보석의 차가운 빛, 정교하게 깎아낸 픽시 컷의 날카로운 선이 대비된다.",
+  "transfer": "광고 콘티 구성 시, 인물의 피부를 보정으로 뭉개지 말고 안료의 두께감이 드러나는 클로즈업 샷을 배치해 질감을 강조하라.",
+  "context": "젠데이아는 '듄' 시리즈와 '더 오디세이' 등 대작을 통해 실험적인 뷰티 룩을 선보이며 패션 아이콘으로 입지를 굳혔다. 자라 라르손은 메이크업 아티스트 소피아 시노와 협업해 무대 서사를 시각화하며, 도자 캣은 이반 누네즈와의 파트너십으로 초현실적 메이크업을 투어에 도입했다.",
+  "findings": [
+   {
+    "text": "젠데이아는 2026년까지 듄 3부작과 영화 '더 오디세이' 등의 대작에 주연으로 출연하며 경력을 쌓았다.",
+    "s": 4,
+    "quote": "She has since starred in the big-budget films The Greatest Showman (2017), Denis Villeneuve's Dune trilogy (2021–2026), and The Odyssey (2026)"
+   },
+   {
+    "text": "자라 라르손은 2025년 앨범 '미드나잇 선'을 발매하며 평단의 찬사를 받았고 빌보드 핫 100 차트에서 높은 성적을 거두었다.",
+    "s": 5,
+    "quote": "In 2025, she released her fifth studio album, Midnight Sun, to widespread critical acclaim. Its title track became Larsson's highest charting solo entry on the US Billboard Hot 100"
+   }
+  ],
+  "keywords": [
+   "맥시멀리즘",
+   "바디페인팅",
+   "텍스처",
+   "시각적 서사",
+   "디지털 저항"
+  ],
+  "evidence": "In the wake of the AI boom, as artists fight to preserve their authenticity and creative freedom, the tide has (unsurprisingly) turned away from homogeneous beauty standards.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "2026년 뷰티 트렌드의 변화를 AI 시대의 반작용이라는 맥락에서 분석하고 구체적인 스타일링 기법을 연결했기 때문이다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/beauty/article/71475/1/20-important-celebrity-beauty-looks-2026-ranked-doechii-zendaya-alysa-liu?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-20-most-important-celebrity-beauty-looks-of-2026-ranked",
+  "original_title": "The 20 most important celebrity beauty looks of 2026, ranked",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Zendaya",
+    "Zara Larsson",
+    "North West",
+    "Ethel Cain",
+    "Phoebe Bridgers"
+   ],
+   "questions": [
+    "2026년 뷰티 트렌드에서 '맥시멀리즘'이 강조되는 이유는 무엇이며, 이전의 '클린 뷰티'와 어떤 차이점이 있는가?",
+    "기사에서 언급된 메이크업 아티스트들의 기술(그라데이션 블러셔, 포인트 메이크업 등)이 현대 대중문화 스타들의 이미지 구축에 어떤 영향을 미치고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Zendaya",
+     "url": "https://www.zendaya.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Zendaya",
+     "url": "https://www.wikidata.org/wiki/Q189489"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Zara Larsson",
+     "url": "https://www.wikidata.org/wiki/Q4177928"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Zendaya",
+     "url": "https://en.wikipedia.org/wiki/Zendaya"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Zara Larsson",
+     "url": "https://en.wikipedia.org/wiki/Zara%20Larsson"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "애팔래치아의 습판 사진, 트랜스젠더 신체의 현존을 증명하다",
+     "url": "https://www.wallpaper.com/art/photography/who-is-dollie-kyarn"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "크리스찬 코완이 구축한 사적인 퀴어 캐비닛: 일상과 무대를 잇는 수집의 미학",
+     "url": "https://www.architecturaldigest.com/story/christian-cowan-home-decor-wish-list"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "픽시(PIXY): AI 의혹을 레이지베이팅으로 치환한 런던의 신예",
+     "url": "https://www.dazeddigital.com/music/article/71546/1/ragebait-ai-and-north-west-how-pixy-became-the-uks-biggest-rapper-legacy?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=ragebait-ai-and-north-west-how-pixy-became-the-uk-s-biggest-rapper"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "도자 캣의 얼굴을 캔버스로, 이반 누네즈가 구축한 메이크업의 서사",
+     "url": "https://www.dazeddigital.com/beauty/article/71490/1/ivan-nez-make-up-artist-mua-doja-cat-tour-zara-larsson-kali-uchis?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=ivan-nunez-is-the-mua-behind-doja-cat-s-many-tour-faces"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "chars": 6466
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/art/these-are-the-ten-most-read-art-and-culture-stories-in-2026": {
+  "title_ko": "2026년 예술과 문화를 관통한 10가지 서사, 시대의 기록과 공간의 심리",
+  "summary_ko": "월페이퍼(Wallpaper*)가 선정한 2026년 가장 주목받은 예술·문화 기사는 고든 파크스의 사진, 마크 로스코가 영감받은 건축, 프린스의 예술적 궤적 등을 다룬다. 인종 차별의 기록부터 르네상스 건축의 심리적 영향, 팝스타의 창작 공간까지 동시대 예술이 사회적·물리적 맥락과 맺는 관계를 조명한다.",
+  "lens": "예술적 실천이 고립된 미학에 머물지 않고, 어떻게 물리적 공간과 시대적 고통을 거울처럼 비추며 관람객의 심리를 지배하는지 관찰한다.",
+  "why_now": "디지털 피로도가 높은 시기, 역사적 유산과 물리적 실체를 대하는 예술가들의 태도가 공간 설계와 영상 연출의 근본적인 밀도를 결정짓는다.",
+  "mechanism": "미켈란젤로의 라우렌치아나 도서관이 가진 폐쇄적이고 압도적인 계단 구조를 추상 회화의 심리적 장치로 치환하여, 관람객이 물리적 벽에 부딪히는 듯한 감각적 막다른 길을 설계한다.",
+  "sensory": "회색 석재의 차갑고 무거운 물성과 1937년 고든 파크스가 포착한 흑인 미국인의 거친 삶의 질감, 그리고 프린스의 페이즐리 파크가 품은 화려한 보랏빛 잔상이 겹쳐진다.",
+  "transfer": "공간 콘티 작업 시, 특정 건축물의 '폐쇄적 동선'을 인물의 심리적 억압을 표현하는 장치로 활용하라. 좁고 높은 계단이나 막힌 벽면을 활용해 인물의 시야를 강제로 제한하는 샷을 구성할 것.",
+  "context": "고든 파크스는 1940년대부터 라이프(Life) 매거진의 사진 에세이를 통해 미국 내 인종 차별과 빈곤을 기록했다. 마크 로스코는 1940년대 후반부터 추상 표현주의의 정점인 색면 회화를 정립하며, 공간의 스케일이 관람객의 신체적 경험을 압도하는 전시 설계에 집중했다.",
+  "findings": [
+   {
+    "text": "고든 파크스는 1912년 출생한 사진가이자 작곡가, 영화감독으로 1940년대부터 1970년대까지 미국 사회의 인종 차별과 빈곤 문제를 다룬 다큐멘터리 사진으로 명성을 얻었다.",
+    "s": 3,
+    "quote": "Gordon Roger Alexander Buchanan Parks (November 30, 1912 – March 7, 2006) was an American photographer, composer, author, poet, and filmmaker, who became prominent in U.S. documentary photojournalism in the 1940s through"
+   },
+   {
+    "text": "마크 로스코는 1949년부터 1970년까지 불규칙한 색면이 겹쳐진 형태의 추상 회화를 제작하며 미국 추상 표현주의 운동을 이끌었다.",
+    "s": 4,
+    "quote": "He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from 1949 to 1970."
+   }
+  ],
+  "keywords": [
+   "고든 파크스",
+   "마크 로스코",
+   "공간 심리학",
+   "기록과 매체"
+  ],
+  "evidence": "The vestibule of the Laurentian Library, designed by Michelangelo, is a compact yet monumental chamber dominated by a dramatic staircase in cool grey stone.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "예술가의 창작 기법과 건축적 공간의 상관관계를 구체적인 선례로 분석하여 실무적 적용점이 명확하다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/art/these-are-the-ten-most-read-art-and-culture-stories-in-2026",
+  "original_title": "These are the ten most read art and culture stories in 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 7414,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Gordon Parks",
+    "Mark Rothko",
+    "Prince",
+    "Björk",
+    "Laurentian Library"
+   ],
+   "questions": [
+    "고든 파크스의 사진이 20세기 미국 사회의 인종 차별 문제를 어떻게 시각적으로 기록하고 저항했는가?",
+    "마크 로스코가 미켈란젤로의 라우렌치아나 도서관 건축에서 받은 심리적 영감이 그의 추상 회화에 어떤 방식으로 투영되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Gordon Parks",
+     "url": "https://www.wikidata.org/wiki/Q365682"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Mark Rothko",
+     "url": "https://www.wikidata.org/wiki/Q160149"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Gordon Parks",
+     "url": "https://en.wikipedia.org/wiki/Gordon%20Parks"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Mark Rothko",
+     "url": "https://en.wikipedia.org/wiki/Mark%20Rothko"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시선을 압도하는 물리적 거리, 주변 시야를 파고드는 예술의 장치들",
+     "url": "https://www.designboom.com/art/peripheral-vision-artwork-exceeds-eye/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "파크 애비뉴 듀플렉스, 장인의 손길로 빚어낸 촉각적 서사",
+     "url": "https://www.architecturaldigest.com/story/julie-hillman-ferguson-shamamian-exquisitely-detailed-duplex"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "해로우온더힐: 2등급 보존 건축의 구조적 해체와 재구성",
+     "url": "https://leibal.com/interiors/harrow-on-the-hill/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "다이애나비의 '복수 드레스', 칠레 패션 박물관이 720만 달러에 낙찰",
+     "url": "https://www.artforum.com/news/chilean-museum-splashes-out-for-princess-dis-revenge-dress-1234765620/"
+    }
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "chars": 4065
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/life-culture/article/71542/1/queer-youth-lesbianville-usa-northampton-massachusetts-lesbian-bar-viral": {
+  "title_ko": "레즈비언빌의 다음 장: 매사추세츠 서부 퀴어 커뮤니티의 일상적 저항",
+  "summary_ko": "1992년 ‘레즈비언빌(Lesbianville, U.S.A.)’로 명명된 이후 퀴어 문화의 거점이 된 매사추세츠주 노샘프턴에서 Z세대 퀴어·트랜스 청년들이 새로운 커뮤니티의 서사를 쓰고 있다. 이들은 대학과 지역 사회를 기반으로 예술, 드래그, 문학 공동체를 형성하며 보수화되는 미국 정치 지형 속에서 안전하고 지속 가능한 연대의 방식을 실험한다.",
+  "lens": "정치적 구호가 아닌, 지역 내 도서관·서점·스포츠 팀과 같은 일상적 거점이 어떻게 퀴어의 생존을 위한 물리적 인프라로 작동하는지 관찰한다.",
+  "why_now": "디지털 담론의 휘발성을 넘어, 물리적 공간의 접근성과 커뮤니티의 실질적 지원 체계가 소수자 보호의 최후 보루로 재평가받는 시점이다.",
+  "mechanism": "스미스 칼리지(Smith College)와 마운트 홀리오크 칼리지(Mount Holyoke College)를 중심으로 형성된 5개 대학 컨소시엄이 지식과 예술 자원을 공유하며 지역 전체를 거대한 캠퍼스처럼 운용한다.",
+  "sensory": "도서관의 정적인 활자 문화와 드래그 쇼의 강렬한 퍼포먼스, 그리고 계절마다 변하는 뉴잉글랜드의 자연 환경이 퀴어 청년들에게 정서적 안식처를 제공한다.",
+  "transfer": "공간 연출 시 특정 집단을 위한 전용 공간을 물리적으로 분리하기보다, 도서관이나 서점처럼 일상적인 장소에 퀴어 서사와 아카이브를 자연스럽게 편입시키는 동선과 배치를 고려한다.",
+  "context": "노샘프턴은 1992년 지역 신문인 데일리 햄프셔 가제트(Daily Hampshire Gazette)를 통해 ‘레즈비언빌’이라는 별칭을 얻으며 퀴어 거주지로 정착했다. 스미스 칼리지와 마운트 홀리오크 칼리지는 5개 대학 컨소시엄(Five College Consortium)의 일원으로서 지역 내 퀴어 문화의 지적·예술적 기반을 제공해왔다.",
+  "findings": [
+   {
+    "text": "스미스 칼리지는 1871년 설립된 사립 여성 리버럴 아츠 칼리지로, 2015년부터 트랜스젠더 여성의 입학을 허용하고 있다.",
+    "s": 7,
+    "quote": "Undergraduate admissions are exclusively restricted to women, including transgender women since 2015."
+   },
+   {
+    "text": "마운트 홀리오크 칼리지는 1837년 설립되었으며, 2014년 세븐 시스터즈 대학 중 최초로 트랜스젠더 학생을 포함하는 입학 정책을 도입했다.",
+    "s": 8,
+    "quote": "In 2014, it became the first member of the Seven Sisters (not counting the coeducational Vassar College) to introduce an admissions policy that was inclusive of transgender students."
+   },
+   {
+    "text": "11회 노샘프턴 프린트 & 북 페어는 33 하울리(33 Hawley)에서 개최되며 지역 내 30개 이상의 예술가와 출판사가 참여한다.",
+    "s": 1,
+    "quote": "The 11th annual Northampton Print & Book Fair will take place on Saturday, October 10th from 11am – 5pm at 33 Hawley in downtown Northampton"
+   }
+  ],
+  "keywords": [
+   "노샘프턴",
+   "퀴어 커뮤니티",
+   "공간 인프라",
+   "리버럴 아츠",
+   "연대 서사"
+  ],
+  "evidence": "Northampton, Massachusetts, holds a special place in queer history.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "특정 지역의 퀴어 역사를 일상적 인프라와 교육 기관의 맥락 안에서 구체적으로 분석하여 공간 설계의 실마리를 제시한다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/life-culture/article/71542/1/queer-youth-lesbianville-usa-northampton-massachusetts-lesbian-bar-viral?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-queer-youth-keeping-the-spirit-of-lesbianville-usa-alive",
+  "original_title": "The queer youth keeping the spirit of ‘Lesbianville, USA’ alive",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 8569,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:00",
+  "research": {
+   "entities": [
+    "Smith College",
+    "Mount Holyoke College",
+    "Daily Hampshire Gazette",
+    "The Boston Globe",
+    "Odyssey Bookshop"
+   ],
+   "questions": [
+    "노샘프턴이 1990년대부터 'Lesbianville, U.S.A.'로 불리게 된 역사적 배경과 그 의미는 무엇인가?",
+    "최근 서부 매사추세츠 지역의 퀴어 커뮤니티가 직면한 내부적 갈등과 외부적 시선은 어떤 변화를 겪고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Northampton Print & Book Fair",
+     "url": "https://www.northamptonprintandbookfair.net/?utm_source=chatgpt.com"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "A Western Mass. lesbian bar required KN-95 masks. When it changed the rules, all hell brok",
+     "url": "https://www.bostonglobe.com/2026/09/22/magazine/greenfield-last-ditch-bar-backlash/?utm_source=chatgpt.com"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Smith College",
+     "url": "https://www.smith.edu/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Smith College",
+     "url": "https://www.wikidata.org/wiki/Q49204"
+    },
+    {
+     "n": 5,
+     "type": "공식·1차",
+     "title": "Mount Holyoke College | Liberal Arts College in Massachusetts",
+     "url": "http://www.mtholyoke.edu"
+    },
+    {
+     "n": 6,
+     "type": "Wikidata",
+     "title": "Mount Holyoke College",
+     "url": "https://www.wikidata.org/wiki/Q1140542"
+    },
+    {
+     "n": 7,
+     "type": "위키백과",
+     "title": "Smith College",
+     "url": "https://en.wikipedia.org/wiki/Smith%20College"
+    },
+    {
+     "n": 8,
+     "type": "위키백과",
+     "title": "Mount Holyoke College",
+     "url": "https://en.wikipedia.org/wiki/Mount%20Holyoke%20College"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "델마 골든의 퇴임, 할렘 스튜디오 미술관이 21년간 쓴 제도적 서사의 일단락",
+     "url": "https://www.artforum.com/news/thelma-golden-studio-museum-in-harlems-leader-to-step-down-1234764393/"
+    }
+   ],
+   "used": [
+    1,
+    7,
+    8
+   ],
+   "chars": 11597
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/hanna-fastrich-emerging-designer-profile": {
+  "title_ko": "한나 파스트리히, 건축적 논리로 빚어낸 세라믹과 금속의 접점",
+  "summary_ko": "런던에서 활동하는 조각가 한나 파스트리히(Hanna Fastrich)는 건축학적 배경을 바탕으로 점토와 금속을 결합한 조형물을 제작한다. 그는 도예의 수작업 과정에 용접 기술을 더해 조명, 테이블 등 기능적 형태를 구축하며, 재료의 물성과 신체적 한계를 작업의 동력으로 삼는다.",
+  "lens": "건축적 도면의 정교함과 점토의 비정형성을 충돌시켜, 공간의 밀도를 높이는 사물로서의 조각을 제시한다.",
+  "why_now": "디지털 설계의 완벽함이 지배하는 시대에, 제작자의 신체적 노동과 재료의 물리적 저항이 빚어내는 불완전한 조형미가 새로운 실재감을 부여하기 때문이다.",
+  "mechanism": "가마의 크기와 작업자의 근력이라는 물리적 한계를 설계의 변수로 설정하고, 점토의 건조 시간 동안 금속을 용접하는 교차 공정을 통해 작업의 리듬을 제어한다.",
+  "sensory": "어두운 유약의 깊이감과 금속의 차가운 질감, 그리고 점토를 투과하는 빛의 산란이 빚어내는 시각적 대비가 공간에 묵직한 무게감을 더한다.",
+  "transfer": "공간 연출 시, 정형화된 가구 대신 세라믹과 금속이 결합된 오브제를 배치하여 빛이 재료를 통과할 때 발생하는 투명도의 차이를 활용한 조명 콘티를 구성하라.",
+  "context": "런던 건축협회(AA) 출신인 파스트리히는 건축적 훈련을 통해 사물의 공간적 영향력을 탐구한다. 이는 점토의 물성을 건축적 반복 논리로 해체하는 베로니카 야노베츠의 작업과도 궤를 같이하며, 재료의 근원적 속성을 현대적 조형 언어로 재해석하는 흐름 속에 있다.",
+  "findings": [
+   {
+    "text": "런던의 건축협회는 영국에서 가장 오래된 사립 건축 학교이다.",
+    "s": 2,
+    "quote": "The Architectural Association School of Architecture in London, commonly referred to as the AA, is the oldest private school of architecture in the UK."
+   }
+  ],
+  "keywords": [
+   "세라믹",
+   "금속용접",
+   "건축적조형",
+   "물성탐구"
+  ],
+  "evidence": "I am interested in the spatial impact of objects, how they can encourage gathering and interaction",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "건축적 배경과 세라믹 공정의 결합 논리가 명확하며, 재료의 물성을 다루는 태도가 작가의 작업론과 긴밀하게 연결되어 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/hanna-fastrich-emerging-designer-profile",
+  "original_title": "Hannah Fastrich's sculptures combine ancestral ceramic techniques with modern forms",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3718,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:01",
+  "research": {
+   "entities": [
+    "Hanna Fastrich",
+    "Architectural Association"
+   ],
+   "questions": [
+    "건축학적 배경이 한나 패스트리치의 세라믹 조형 방식에 구체적으로 어떤 영향을 미쳤는가?",
+    "세라믹과 금속 용접이라는 서로 다른 물성을 결합하는 과정에서 작가가 겪는 기술적 도전은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "architectural association",
+     "url": "https://www.wikidata.org/wiki/Q28968612"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Architectural Association School of Architecture",
+     "url": "https://en.wikipedia.org/wiki/Architectural%20Association%20School%20of%20Architecture"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "리처드 아이나의 아프로리바이벌리즘: 아프리카 전통의 현대적 재활성화",
+     "url": "https://www.wallpaper.com/design-interiorsrichard-aina-designer-profile"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "베로니카 야노베츠: 점토의 물리적 한계를 시험하는 아카이브",
+     "url": "https://www.ignant.com/2026/04/29/a-vocabulary-of-form-at-home-with-sculptor-veronika-janovec/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지형과 공생하는 건축, 비트라 디자인 뮤지엄의 제프리 바와 회고전",
+     "url": "https://www.wallpaper.com/architecture/architecture-events/geoffrey-bawa-exhibition-vitra-design-museum"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "자하 하디드의 런던 스튜디오, 아카이브와 공공성을 잇는 예술 허브로 재탄생",
+     "url": "https://www.dezeen.com/2026/10/08/zaha-hadid-foundation-cultural-hub-london/"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 1746
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/residential/terra-anima-australia": {
+  "title_ko": "지형의 영혼을 건축하다: 호주 테라 아니마의 다감각적 구축",
+  "summary_ko": "건축가 이안 서컴이 설계한 호주 뉴사우스웨일스 주 소재의 주택 테라 아니마는 램드 어스와 콘크리트, 목재를 활용해 기계적 냉난방 없이 거주자의 감각을 일깨운다. 두 개의 파빌리온으로 구성된 이 주택은 자연 지형을 보존하며, 주변 경관을 투영하는 조형적 기둥과 환기용 루버 창을 통해 외부와 끊임없이 호흡한다.",
+  "lens": "시각적 완결성보다 촉각과 온도에 집중하여, 건축 자재가 어떻게 거주자의 일상을 생태적 감각으로 치환하는지 증명한다.",
+  "why_now": "디지털 피로도가 높은 시대에 건축의 물리적 물성과 기후 순응적 설계가 인간의 감각을 어떻게 회복시키는지 보여주는 실천적 사례다.",
+  "mechanism": "램드 어스 벽체와 버니시드 콘크리트 바닥이 열을 저장하는 배터리 역할을 수행하며, 북동풍을 고려한 루버 창과 대형 창호가 기계 장치 없이도 공기 순환과 채광을 최적화한다.",
+  "sensory": "산화된 흙의 거친 질감, 4.5m 높이의 목재 천장이 만드는 공간의 깊이감, 그리고 계절의 변화를 피부로 느끼게 하는 실내외의 경계 없는 동선이 핵심이다.",
+  "transfer": "콘티 연출 시, 인공 조명 대신 벽면을 타고 흐르는 자연광의 각도와 재료가 빛을 흡수하는 질감 차이를 활용해 공간의 시간성을 강조할 수 있다.",
+  "context": "주하니 팔라스마의 다감각적 건축 철학을 계승하여 시각 중심의 설계에서 벗어나 촉각적 경험을 우선시했다. 이는 핀란드 건축의 실용적 순환 미학과 궤를 같이하며, 인위적인 마감재를 배제한 채 자연 재료의 물성을 극대화하는 방식을 취한다.",
+  "findings": [
+   {
+    "text": "주하니 팔라스마는 핀란드의 건축가로 건축 이론과 예술에 관한 수많은 저술과 전시를 통해 건축적 다감각 경험을 강조해왔다.",
+    "s": 2,
+    "quote": "Pallasmaa has also lectured widely in Europe, North and South America, Africa and Asia. His exhibitions of Finnish architecture, planning and visual arts have been displayed in more than thirty countries and he has writt"
+   }
+  ],
+  "keywords": [
+   "램드어스",
+   "다감각건축",
+   "기후순응",
+   "물성"
+  ],
+  "evidence": "Rammed earth walls, concrete columns and wooden louvres help Terra Anima, a multisensory house in New South Wales, keep its cool",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "건축가의 철학적 배경과 구체적인 재료 운용 방식이 기후 대응 메커니즘과 명확히 연결되어 실무적 적용 가능성이 높다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
+  "original_title": "Terra Anima brings soul and an eco approach to a New South Wales home",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 5172,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-23 18:01",
+  "research": {
+   "entities": [
+    "Ian Sercombe",
+    "Juhani Pallasmaa",
+    "Terra Anima",
+    "Simon Hayward",
+    "Kate McLean"
+   ],
+   "questions": [
+    "주하니 팔라스마의 건축 철학인 '다감각적 경험'이 테라 아니마(Terra Anima)의 설계에 구체적으로 어떻게 반영되었는가?",
+    "램드 어스(rammed earth)와 콘크리트 자재가 기계적 냉난방 장치 없이 어떻게 주택의 열효율을 조절하는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Juhani Pallasmaa",
+     "url": "https://www.wikidata.org/wiki/Q1711547"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Juhani Pallasmaa",
+     "url": "https://en.wikipedia.org/wiki/Juhani%20Pallasmaa"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "헬싱키 디자인 위크: 도시의 일상을 조각하는 순환의 미학",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/helsinki-design-week-2026-best-finnish-design"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 1876
+  },
+  "depth_raw": 5,
+  "depth_v": 2
  }
 }
