@@ -5632,45 +5632,49 @@
  },
  "2026-12-23": {
   "date": "2026-12-23",
-  "headline": "디지털을 박제한 유리 틀과 7미터 식탁에 놓인 도교의 풍경",
-  "editorial": "중원 후는 풍경을 정적인 배경이 아닌 관람객의 지각을 유도하는 능동적인 장치로 설계한다. 이는 카슨 틸이 디지털 콜라주를 유리와 금속 프레임으로 박제하여 빛의 왜곡을 조형 언어로 치환하는 방식과 맞닿아 있다. 뉴키드 오피스 역시 긴 테이블 하나로 공간의 위계를 단번에 장악하며, 고정된 벽을 넘어 공간의 용도를 시시각각 바꾸는 피벗 도어의 건축적 시도들과 궤를 같이한다. 오늘 우리는 고정된 관념을 밀어내고 공간의 힘을 재배치하는 물리적 장치들에 주목한다.",
+  "headline": "침전물이 덮인 성당의 벽화와 부유하는 삼각주의 플랫폼",
+  "editorial": "지에 위치한 부에노스아이레스 삼각주의 플랫폼은 지면을 고정하지 않고 물의 흐름에 따라 이동하며 지형과 조응한다. 시스티나 성당의 프레스코화는 관람객의 호흡이 만든 백색 침전물로 인해 보존의 한계점에 다다랐다. 이처럼 건축과 예술은 고정된 상태로 머물지 않고 외부의 환경적 요인에 반응하며 끊임없이 변화하는 상태를 증명한다. 중원 후의 회화는 이러한 지각의 방식을 능동적인 장치로 설계하여 관찰자와 대상 사이의 관계를 새롭게 정립한다.",
   "threads": [
    {
-    "name": "공간을 조율하는 구조적 장치",
-    "note": "물리적 형태와 가구 배치를 통해 공간 내 동선과 지각의 방식을 능동적으로 통제하는 사례들이다.",
+    "name": "환경과 조응하는 구조",
+    "note": "지형이나 기후 같은 외부 요인을 건축의 가변적인 설계 원리로 받아들이는 시도들이다.",
+    "items": [
+     {
+      "title": "부에노스아이레스 삼각주, 수위 변화를 기록하는 띄운 플랫폼",
+      "url": "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura"
+     },
+     {
+      "title": "시스티나 성당 벽면에 번지는 백색 침전물, 미켈란젤로 프레스코화의 위기",
+      "url": "https://www.artforum.com/news/grime-sistine-chapel-walls-threatens-michelangelo-frescoes-1234766495/"
+     },
+     {
+      "title": "포르투갈 몬딤 드 바스투에 세워진 자연과의 대화, 카사 다 로카",
+      "url": "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos"
+     }
+    ]
+   },
+   {
+    "name": "지각을 깨우는 장치",
+    "note": "고정된 풍경이나 벽을 능동적인 조형으로 전환해 관찰자의 인식을 변화시키는 작업이다.",
     "items": [
      {
       "title": "중원 후: 풍경을 지각의 능동적 장치로 전환하는 회화적 시도",
       "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/"
      },
      {
-      "title": "뉴키드 오피스: 7.3미터 테이블로 긋는 공간의 위계",
-      "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid"
+      "title": "디지털 레이어를 박제하는 스테인드글라스, 카슨 틸의 조각",
+      "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/"
      },
      {
       "title": "회전하는 경계: 피벗 도어 스케치 콘테스트가 제안하는 가변적 공간의 미래",
       "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia"
      }
     ]
-   },
-   {
-    "name": "투명함과 단단함으로 빚은 박제",
-    "note": "디지털 이미지나 역사적 유산을 유리와 금속이라는 물리적 틀에 가두어 새로운 형태의 실체로 전환한다.",
-    "items": [
-     {
-      "title": "디지털 레이어를 박제하는 스테인드글라스, 카슨 틸의 조각",
-      "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/"
-     },
-     {
-      "title": "시드니의 유산 위에 얹은 현대적 레이어, 주거로 재해석된 7개의 공간",
-      "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney"
-     }
-    ]
    }
   ],
-  "based_on": 15,
+  "based_on": 24,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-23 04:37"
+  "written_at": "2026-12-23 10:28"
  }
 }
