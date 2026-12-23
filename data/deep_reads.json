@@ -661380,5 +661380,1794 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess": {
+  "title_ko": "세탁 가능한 러그를 위한 서사, 산타의 비밀스러운 뒷정리",
+  "summary_ko": "아트 디렉터 알리레자 모라드푸르(Alireza Moradpour)는 누리슨(Nourison)의 세탁 가능한 러그 광고에서 제품 기능을 직접 나열하는 대신, 거실 러그를 더럽힌 산타가 황급히 이를 세탁하는 짧은 서사를 택했다. 지브러시(ZBrush)로 조형하고 엑스젠(XGen)으로 털 질감을 구현한 산타 캐릭터를 통해 제품의 실용성을 유머러스하게 전달한다.",
+  "lens": "제품의 물리적 속성을 기능적 설명이 아닌, 캐릭터의 긴박한 행동과 공간의 조도 변화로 치환해 설득력을 높인다.",
+  "why_now": "디지털 피로도가 높은 시기, 정교한 3D 기술을 동원해 아날로그적 상황(세탁, 청소)을 구현함으로써 제품의 신뢰도를 감각적으로 입증한다.",
+  "mechanism": "외부의 차가운 푸른 빛과 내부의 따뜻한 빛을 대비시켜 공간감을 조성하고, 20프레임의 스토리보드를 바탕으로 산타의 동선을 압축해 전달한다.",
+  "sensory": "지브러시와 엑스젠으로 빚어낸 산타의 수염과 머리카락은 부드러운 촉감을 자아내며, 세탁 전후의 명확한 대비가 시각적 쾌감을 준다.",
+  "transfer": "제품의 기능을 설명하는 샷 대신, 제품을 사용하는 인물의 다급한 움직임과 특정 오브제(세탁기)로 향하는 동선에 집중해 서사를 구축한다.",
+  "context": "알리레자 모라드푸르는 12년간 런칭 필름과 제품 광고를 제작해온 아트 디렉터로, 현재 오디티오(ODTO)에서 AI 워크플로우를 결합한 모션 디자인을 실험한다. 그는 초기 아이디어부터 최종 렌더링까지 직접 관여하는 핸즈온 방식을 고수하며, 편집자 출신으로서 영상의 리듬과 타이밍을 중시한다.",
+  "findings": [
+   {
+    "text": "알리레자 모라드푸르는 12년 동안 런칭 필름, 제품 영상, 설명 영상 및 광고 작업을 수행했다.",
+    "s": 1,
+    "quote": "Over the past 12 years, I've worked on launch films, product videos, explainers and ads."
+   },
+   {
+    "text": "그는 영상의 리듬과 타이밍을 중시하는 편집자 출신으로, 현재 AI를 활용한 모션 디자인 파이프라인을 구축하고 있다.",
+    "s": 3,
+    "quote": "Editing taught me to pay attention to timing and rhythm, and that still shapes how I approach motion today. My focus is on building AI workflows for motion design"
+   }
+  ],
+  "keywords": [
+   "3D 애니메이션",
+   "캐릭터 디자인",
+   "공간 조명",
+   "서사적 광고"
+  ],
+  "evidence": "Instead of listing features, art director Alireza Moradpour and the team wanted the product’s main benefit to land through a small, funny story.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "제품의 실용성을 서사적 유머로 치환한 연출 의도가 명확하며, 3D 제작 공정의 구체적인 기술적 선택이 잘 드러나 있다.",
+  "v": 3,
+  "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
+  "original_title": "Alireza Moradpour | Nourison “Holiday Mess”",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1451,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:17",
+  "research": {
+   "entities": [
+    "Alireza Moradpour",
+    "Nourison",
+    "ZBrush",
+    "Substance Painter",
+    "Redshift"
+   ],
+   "questions": [
+    "Alireza Moradpour가 Nourison 광고를 제작할 때 제품의 기능을 직접 나열하지 않고 스토리텔링 방식을 선택한 이유는 무엇인가요?",
+    "ZBrush, XGen, Redshift 등 다양한 3D 툴을 활용하여 산타 캐릭터의 질감과 조명을 어떻게 구현했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Nourison | 3D Animated Christmas Ad | Mory",
+     "url": "https://moremory.com/work/nourison"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Nourison",
+     "url": "https://www.nourison.com/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Alireza Moradpour (Mory) | 3D Animation & CGI Commercials, Toronto",
+     "url": "https://moremory.com/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Alireza Moradpour",
+     "url": "https://www.wikidata.org/wiki/Q137309821"
+    },
+    {
+     "n": 5,
+     "type": "학술·비평",
+     "title": "Border of What: Ecology or Human? (2019)",
+     "url": "https://doi.org/10.20289/zfdergi.556246"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 8937
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida": {
+  "title_ko": "플로리다 해안의 기후에 맞춘 현대 주거 건축",
+  "summary_ko": "건축가 데이미언 블루메티(Damien Blumetti)가 플로리다주 사라소타에 목재 스크린과 송판 무늬 콘크리트를 적용한 해안 주택을 설계했다. 이 프로젝트는 지역의 건축 유산을 계승하면서 변화하는 기후 조건에 대응하는 설계 전략을 선보인다.",
+  "lens": "지역의 기후 조건과 전통적인 재료의 물성을 현대적인 구조로 번역한다.",
+  "why_now": "기후 변화에 대응하는 주거 건축에서 지역 고유의 건축 유산을 어떻게 재해석할지 보여준다.",
+  "mechanism": "송판 무늬 콘크리트와 목재 스크린을 활용하여 해안가 환경 속에서 구조적 안정성과 통기성을 확보한다.",
+  "sensory": "거친 질감의 콘크리트 표면과 목재 스크린 사이로 스며드는 자연광과 바람의 감각을 만든다.",
+  "transfer": "공간 디자인 콘티에서 해안가 장소를 연출할 때 거친 콘크리트와 목재 루버를 조합하여 기후 순응적 질감을 구성한다.",
+  "context": "사라소타 건축 학교(Sarasota School of Architecture)는 플로리다 중서부 해안에서 자생한 지역적 현대 건축 양식으로 개방형 평면과 자연 환기를 특징으로 한다.",
+  "findings": [
+   {
+    "text": "사라소타 건축 학교는 플로리다주의 중서부 해안인 사라소타 인근에서 등장한 전후 모더니즘 건축의 지역 양식이다.",
+    "s": 2,
+    "quote": "The Sarasota School of Architecture, sometimes called Sarasota Modern, is a regional style of post-war modern architecture (1941–1966) that emerged on Florida's Central West Coast, in and around the city of Sarasota, Flo"
+   },
+   {
+    "text": "이 양식은 개방형 구조와 대형 유리면을 사용하여 자연 채광과 환기를 원활하게 하고 지역 기후의 요구를 수용한다.",
+    "s": 2,
+    "quote": "It is characterized by open-plan structures, often with large planes of glass to facilitate natural illumination and ventilation; accommodating the unique indigenous requirements of the regional climate."
+   }
+  ],
+  "keywords": [
+   "사라소타 건축",
+   "해안 주택",
+   "기후 순응",
+   "콘크리트",
+   "목재 스크린"
+  ],
+  "evidence": "",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 가져오지 못하고 메타 정보와 제한된 리서치 자료에만 의존하여 작성했다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
+  "original_title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:17",
+  "research": {
+   "entities": [
+    "Damien Blumetti Architect",
+    "Sarasota School of Architecture"
+   ],
+   "questions": [
+    "사라소타 건축 학교(Sarasota School of Architecture)의 주요 특징과 디자인 철학은 무엇인가?",
+    "기후 변화에 대응하기 위해 현대 주거 건축에서 적용되는 구체적인 설계 전략에는 어떤 것들이 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Sarasota School of Architecture",
+     "url": "https://www.wikidata.org/wiki/Q1541698"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Sarasota School of Architecture",
+     "url": "https://en.wikipedia.org/wiki/Sarasota%20School%20of%20Architecture"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 649
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "thisiscolossal.com/2026/12/our-favorite-stories-of-2026": {
+  "title_ko": "2026년의 기록: 일상의 물성을 재구성하는 예술적 실천들",
+  "summary_ko": "올해 콜로설이 주목한 작업들은 익숙한 일상과 환경 문제를 새로운 시각으로 번역했다. 루시 스패로우는 90년대 소비 문화를 펠트로 재현하고, 홀리 그린버그는 1만여 개의 직물 새를 통해 조류 충돌 문제를 시각화했다. 이외에도 아이슬란드의 파도, 버려진 병원의 예술적 변주 등 물리적 세계의 무게를 탐구하는 작업들이 한 해를 관통했다.",
+  "lens": "디지털 피로를 돌파하는 방식은 결국 사물의 질감과 수집의 밀도에 있다. 펠트, 직물, 흑백 사진으로 번역된 실재를 관찰하라.",
+  "why_now": "디지털 복제물이 범람하는 시대에 손으로 빚은 공예적 밀도와 물리적 지형에 순응하는 작업은 도시와 자연의 무게감을 회복시킨다.",
+  "mechanism": "일상의 사물을 펠트와 같은 비정형 물성으로 치환해 소비 사회의 풍경을 박제하고, 대규모 설치를 통해 관람객이 공간의 주체가 되는 사회적 시노그래피를 구축한다.",
+  "sensory": "펠트의 보송한 촉감, 흑백 사진 속 파도의 거친 명암 대비, 수천 개의 직물 새가 만드는 집단적 밀도가 공간의 스케일을 압도한다.",
+  "transfer": "콘티 구성 시 사물의 재질을 극단적으로 변주하라. 일상적인 슈퍼마켓이나 병원 공간에 펠트나 직물 같은 이질적인 물성을 배치해 공간의 시간성을 비틀어보는 것이 효과적이다.",
+  "context": "루시 스패로우는 펠트를 주재료로 일상의 사물을 재현하며 소비 문화를 비판적으로 탐구해왔다. 빌헬름 군나르손은 아이슬란드의 화산 지형과 폭풍을 흑백 사진으로 기록하며 자연의 물리적 에너지를 포착한다. 이는 과거 RE:COLLECTION에서 다룬 공예적 밀도와 지형 순응적 미학의 연장선에 있다.",
+  "findings": [
+   {
+    "text": "루시 스패로우는 2014년 런던의 버려진 가게를 펠트로 만든 식료품점으로 바꾸는 '더 코너숍' 프로젝트로 이름을 알렸다.",
+    "s": 7,
+    "quote": "During the summer of 2014 she turned an abandoned neighborhood store in East London into a bustling grocery store stocked with goods made entirely from stitched felt"
+   },
+   {
+    "text": "홀리 그린버그는 시러큐스 대학교의 학자이자 인쇄 매체 예술가로 활동한다.",
+    "s": 2,
+    "quote": "Holly Greenberg. American print media artist & academic (Syracuse University)"
+   },
+   {
+    "text": "루시 스패로우는 2013년 빅토리아 앨버트 박물관의 거리 예술 컬렉션에 참여하며 뱅크시 등과 함께 이름을 올렸다.",
+    "s": 3,
+    "quote": "She was a contributor to the Victoria and Albert Museum 2013 travelling street art collection alongside Banksy, Blek le Rat, Jamie Hewlett, Pure Evil, D*Face and urban illustrator Oh Jiwon."
+   }
+  ],
+  "keywords": [
+   "물리적 물성",
+   "펠트 예술",
+   "사회적 시노그래피",
+   "공예적 밀도"
+  ],
+  "evidence": "Every day, it’s a privilege to share such a wealth of creativity, along with science, nature, and important issues.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "여러 프로젝트를 망라하는 라운드업 기사로, 각 작업의 맥락과 재료적 특성을 충실히 짚어내어 3점을 부여한다.",
+  "v": 3,
+  "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
+  "original_title": "Our Favorite Stories of 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8352,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:17",
+  "research": {
+   "entities": [
+    "Lucy Sparrow",
+    "The Momentary",
+    "Holly Greenberg",
+    "Vilhelm Gunnarsson",
+    "Art Shanty Projects"
+   ],
+   "questions": [
+    "Lucy Sparrow의 'The Beginning of Convenience' 전시가 90년대 소비 문화를 어떻게 시각적으로 재해석했는가?",
+    "Holly Greenberg의 'Bird Collisions in the Anthropocene' 프로젝트가 예술을 통해 환경 문제를 대중에게 알리는 방식은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Lucy Sparrow",
+     "url": "https://www.wikidata.org/wiki/Q19665926"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Holly Greenberg",
+     "url": "https://www.wikidata.org/wiki/Q125859671"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Lucy Sparrow",
+     "url": "https://en.wikipedia.org/wiki/Lucy%20Sparrow"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "벤턴빌의 지형 위로 겹쳐진 예술적 실재와 미식의 풍경",
+     "url": "https://coolhunting.com/travel/a-taste-of-arkansas-at-the-21c-hotel-and-beyond/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "케이트 젠킨스의 널탈리안: 실로 빚은 이탈리아 식탁의 물성",
+     "url": "https://www.thisiscolossal.com/2026/11/kate-jenkins-knitalian-knitted-foods-sculpture-installation/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아이슬란드 레이캬네스 반도, 폭풍이 빚어낸 흑백의 파동",
+     "url": "https://www.thisiscolossal.com/2026/11/vilhelm-gunnarsson-iceland-ocean-photography/"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Lucy Sparrow's felt world (2015)",
+     "url": "https://openalex.org/W2409112733"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 3326
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co": {
+  "title_ko": "도요타의 숲과 강을 잇는 콘크리트와 목조의 수평적 대화",
+  "summary_ko": "일본 도요타에 위치한 빌라 K는 기존의 전통 일본식 목조 건축물 옆에 자리 잡은 현대식 주택이다. 키류 아틀리에와 T 아키텍츠는 숲과 강이라는 자연환경에 순응하고자 경사지를 따라 건물의 높이를 낮게 배치했다. 전통적인 목조 구조와 현대적인 콘크리트 매스를 대비시켜 시간의 층위를 시각화했다.",
+  "lens": "전통 목조와 현대 콘크리트라는 이질적인 물성을 경사지의 수평적 동선으로 엮어 풍경 속에 낮게 침전시킨다.",
+  "why_now": "기존 건축 유산이 점유한 대지에 새로운 기능을 얹을 때, 구조적 대비를 통해 과거와 현재의 물리적 거리를 명확히 규정하는 설계 방식이 유효하다.",
+  "mechanism": "경사 지형을 따라 매스의 높이를 낮게 조정하여 주변 숲과 강을 조망하는 수평적 시선을 확보하고, 콘크리트의 견고함과 목조의 유연함을 병치하여 긴장감을 조성한다.",
+  "sensory": "거친 콘크리트 면과 세월을 머금은 목재의 질감이 대비되며, 도요타의 숲과 강에서 불어오는 바람과 빛이 낮게 깔린 지붕 아래로 부드럽게 흐른다.",
+  "transfer": "콘크리트 벽체를 배경으로 목조 가구를 배치하여 실내외의 물성 대비를 극대화하고, 경사지에서는 계단식 레벨 차이를 활용해 시야를 숲으로 고정하는 롱 테이크 샷을 구성한다.",
+  "context": "본 프로젝트는 일본 도요타의 지형적 맥락과 전통 건축의 보존이라는 과제를 동시에 해결한다. 도른브라흐트(Dornbracht)와 플로스(FLOS) 등 정교한 마감재와 조명 기기를 사용하여 공간의 현대적 완성도를 높였다.",
+  "findings": [
+   {
+    "text": "도른브라흐트는 독일의 중견 기업으로 욕실, 스파, 주방을 위한 피팅과 액세서리를 제조한다.",
+    "s": 1,
+    "quote": "Dornbracht GmbH & Co. KG is a German, medium-sized company that manufactures fittings and accessories for the bathroom, spa and kitchen."
+   },
+   {
+    "text": "플로스 B&B 이탈리아 그룹은 플로스, 루이스 폴센, 펜디 까사 등을 포함한 하이엔드 디자인 기업들의 글로벌 그룹이다.",
+    "s": 2,
+    "quote": "Flos B&B Italia Group (formerly Design Holding) is a global conglomerate in high-end design that encompasses a portfolio of brands including B&B Italia, Flos, Louis Poulsen, Maxalto, Arclinea, Azucena, Fendi Casa, Audo a"
+   }
+  ],
+  "keywords": [
+   "경사지건축",
+   "물성대비",
+   "일본주택",
+   "수평적동선"
+  ],
+  "evidence": "A contrast between traditional old wooden structures and modern, powerful structures made of concrete.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전통과 현대의 구조적 대비를 경사지라는 지형적 제약 안에서 구체적으로 풀어낸 설계 전략이 돋보인다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+  "original_title": "Villa K / KIRYU ATELIER + T Architects Co.",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1477,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "KIRYU ATELIER",
+    "T Architects Co.",
+    "Seiji Takahashi",
+    "Dornbracht",
+    "FLOS"
+   ],
+   "questions": [
+    "전통적인 일본 목조 건축과 현대적인 콘크리트 구조를 조화시키기 위해 어떤 설계 전략을 사용했는가?",
+    "경사지라는 지형적 특성을 활용하여 주변 자연환경과 건축물의 높이를 어떻게 조정했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Dornbracht",
+     "url": "https://en.wikipedia.org/wiki/Dornbracht"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Flos B&B Italia Group",
+     "url": "https://en.wikipedia.org/wiki/Flos%20B%26B%20Italia%20Group"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "흔들리는 수평선 위로 구축하는 정교한 공간의 문법",
+     "url": "https://www.archdaily.com/1185041/architecture-on-water-what-living-at-sea-can-teach-us-about-space-and-materials"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "멕시코 카보산루카스, 수평선으로 확장되는 종축의 주거 로터스 하우스",
+     "url": "https://www.archdaily.com/1183850/casa-loto-ezequiel-farca-studio"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "밀집된 도심 속 교외 주거의 해법: 데사이 치아의 베데스다 레지던스",
+     "url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "8인치 단위로 재단된 뉴욕 첼시의 540평방피트 스튜디오",
+     "url": "https://www.architecturaldigest.com/story/rahul-ghera-dyali-chelsea-small-space-studio"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2310
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation": {
+  "title_ko": "피나포 앤 플뤼비나주, 예배당의 공기를 가로지르는 7대의 오토마타",
+  "summary_ko": "아티스트 듀오 피나포 앤 플뤼비나주(Pinaffo & Pluvinage)가 프랑스 샤토지롱의 레 트루아 샤(Les 3 CHA) 예술 센터 예배당에서 키네틱 설치 작업 '파니옹 로코모션(Fanion Locomotion)'을 선보였다. 이들은 7대의 동기화된 목재 오토마타를 설치해 긴 실크 천을 공중에 휘두르며, 과거의 통신 방식인 샤프 전신 시스템과 에드워드 마이브리지의 동작 연구에서 착안한 기계적 안무를 구현했다.",
+  "lens": "디지털 알고리즘의 매끈한 움직임 대신, 기계적 구조와 공기 저항이라는 물리적 한계가 충돌하며 발생하는 비정형적 궤적을 포착한다.",
+  "why_now": "디지털 모션이 시각적 평준화를 겪는 상황에서, 자연적인 난류와 기계의 프로그래밍이 결합해 예측 불가능한 결과를 도출하는 물리적 설치의 가치가 재조명된다.",
+  "mechanism": "7대의 모터가 실크 천의 무게와 공기 저항을 계산해 동기화된 안무를 수행하며, 안테나를 닮은 목재 구조물이 보이지 않는 신호를 가시화하는 장치로 작동한다.",
+  "sensory": "예배당의 고요한 공간을 가로지르는 실크의 부드러운 질감과 기계 모터의 규칙적인 리듬이 대비되며, 공기의 흐름이 만드는 시각적 궤적이 공간의 스케일을 압도한다.",
+  "transfer": "영상 콘티 작성 시, 정교한 디지털 모션 대신 실크나 얇은 천에 기계적 진동을 가해 발생하는 불규칙한 파동을 클로즈업 샷으로 활용해 긴장감을 조성한다.",
+  "context": "피나포 앤 플뤼비나주는 종이, 패브릭, 전자 모터를 활용해 대규모 키네틱 조각을 제작해왔다. 이번 작업은 12세기 예배당이라는 역사적 공간의 맥락을 활용해 근대 통신 기술의 원형을 현대적으로 재해석했다.",
+  "findings": [
+   {
+    "text": "샤프 전신 시스템은 1790년대 초 클로드 샤프가 발명한 프랑스의 세마포어 전신 체계다.",
+    "s": 3,
+    "quote": "The Chappe telegraph was a French semaphore telegraph system invented by Claude Chappe in the early 1790s."
+   },
+   {
+    "text": "에드워드 마이브리지는 19세기 사진가로, 동작 연구와 초기 모션 픽처 투영 분야의 선구자다.",
+    "s": 5,
+    "quote": "Eadweard Muybridge was an English photographer known for his pioneering work in photographic studies of motion, and early work in motion-picture projection."
+   }
+  ],
+  "keywords": [
+   "키네틱 아트",
+   "오토마타",
+   "물리적 설치",
+   "공기 저항"
+  ],
+  "evidence": "Taking inspiration from Eadweard Muybridge’s seminal photographic sequences capturing motion and early communication methods, the artists installed seven synchronized automata in a row that swing long, bi-colored sheets of silk through the air.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "역사적 통신 장치와 동작 연구를 현대적 키네틱 조각으로 치환한 독창적인 기법과 공간 활용이 명확하여 콘티에 즉시 적용 가능한 수준이다.",
+  "v": 3,
+  "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+  "original_title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2073,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Pinaffo & Pluvinage",
+    "Eadweard Muybridge",
+    "Chappe telegraph",
+    "Fanion Locomotion"
+   ],
+   "questions": [
+    "Pinaffo & Pluvinage는 키네틱 조각을 만들 때 어떤 방식으로 기계적 움직임과 소재를 결합하나요?",
+    "Les 3 CHA 아트 센터에서 선보인 'Fanion Locomotion'은 역사적 통신 수단에서 어떤 영감을 받았나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Pinaffo & Pluvinage",
+     "url": "https://pinaffo-pluvinage.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Les 3 CHA, le centre d'art de Châteaugiron en Ille et Vilaine",
+     "url": "https://www.les3cha.fr/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Chappe telegraph - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chappe_telegraph"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Eadweard Muybridge",
+     "url": "https://www.wikidata.org/wiki/Q190568"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Eadweard Muybridge",
+     "url": "https://en.wikipedia.org/wiki/Eadweard%20Muybridge"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Chappe telegraph",
+     "url": "https://en.wikipedia.org/wiki/Chappe%20telegraph"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "목재 오토마타와 실크로 시각화한 보이지 않는 기류의 안무",
+     "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "타무라 이쿠호: 관찰의 물리적 기록으로 구축하는 디지털 생태계",
+     "url": "https://www.creativeboom.com/work/tamura-ikuho-on-skipping-agency-work-and-diving-straight-into-freelance-graphic-design/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "헌팅턴 도서관의 아카이브로 읽는 10세기부터 오늘까지의 과학 탐구",
+     "url": "https://www.thisiscolossal.com/2026/09/world-unfolding-book-human-knowledge-history-the-huntington/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "토비 체의 수공예 레이스와 크로셰로 빚어낸 아날로그 애니메이션",
+     "url": "https://www.itsnicethat.com/articles/tobie-tse-animation-discover-051026"
+    },
+    {
+     "n": 11,
+     "type": "학술·비평",
+     "title": "Understanding Interactive Print Media (2026)",
+     "url": "https://doi.org/10.1201/9781003638810-4"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 9456
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "archdaily.com/1190600/house-without-a-street-urbastudios": {
+  "title_ko": "포르투 도심 블록의 은밀한 내면, 무街의 집",
+  "summary_ko": "포르투갈 포르투의 전통적인 도심 블록 내부, 거리와 직접 접하지 않는 은폐된 대지에 우르바스튜디오가 설계한 주택이 완공되었다. 이 집은 외부의 소음과 시선으로부터 완전히 차단된 채, 단순한 게이트를 통해 도시의 일상 속으로 드러난다. 외부와는 단절된 고요한 퇴각처로서 도시의 일부로 기능한다.",
+  "lens": "도시의 외피를 통과해 마주하는 은밀한 내부, 건축이 거리를 삭제하고 어떻게 고립된 평온을 구축하는지 증명한다.",
+  "why_now": "과잉된 시각 정보와 소음이 지배하는 도심 속에서, 건축이 외부와 물리적으로 단절됨으로써 얻는 거주자의 심리적 안전망이 새로운 주거의 가치가 된다.",
+  "mechanism": "거리와 접하지 않는 대지의 특성을 활용해 외부를 향한 개구부를 최소화하고, 내부 중정이나 블록의 틈을 통해 빛을 수직으로 끌어들여 폐쇄적인 구조 안에서도 깊은 채광을 확보한다.",
+  "sensory": "거리의 소음이 거세된 정적, 게이트를 통과할 때 급격히 변화하는 빛의 밀도와 공기의 무게감이 거주자의 감각을 외부로부터 분리한다.",
+  "transfer": "공간 연출 시 복도나 진입로에 의도적인 시각적 차단막을 설치해, 외부의 소란과 내부의 정적을 대비시키는 샷 구성에 활용할 수 있다.",
+  "context": "포르투갈의 건축 맥락 속에서 기존 도시 구조의 틈을 활용하는 재생적 접근을 보여준다. 이보 타바레스 스튜디오는 코르테가사 장례식장 프로젝트를 통해 기존 건축물의 도시적 위상을 재정립하는 작업을 수행한 바 있다.",
+  "findings": [
+   {
+    "text": "아르테미데는 1960년 에르네스토 지스몬디와 세르지오 마짜가 설립한 이탈리아의 조명 제조사다.",
+    "s": 1,
+    "quote": "Artemide is a design-oriented Italian manufacturer founded by Ernesto Gismondi and Sergio Mazza in 1960."
+   }
+  ],
+  "keywords": [
+   "포르투",
+   "은폐된건축",
+   "주거공간",
+   "도시블록"
+  ],
+  "evidence": "An unexpected retreat, concealed by the city and revealed by a simple gate.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "대지 조건에 따른 공간 구성의 철학은 명확하나, 내부 평면과 채광 장치에 대한 구체적인 도면 정보가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+  "original_title": "House Without a Street / URBAstudios",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1148,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "URBAstudios",
+    "Nuno Alves de Carvalho",
+    "Ivo Tavares Studio",
+    "Artemide",
+    "Flos"
+   ],
+   "questions": [
+    "포르투의 도심 블록 내부라는 제한된 대지 조건에서 채광과 프라이버시를 어떻게 해결했는가?",
+    "거리와 직접 접하지 않는 '무街의 집(House Without a Street)'이라는 콘셉트가 공간 경험에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Artemide",
+     "url": "https://en.wikipedia.org/wiki/Artemide"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Flos",
+     "url": "https://en.wikipedia.org/wiki/Flos"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시간의 층위를 붉은 골판지로 덮다: 체코 네친의 점진적 증축 주택",
+     "url": "https://www.archdaily.com/1186489/house-with-a-red-addition-facha-architekti"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "하늘의 질감을 지상으로 옮긴 플렉스젯의 판버러 전용 터미널",
+     "url": "https://www.wallpaper.com/transportation/flexjets-new-uk-hub-for-high-flyers-marks-a-welcome-design-departure"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코르테가사 장례식장: 기존 성당의 위상을 재정립하는 도시적 중심점",
+     "url": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아니프의 비대칭적 볼륨, 창고와 클리닉 사이의 기묘한 조형",
+     "url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture"
+    }
+   ],
+   "used": [
+    1,
+    5
+   ],
+   "chars": 1733
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara": {
+  "title_ko": "과달라하라 오레아 산불 감시탑: 산업 유산에서 생태 관측 거점으로",
+  "summary_ko": "스페인 과달라하라 알토 타호 자연공원 내 오레아 산불 감시탑을 전망대 및 생태 해석 경로의 거점으로 탈바꿈하는 건축 공모전이 열린다. 리와일딩 스페인 재단이 주관하는 이 프로젝트는 보스케엠프렌데 플러스 사업의 일환으로, 폐기된 산업 구조물을 자연과 인간을 잇는 생태적 장치로 전환하는 데 목적을 둔다.",
+  "lens": "기능을 잃은 산업 구조물을 생태 관찰의 렌즈로 전유하여, 지형과 자연의 서사를 읽어내는 시노그래피를 완성한다.",
+  "why_now": "기후 위기 시대에 과거의 감시 시설을 생태 회복과 관찰을 위한 공공 인프라로 전환하려는 시도가 늘고 있다.",
+  "mechanism": "지형의 가장 높은 곳에 위치한 기존 타워의 골조를 유지하며, 관람객의 동선을 자연 해석 경로와 연결해 건축물을 풍경의 일부로 동화시킨다.",
+  "sensory": "산 정상의 거친 바람과 노출된 콘크리트 혹은 금속의 차가운 물성이 대조를 이루며, 360도로 펼쳐지는 알토 타호의 지형적 스케일을 체감하게 한다.",
+  "transfer": "공간의 수직적 높이를 활용해 시선을 지면에서 하늘로 강제하는 뷰포인트를 설계하고, 금속 프레임을 사용해 자연의 배경을 액자처럼 잘라내는 연출을 적용한다.",
+  "context": "본 프로젝트는 리와일딩 스페인이 주도하는 생태 회복 사업의 일환으로, 알토 타호 지역의 생태적 복원력과 인간의 공존 방식을 탐구한다. 이는 과거의 시설을 단순 보존하는 것을 넘어 새로운 기능적 레이어를 덧입히는 전유의 방식을 취한다.",
+  "findings": [],
+  "keywords": [
+   "산업유산",
+   "생태건축",
+   "전망대",
+   "리와일딩",
+   "지형순응"
+  ],
+  "evidence": "adaptation as a viewpoint integrated into an interpretive route that the Fundación Española de Renaturalización-Rewilding Spain is developing in the area.",
+  "kind": "행사·공모",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "건축 공모전의 목적과 맥락은 명확하나, 구체적인 설계안이나 기술적 데이터가 없는 초기 단계의 공모 공고이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara",
+  "original_title": "Rehabilitation of the Orea Forest Fire Lookout Tower, Guadalajara",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1513,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Rewilding Spain",
+    "COPADE Foundation",
+    "Alto Tajo Natural Park",
+    "Ministry for the Ecological Transition and the Demographic Challenge"
+   ],
+   "questions": [
+    "오레이아(Orea) 산불 감시탑 리노베이션 건축 공모전의 주요 설계 요구사항은 무엇인가요?",
+    "리wilding 스페인(Rewilding Spain)이 진행 중인 'BosquEmprende+' 및 생태 해석 경로 프로젝트의 구체적인 목표는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Rewilding through inappropriate species introduction: The case of European bison in Spain ",
+     "url": "https://doi.org/10.1111/csp2.13221"
+    }
+   ],
+   "used": [],
+   "chars": 1037
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat": {
+  "title_ko": "철도역의 밤, 빛으로 재구성하는 승객의 동선과 안전",
+  "summary_ko": "영국 국유철도시설 유한회사(Network Rail)가 영국 왕립 건축가 협회(RIBA), 영국 조명학회(SLL)와 함께 철도역 조명 공모전 ‘애프터 다크(After Dark)’를 개최한다. 역 외부 접근로와 대합실, 플랫폼을 아우르는 공간에서 빛을 활용해 야간 이용객의 심리적 안정과 이동 효율을 높이는 혁신적인 조명 솔루션을 찾는다.",
+  "lens": "빛을 단순히 밝히는 수단이 아닌, 철도역이라는 복잡한 공공 공간에서 승객의 이동을 유도하고 심리적 위축을 해소하는 시각적 이정표로 재정의한다.",
+  "why_now": "야간 철도 이용 시 발생하는 시각적 사각지대와 심리적 불안을 조명 설계라는 건축적 장치로 해결하여 공공 인프라의 포용성을 높이려는 시도다.",
+  "mechanism": "역사 내부의 지하도, 교량, 플랫폼 등 단절된 구역에 빛의 명암과 조도를 조절하여 물리적 동선을 직관적으로 인지시키고 공간의 개방감을 확보한다.",
+  "sensory": "어둠 속에서 대비되는 조명의 색온도와 빛의 흐름을 통해 승객이 자신의 위치를 명확히 파악하고, 공간의 위협 요소를 제거한 안도감을 느끼게 한다.",
+  "transfer": "광고나 영상 콘티 구성 시, 특정 구역에 강한 광원을 배치해 시선을 유도하거나, 빛의 산란을 이용해 공간의 깊이감을 조절하는 연출 기법으로 활용할 수 있다.",
+  "context": "영국 왕립 건축가 협회(RIBA)는 스털링상 등을 통해 지형과 맥락을 존중하는 건축적 해법을 꾸준히 발굴해왔다. 이번 공모전은 과거 RIBA가 주목했던 수직적 위계 해체나 지형 순응적 설계처럼, 건축적 요소인 조명을 통해 공공 공간의 사회적 장벽을 허무는 연장선에 있다.",
+  "findings": [
+   {
+    "text": "네트워크 레일은 영국의 철도 인프라를 관리하는 국유 기업으로 2002년에 설립되었다.",
+    "s": 1,
+    "quote": "Network Rail. state-owned company that manages rail infrastructure in Great Britain. Year/Founded: 2002."
+   },
+   {
+    "text": "영국 왕립 건축가 협회는 1834년 설립되었으며 건축 관련 공모전을 주관하는 전문 기관이다.",
+    "s": 4,
+    "quote": "The Royal Institute of British Architects (RIBA) is a professional body for architects primarily in the United Kingdom... It also manages RIBA Competitions, organising architectural and other design-related competitions."
+   }
+  ],
+  "keywords": [
+   "철도역",
+   "조명설계",
+   "공공공간",
+   "길찾기",
+   "야간경관"
+  ],
+  "evidence": "rethink the passenger journey after dark, from the surrounding public realm, station approaches and entrances, through concourses, subways, bridges and platforms",
+  "kind": "행사·공모",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "철도역 조명이라는 구체적인 공공 건축 과제를 다루나, 실제 구현된 프로젝트가 아닌 공모전 안내 단계이므로 3점을 부여함.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
+  "original_title": "After Dark: Lighting Better Journeys from Street to Seat",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1847,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Network Rail",
+    "Royal Institute of British Architects",
+    "Society of Light and Lighting",
+    "Chartered Institution of Building Services Engineers"
+   ],
+   "questions": [
+    "철도역 환경에서 조명 디자인이 승객의 안전과 심리적 편안함에 미치는 구체적인 영향은 무엇인가요?",
+    "공공 공간의 조명 설계 시 접근성과 길 찾기(wayfinding) 효율성을 높이기 위해 고려해야 할 핵심 요소는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Network Rail",
+     "url": "https://www.wikidata.org/wiki/Q1501071"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Royal Institute of British Architects",
+     "url": "https://www.wikidata.org/wiki/Q1067943"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Network Rail",
+     "url": "https://en.wikipedia.org/wiki/Network%20Rail"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Royal Institute of British Architects",
+     "url": "https://en.wikipedia.org/wiki/Royal%20Institute%20of%20British%20Architects"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "8미터 경사지를 읽는 법, 2026 스털링상 수상작 라이온 그린 로드",
+     "url": "https://www.archdaily.com/1186944/lion-green-road-by-mary-duggan-architects-and-ruffarchitects-wins-riba-stirling-prize-2026"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "8미터 고저 차의 지형학, 2026 RIBA 스털링상 수상작 라이온 그린 로드",
+     "url": "https://www.wallpaper.com/architecture/riba-stirling-prize-2026-winner"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "경사지를 깎지 않는 고밀도 주거, 2026 RIBA 스털링상 수상작 라이온 그린 로드",
+     "url": "https://www.dezeen.com/2026/10/15/lion-green-road-riba-stirling-prize-2026/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "수직적 위계를 허무는 공유의 포털, 방글라데시 그린 필드 팩토리",
+     "url": "https://www.dezeen.com/2026/10/16/green-field-factory-nakshabid-architects-riba-international-prize/"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "chars": 4249
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "design-milk.com/most-read-retail-spaces-2026": {
+  "title_ko": "2026년 리테일 스토어: 판매를 넘어선 공간의 물리적 서사",
+  "summary_ko": "2026년 주목받은 5개 리테일 공간은 단순한 상품 진열을 넘어 브랜드 경험을 확장하는 건축적 장치를 도입했다. 라네즈 서울 플래그십은 붉은색 튜브로 층간을 연결하며, 아크테릭스 로스앤젤레스 매장은 암벽 등반 벽을 설치해 커뮤니티 거점으로 기능한다. MUJI는 기존 건물의 콘크리트 구조를 노출해 시간의 층위를 드러냈다.",
+  "lens": "공간의 물리적 스케일과 구조적 노출을 통해 브랜드의 정체성을 고객의 동선 속에 각인시키는 전략적 설계다.",
+  "why_now": "디지털 피로도가 높은 시대, 브랜드는 물리적 공간의 독특한 물성과 건축적 서사를 통해 고객의 체류 시간을 확보하고 강력한 인상을 남긴다.",
+  "mechanism": "라네즈의 나선형 튜브, 스킨1004의 층층이 쌓은 목재 벽면 등 거대한 조형물이나 구조적 대비를 통해 좁은 공간을 확장하거나 브랜드의 서사를 시각적으로 연결한다.",
+  "sensory": "노출된 콘크리트 기둥의 차가운 질감과 층층이 쌓인 목재의 따뜻한 촉감이 대비를 이루며, 붉은색 튜브와 거울 벽면이 시각적 리듬감을 생성한다.",
+  "transfer": "콘티 설계 시 특정 오브제(튜브, 계단, 벽면)를 공간 전체를 관통하는 동선 가이드로 활용해 시각적 연속성을 부여한다. 좁은 공간이라면 거울을 사용해 재료의 반복을 유도하고 공간의 깊이를 왜곡해 확장감을 준다.",
+  "context": "라네즈는 아모레퍼시픽이 1994년 런칭한 브랜드로, 플레이랩(PlayLab, Inc.)이 설계한 서울 플래그십은 거대 스케일의 설치물을 통해 브랜드의 실험실적 성격을 강조했다. 아크테릭스는 1989년 설립된 아웃도어 브랜드로, 고프코어 흐름 속에서 기술적 의류를 넘어 커뮤니티 중심의 공간 전략을 취하고 있다.",
+  "findings": [
+   {
+    "text": "라네즈는 1994년 아모레퍼시픽이 런칭한 한국의 화장품 브랜드다.",
+    "s": 4,
+    "quote": "Laneige (Hangul: 라네즈) is a South Korean cosmetics brand launched by Amore Pacific in 1994."
+   },
+   {
+    "text": "아크테릭스는 1989년 캐나다 밴쿠버에서 설립된 아웃도어 의류 및 장비 브랜드다.",
+    "s": 3,
+    "quote": "Founded in 1989 in North Vancouver as Rock Solid, the company re-branded in 1991 as Arc'teryx to produce outerwear and climbing gear for the Coast Mountains in Canada."
+   }
+  ],
+  "keywords": [
+   "공간 설계",
+   "브랜드 플래그십",
+   "건축적 서사",
+   "동선 전략",
+   "물성"
+  ],
+  "evidence": "A climbing wall, a wood landscape, and a jewelry workshop are all part of the shop",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "각 공간의 건축적 특징을 구체적으로 설명했으나, 리스트형 기사의 특성상 개별 프로젝트에 대한 깊이 있는 기술적 분석은 제한적이다.",
+  "v": 3,
+  "url": "https://design-milk.com/most-read-retail-spaces-2026/",
+  "original_title": "Our Top 5 Retail Spaces of 2026",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4746,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Arc’teryx",
+    "Laneige",
+    "SKIN1004",
+    "MUJI",
+    "PlayLab, Inc."
+   ],
+   "questions": [
+    "2026년 선정된 리테일 공간들이 단순한 판매를 넘어 고객 경험을 어떻게 확장하고 있는가?",
+    "브랜드 플래그십 스토어에서 공간의 건축적 요소가 고객의 체류 시간과 브랜드 인지에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Arc'teryx",
+     "url": "https://www.wikidata.org/wiki/Q3271455"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Laneige",
+     "url": "https://www.wikidata.org/wiki/Q16935511"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Arc'teryx",
+     "url": "https://en.wikipedia.org/wiki/Arc%27teryx"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Laneige",
+     "url": "https://en.wikipedia.org/wiki/Laneige"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스킨케어의 거대화: 라네즈 서울 플래그십과 건축적 경험",
+     "url": "https://design-milk.com/laneige-seoul-flagship-playlab/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "틱톡의 두건 유행: 스컬 캡이 남긴 시각적 기만과 문화적 정치학",
+     "url": "https://www.dazeddigital.com/fashion/article/71398/1/skull-cap-actually-make-you-hotter-tik-tok-trend-menswear?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=does-wearing-a-skull-cap-actually-make-you-hotter"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "일상의 속도를 늦추는 물리적 장치, 다다미 매트와 여덟 가지 오브제",
+     "url": "https://coolhunting.com/buy/phone-tatami-mat/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아크테릭스와 빔즈가 다지는 25주년 기념 캡슐 컬렉션",
+     "url": "https://coolhunting.com/buy/arcteryx-x-beams-anniversary-collection-gamma-jacket/"
+    }
+   ],
+   "used": [
+    3,
+    4,
+    5
+   ],
+   "chars": 3131
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190649/fidar-residence-jemma-chidiac-architects": {
+  "title_ko": "레바논 해안, 13세기 마물루크 망루와 공존하는 현대적 거주지",
+  "summary_ko": "젬마 치디악 아키텍츠(Jemma Chidiac Architects)가 레바논 피다르에 600㎡ 규모의 주택을 완공했다. 13세기 마물루크 왕조의 해안 방어 시설인 부르즈 알 피다르 인근에 위치하며, 사암 노두와 바나나 농장이 어우러진 자연 지형에 깊숙이 자리 잡았다.",
+  "lens": "역사적 방어 시설의 수직적 권위와 현대 주거의 수평적 개방성을 사암 지형이라는 매개체로 엮어낸 방식이 핵심이다.",
+  "why_now": "과거의 요새가 지배하던 풍경 속에 현대적 주거를 안착시켜, 시간의 층위가 다른 두 건축물이 어떻게 조화로운 긴장을 유지하는지 보여준다.",
+  "mechanism": "사암 노두와 식생을 건축의 배경이자 일부로 활용하여, 건물이 지형 위에 놓이는 것이 아니라 지형 속으로 침잠하게 설계했다.",
+  "sensory": "거친 사암의 질감과 바나나 잎의 부드러운 녹색, 그리고 해안가의 강렬한 햇빛이 대비되는 시각적 밀도가 특징이다.",
+  "transfer": "지형의 높낮이를 활용해 기존 랜드마크를 조망하되, 건물의 매스를 낮게 깔아 주변 풍경을 압도하지 않는 배치 전략을 적용한다.",
+  "context": "13세기 마물루크 왕조의 방어 네트워크 일부였던 부르즈 알 피다르를 인접한 맥락으로 삼아, 역사적 지표면과 현대적 주거의 관계를 설정했다.",
+  "findings": [
+   {
+    "text": "부르즈 알 피다르는 13세기 후반 마물루크 왕조의 방어 체계와 연결된 역사적 해안 망루다.",
+    "s": 1,
+    "quote": "这座历史悠久的海岸瞭望塔与13世纪晚期的马穆鲁克防御网络密切相关"
+   },
+   {
+    "text": "마물루크 왕조는 13세기 중반부터 16세기 초반까지 이집트, 레반트, 헤자즈 지역을 통치했다.",
+    "s": 3,
+    "quote": "The Mamluk Sultanate, also known as Mamluk Egypt or the Mamluk Empire, was a state that ruled Egypt, the Levant and the Hejaz from the mid-13th to early 16th centuries"
+   }
+  ],
+  "keywords": [
+   "마물루크",
+   "지형순응",
+   "레바논",
+   "사암",
+   "경관설계"
+  ],
+  "evidence": "embedded within a landscape characterized by sandstone outcrops, mature trees, and banana plantations.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "역사적 맥락과 지형적 특성을 잘 연결했으나, 구체적인 내부 평면이나 재료 상세가 부족하여 평이한 수준이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
+  "original_title": "Fidar Residence / Jemma Chidiac Architects",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1099,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Jemma Chidiac Architects",
+    "Burj al-Fidar",
+    "Byblos",
+    "Mamluk Sultanate"
+   ],
+   "questions": [
+    "Fidar Residence가 위치한 Burj al-Fidar의 역사적 맥락과 건축적 조화는 어떻게 이루어졌는가?",
+    "레바논의 지형적 특성인 사암 노두와 바나나 농장이 현대 주택 설계에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Fidar 住宅 / Jemma Chidiac Architects",
+     "url": "https://www.archdaily.cn/1190698/fidar-zhu-zhai-jemma-chidiac-architects?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Mamluk Sultanate",
+     "url": "https://www.wikidata.org/wiki/Q847420"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Mamluk Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Mamluk%20Sultanate"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 1902
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "design-milk.com/matthew-auerbach-teyo-stone-design": {
+  "title_ko": "돌의 결을 읽는 건축적 시선, 테요의 모놀리식 가구",
+  "summary_ko": "매튜 아우어바흐와 아르투르 샤르프가 설립한 마이애미 기반 디자인 브랜드 테요는 석재의 자연스러운 불규칙성을 디자인의 핵심 동력으로 삼는다. 이들은 설계부터 시공까지 전 과정을 통합해 10톤 규모의 대형 석재 블록을 이음새 없이 연결하는 주방과 가구를 제작한다.",
+  "lens": "석재를 정형화된 재료가 아닌, 고유의 결을 지닌 유기체로 다루며 거대한 블록을 하나의 서사적 풍경으로 치환한다.",
+  "why_now": "디지털 정밀 설계가 보편화된 시대에, 원석의 우연한 패턴을 존중하며 물성을 극대화하는 아날로그적 공예의 가치가 재조명된다.",
+  "mechanism": "설계와 엔지니어링, 시공을 단일 조직 내에서 수행하여 석재의 베이닝이 끊기지 않도록 절단면을 정밀하게 맞춘다. 특히 알라바스터와 같은 투과성 석재에 빛을 투과시켜 재료의 무게감을 시각적으로 상쇄한다.",
+  "sensory": "10톤에 달하는 베르데 셀바 대리석의 묵직한 질감과 그 위를 흐르는 물결 같은 베이닝, 그리고 석재 내부를 투과해 은은하게 번지는 빛의 온도가 공존한다.",
+  "transfer": "공간 연출 시 석재의 결을 따라 시선을 유도하는 동선을 설계하고, 무거운 석재 구조물 뒤에 간접 조명을 배치해 부유하는 듯한 착시 효과를 구현한다.",
+  "context": "매튜 아우어바흐는 자하 하디드와 협업하며 대규모 건축 프로젝트에서 석재 수급과 제작의 간극을 경험했다. 이러한 배경을 바탕으로 테요는 설계와 시공의 분절을 방지하는 통합 프로세스를 구축했다.",
+  "findings": [
+   {
+    "text": "테요는 석재를 활용한 주방, 가구, 건축적 요소 등을 제작하며 설계부터 설치까지 전 과정을 책임진다.",
+    "s": 1,
+    "quote": "At TEYO we create environments in natural stone — from statement kitchens and monolithic islands to baths, vanities, fireplaces, wall systems, and collectible tables — delivered complete."
+   }
+  ],
+  "keywords": [
+   "모놀리식",
+   "석재디자인",
+   "베이닝",
+   "테요",
+   "물성"
+  ],
+  "evidence": "No two blocks of stone are alike, and that’s the whole point",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "대규모 건축적 경험을 가구 단위로 축소해 물성의 본질을 다루는 구체적인 공정과 철학이 명확히 제시됨.",
+  "v": 3,
+  "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/",
+  "original_title": "How Matthew Auerbach Lets the Stone Lead at Teyo",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 6186,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Matthew Auerbach",
+    "Teyo",
+    "Artur Sharf",
+    "Yodezeen",
+    "Zaha Hadid"
+   ],
+   "questions": [
+    "Teyo가 디자인과 제작 과정을 통합하여 운영하는 방식이 실제 제품의 품질이나 디자인 완성도에 어떤 영향을 미치나요?",
+    "매튜 아우어바흐가 과거 대규모 건축 프로젝트에서 얻은 경험이 현재 Teyo의 가구 디자인 철학에 어떻게 반영되고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "TEYO | A Design Brand In Stone",
+     "url": "https://weareteyo.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "YODEZEEN — International Architecture & Interior Design Studio",
+     "url": "https://yodezeen.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Teyo",
+     "url": "https://www.wikidata.org/wiki/Q98827228"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Zaha Hadid",
+     "url": "https://en.wikipedia.org/wiki/Zaha%20Hadid"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마 얀송의 루카스 내러티브 미술관, 상상과 실재를 잇는 비정형의 서사",
+     "url": "https://www.dezeen.com/2026/10/28/ma-yansong-interview-lucas-museum/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "부레그레그 강변의 유동적 지형을 이식한 자하 하디드 아키텍츠의 라바트 왕립 극장",
+     "url": "https://www.designboom.com/architecture/zha-royal-theater-rabat-morocco-curves-crystalline-hufton-crow/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "모로코 라바트 왕립 극장, 부레그레그 강변의 유동적 지형을 이식하다",
+     "url": "https://www.archdaily.com/1189309/zhas-recently-completed-theatre-royal-de-rabat-in-morocco-photographed-by-hufton-plus-crow"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "초기 환경 데이터가 결정하는 건축의 형태와 배치 전략",
+     "url": "https://www.archdaily.com/1189255/how-early-environmental-analysis-shaped-four-adaptive-housing-proposals"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 4665
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579": {
+  "title_ko": "밴쿠버 시티 센터 모터 호텔, 예술가 작업실 80곳 철거 후 고층 빌딩으로",
+  "summary_ko": "밴쿠버 마운트 플레전트 지역의 랜드마크인 시티 센터 모터 호텔이 재개발을 위해 내년 철거된다. 2021년부터 아토피아(Artopia)가 운영하며 80여 명의 예술가에게 저렴한 작업실을 제공해온 이 공간은 2027년 2월 1일까지 비워질 예정이다. 이후 해당 부지에는 22층과 24층 규모의 주거용 타워 두 동이 들어선다.",
+  "lens": "도시의 시간적 층위를 지우는 고층화 과정에서, 임시적 점유가 만들어낸 예술적 공동체가 어떻게 물리적으로 소멸하는지 관찰한다.",
+  "why_now": "민간 기업의 유휴 자산이 단기적인 예술 거점으로 활용되다가 자본의 논리에 따라 해체되는 도시 재생의 전형적인 단면을 보여준다.",
+  "mechanism": "1950년대 모텔 객실이라는 폐쇄적 구조를 그대로 유지한 채 최소한의 개조로 작업실을 운영하며, 공간의 역사성과 저렴한 임대료를 결합해 예술적 밀도를 높였다.",
+  "sensory": "1950년대 빈티지 네온사인이 상징하는 과거의 도시 풍경과, 철거를 앞둔 건물의 낡은 벽체 사이로 밴쿠버 예술가들이 남긴 창작의 흔적이 충돌한다.",
+  "transfer": "철거 예정인 건물의 일시적 공간을 활용할 때, 기존 객실의 파티션과 동선을 그대로 살려 작업실 간의 밀접한 물리적 연결감을 연출하는 콘티를 구상한다.",
+  "context": "시티 센터 모터 호텔은 1950년대 지어진 밴쿠버의 상징적 건축물로, 2021년 니콜라 웰스 리얼 에스테이트에 매입된 이후 아토피아의 운영을 통해 예술가들의 거점이 되었다. 재개발을 맡은 머슨 캐텔 매키 파트너십은 신축 타워 내 5,000평방피트 규모의 예술 공간 조성을 약속했으나, 기존 예술가들의 이주 대책은 마련되지 않은 상태다.",
+  "findings": [
+   {
+    "text": "시티 센터 모터 호텔은 1950년대에 건축된 밴쿠버의 마운트 플레전트 지역 랜드마크이다.",
+    "s": 1,
+    "quote": "Built in the 1950s, the City Centre Motor Hotel at 2111 Main St. was purchased by Nicola Wealth Real Estate in 2021 for redevelopment."
+   },
+   {
+    "text": "재개발 계획에 따라 22층과 24층 규모의 주거용 타워가 신축될 예정이다.",
+    "s": 1,
+    "quote": "In March 2025, Vancouver city council voted to rezone the site and allow Musson Cattell Mackey Partnership to build a 22-storey and a 24-storey building"
+   }
+  ],
+  "keywords": [
+   "도시재개발",
+   "예술가작업실",
+   "공간점유",
+   "젠트리피케이션",
+   "밴쿠버"
+  ],
+  "evidence": "Some eighty artists in Vancouver are set to lose their studios inside an iconic hotel scheduled for redevelopment.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "도시 재생과 예술가 작업실의 소멸이라는 사회적 이슈를 구체적인 사례와 함께 다루고 있으나, 공간적 기법보다는 정책적 갈등에 초점이 맞춰져 있다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/",
+  "original_title": "80 Vancouver Artists Forced from Studios Amid Redevelopment of Historic Hotel",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 2098,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "City Centre Motor Hotel",
+    "Nicola Wealth Real Estate",
+    "Artopia",
+    "Musson Cattell Mackey Partnership",
+    "David Duprey"
+   ],
+   "questions": [
+    "밴쿠버의 도시 재개발 과정에서 예술가들을 위한 작업실 공간이 사라지는 현상이 어떤 사회적 갈등을 야기하고 있나요?",
+    "민간 기업이 유휴 공간을 예술가 작업실로 임대하는 모델이 도시 재생과 젠트리피케이션 문제에 어떤 영향을 미치나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Eviction notices handed to nearly 80 Vancouver artists occupying studios in revamped 1950s",
+     "url": "https://www.cbc.ca/news/canada/british-columbia/city-centre-motor-hotel-artists-eviction-9.7460312"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Intergenerational Transfers and the Accumulation of Wealth (1994)",
+     "url": "https://doi.org/10.1257/jep.8.4.145"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 3248
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642": {
+  "title_ko": "메트로폴리탄 미술관의 그림자, 약탈 유물 환수로 드러난 소장품의 윤리적 무게",
+  "summary_ko": "맨해튼 지방검찰청 산하 고대 유물 밀매 단속반(ATU)이 메트로폴리탄 미술관 등에서 압수한 24점의 고대 유물을 이집트, 그리스, 과테말라 등 6개국에 반환했다. 이번 환수 대상에는 기원전 400~300년경 제작된 표범 모자이크와 아시아인 포로 조각상 파편 등이 포함되었다. ATU는 설립 이후 메트로폴리탄 미술관에서만 총 402점의 약탈 유물을 회수하며 기관의 소장품 검증 체계에 경종을 울리고 있다.",
+  "lens": "거대 미술관의 소장품 목록이 사실은 도난과 밀매의 연대기임을 폭로하며, 공간의 권위 뒤에 숨겨진 물리적 파편의 출처를 추적한다.",
+  "why_now": "디지털 아카이브가 범람하는 오늘날, 물리적 유물이 지닌 원천적 출처와 소유의 정당성은 기관의 신뢰도를 결정하는 핵심 지표가 되었다.",
+  "mechanism": "고대 항구 오스티아의 침몰선에서 불법 발굴된 유물이 뉴욕의 갤러리와 경매장을 거쳐 미술관에 안착하는 유통 경로를 추적하여, 은폐된 시간의 레이어를 강제로 해체한다.",
+  "sensory": "수천 년 전 바닷속 펄에 묻혀 있던 석재의 거친 질감과, 약탈과 반환이라는 극적인 이동 경로가 겹쳐진 유물의 차가운 무게감을 상상한다.",
+  "transfer": "공간 연출 시 특정 오브제의 서사를 구축할 때, 유물이 거쳐 온 물리적 이동 경로와 훼손의 흔적을 투명하게 공개하여 관객에게 역사적 긴장감을 전달한다.",
+  "context": "메트로폴리탄 미술관은 자인보와 산드라 무진가 등 현대 작가들에게 커미션을 맡기며 새로운 시간성을 실험 중이나, 동시에 과거 소장품의 불법 반입 논란이라는 구조적 취약성을 안고 있다. 이는 미술관이 고전적 권위를 유지하는 방식과 현대적 윤리 기준 사이의 충돌을 극명하게 보여준다.",
+  "findings": [
+   {
+    "text": "ATU는 설립 이후 메트로폴리탄 미술관에서 총 402점의 유물을 압수했으며, 이들의 가치는 1억 달러를 상회한다.",
+    "s": 1,
+    "quote": "Since the Office’s Antiquities Trafficking Unit was created, it has executed 25 seizures relating to 402 antiquities from the Met, collectively valued by independent market professionals at more than $100 million."
+   },
+   {
+    "text": "환수된 아시아인 포로 조각상 파편은 고대 이집트에서 로마로 운송되던 중 오스티아 항구 앞바다에 침몰했던 유물이다.",
+    "s": 1,
+    "quote": "The Asiatic prisoner had been shipped in antiquity from Egypt to Rome, but the ship appears to have sunk within the harbor of the ancient port of Ostia."
+   }
+  ],
+  "keywords": [
+   "약탈유물",
+   "메트로폴리탄미술관",
+   "문화재환수",
+   "소장품윤리"
+  ],
+  "evidence": "Many of the looted pieces were seized from the Metropolitan Museum of Art after investigations by the D.A’s Antiquities Trafficking Unit",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "메트로폴리탄 미술관의 소장품 관리 문제와 구체적인 환수 사례를 다루지만, 프로젝트나 작품 자체의 미학적 분석보다는 기관의 윤리적 이슈를 다루는 뉴스에 가깝다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/",
+  "original_title": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 2390,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Alvin L. Bragg, Jr.",
+    "Metropolitan Museum of Art",
+    "Antiquities Trafficking Unit",
+    "Gianfranco Becchina",
+    "Carabinieri Command for the Protection of Cultural Heritage"
+   ],
+   "questions": [
+    "맨해튼 지방검찰청의 Antiquities Trafficking Unit(ATU)은 어떤 기준으로 약탈 문화재를 추적하고 환수하는가?",
+    "메트로폴리탄 미술관이 소장품의 불법 반입 논란에 휘말리게 된 구조적 원인과 그에 따른 미술관의 대응은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "ArtDependence | Manhattan D.A. Bragg Announces Return of 24 Antiquities to 6 Countries",
+     "url": "https://artdependence.com/articles/manhattan-da-bragg-announces-return-of-24-antiquities-to-6-countries/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Alvin Bragg",
+     "url": "https://www.wikidata.org/wiki/Q107452007"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Alvin Bragg",
+     "url": "https://en.wikipedia.org/wiki/Alvin%20Bragg"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Metropolitan Museum of Art",
+     "url": "https://en.wikipedia.org/wiki/Metropolitan%20Museum%20of%20Art"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "자콜비 새터화이트, 메트로폴리탄 미술관에 띄운 퀴어 해방의 디지털 만트라",
+     "url": "https://www.nowness.com/films/jacolby-satterwhite-a-metta-prayer/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "바이올리니스트의 신체를 악보 삼아 공감각을 빛으로 번역하다",
+     "url": "https://www.designboom.com/art/synesthesia-light-audrey-wright-musical-body-metropolitan-museum-geoff-robertson-stephanie-ann-boyd/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "자인보와 산드라 무진가, 메트로폴리탄 미술관의 새로운 시간성을 조각하다",
+     "url": "https://hyperallergic.com/danh-vo-and-sandra-mujinga-selected-for-met-museum-commissions/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "렘브란트와 고대: 네덜란드 황금기, 텍스트가 빚어낸 신화의 재구성",
+     "url": "https://hyperallergic.com/rembrandts-ancient-obsessions-are-made-anew-in-upcoming-met-exhibition/"
+    },
+    {
+     "n": 9,
+     "type": "학술·비평",
+     "title": "Inter-crystallite Bragg scattering decodes the nanostructure of hard carbon for sodium sto",
+     "url": "https://doi.org/10.21203/rs.3.rs-8648743/v1"
+    }
+   ],
+   "used": [
+    1,
+    4,
+    7
+   ],
+   "chars": 7247
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560": {
+  "title_ko": "게르니카, 0유로라는 역설: 회계 장부에서 지워진 가치의 무게",
+  "summary_ko": "마드리드 국립 소피아 왕비 예술센터가 소장품 전수 조사 과정에서 파블로 피카소의 '게르니카(1937)' 가치를 0유로로 책정했다. 이는 산술적 수치로 환산할 수 없는 작품의 절대적 가치를 역설적으로 드러내기 위한 결정이다. 스페인 의회의 자산 목록화 요구에 대응하는 과정에서 나온 조치로, 해당 작품은 유일하게 가치 산정 불가 판정을 받았다.",
+  "lens": "0유로라는 숫자는 작품의 결핍이 아니라, 시장 논리라는 좁은 틀로는 담아낼 수 없는 역사의 물리적 무게를 증명하는 역설적 기표다.",
+  "why_now": "디지털 자산의 가치가 실시간으로 환산되는 시대에, 예술의 본질적 가치를 수치화할 수 없음을 선언하는 행위는 물리적 실재의 무게를 다시 묻게 한다.",
+  "mechanism": "회계적 가치 산정을 거부함으로써 작품을 자산 목록의 일반적인 범주에서 격리하고, 그 자리에 '산정 불가'라는 공백을 배치해 관람객에게 가치의 척도를 재고하게 만든다.",
+  "sensory": "캔버스를 덮은 무채색의 거친 붓질과 전쟁의 비극을 담은 거대한 스케일은, 숫자로 치환되는 순간 사라질 서사의 실재감을 현장에서 압도적으로 전달한다.",
+  "transfer": "콘티나 공간 설계 시, 특정 대상의 압도적 존재감을 강조하고 싶다면 물리적 수치나 화려한 수식어 대신, 오히려 정보를 의도적으로 비우거나 '측정 불가'의 영역으로 남겨두는 여백의 연출을 고려하라.",
+  "context": "국립 소피아 왕비 예술센터는 1992년 개관 이후 스페인 현대 미술의 거점 역할을 해왔으며, 게르니카는 1981년 스페인으로 돌아온 뒤 1992년부터 이곳에 안착했다. 이전의 다양한 전시와 연구를 통해 피카소의 작품은 박물관의 정체성을 구성하는 핵심적 물리적 유산으로 기능해 왔다.",
+  "findings": [
+   {
+    "text": "게르니카는 1981년 스페인 민주주의 회복 이후 뉴욕 현대미술관에서 스페인으로 반환되었다.",
+    "s": 1,
+    "quote": "It spent decades in the custody of New York’s Museum of Modern Art before returning to Spain in 1981, following the restoration of democracy."
+   }
+  ],
+  "keywords": [
+   "게르니카",
+   "파블로 피카소",
+   "소피아 왕비 예술센터",
+   "가치 산정",
+   "회계"
+  ],
+  "evidence": "As its monetary value cannot be reliably determined, it is listed in the inventory at a value of zero euros.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "회계적 가치 0유로라는 구체적 사실을 통해 예술의 가치를 재정의하는 미술관의 전략을 명확히 분석했다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560/",
+  "original_title": "Reina Sofía Values Picasso’s Guernica at €0",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 2288,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Pablo Picasso",
+    "Guernica",
+    "Manuel Segade"
+   ],
+   "questions": [
+    "박물관이 특정 예술 작품의 가치를 0유로로 책정하는 회계적 의미와 그 배경은 무엇인가요?",
+    "게르니카가 스페인 국립 박물관 소장품이 되기까지의 역사적 과정과 그 상징적 가치는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Picasso’s Guernica Is Worth €0 on the Reina Sofía’s Books",
+     "url": "https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Museo Nacional Centro de Arte Reina Sofía",
+     "url": "https://www.museoreinasofia.es/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Museo Nacional Centro de Arte Reina Sofía",
+     "url": "https://www.wikidata.org/wiki/Q460889"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Museo Nacional Centro de Arte Reina Sofía",
+     "url": "https://en.wikipedia.org/wiki/Museo%20Nacional%20Centro%20de%20Arte%20Reina%20Sof%C3%ADa"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Pablo Picasso",
+     "url": "https://en.wikipedia.org/wiki/Pablo%20Picasso"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "버려진 플라스틱 용기가 쓴 애도, 로몰드 하지움의 청색 시대",
+     "url": "https://www.thisiscolossal.com/2026/10/romuald-hazoume-plastic-jug-mask-sculptures/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마일스 그린버그의 WAR: 전쟁의 비가시성을 추동하는 43인의 보행",
+     "url": "https://elephant.art/miles-greenberg-has-performed-his-guernica-and-it-is-war-2026/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "루이 프라티노: 퀴어의 일상을 기록하는 새로운 사실주의의 문법",
+     "url": "https://flash---art.com/2026/10/louis-fratino/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "코코 샤넬의 성소, 박제된 유산에서 건져 올린 공간의 문법",
+     "url": "https://www.architecturaldigest.com/story/coco-chanel-at-home-photos"
+    },
+    {
+     "n": 10,
+     "type": "학술·비평",
+     "title": "“Defiant muses”: Museo Nacional Centro de Arte Reina Sofía. (2020)",
+     "url": "https://openalex.org/W3024706038"
+    }
+   ],
+   "used": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "chars": 9559
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise": {
+  "title_ko": "소피아 카스텔론, 찰리 XCX의 무대를 찢긴 니트의 미학으로 채우다",
+  "summary_ko": "디자이너 소피아 카스텔론이 새터데이 나이트 라이브(SNL)에 출연한 찰리 XCX를 위해 맞춤 의상을 제작했다. 라이크라 레이스와 재생 나일론을 스톨(STOLL) 기계로 직접 프로그래밍해 짠 스커트와 가죽 삼각형을 이어 붙인 볼레로로, 낭만적이면서도 해체적인 질감을 구현했다.",
+  "lens": "진흙탕이라는 극한의 무대 배경을 의복의 찢긴 질감과 격자 구조로 시각화하여, 신체와 환경이 엉키는 생존의 서사를 완성한다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 기계로 프로그래밍한 니트 조직에 수작업의 흔적을 덧입혀 인공과 자연의 경계를 모호하게 만드는 시도가 강렬한 실재감을 준다.",
+  "mechanism": "스톨(STOLL) 기계로 프로그래밍한 니트 조직에 수백 개의 가죽 삼각형을 손으로 접어 이어 붙이는 방식을 결합해, 옷의 표면에 불규칙한 입체감과 움직임을 부여한다.",
+  "sensory": "진흙과 섞인 라이크라 레이스의 끈적한 유연함과, 수백 개의 가죽 조각이 겹쳐지며 만드는 거칠고 딱딱한 금속성 질감이 대비를 이룬다.",
+  "transfer": "공간이나 영상 콘티에서 의상을 연출할 때, 매끄러운 소재 대신 격자 구조의 니트나 조각을 잇댄 레이어를 사용하여 빛을 불규칙하게 산란시키는 텍스처를 활용한다.",
+  "context": "센트럴 세인트 마틴(CSM)에서 니트웨어를 전공한 카스텔론은 멕시코계 미국인으로서의 정체성을 바탕으로 이질적인 문화 코드를 결합하는 작업을 지속해왔다. 현재 알라이아(Alaïa)에서 니트웨어 디자이너로 활동하며, 전통적인 공예 유산과 현대적 디지털 편직 기술의 접점을 탐구한다.",
+  "findings": [],
+  "keywords": [
+   "니트웨어",
+   "소피아카스텔론",
+   "찰리XCX",
+   "스톨기계",
+   "해체주의"
+  ],
+  "evidence": "The skirt was created by knitting together Lycra lace with recycled nylon, using a technique the designer developed and programmed herself on a STOLL machine",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "디자이너가 직접 개발한 기술적 공정과 미학적 의도가 명확하며, 실제 공연 무대와의 조화가 구체적으로 서술되어 있다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
+  "original_title": "Sofia Castellon is the designer behind Charli xcx’s viral SNL look",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4766,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Sofia Castellon",
+    "Charli xcx",
+    "Central Saint Martins",
+    "Institut Français de la Mode",
+    "Alaïa"
+   ],
+   "questions": [
+    "소피아 카스텔론이 개발한 STOLL 기계 기반의 니트 제작 기법은 어떤 미학적 특징을 가지고 있는가?",
+    "소피아 카스텔론의 디자인 철학인 'girly, nostalgic and a little eerie'가 멕시코계 미국인으로서의 정체성과 어떻게 연결되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Charli XCX",
+     "url": "https://www.wikidata.org/wiki/Q5084390"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Charli XCX",
+     "url": "https://en.wikipedia.org/wiki/Charli%20XCX"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Central Saint Martins",
+     "url": "https://en.wikipedia.org/wiki/Central%20Saint%20Martins"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아테네 마탈라 아케이드의 재탄생, 오나시스 재단의 식스 링스",
+     "url": "https://www.designboom.com/architecture/onassis-foundation-global-fashion-greek-creativity-historic-athens-arcade-six-rings-tim-etchells-loukas-bakas/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "르네 샤이벤바우어, 신체의 해방과 감각적 여름의 재구성",
+     "url": "https://www.anothermag.com/fashion-beauty/17678/rene-scheibenbauer-spring-summer-2027-ss27-interview"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 패션 위크의 재난 이후, 리자 킨이 빚어낸 부패의 미학",
+     "url": "https://www.dazeddigital.com/fashion/article/71003/1/liza-keane-ss27-london-fashion-week-lfw-newgen-rising-designer?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=liza-keane-is-london-fashion-week-s-dark-and-stormy-saviour"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "폐어구와 조개껍데기에서 추출한 유리, 룰루 해리슨의 연금술",
+     "url": "https://www.wallpaper.com/design-interiors/interior-design/glassware/lulu-harrison-quest-sanderson-rising-craft-award-winner-2026"
+    }
+   ],
+   "used": [
+    3
+   ],
+   "chars": 3364
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/music/article/71572/1/inside-2026-apple-music-hall-charli-xcx-jorja-smith": {
+  "title_ko": "애플 뮤직 홀, 공연의 밀도와 디지털 중계 사이의 균형을 찾다",
+  "summary_ko": "런던 배터시 발전소에 위치한 애플 뮤직 홀은 600석 규모의 친밀한 공간에 48개의 공간 음향 스피커와 16대의 카메라를 배치했다. 이 시설은 아티스트가 투어의 대규모 프로덕션 없이도 실험적인 세트를 시도하고, 이를 전 세계 관객에게 고품질 디지털 콘텐츠로 송출할 수 있도록 설계되었다.",
+  "lens": "공연장을 단순한 관람 공간이 아닌, 물리적 밀도와 디지털 데이터의 정밀함이 교차하는 하이브리드 스튜디오로 재정의한다.",
+  "why_now": "라이브 음악의 소비가 온라인 스트리밍을 중심으로 재편되면서, 현장의 에너지를 훼손하지 않고 화면으로 전이시키는 기술적·공간적 장치가 필수적인 시대다.",
+  "mechanism": "38피트 모듈형 무대와 48개의 공간 음향 스피커를 통해 소리의 깊이감을 확보하고, 16대의 카메라를 유기적으로 배치해 관객의 시선을 다각도로 분절하여 기록한다.",
+  "sensory": "600명 규모의 압축된 공간에서 발생하는 아티스트의 호흡과 악기 소리의 물리적 진동이 공간 음향 기술을 통해 디지털 입자로 치밀하게 변환된다.",
+  "transfer": "공간 전체를 하나의 거대한 렌즈로 활용하여, 피사체의 움직임을 16개 이상의 앵글로 분할 촬영하고 이를 실시간으로 재조합하는 레이어링 기법을 콘티에 적용한다.",
+  "context": "애플 뮤직 홀은 아티스트가 기존 투어의 틀을 깨고 새로운 음악적 시도를 실험하는 장으로 기능한다. 찰리 XCX는 이곳에서 오케스트라와 결합한 실험적 세트를 선보였으며, 이는 그의 음악적 궤적을 물리적 공간에서 재구성하는 방식이다.",
+  "findings": [
+   {
+    "text": "찰리 XCX는 2024년 앨범 '브랫'으로 비평가들의 찬사를 받으며 음악적 실험성을 입증했다.",
+    "s": 3,
+    "quote": "Her sixth album, Brat (2024), was named the best album of 2024 by various publications, such as Billboard and Rolling Stone."
+   },
+   {
+    "text": "조자 스미스는 2018년 데뷔 앨범 '로스트 앤 파운드'로 비평적 성공을 거두며 영국 앨범 차트 3위에 올랐다.",
+    "s": 4,
+    "quote": "Her debut studio album, Lost & Found, was released in 2018 to critical acclaim, and peaked at number three on the UK Albums Chart."
+   }
+  ],
+  "keywords": [
+   "애플뮤직홀",
+   "공간음향",
+   "디지털중계",
+   "라이브프로덕션",
+   "배터시발전소"
+  ],
+  "evidence": "Apple Music Hall is Apple’s effort to bridge the gap between in-person intimacy and digital broadcasting.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "공간의 기술적 사양과 아티스트의 활용 사례가 구체적으로 제시되어 있으며, 물리적 공간과 디지털 콘텐츠의 결합 방식을 명확히 설명한다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/music/article/71572/1/inside-2026-apple-music-hall-charli-xcx-jorja-smith?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=exclusive-photos-of-charli-xcx-jorja-smith-and-more-at-apple-music-hall",
+  "original_title": "Exclusive photos of Charli xcx, Jorja Smith and more at Apple Music Hall",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 5379,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:18",
+  "research": {
+   "entities": [
+    "Charli xcx",
+    "Jorja Smith",
+    "Apple Music Hall",
+    "Battersea Power Station",
+    "Troye Sivan"
+   ],
+   "questions": [
+    "Apple Music Hall이 일반적인 콘서트장과 차별화되는 기술적 특징은 무엇인가요?",
+    "라이브 공연을 디지털 콘텐츠로 변환하는 방식이 아티스트의 창작 과정에 어떤 영향을 미치나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Charli XCX",
+     "url": "https://www.wikidata.org/wiki/Q5084390"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Jorja Smith",
+     "url": "https://www.wikidata.org/wiki/Q29452199"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Charli XCX",
+     "url": "https://en.wikipedia.org/wiki/Charli%20XCX"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Jorja Smith",
+     "url": "https://en.wikipedia.org/wiki/Jorja%20Smith"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스켑타, 그라임의 왕좌에서 써 내려간 이민자의 기록",
+     "url": "https://www.dazeddigital.com/music/article/71308/1/the-fork-knife-the-5-best-tracks-from-skepta-new-album-ranking?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-fork-knife-the-5-best-tracks-from-skepta-s-new-album"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "느슨한 실루엣과 낡은 질감, 엠패스가 구축한 동시대적 불완전함",
+     "url": "https://www.dazeddigital.com/fashion/article/70890/1/empath-charli-xcx-la-label-sexy-wardrobe-staples-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=empath-is-the-charli-xcx-approved-label-giving-wardrobe-staples-a-sexy-edge"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "찰리 XCX의 뉴욕 투어, 훼손된 티셔츠로 쓴 팬덤의 서사",
+     "url": "https://www.dazeddigital.com/music/article/71032/1/meet-charli-xcx-s-most-dedicated-nyc-angels?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-charli-xcx-s-most-dedicated-nyc-angels"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "얼굴 위로 옮겨온 슬로건, 텍스트로 구축하는 즉각적 서사",
+     "url": "https://www.dazeddigital.com/beauty/article/71207/1/what-s-behind-the-rise-of-slogan-make-up-viral-statement?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-s-behind-the-rise-of-slogan-make-up"
+    }
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "chars": 3960
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190796/an-exhibition-of-exhibitions": {
+  "title_ko": "전시를 전시하다: 18가지 뮤지오그래픽 설계 유형의 실물화",
+  "summary_ko": "멕시코 MUCA에서 열린 '전시의 전시'는 예술 작품을 지탱하는 부차적 요소들을 전면으로 배치한다. 게르멘 에스투디오(Germen Estudio)는 18가지 뮤지오그래픽 설계 유형을 1:1 실물 크기로 구현하여 관람객이 직접 구조를 변형하고 탐구할 수 있는 실험적 공간을 구축했다.",
+  "lens": "작품의 조연이었던 전시 가벽과 매대, 행잉 시스템을 주연으로 격상해 공간의 근본적 문법을 물리적으로 해체한다.",
+  "why_now": "디지털 콘텐츠의 범람 속에서 전시 공간을 구성하는 물리적 구조물 자체가 가진 구축적 가치와 관람객과의 상호작용 방식에 주목할 시점이다.",
+  "mechanism": "1:1 스케일의 이동식 구조물과 수공예적 가설물을 실험적 매뉴얼로 제시하여, 관람객이 동선을 직접 수정하고 공간의 레이어를 재조합하게 설계했다.",
+  "sensory": "금속 프레임과 가설 구조물이 빚어내는 거친 구축의 질감, 관람객의 움직임에 따라 변하는 공간의 밀도와 그림자를 체감한다.",
+  "transfer": "전시 가벽을 고정된 벽면이 아닌 가변적 모듈로 해석하여, 영상 촬영 시 카메라 궤적에 따라 배경 구조를 물리적으로 재배치하는 시노그래피에 적용한다.",
+  "context": "MUCA는 1960년 개관 이래 영구 소장품 없이 과학과 예술의 융합을 지향해 온 멕시코의 실험적 미술관이다. 이번 전시는 이러한 미술관의 비소장적 성격을 공간 디자인의 영역으로 확장하여 구조물 자체를 전시의 대상으로 전환했다.",
+  "findings": [
+   {
+    "text": "MUCA는 1960년에 개관한 멕시코 최초의 목적형 미술관으로 영구 소장품을 보유하지 않는다.",
+    "s": 1,
+    "quote": "El MUCA abrió sus puertas en 1960 y es el primer espacio construido en México proyectado para cumplir con las funciones de un museo... y no incluir una colección permanente."
+   }
+  ],
+  "keywords": [
+   "뮤지오그래피",
+   "공간설계",
+   "시노그래피",
+   "가변구조",
+   "MUCA"
+  ],
+  "evidence": "18 full-scale (1:1) museographic design typologies developed by Germen Estudio",
+  "kind": "전시",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전시의 보조적 수단을 주체로 격상하는 명확한 기획 의도와 1:1 실물 구현이라는 구체적 방법론이 돋보인다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190796/an-exhibition-of-exhibitions",
+  "original_title": "An exhibition of exhibitions",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1068,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:19",
+  "research": {
+   "entities": [
+    "Germen Estudio",
+    "Museo Universitario de Ciencias y Artes",
+    "Giacomo Castagnola"
+   ],
+   "questions": [
+    "뮤지오그래픽 디자인 유형학(museographic design typologies)이란 무엇이며, 이번 전시에서 어떻게 구현되었는가?",
+    "전시의 구성 요소들을 관람객이 직접 변형하고 탐구하게 함으로써 얻고자 하는 건축적 혹은 교육적 효과는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Inicio - MUCA",
+     "url": "https://muca.unam.mx/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Museo Universitario de Ciencias y Artes",
+     "url": "https://www.wikidata.org/wiki/Q24766580"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 715
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609": {
+  "title_ko": "멈춰버린 설계와 빗장 풀린 미술관, 니스 마막의 임시 재개관",
+  "summary_ko": "프랑스 니스 현대미술관 마막이 리노베이션 공사 중단과 갈등 속에서 약 3년 만에 임시로 문을 열었다. 건축가와의 계약 해지로 공사가 2029년으로 밀린 가운데, 시 당국은 장기 휴관 대신 조명과 기후 제어 장치를 보완해 관람객을 맞이했다.",
+  "lens": "멈춰 선 리노베이션의 공백을 임시 수리와 기후 제어 장치로 메워 건물의 생명을 강제로 연장한다.",
+  "why_now": "대규모 도시 재생과 공공 건축 프로젝트가 정치적 변수와 행정적 갈등으로 표류할 때, 기관이 선택하는 임시 방편적 운영 방식을 보여준다.",
+  "mechanism": "대형 유리창에 자외선 차단 필터를 부착하고 새로운 조명과 공조 장치를 설치해 미완의 공간에서 최소한의 보존 환경을 구축한다.",
+  "sensory": "창고에 잠들어 있던 누보 레알리즘과 팝아트 작품들이 급하게 해제되어 정비된 조명 아래 거친 시멘트 공간과 충돌한다.",
+  "transfer": "공사가 중단된 유휴 공간을 촬영 세트나 미완의 전시장으로 활용할 때, 자외선 필터와 임시 조명을 조합해 가공되지 않은 현장감을 연출한다.",
+  "context": "주앙 루이스 카힐류 다그라사는 리스본의 옛 창고를 미술관으로 개조한 파빌리온 아줄 작업에서 기존 구조의 물성을 살리며 정교한 동선을 삽입한 바 있다.",
+  "findings": [
+   {
+    "text": "니스 현대미술관 마막은 2024년 1월 파통 산책로 도시 공원 조성 프로젝트의 두 번째 단계로 처음 문을 닫았다.",
+    "s": 1,
+    "quote": "Mamac’s closure in January 2024 was originally part of the second phase of the Promenade du Paillon, a project to create a 20-hectare urban park."
+   },
+   {
+    "text": "시 당국은 포르투갈 건축가 주앙 루이스 카힐류 다그라사의 제안이 원래의 취지에서 벗어났다는 이유로 2025년 2월 계약을 해지했다.",
+    "s": 1,
+    "quote": "the redevelopment encountered a setback in February 2025, when the municipality terminated its contract with the Portuguese architect João Luís Carrilho da Graça. The city said his proposal had strayed too far from the o"
+   },
+   {
+    "text": "프랑스의 주요 노동조합 연맹인 CGT는 건물의 상태, 보존 표준, 접근성, 재개관 결정 과정의 직원 참여에 대한 우려를 제기했다.",
+    "s": 1,
+    "quote": "Representatives of the CGT, one of France's principal trade union confederations, have raised concerns about the building's condition, conservation standards, accessibility and staff involvement in reopening decisions."
+   }
+  ],
+  "keywords": [
+   "마막",
+   "니스현대미술관",
+   "공공건축",
+   "리노베이션"
+  ],
+  "evidence": "The Musée d’Art Moderne et d’Art Contemporain (Mamac) in Nice partially reopened to the public yesterday, nearly three years after closing for a renovation.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "행정적 갈등으로 공사가 중단된 미술관의 임시 재개관 사례를 구체적으로 다루나 적용 범위가 제한적이다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
+  "original_title": "In Nice, Mamac Reopens Amid Renovation Delays",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2578,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-24 04:20",
+  "research": {
+   "entities": [
+    "Musée d’Art Moderne et d’Art Contemporain",
+    "João Luís Carrilho da Graça",
+    "Niki de Saint Phalle",
+    "Yves Klein",
+    "Promenade du Paillon"
+   ],
+   "questions": [
+    "MAMAC의 리노베이션 계획이 지연되고 시 당국과 건축가 간의 계약이 해지된 구체적인 배경은 무엇인가?",
+    "박물관의 부분 재개관에 대해 노동조합(CGT)이 제기한 안전 및 보존 표준 관련 우려의 핵심 내용은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Nice’s contemporary art museum reopens following controversial redevelopment",
+     "url": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Musée d'Art moderne et d'Art contemporain",
+     "url": "https://www.wikidata.org/wiki/Q2526644"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "João Luís Carrilho da Graça",
+     "url": "https://www.wikidata.org/wiki/Q6298223"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Musée d'art moderne et d'art contemporain",
+     "url": "https://en.wikipedia.org/wiki/Mus%C3%A9e%20d%27art%20moderne%20et%20d%27art%20contemporain"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "João Luís Carrilho da Graça",
+     "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o%20Lu%C3%ADs%20Carrilho%20da%20Gra%C3%A7a"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "다니엘 스포에리, 식탁 위 우연을 박제하여 시간의 궤적을 기록하다",
+     "url": "https://www.designboom.com/art/unfinished-meal-daniel-spoerri-dinner-parties-last-forever/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "파빌리온 아줄의 재구성, 줄리아오 사르멘토를 위한 비정형의 시간",
+     "url": "https://www.archdaily.com/1190528/juliao-sarmento-pavilion-carrilho-da-graca-arquitectos"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "무엇을 그릴 것인가보다 무엇을 지울 것인가: 부재로 작동하는 공간과 시간",
+     "url": "https://www.designboom.com/art/nothing-absence-spectacle/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "퍼포먼스 아트의 아카이브화, 인스타그램 피드 속에서 휘발되는 현장성",
+     "url": "https://elephant.art/philippa-snow-on-the-eros-of-it-all/"
+    }
+   ],
+   "used": [
+    1,
+    7
+   ],
+   "chars": 4620
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }

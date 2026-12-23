@@ -5676,5 +5676,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-23 10:28"
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "headline": "예배당의 기계적 궤적과 마물루크 망루의 사암 벽",
+  "editorial": "예배당 내부에서 불규칙하게 움직이는 오토마타는 디지털의 매끈함 대신 기계적 마찰이 빚어내는 물리적 궤적을 보여준다. 이처럼 고유한 결을 지닌 돌을 다루는 테요의 모놀리식 가구나, 마물루크 시대의 망루와 현대 거주지를 사암 지형으로 엮어낸 레바논의 건축은 모두 사물이 지닌 고유한 시간과 압력을 증명한다. 멈춰버린 미술관의 공백이나 철거되는 예술가 작업실의 소멸 역시 공간에 깃든 물리적 무게를 다시금 확인하게 한다.",
+  "threads": [
+   {
+    "name": "물리적 한계와 마찰",
+    "note": "기계적 움직임이나 사암 지형처럼 재료와 구조가 가진 본연의 제약이 만들어내는 결과물에 주목한다.",
+    "items": [
+     {
+      "title": "피나포 앤 플뤼비나주, 예배당의 공기를 가로지르는 7대의 오토마타",
+      "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/"
+     },
+     {
+      "title": "돌의 결을 읽는 건축적 시선, 테요의 모놀리식 가구",
+      "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/"
+     },
+     {
+      "title": "레바논 해안, 13세기 마물루크 망루와 공존하는 현대적 거주지",
+      "url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects"
+     }
+    ]
+   },
+   {
+    "name": "공간에 깃든 시간의 흔적",
+    "note": "건물의 리노베이션 공백이나 도시 재개발로 사라지는 예술가의 점유를 통해 장소의 역사를 관찰한다.",
+    "items": [
+     {
+      "title": "멈춰버린 설계와 빗장 풀린 미술관, 니스 마막의 임시 재개관",
+      "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/"
+     },
+     {
+      "title": "밴쿠버 시티 센터 모터 호텔, 예술가 작업실 80곳 철거 후 고층 빌딩으로",
+      "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/"
+     }
+    ]
+   }
+  ],
+  "based_on": 18,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-24 04:20"
  }
 }
