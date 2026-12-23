@@ -1,32 +1,44 @@
 {
-  "generated_at": "2026-12-23 18:00 KST",
+  "generated_at": "2026-12-23 23:54 KST",
   "period": "2026.12.16 - 2026.12.23",
-  "total_articles": 375,
+  "total_articles": 398,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 226
+      "count": 241
     },
     {
       "genre": "동시대 미술",
-      "count": 93
+      "count": 99
     },
     {
       "genre": "아방가르드 패션",
-      "count": 38
+      "count": 39
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 18
+      "count": 19
     }
   ],
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 17,
+      "count": 19,
       "previous_count": 13,
       "trend": "rising",
       "items": [
+        {
+          "title": "세바스티앙 페라오, 자가 건축한 런던 자택에서 구조용 목재의 아름다움을 찬미하다",
+          "url": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/wood-house-sebastian-ferrao-london-timber-sq_dezeen_2364_col_1-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "프랑스 예배당 내부에서 목재 오토마타가 실크를 움직여 공기의 보이지 않는 언어를 드러냅니다.",
+          "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-02.jpg",
+          "source_name": "Designboom Art"
+        },
         {
           "title": "Schorn Architects, 아이오와 강변 파빌리온 위 '트리하우스'와 현수교 연결",
           "url": "https://www.dezeen.com/2026/12/22/schorn-architects-treehouses-river-camp-iowa/",
@@ -37,18 +49,6 @@
           "title": "목재를 중심으로 한 설계: 2026년 건축가들이 목재에 대해 배운 것",
           "url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
           "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "쿠바 아파트",
-          "url": "https://leibal.com/interiors/cuba-apartment/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-cuba-apartment-mata-estudio-9.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "Awai no Ya House / Nobuyasu Hattori + Shota Koga",
-          "url": "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga",
-          "image_url": "https://images.adsttc.com/media/images/6b22/6ebe/992e/6101/899e/a170/large_jpg/awai-no-ya-nobuyasu-hattori-plus-shota-koga_2.jpg?1797418703",
           "source_name": "ArchDaily"
         }
       ]
