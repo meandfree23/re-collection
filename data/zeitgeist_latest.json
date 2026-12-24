@@ -1,32 +1,38 @@
 {
-  "generated_at": "2026-12-24 18:10 KST",
+  "generated_at": "2026-12-24 23:51 KST",
   "period": "2026.12.17 - 2026.12.24",
-  "total_articles": 349,
+  "total_articles": 370,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 220
+      "count": 233
     },
     {
       "genre": "동시대 미술",
-      "count": 84
+      "count": 88
     },
     {
       "genre": "아방가르드 패션",
-      "count": 29
+      "count": 32
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 16
+      "count": 17
     }
   ],
   "themes": [
     {
       "keyword": "목재 건축",
-      "count": 16,
+      "count": 17,
       "previous_count": 13,
       "trend": "rising",
       "items": [
+        {
+          "title": "콘월의 더치 반(Dutch Barn)",
+          "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "세바스티앙 페라오, 자가 건축한 런던 자택에서 구조용 목재의 아름다움을 찬미하다",
           "url": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
@@ -44,12 +50,6 @@
           "url": "https://www.dezeen.com/2026/12/22/schorn-architects-treehouses-river-camp-iowa/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/12/schorn-river-camp-iowa_dezeen_2364_sq-1024x1024.jpg",
           "source_name": "Dezeen"
-        },
-        {
-          "title": "목재를 중심으로 한 설계: 2026년 건축가들이 목재에 대해 배운 것",
-          "url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
-          "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
-          "source_name": "ArchDaily"
         }
       ]
     },
@@ -119,10 +119,16 @@
     },
     {
       "keyword": "해변·리조트 건축",
-      "count": 4,
+      "count": 5,
       "previous_count": 2,
       "trend": "rising",
       "items": [
+        {
+          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
+          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "Amina Wind Resort / Jaime Guzman Creative Group",
           "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
@@ -140,21 +146,21 @@
           "url": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1450/7/1457739.jpeg",
           "source_name": "Dazed"
-        },
-        {
-          "title": "산 브루노 비치 하우스 / reyesrios+larraín arquitectos",
-          "url": "https://www.archdaily.com/1024834/san-bruno-beach-house-reyesrios-plus-larrain-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/6761/6519/40f1/5700/0198/8c91/large_jpg/RRL-MER-_Edmund_Sumner_-_001_-_copia.jpg?1734436184",
-          "source_name": "ArchDaily"
         }
       ]
     },
     {
       "keyword": "리노베이션·재생",
-      "count": 6,
+      "count": 7,
       "previous_count": 7,
       "trend": "steady",
       "items": [
+        {
+          "title": "콘월의 더치 반(Dutch Barn)",
+          "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "In Nice, Mamac Reopens Amid Renovation Delays",
           "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
@@ -172,12 +178,6 @@
           "url": "https://leibal.com/interiors/gregorio-de-la-revilla/",
           "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-gregorio-de-la-revilla-donezar-lara-2.webp",
           "source_name": "Leibal"
-        },
-        {
-          "title": "Batek Architekten, 베를린 아파트 리노베이션에 당근 패턴의 스투코와 메탈릭 캐비닛 추가",
-          "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     },
