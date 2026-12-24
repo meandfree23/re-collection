@@ -5679,12 +5679,34 @@
  },
  "2026-12-24": {
   "date": "2026-12-24",
-  "headline": "예배당의 기계적 궤적과 마물루크 망루의 사암 벽",
-  "editorial": "예배당 내부에서 불규칙하게 움직이는 오토마타는 디지털의 매끈함 대신 기계적 마찰이 빚어내는 물리적 궤적을 보여준다. 이처럼 고유한 결을 지닌 돌을 다루는 테요의 모놀리식 가구나, 마물루크 시대의 망루와 현대 거주지를 사암 지형으로 엮어낸 레바논의 건축은 모두 사물이 지닌 고유한 시간과 압력을 증명한다. 멈춰버린 미술관의 공백이나 철거되는 예술가 작업실의 소멸 역시 공간에 깃든 물리적 무게를 다시금 확인하게 한다.",
+  "headline": "다져 올린 흙의 벽과 오토마타의 불규칙한 궤적",
+  "editorial": "램드 어스 하우스는 시멘트 대신 대지의 흙을 층층이 쌓아 시간의 밀도를 구축했다. 이는 예배당의 공기를 가로지르는 피나포 앤 플뤼비나주의 오토마타가 기계적 구조와 공기 저항 사이에서 만들어내는 비정형적 움직임과 맞닿아 있다. 단단한 흙의 외피와 매끈하지 않은 기계의 궤적은 인간이 만든 구조물이 물리적 환경과 어떻게 충돌하고 화해하는지를 증명한다. 테요의 모놀리식 가구 또한 석재 고유의 결을 유기체로 다루며 인위적인 정형화를 거부한다.",
   "threads": [
    {
-    "name": "물리적 한계와 마찰",
-    "note": "기계적 움직임이나 사암 지형처럼 재료와 구조가 가진 본연의 제약이 만들어내는 결과물에 주목한다.",
+    "name": "지형과 흙이 빚은 구조",
+    "note": "인위적인 재료를 덜어내고 대지의 물리적 성질을 건축의 외피로 삼는 시도들이다.",
+    "items": [
+     {
+      "title": "흙의 시간으로 빚은 주거, 2026 RIBA 올해의 집 ‘램드 어스 하우스’",
+      "url": "https://www.wallpaper.com/architecture/residential/2026-riba-house-of-the-year-winner-tuckey-design-studio-rammed-earth-house"
+     },
+     {
+      "title": "대지의 흙으로 빚은 집, 2026 RIBA 올해의 주택",
+      "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/"
+     },
+     {
+      "title": "과달라하라 오레아 산불 감시탑: 산업 유산에서 생태 관측 거점으로",
+      "url": "https://www.archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara"
+     },
+     {
+      "title": "레바논 해안, 13세기 마물루크 망루와 공존하는 현대적 거주지",
+      "url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects"
+     }
+    ]
+   },
+   {
+    "name": "기계적 질서의 균열",
+    "note": "디지털이나 산업적 규격에 의존하지 않고 물리적 마찰과 불규칙성을 설계의 핵심으로 끌어들였다.",
     "items": [
      {
       "title": "피나포 앤 플뤼비나주, 예배당의 공기를 가로지르는 7대의 오토마타",
@@ -5695,29 +5717,15 @@
       "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/"
      },
      {
-      "title": "레바논 해안, 13세기 마물루크 망루와 공존하는 현대적 거주지",
-      "url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects"
-     }
-    ]
-   },
-   {
-    "name": "공간에 깃든 시간의 흔적",
-    "note": "건물의 리노베이션 공백이나 도시 재개발로 사라지는 예술가의 점유를 통해 장소의 역사를 관찰한다.",
-    "items": [
-     {
-      "title": "멈춰버린 설계와 빗장 풀린 미술관, 니스 마막의 임시 재개관",
-      "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/"
-     },
-     {
-      "title": "밴쿠버 시티 센터 모터 호텔, 예술가 작업실 80곳 철거 후 고층 빌딩으로",
-      "url": "https://www.artforum.com/news/80-vancouver-artists-forced-from-studios-at-hotel-1234766579/"
+      "title": "소피아 카스텔론, 찰리 XCX의 무대를 찢긴 니트의 미학으로 채우다",
+      "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look"
      }
     ]
    }
   ],
-  "based_on": 18,
+  "based_on": 23,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-24 04:20"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-24 10:33"
  }
 }
