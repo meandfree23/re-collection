@@ -5730,20 +5730,52 @@
  },
  "2026-12-25": {
   "date": "2026-12-25",
-  "headline": "정비소의 거친 철골과 칠레 경사지의 팽팽한 수평선",
-  "editorial": "테게타 모터스의 산업적 골조는 정비소의 기능을 갤러리의 문법으로 옮겨 새로운 발견을 이끈다. 한편 칠레 마탄사스의 주택은 45도 급경사라는 물리적 한계를 구조의 좌표로 삼아 지형과 정면으로 마주한다. 카나번 성의 킹스 게이트가 닫혔던 중세의 문을 현대적 동선으로 연결하듯, 오늘 소개하는 작업들은 기존의 환경을 부정하지 않고 그 안의 단단한 구조를 끄집어내어 새로운 쓰임으로 완성했다.",
+  "headline": "자연의 무질서를 머금은 경사지와 화재의 폐허",
+  "editorial": "매들린 코븐은 재료의 무질서가 스스로 형태를 맺도록 유도하며 자연의 조형을 완성한다. 칠레 마탄사스의 급경사와 어스 하우스의 화재 폐허는 지형과 잔해의 제약을 새로운 구조의 좌표로 삼는다. 정저우 위안청 문화공원의 목재 결구와 아플로라 툴룸의 대나무 조각보는 주변 환경과의 물리적 경계를 허물며 대지와 결합한다.",
   "threads": [
    {
-    "name": "환경과 맞물린 구조",
-    "note": "거친 지형이나 기존의 폐허를 피하지 않고 건축의 주요 골조로 활용하여 새로운 기능을 입힌다.",
+    "name": "지형과 기후의 순응",
+    "note": "지형적 제약과 기후 조건을 건축적 형태와 자립 장치로 치환한다.",
     "items": [
      {
-      "title": "정비소의 물성을 전유하다: 트빌리시 테게타 모터스 리디자인",
-      "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia"
+      "title": "존 로트너의 1945년 주택, 기후 순응적 디테일로 되살린 모더니즘의 원형",
+      "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa"
      },
      {
       "title": "칠레 마탄사스, 45도 급경사에 안착한 IBSP II 주택의 구조적 적응",
       "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia"
+     },
+     {
+      "title": "푸꾸옥 하우스: 지하수 고갈에 대응하는 섬 거주자의 자립형 주거",
+      "url": "https://www.archdaily.com/1023226/phu-quoc-house-nh-village-architects"
+     }
+    ]
+   },
+   {
+    "name": "재료의 무질서와 물성",
+    "note": "자연 재료와 산업 현장의 고유한 물성을 조형과 공간으로 번역한다.",
+    "items": [
+     {
+      "title": "매들린 코븐: 자연의 무질서를 조형의 경계로 번역하는 법",
+      "url": "https://www.wallpaper.com/design-interiors/madeline-covens-emerging-designer-profile"
+     },
+     {
+      "title": "고무의 유동성을 고정하는 조엘 무글톤의 비정형 가구 미학",
+      "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile"
+     },
+     {
+      "title": "정비소의 물성을 전유하다: 트빌리시 테게타 모터스 리디자인",
+      "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia"
+     }
+    ]
+   },
+   {
+    "name": "폐허와 유산의 재생",
+    "note": "오래된 기억과 폐허의 물리적 잔해를 새로운 구조의 골조로 전이시킨다.",
+    "items": [
+     {
+      "title": "포르투갈 아마다 공공 도서관, 반세기 학교 유산 위에 세우다",
+      "url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados"
      },
      {
       "title": "카나번 성 킹스 게이트: 중세의 관문을 여는 현대적 보존 전략",
@@ -5754,25 +5786,11 @@
       "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos"
      }
     ]
-   },
-   {
-    "name": "연결을 돕는 재료",
-    "note": "대나무나 천연 소재를 엮어 내부와 외부, 혹은 일상의 단면을 자연스럽게 잇는 경계를 만든다.",
-    "items": [
-     {
-      "title": "정글의 문턱을 가르는 대나무 조각보, 아플로라 툴룸 리셉션",
-      "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta"
-     },
-     {
-      "title": "상파울루 주택, 천연 소재로 빚은 일상의 공유 거점",
-      "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
-     }
-    ]
    }
   ],
-  "based_on": 9,
+  "based_on": 17,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-25 10:23"
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-25 18:24"
  }
 }

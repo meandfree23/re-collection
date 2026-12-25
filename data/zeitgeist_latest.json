@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25 10:22 KST",
+  "generated_at": "2026-12-25 18:20 KST",
   "period": "2026.12.18 - 2026.12.25",
-  "total_articles": 302,
+  "total_articles": 310,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 194
+      "count": 200
     },
     {
       "genre": "동시대 미술",
-      "count": 68
+      "count": 70
     },
     {
       "genre": "아방가르드 패션",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "가구 디자인",
-      "count": 8,
+      "count": 9,
       "previous_count": 3,
       "trend": "rising",
       "items": [
+        {
+          "title": "LS Gomma, 녹인 고무로 가구를 만듭니다",
+          "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/8jLCpXJWxVkPRZacpuBJyC-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "뉴키드, 긴 테이블이 있는 사무실 / 사라 리드",
           "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
@@ -44,12 +50,6 @@
           "url": "https://www.architecturaldigest.com/story/inside-ads-celebration-of-artemest-and-gachots-new-furniture-collaboration-the-new-york-edit",
           "image_url": "https://media.architecturaldigest.com/photos/6b299568166c170d24ea0a06/master/pass/AD_Artemest_Final1.jpg",
           "source_name": "Architectural Digest"
-        },
-        {
-          "title": "Parrot Chair",
-          "url": "https://leibal.com/furniture/parrot-chair/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-parrot-chair-local-local-1.jpg",
-          "source_name": "Leibal"
         }
       ]
     },
@@ -87,10 +87,16 @@
     },
     {
       "keyword": "리노베이션·재생",
-      "count": 6,
+      "count": 7,
       "previous_count": 7,
       "trend": "steady",
       "items": [
+        {
+          "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "콘월의 더치 반(Dutch Barn)",
           "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
@@ -108,12 +114,6 @@
           "url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
           "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/large_jpg/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "그레고리오데라레비야",
-          "url": "https://leibal.com/interiors/gregorio-de-la-revilla/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-gregorio-de-la-revilla-donezar-lara-2.webp",
-          "source_name": "Leibal"
         }
       ]
     },
