@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-25 23:46 KST",
-  "period": "2026.12.18 - 2026.12.25",
-  "total_articles": 324,
+  "generated_at": "2026-12-26 03:57 KST",
+  "period": "2026.12.19 - 2026.12.26",
+  "total_articles": 278,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 208
+      "count": 181
     },
     {
       "genre": "동시대 미술",
-      "count": 76
+      "count": 61
     },
     {
       "genre": "아방가르드 패션",
-      "count": 27
+      "count": 24
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 13
+      "count": 12
     }
   ],
   "themes": [
     {
       "keyword": "가구 디자인",
-      "count": 9,
-      "previous_count": 3,
+      "count": 8,
+      "previous_count": 4,
       "trend": "rising",
       "items": [
         {
@@ -54,10 +54,42 @@
       ]
     },
     {
-      "keyword": "지속가능성",
+      "keyword": "해변·리조트 건축",
       "count": 4,
       "previous_count": 2,
       "trend": "rising",
+      "items": [
+        {
+          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
+          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Amina Wind Resort / Jaime Guzman Creative Group",
+          "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/large_jpg/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "디자인이 과소평가된 시드니의 현대적인 에어비앤비 숙소 7곳(2026)",
+          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney",
+          "image_url": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg",
+          "source_name": "Architectural Digest"
+        },
+        {
+          "title": "2026년 전 세계를 누비며 촬영한 10가지 포토 스토리",
+          "url": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1450/7/1457739.jpeg",
+          "source_name": "Dazed"
+        }
+      ]
+    },
+    {
+      "keyword": "지속가능성",
+      "count": 4,
+      "previous_count": 0,
+      "trend": "new",
       "items": [
         {
           "title": "델프트 학생 조정 협회 Laga | 친환경 클럽하우스 / de Architekten Cie",
@@ -87,10 +119,16 @@
     },
     {
       "keyword": "리노베이션·재생",
-      "count": 7,
+      "count": 8,
       "previous_count": 7,
       "trend": "steady",
       "items": [
+        {
+          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
+          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
           "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
@@ -108,19 +146,13 @@
           "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/nice.jpg?w=650",
           "source_name": "Artforum"
-        },
-        {
-          "title": "ARCH & BENCH: 모형 벽의 적응형 재사용 / 2×2 Architecture",
-          "url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
-          "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/large_jpg/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
-          "source_name": "ArchDaily"
         }
       ]
     },
     {
       "keyword": "레스토랑·호스피탈리티",
-      "count": 5,
-      "previous_count": 6,
+      "count": 4,
+      "previous_count": 5,
       "trend": "steady",
       "items": [
         {
@@ -150,74 +182,38 @@
       ]
     },
     {
-      "keyword": "해변·리조트 건축",
-      "count": 4,
-      "previous_count": 3,
-      "trend": "steady",
+      "keyword": "박물관·전시",
+      "count": 14,
+      "previous_count": 30,
+      "trend": "falling",
       "items": [
         {
-          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
-          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
+          "title": "박물관과 갤러리에서 영감을 얻은 트빌리시의 타이어 수리점",
+          "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia",
+          "image_url": "https://media.yatzer.com/23-Reimagine-the-Ride-Tbilisi-Georgia-Tegeta-photo-Grigory-Sokolinsky-yatzer-1400x1050.jpg",
+          "source_name": "Yatzer"
+        },
+        {
+          "title": "바르셀로나의 새로운 해안가 공연장과 이스탄불의 개관 예정 박물관: 이번 주 리뷰",
+          "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/cd44/70ad/ec54/dd7e/fabb/large_jpg/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review_7.jpg?1798032752",
           "source_name": "ArchDaily"
         },
         {
-          "title": "Amina Wind Resort / Jaime Guzman Creative Group",
-          "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/large_jpg/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
+          "title": "An exhibition of exhibitions",
+          "url": "https://www.archdaily.com/1190796/an-exhibition-of-exhibitions",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/d2aa/3184/a500/0113/a625/large_jpg/WhatsApp_Image_2026-12-17_at_2.40.54_PM__1_.jpg?1798034098",
           "source_name": "ArchDaily"
         },
         {
-          "title": "디자인이 과소평가된 시드니의 현대적인 에어비앤비 숙소 7곳(2026)",
-          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney",
-          "image_url": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "2026년 전 세계를 누비며 촬영한 10가지 포토 스토리",
-          "url": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1450/7/1457739.jpeg",
-          "source_name": "Dazed"
-        }
-      ]
-    },
-    {
-      "keyword": "콘크리트 물성",
-      "count": 4,
-      "previous_count": 5,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
-          "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/cocoanut-bayou-house-damien-blumetti-architect-florida-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "목재를 중심으로 한 설계: 2026년 건축가들이 목재에 대해 배운 것",
-          "url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
-          "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
+          "title": "이(Yi) 뮤지엄: 창고 개조 / JK DESIGN OFFICE",
+          "url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/331d/3184/a500/0113/a38b/large_jpg/3________________-RUNZI_ZHU.jpg?1797993335",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "알칼릴리 콘크리트 하우스 / 스튜디오 힐랄 자르주르",
-          "url": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
-          "image_url": "https://images.adsttc.com/media/images/6b0e/e1ff/3a16/4b00/0109/3dec/large_jpg/26.jpg?1796137641",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "CAN, 브라질 모더니즘과 산업용 금속 공예를 통해 런던의 연립 주택을 재해석하다",
-          "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/459682/2026-12-07/can-reimagines-a-london-terrace-as-a-radical-post-industrial-landscape-1-6b16d8282abf1.jpg",
-          "source_name": "Designboom Architecture"
         }
       ]
     }
   ],
-  "notable_names": [
-    "Azul Arquitetura",
-    "Dezeen Showroom",
-    "Jonathan Bell"
-  ],
+  "notable_names": [],
   "has_comparison": true
 }
