@@ -667067,5 +667067,285 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia": {
+  "title_ko": "칠레 마탄사스, 45도 급경사에 안착한 IBSP II 주택의 구조적 적응",
+  "summary_ko": "칠레 마탄사스 태평양 해안의 45도 경사지에 위치한 120㎡ 규모의 주택이다. 강한 해풍과 염분, 직사광선이라는 극한 환경을 견디기 위해 표준화된 시공 공법을 시스템화하여 적용했다. 특정 모델을 반복하는 방식이 아닌, 지형의 물리적 조건에 맞춰 형태를 결정하는 유연한 설계 방식을 택했다.",
+  "lens": "극한의 경사지와 해풍을 물리적 제약이 아닌, 건축의 형태를 확정 짓는 유일한 좌표로 삼아 구조적 타당성을 확보했다.",
+  "why_now": "디지털화된 표준 설계가 범람하는 시대에, 현장의 지형적 파라미터를 입력값으로 삼아 매번 다른 결과물을 도출하는 현장 중심적 건축 시스템을 제시한다.",
+  "mechanism": "표준화된 목재와 금속 부재를 조립하는 모듈러 공법을 활용하되, 45도 경사면에 대응하는 기초 구조를 현장 상황에 맞춰 가변적으로 설계하여 지형과의 마찰을 최소화했다.",
+  "sensory": "염분에 노출된 거친 외장재의 질감과 태평양의 수평선을 정면으로 응시하는 프레임의 대비가 시각적 긴장감을 만든다.",
+  "transfer": "경사지 촬영이나 공간 설계 시, 수평적 레이어 대신 지형의 등고선을 따라 부재를 계단식으로 배치하여 시선의 깊이를 확보하는 연출을 제안한다.",
+  "context": "이 프로젝트는 칠레 건축계에서 강조하는 이미지와 물리적 구축 사이의 관계성을 탐구하는 흐름의 연장선에 있다. 이그나시오 로하스 이리고옌(Ignacio Rojas Hirigoyen)과 레오나르도 구즈만 발렌시아(Leonardo Guzmán Valencia)는 지형의 특수성을 건축적 언어로 번역하는 작업에 집중해 왔다.",
+  "findings": [
+   {
+    "text": "칠레 건축계는 최근 프로젝트의 시각적 표현 방식과 그 이면에 담긴 구축적 논리에 대한 비평적 분석을 지속하고 있다.",
+    "s": 1,
+    "quote": "El propósito principal es comprender el estado actual de la representación vinculada a las imágenes arquitectónicas, su producción en la contemporaneidad, así como las tendencias y preferencias que guían la elección de l"
+   }
+  ],
+  "keywords": [
+   "경사지건축",
+   "지형순응",
+   "모듈러시스템",
+   "칠레건축"
+  ],
+  "evidence": "IBSP II is a residence built in Matanzas, facing the Pacific Ocean, on a slope of nearly 45° exposed to coastal wind, salinity, and solar radiation.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "급경사지 대응을 위한 구조적 시스템을 명확히 설명하며 건축적 태도가 구체적으로 드러나 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
+  "original_title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1695,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-25 10:22",
+  "research": {
+   "entities": [
+    "Ignacio Rojas Hirigoyen Arquitectos",
+    "Leonardo Guzmán Valencia",
+    "Javier Agustín Rojas"
+   ],
+   "questions": [
+    "마탄사스(Matanzas)의 45도 경사지와 태평양 해풍이라는 극한의 환경 조건을 극복하기 위해 어떤 건축적 시스템이 적용되었는가?",
+    "표준화된 시공 방법을 사용하면서도 건축적 결과를 미리 결정하지 않는다는 설계 방식은 구체적으로 어떻게 구현되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "La imagen del proyecto en la escena arquitectónica chilena : tendencias y perspectivas con",
+     "url": "https://openalex.org/W7148212529"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 1100
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta": {
+  "title_ko": "정글의 문턱을 가르는 대나무 조각보, 아플로라 툴룸 리셉션",
+  "summary_ko": "멕시코 툴룸에 완공된 면적 130제곱미터 규모의 주거 단지 리셉션이다. 아르키텍투라 믹스타가 설계했으며, 조각적인 대나무 외관이 외부 정글과 내부 주거 공간을 잇는 점진적인 전환의 포털로 작동한다. 하비에르 우마 크뢰에라스와 마우리시오 카시안이 리드 팀을 맡았다.",
+  "lens": "원초적인 천연 소재의 결을 엮어 정글과 주거지 사이의 물리적 경계를 완만한 문턱으로 번역한다.",
+  "why_now": "가공된 마감재가 넘치는 환경에서 생태적 물성과 유기적인 곡선으로 시각적 피로를 지우는 공간 전략이 요구된다.",
+  "mechanism": "비정형으로 엮인 대나무 스킨 구조체가 빛을 잘게 쪼개어 내부로 들이며, 단지 진입부의 동선을 자연스럽게 이끈다.",
+  "sensory": "열대 정글의 짙은 녹음 사이로 대나무 줄기 사이를 통과한 빛과 그림자가 시각적 리듬감을 만든다.",
+  "transfer": "공간 오프닝 씬에서 자연광과 대나무 같은 천연 섬유 구조물을 이용해 단단한 벽 대신 부유하는 경계를 만든다.",
+  "context": "아르키텍투라 믹스타는 툴룸과 코스타리카 등지에서 대나무를 주재료로 삼아 자연 생태계와 인간의 지각을 매개하는 유기적 건축을 지속해 왔다.",
+  "findings": [],
+  "keywords": [
+   "대나무건축",
+   "아르키텍투라믹스타",
+   "정글건축",
+   "생태적물성"
+  ],
+  "evidence": "A sculptural bamboo skin transforms the reception of Aflora Tulum into an architectural portal, creating a gradual transition between the surrounding jungle and a residential community shaped by nature, art, and contemporary living.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "대나무를 활용한 유기적 공간 설계라는 명확한 대상이 있으나 기존 선례와 결이 유사하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
+  "original_title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1154,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-25 10:22",
+  "research": {
+   "entities": [
+    "Arquitectura Mixta",
+    "Aflora Tulum",
+    "RGP Engineering",
+    "Huber Design"
+   ],
+   "questions": [
+    "대나무를 건축 자재로 활용할 때 구조적 안정성과 내구성을 확보하기 위해 어떤 공학적 고려가 필요한가요?",
+    "Aflora Tulum 프로젝트가 지향하는 자연과 예술, 현대적 주거의 조화는 건축 디자인에 어떻게 반영되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "카이베 멀티센서리 파크, 툴룸 정글의 대나무 구조체와 인지의 조우",
+     "url": "https://www.archdaily.com/1188847/kaybe-tulum-multisensorial-park-arquitectura-mixta"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "유리날개나비의 궤적을 잇는 대나무 구조체, 에스피라 요가 샬라",
+     "url": "https://www.archdaily.com/1189371/espira-yoga-shala-arquitectura-mixta"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "Arquitectura mixta. Composición y descomposición. Composición modular entre la herencia y ",
+     "url": "https://openalex.org/W7208795754"
+    }
+   ],
+   "used": [],
+   "chars": 1750
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "yatzer.com/reimagine-the-ride-tbilisi-georgia": {
+  "title_ko": "정비소의 물성을 전유하다: 트빌리시 테게타 모터스 리디자인",
+  "summary_ko": "조지아 트빌리시의 자동차 정비소 '테게타(Tegeta)'가 건축 스튜디오 머티리얼 에디터스(Material Editors)와 테오나 코호제(Teona Kokhodze)의 협업으로 하이브리드 쇼룸으로 재탄생했다. 정비소의 산업적 골조를 유지하면서 엔진 오일과 공구를 갤러리 오브제처럼 배치해 기술적 효율성과 관람객의 감성적 경험을 동시에 구현했다.",
+  "lens": "산업 현장의 거친 물성을 박제하지 않고, 갤러리의 큐레이션 기법을 이식해 정비소라는 기능적 공간을 발견의 장으로 치환했다.",
+  "why_now": "디지털 피로도가 높은 시대에 정비소의 금속성, 산화된 공구, 콘크리트라는 거친 물성을 시각적 유희의 대상으로 삼아 공간의 본질을 재해석했다.",
+  "mechanism": "노출 콘크리트와 흰색 타일로 구성된 산업적 배경에 원형 무한 거울, 붉은색 LED 매트릭스, 곡선형 조명을 배치해 공간에 깊이와 동적인 흐름을 생성했다.",
+  "sensory": "금속 파이프와 격자 구조물로 제작된 집기, 반투명 리브 패널 뒤에서 은은하게 배어 나오는 조명이 정비소의 차가운 금속성과 대비를 이루며 시각적 질감을 만든다.",
+  "transfer": "정비 도구를 격자 패널에 정렬하거나 파이프를 묶어 테이블로 활용하는 방식을 차용해, 산업 현장의 오브제를 전시적 가치가 있는 조형 요소로 콘티에 배치하라.",
+  "context": "테오나 코호제는 이전 작업인 벤틀리 전시(Bentley Exhibitions)를 통해 쇼룸을 문화적 플랫폼으로 전환하는 큐레이션 역량을 증명했다. 테게타 그룹은 조지아 최대 자동차 기업으로, 이번 프로젝트는 기술적 성능 중심의 정비 산업에 디자인적 가치를 결합하려는 시도다.",
+  "findings": [
+   {
+    "text": "테게타는 조지아 및 중앙아시아 전역에서 차량 유통과 유지보수를 담당하는 자동차 기업이다.",
+    "s": 2,
+    "quote": "The largest automobile company in the Caucasus and Central Asia covers a full scope of the automotive ecosystem, which includes light, truck, and construction, as well as commercial, passenger, and industrial transport."
+   },
+   {
+    "text": "테오나 코호제는 브랜딩과 공간 디자인을 통해 문화적 경험을 설계하는 크리에이티브 디렉터다.",
+    "s": 1,
+    "quote": "Creative direction through branding, spatial design, and storytelling—shaping identities, environments, exhibitions, and cultural experiences."
+   }
+  ],
+  "keywords": [
+   "산업적골조",
+   "공간큐레이션",
+   "물성전유",
+   "하이브리드쇼룸"
+  ],
+  "evidence": "Conceived as a hybrid tyre repair facility and showroom, the project brings together the operational efficiency of an automotive workshop and the curatorial sensibility of a contemporary art gallery",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "정비소라는 특수 공간을 갤러리 큐레이션과 결합한 구체적 전략이 확인되며, 재료와 조명을 활용한 공간 연출 장치가 명확하다.",
+  "v": 3,
+  "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia",
+  "original_title": "A Tbilisi Tyre Repair Shop Takes Its Cues from Museums and Galleries",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 3513,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-25 10:22",
+  "research": {
+   "entities": [
+    "Material Editors",
+    "Teona Kokhodze",
+    "Tegeta"
+   ],
+   "questions": [
+    "자동차 정비소라는 산업적 공간을 갤러리처럼 연출하기 위해 사용된 구체적인 디자인 요소는 무엇인가?",
+    "기술적 효율성과 고객의 감성적 경험을 동시에 충족시키기 위해 공간 설계에서 고려한 핵심 전략은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Teona Kokhodze ",
+     "url": "https://teonak.com/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Tegeta Holding",
+     "url": "https://tegeta.ge/en"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 5200
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190674/amadora-public-library-saraiva-plus-associados": {
+  "title_ko": "포르투갈 아마다 공공 도서관, 반세기 학교 유산 위에 세우다",
+  "summary_ko": "포르투갈 리스본에 위치한 아마다 공공 도서관은 50년 넘는 역사를 지닌 학교의 기존 건물을 완전히 철거한 부지에 700제곱미터 규모로 신축되었다. 사라이바 아소시아두스(Saraiva + Associados)가 설계를 맡아 교직원실과 분리된 독립된 공간을 구축하며 지역사회의 교육적 활력을 되살린다.",
+  "lens": "오래된 학교의 기억이 담긴 부지를 철거하고 새로운 기능적 골조를 이식해 지역의 교육적 거점을 재구축한다.",
+  "why_now": "노후된 공공 교육 시설이 기술적 요구를 충족하지 못할 때 단순 보수가 아닌 전면 철거와 재설계를 통해 도시 맥락을 유지하는 방식을 보여준다.",
+  "mechanism": "기존 건물의 협소한 한계를 극복하기 위해 물리적 환경을 완전히 해체하고 재구축하여 현대적 기능과 기술적 기준을 수용하는 구조를 세웠다.",
+  "sensory": "반세기의 역사가 깃든 교정 주변의 풍경 위에 새로 완공된 700제곱미터의 명료한 매스가 도시적 연속성을 만들어낸다.",
+  "transfer": "신구 건물이 교차하는 시퀀스 컷에서 과거의 마당 풍경과 새로 지어진 매스의 대조를 롱테이크로 포착한다.",
+  "context": "포르투갈 리스본을 기반으로 활동하는 건축 사무소 사라이바 아소시아두스가 설계를 진행했으며 미겔 사라이바(Miguel Saraiva)가 이끌었다.",
+  "findings": [
+   {
+    "text": "사라이바 아소시아두스는 포르투갈에 본거지를 둔 국제 건축 사무소이다.",
+    "s": 2,
+    "quote": "international architecture practice based in Portugal."
+   }
+  ],
+  "keywords": [
+   "공공도서관",
+   "포르투갈건축",
+   "학교재건축",
+   "도시재생"
+  ],
+  "evidence": "The former premises, shared with the staff room, were too small and no longer met current functional and technical requirements, which led to their complete demolition.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "구체적인 도서관 신축 프로젝트이나 상세한 도면이나 혁신적인 재료적 실험보다는 일반적인 공공 건축 갱신에 가깝다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados",
+  "original_title": "Amadora Public Library / Saraiva + Associados",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1305,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-25 10:22",
+  "research": {
+   "entities": [
+    "Saraiva + Associados",
+    "Miguel Saraiva",
+    "Amadora Public Library"
+   ],
+   "questions": [
+    "아마도라 공공 도서관 프로젝트가 기존 학교 시설의 역사적 맥락을 어떻게 보존하고 현대적으로 재해석했는가?",
+    "Saraiva + Associados가 설계한 공공 교육 시설에서 지속 가능성과 기능적 요구사항을 충족하기 위해 어떤 건축적 전략을 사용했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Homepage - Saraiva+Associados",
+     "url": "https://www.saraivaeassociados.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Saraiva+Associados",
+     "url": "https://www.wikidata.org/wiki/Q132247398"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Miguel Saraiva",
+     "url": "https://www.wikidata.org/wiki/Q58916312"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Rodrigo Saraiva",
+     "url": "https://en.wikipedia.org/wiki/Rodrigo%20Saraiva"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 3202
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }

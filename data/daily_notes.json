@@ -5730,13 +5730,21 @@
  },
  "2026-12-25": {
   "date": "2026-12-25",
-  "headline": "봉인된 중세의 성문과 화재가 남긴 검은 골조",
-  "editorial": "카나번 성 킹스 게이트는 수 세기 동안 굳게 닫혔던 중세의 문을 현대의 보행 동선으로 열어젖히며 과거와 현재를 잇는 통로를 만든다. 이 시도는 어스 하우스가 화재로 소실된 폐허의 흔적을 새로운 건축 골조로 삼아 시간에 겹을 입히는 방식과 맞닿아 있다. 두 사례는 낡은 것의 물리적 잔해를 방치하지 않고, 그 자리에 새로운 쓰임새를 삽입하여 공간에 생명력을 불어넣는다. 고정된 상태를 벗어나 대중의 움직임과 삶의 층위를 받아들이는 건축의 태도에 주목한다.",
+  "headline": "정비소의 거친 철골과 칠레 경사지의 팽팽한 수평선",
+  "editorial": "테게타 모터스의 산업적 골조는 정비소의 기능을 갤러리의 문법으로 옮겨 새로운 발견을 이끈다. 한편 칠레 마탄사스의 주택은 45도 급경사라는 물리적 한계를 구조의 좌표로 삼아 지형과 정면으로 마주한다. 카나번 성의 킹스 게이트가 닫혔던 중세의 문을 현대적 동선으로 연결하듯, 오늘 소개하는 작업들은 기존의 환경을 부정하지 않고 그 안의 단단한 구조를 끄집어내어 새로운 쓰임으로 완성했다.",
   "threads": [
    {
-    "name": "과거를 잇는 건축의 뼈대",
-    "note": "오래된 물리적 잔해와 구조를 현대적인 동선이나 새로운 골조로 변환하여 시간을 이어가는 시도다.",
+    "name": "환경과 맞물린 구조",
+    "note": "거친 지형이나 기존의 폐허를 피하지 않고 건축의 주요 골조로 활용하여 새로운 기능을 입힌다.",
     "items": [
+     {
+      "title": "정비소의 물성을 전유하다: 트빌리시 테게타 모터스 리디자인",
+      "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia"
+     },
+     {
+      "title": "칠레 마탄사스, 45도 급경사에 안착한 IBSP II 주택의 구조적 적응",
+      "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia"
+     },
      {
       "title": "카나번 성 킹스 게이트: 중세의 관문을 여는 현대적 보존 전략",
       "url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress"
@@ -5746,11 +5754,25 @@
       "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos"
      }
     ]
+   },
+   {
+    "name": "연결을 돕는 재료",
+    "note": "대나무나 천연 소재를 엮어 내부와 외부, 혹은 일상의 단면을 자연스럽게 잇는 경계를 만든다.",
+    "items": [
+     {
+      "title": "정글의 문턱을 가르는 대나무 조각보, 아플로라 툴룸 리셉션",
+      "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta"
+     },
+     {
+      "title": "상파울루 주택, 천연 소재로 빚은 일상의 공유 거점",
+      "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/"
+     }
+    ]
    }
   ],
-  "based_on": 5,
+  "based_on": 9,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-25 04:09"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-25 10:23"
  }
 }
