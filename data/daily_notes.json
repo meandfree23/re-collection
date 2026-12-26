@@ -5785,30 +5785,34 @@
  },
  "2026-12-26": {
   "date": "2026-12-26",
-  "headline": "에인트호번의 부유하는 빛 입자와 욕야카르타의 붉은 벽돌",
-  "editorial": "에인트호번 광장에 띄워진 200개의 빛 입자는 공공 공간의 부피를 가볍게 밀어 올린다. 욕야카르타의 벽돌 장인들은 점토 기와를 엮어 기후를 견디는 단단한 껍질을 빚어냈다. 네덜란드의 농가 역시 엄숙한 박공지붕 뒤로 유리 볼륨을 터뜨리며 건물 내부의 시간을 갈라놓는다. 이들은 모두 고정된 외형을 비우거나 새로 쌓아 올려 주변과의 관계를 다르게 맺는다.",
+  "headline": "에인트호번의 부유하는 빛과 캣스킬 숲의 태양광 패널",
+  "editorial": "에인트호번 광장에 띄운 200개의 빛 입자는 텅 빈 공공 영역에 물리적 부피감을 채운다. 캣스킬 숲의 포레스트 엣지 하우스는 태양광을 건축의 질서로 삼아 숲과 자립적인 관계를 맺는다. 사바델의 129ELL 주택은 일상의 습관을 뼈대로 삼아 주거의 밀도를 재편했다. 세 프로젝트는 외부의 에너지와 신체의 리듬을 건축의 안쪽으로 끌어들여 새로운 거주 방식을 제안한다.",
   "threads": [
    {
-    "name": "외피의 틈과 질감",
-    "note": "전통적인 재료나 구조의 겉면을 덜어내고 그 자리에 새로운 물리적 층위를 배치하는 방식에 주목한다.",
-    "items": [
-     {
-      "title": "욕야카르타의 벽돌 장인정신과 기후 순응을 엮어낸 현대 주택",
-      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects"
-     },
-     {
-      "title": "전통의 담면과 현대의 배후: 네덜란드 농가의 이중적 재탄생",
-      "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
-     }
-    ]
-   },
-   {
-    "name": "공간을 채우는 비물질적 부피",
-    "note": "빛이나 기후 순응적 요소를 활용해 기존 공간의 물리적 경계를 확장하거나 변형하는 시도다.",
+    "name": "에너지와 일상의 결합",
+    "note": "외부의 빛과 자연 에너지를 거주자의 일상적 습관과 긴밀하게 연결하는 방식이다.",
     "items": [
      {
       "title": "에인트호번의 광장을 거대한 욕조로 치환한 빛의 캐노피, 더 버블배스",
       "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/"
+     },
+     {
+      "title": "캣스킬 숲의 태양광 자립, 마크 소프의 포레스트 엣지 하우스",
+      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd"
+     },
+     {
+      "title": "스페인 사바델의 129ELL 주택, 일상의 습관을 뼈대로 세운 거주 공간",
+      "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes"
+     }
+    ]
+   },
+   {
+    "name": "지형과 맺는 태도",
+    "note": "자연의 거친 지형이나 기후 조건에 순응하며 건축적 형태를 결정짓는 과정이다.",
+    "items": [
+     {
+      "title": "신트라의 지형을 조망하는 수평적 레이어, 가라마레스 주택",
+      "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua"
      },
      {
       "title": "욕야카르타의 벽돌 장인정신과 기후 순응을 엮어낸 현대 주택",
@@ -5817,9 +5821,9 @@
     ]
    }
   ],
-  "based_on": 3,
+  "based_on": 7,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-26 04:00"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-26 10:14"
  }
 }

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26 03:57 KST",
+  "generated_at": "2026-12-26 10:13 KST",
   "period": "2026.12.19 - 2026.12.26",
-  "total_articles": 278,
+  "total_articles": 282,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 181
+      "count": 185
     },
     {
       "genre": "동시대 미술",
@@ -21,6 +21,38 @@
     }
   ],
   "themes": [
+    {
+      "keyword": "리노베이션·재생",
+      "count": 9,
+      "previous_count": 7,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/large_jpg/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
+          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "콘월의 더치 반(Dutch Barn)",
+          "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
+          "source_name": "Leibal"
+        }
+      ]
+    },
     {
       "keyword": "가구 디자인",
       "count": 8,
@@ -114,38 +146,6 @@
           "url": "https://www.wallpaper.com/architecture/golf-facility-the-grove-ifdo-uk",
           "image_url": "https://cdn.mos.cms.futurecdn.net/78h2QHRrY6skTLX33yxAw4-1920-80.jpg",
           "source_name": "Wallpaper*"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 8,
-      "previous_count": 7,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
-          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
-          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
-          "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "콘월의 더치 반(Dutch Barn)",
-          "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "In Nice, Mamac Reopens Amid Renovation Delays",
-          "url": "https://www.artforum.com/news/nice-mamac-reopens-amid-renovation-delays-1234766609/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/nice.jpg?w=650",
-          "source_name": "Artforum"
         }
       ]
     },
