@@ -5785,34 +5785,34 @@
  },
  "2026-12-26": {
   "date": "2026-12-26",
-  "headline": "에인트호번의 부유하는 빛과 캣스킬 숲의 태양광 패널",
-  "editorial": "에인트호번 광장에 띄운 200개의 빛 입자는 텅 빈 공공 영역에 물리적 부피감을 채운다. 캣스킬 숲의 포레스트 엣지 하우스는 태양광을 건축의 질서로 삼아 숲과 자립적인 관계를 맺는다. 사바델의 129ELL 주택은 일상의 습관을 뼈대로 삼아 주거의 밀도를 재편했다. 세 프로젝트는 외부의 에너지와 신체의 리듬을 건축의 안쪽으로 끌어들여 새로운 거주 방식을 제안한다.",
+  "headline": "방글라데시의 목조 파빌리온과 숲의 생애를 담은 가구",
+  "editorial": "델프트 식물원에 자리 잡은 방글라데시의 이동식 주택은 본래의 구조를 잇대어 새로운 파빌리온이 되었다. 아틀리에 이고르 지고르가 숲의 시간을 조각한 가구들 역시 죽은 나무의 생애를 인간의 사물로 옮겨온 흔적이다. 이처럼 낡은 재료와 과거의 조각들은 사라지지 않고 쓰임의 방식을 바꾸며 현재의 삶 속으로 스며든다. 사물에 깃든 이전의 기억을 온전히 보존하면서도 지금 필요한 형태로 변주하는 시도들이 돋보인다.",
   "threads": [
    {
-    "name": "에너지와 일상의 결합",
-    "note": "외부의 빛과 자연 에너지를 거주자의 일상적 습관과 긴밀하게 연결하는 방식이다.",
+    "name": "재료의 두 번째 생애",
+    "note": "이전의 용도를 다한 재료나 구조를 가져와 전혀 다른 기능과 형태의 사물로 다시 태어나게 한다.",
     "items": [
      {
-      "title": "에인트호번의 광장을 거대한 욕조로 치환한 빛의 캐노피, 더 버블배스",
-      "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/"
+      "title": "방글라데시의 이동식 주택, 델프트 식물원에서 목조 파빌리온으로 다시 태어나다",
+      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/"
      },
      {
-      "title": "캣스킬 숲의 태양광 자립, 마크 소프의 포레스트 엣지 하우스",
-      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd"
-     },
-     {
-      "title": "스페인 사바델의 129ELL 주택, 일상의 습관을 뼈대로 세운 거주 공간",
-      "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes"
+      "title": "아틀리에 이고르 지고르: 숲의 기억을 조각하는 가구의 연대기",
+      "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile"
      }
     ]
    },
    {
-    "name": "지형과 맺는 태도",
-    "note": "자연의 거친 지형이나 기후 조건에 순응하며 건축적 형태를 결정짓는 과정이다.",
+    "name": "기후와 환경을 엮는 뼈대",
+    "note": "지역 고유의 기후 환경과 지형을 고려하여 건물의 배치와 구조를 결정하고 자립적인 생태계를 조성한다.",
     "items": [
      {
-      "title": "신트라의 지형을 조망하는 수평적 레이어, 가라마레스 주택",
-      "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua"
+      "title": "전통의 뼈대와 기후의 지혜로 짓는 베트남 현대 건축의 새 국면",
+      "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture"
+     },
+     {
+      "title": "캣스킬 숲의 태양광 자립, 마크 소프의 포레스트 엣지 하우스",
+      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd"
      },
      {
       "title": "욕야카르타의 벽돌 장인정신과 기후 순응을 엮어낸 현대 주택",
@@ -5821,9 +5821,9 @@
     ]
    }
   ],
-  "based_on": 7,
+  "based_on": 13,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-26 10:14"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-26 17:56"
  }
 }

@@ -669950,5 +669950,545 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex": {
+  "title_ko": "쇼핑몰 영화관을 도서관으로 전환한 스콧 브라운리그의 나선형 책탑",
+  "summary_ko": "영국의 건축 스튜디오 스콧 브라운리그가 싱가포르의 앙 모 키오 도서관 중앙에 쇼핑몰의 오래된 영화관을 개조하여 나선형 책탑을 구축했다. 기존 상업 공간의 골조와 맥락을 공공 도서관이라는 새로운 기능으로 전환하며 공간의 레이어를 재구성했다.",
+  "lens": "상업 영화관의 폐쇄적인 공간을 개방형 나선형 책탑으로 관통해 도시의 공공 동선을 다시 엮는다.",
+  "why_now": "도심 속 상업 공간의 빈 자리를 문화적 인프라로 전환하는 유휴 자산 재활용 방식이 도시 재생의 핵심 과제로 대두된다.",
+  "mechanism": "영화관의 수직적 볼륨 내부에 나선형 구조물을 삽입하여 층간 이동과 열람 공간을 하나의 연속된 동선으로 묶는다.",
+  "sensory": "어둡고 막힌 상업 영화관의 내부가 수직으로 뚫린 중정을 통해 빛과 책의 질감으로 채워진다.",
+  "transfer": "대형 상업 시설이나 폐쇄된 공간을 뮤직비디오나 무대 세트로 차용할 때, 중앙을 관통하는 수직 나선형 동선과 측면의 레이어드 뷰를 콘티에 적용한다.",
+  "context": "스콧 브라운리그는 1910년에 설립된 영국 런던 본사의 국제 건축 스튜디오로 280여 명의 직원이 활동한다.",
+  "findings": [
+   {
+    "text": "스콧 브라운리그는 1910년에 설립된 영국 런던 본사의 건축 스튜디오다.",
+    "s": 3,
+    "quote": "It was founded in 1910 and is headquartered in London."
+   }
+  ],
+  "keywords": [
+   "도서관개조",
+   "나선형동선",
+   "공간재활용",
+   "스콧브라운리그"
+  ],
+  "evidence": "Scott Brownrigg transforms Singapore cinema into library-plex",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문이 수집되지 않고 메타 정보와 스튜디오 일반 정보만 확인되어 제한적으로 작성했다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+  "original_title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "Scott Brownrigg",
+    "Ang Mo Kio Public Library"
+   ],
+   "questions": [
+    "기존 영화관의 공간적 특성을 도서관으로 전환할 때 스콧 브라운리그가 고려한 건축적 전략은 무엇인가?",
+    "나선형 책탑 디자인이 도서관 이용자의 동선과 공간 경험에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Scott Brownrigg",
+     "url": "http://www.scottbrownrigg.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Scott Brownrigg",
+     "url": "https://www.wikidata.org/wiki/Q28404613"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Scott Brownrigg",
+     "url": "https://en.wikipedia.org/wiki/Scott%20Brownrigg"
+    }
+   ],
+   "used": [
+    3
+   ],
+   "chars": 2057
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/atelier-igor-zigor-profile": {
+  "title_ko": "아틀리에 이고르 지고르: 숲의 기억을 조각하는 가구의 연대기",
+  "summary_ko": "몬트리올을 기반으로 활동하는 자카리 블로-프레보(Zachary Bleau-Prevost)는 아틀리에 이고르 지고르(Atelier Igor Zigor)를 통해 숲에서 채취한 목재와 금속, 세라믹을 결합한 가구를 제작한다. 그는 라우던(Rawdon)의 가족 소유림에서 직접 나무를 선별하고, 야키스기(yakisugi)나 라쿠(raku) 소성 같은 전통 기법을 현대적 조형 언어로 재해석한다.",
+  "lens": "재료가 가진 저항과 변이를 수용하며, 숲의 생애 주기를 인간의 사물로 번역하는 본능적 조형미를 보여준다.",
+  "why_now": "디지털 제조의 정밀함이 극에 달한 시기에, 재료의 불완전성과 제작자의 물리적 시간을 전면에 내세운 물성 중심의 작업이 강력한 대안으로 부상한다.",
+  "mechanism": "죽은 나무를 선별적으로 제거하는 숲 관리 과정부터 수년간의 건조까지, 자연의 시간을 공정의 일부로 편입하여 사물에 서사를 부여한다.",
+  "sensory": "불에 그을린 목재의 거친 질감과 라쿠 도자의 산화된 표면, 라텍스 조명이 뿜어내는 용암 같은 빛이 차갑고 매끄러운 현대 가구와 대비를 이룬다.",
+  "transfer": "공간 연출 시, 표면 처리되지 않은 원목의 결을 강조하는 조명 각도를 활용하거나, 금속과 세라믹의 저항감을 보여주는 비정형 오브제를 배치하여 공간에 시간의 깊이를 더한다.",
+  "context": "자카리 블로-프레보는 사진가이자 운동선수 출신으로, 토피노의 숲 공동체 생활을 거치며 자연과 제작의 연결성을 발견했다. 2020년 설립된 아틀리에 이고르 지고르는 조각적 지지대 제작에 특화된 스튜디오로, 현재는 밀-엑스(Mile-Ex) 지역에서 공유 공방을 운영하며 협업을 확장하고 있다.",
+  "findings": [
+   {
+    "text": "아틀리에 이고르 지고르는 몬트리올을 거점으로 하는 예술 제작 스튜디오로, 각종 조각적 지지대와 가구 디자인에 특화되어 있다.",
+    "s": 1,
+    "quote": "Atelier Igor Zigor is an artistic production studio, based in Montreal (Canada), mainly specialized in the creation of sculptural objects of support of all sorts."
+   },
+   {
+    "text": "1994년생인 자카리 블로-프레보는 독학으로 예술과 공예를 익혔으며, 노동 집약적 공정을 통해 조각, 그래픽 연구, 가구 디자인을 수행한다.",
+    "s": 1,
+    "quote": "Igor Zigor (°1994, Montreal) is a self-taught artist & craftsman, currently experimenting with various creative and artistic approaches. Through labour-intensive processes, he mainly creates sculptural work, experimental"
+   }
+  ],
+  "keywords": [
+   "아틀리에이고르지고르",
+   "물성",
+   "야키스기",
+   "조각적가구",
+   "몬트리올디자인"
+  ],
+  "evidence": "I’m interested in using techniques with long histories in a contemporary context, not to reproduce the past, but to discover what else they can become.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전통 기법과 숲의 생태적 관리를 가구 제작 공정에 결합하는 구체적인 방법론이 명확하며, 작가의 철학이 작업의 물성에 투영되어 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+  "original_title": "Atelier Igor Zigor brings an instinctive quality to furniture design",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4599,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "Zachary Bleau-Prevost",
+    "Atelier Igor Zigor"
+   ],
+   "questions": [
+    "Atelier Igor Zigor의 대표적인 가구 및 조명 작품들은 어떤 특징을 가지고 있는가?",
+    "Zachary Bleau-Prevost는 자연재료와 전통 기법을 현대적 가구 디자인에 어떻게 결합하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Atelier Igor Zigor",
+     "url": "https://atelierigorzigor.com/"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 421
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden": {
+  "title_ko": "방글라데시의 이동식 주택, 델프트 식물원에서 목조 파빌리온으로 다시 태어나다",
+  "summary_ko": "델프트 공과대학교의 디자인 스튜디오에서 마리나 타바숨이 기증한 방글라데시 범람원 주택을 식물원의 임시 목조 파빌리온으로 재구성했다. 학생들이 기존 재료를 직접 분해하고 분류하여 나이이지리아산 티크 목재와 코로이 바닥재를 활용한 구조물을 완성했다. 가역적인 스크루파일 기초를 적용하여 대지 손상을 최소화했다.",
+  "lens": "이동과 변형을 거친 재료의 비정형성을 숨기지 않고 구조적 결합의 문법으로 전환한다.",
+  "why_now": "디지털 설계의 매끄러움이 현장의 물리적 실재를 지우는 시대에, 버려진 재료의 뒤틀림을 그대로 껴안는 구축적 태도가 절실하다.",
+  "mechanism": "아연 도금 육각 볼트와 표면 처리된 강철 스크루를 활용해 목재의 변형을 유연하게 수용하고, 장력 와이어로 지붕과 구조를 고정한다.",
+  "sensory": "나뭇가지 사이로 드리우는 빛과 바람에 따라 팽팽하게 흔들리는 리넨 커튼의 질감이 거친 티크 목재 프레임과 대비를 이룬다.",
+  "transfer": "현장 기록 영상의 콘티에서, 완벽하게 정돈된 세트 대신 운송과 보관 과정에서 스친 흠집과 흔적이 그대로 드러나는 재료를 전면 배치한다.",
+  "context": "마리나 타바숨은 방글라데시 델타 지대의 기후 조건에 적응하는 주거 시스템을 연구해왔으며, 델프트 공과대학교에서의 전시 이후 프리팹 구조물을 기증했다.",
+  "findings": [],
+  "keywords": [
+   "목조파빌리온",
+   "순환건축",
+   "마리나타바숨",
+   "재료의물성"
+  ],
+  "evidence": "developed within tu delft’s out of place? studio, dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "기증된 건축 자재를 학생들이 직접 해체하고 분석하여 식물원 파빌리온으로 재구축한 구체적이고 완성도 높은 순환 건축 프로젝트다.",
+  "v": 3,
+  "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+  "original_title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 6301,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "Marina Tabassum",
+    "TU Delft",
+    "Dohar House",
+    "Out of Place?"
+   ],
+   "questions": [
+    "방글라데시의 홍수 지대 주거 환경을 고려한 Dohar House의 원래 설계 원리는 무엇인가요?",
+    "기존 건축 자재의 변형을 보정하지 않고 건축적 디테일로 수용한 방식이 지속 가능한 건축에 어떤 의미를 갖나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Joppe Boots",
+     "url": "https://joppeboots.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Marina Tabassum",
+     "url": "https://www.wikidata.org/wiki/Q27451427"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "TU Delft",
+     "url": "https://www.tudelft.nl/"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Delft University of Technology",
+     "url": "https://www.wikidata.org/wiki/Q752663"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Marina Tabassum",
+     "url": "https://en.wikipedia.org/wiki/Marina%20Tabassum"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Delft University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Delft%20University%20of%20Technology"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "형태를 넘어선 건축의 응답: 재난과 일상을 지탱하는 시스템의 미학",
+     "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "건축을 넘어 재료의 순환을 설계하는 법: 비씨 아키텍츠",
+     "url": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마리나 타바숨이 베네치아에서 제안하는 자아민의 생태적 공존과 최소한의 개입",
+     "url": "https://www.archdaily.com/1190262/marina-tabassum-to-curate-uzbekistans-pavilion-on-the-mountain-landscape-of-zaamin-at-the-2027-venice-biennale"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "재난을 품는 집: 가정을 기점으로 삼는 방재 건축의 전환",
+     "url": "https://www.archdaily.com/1186395/on-the-international-day-for-disaster-risk-reduction-resilience-starts-at-home"
+    }
+   ],
+   "used": [
+    5,
+    6
+   ],
+   "chars": 6265
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027": {
+  "title_ko": "2027년, 동시대 패션의 지형도를 바꿀 10가지 전시",
+  "summary_ko": "2027년 전 세계 주요 기관에서 열리는 패션 전시 10선을 선정했다. 뉴욕 FIT 뮤지엄의 윌리 챠바리아와 바바라 산체스-케인 전시부터 런던 바비칸의 문학적 캐릭터 연구, 파리 장식미술관의 빅터앤롤프 30주년 회고까지, 패션이 사회·정치·문학과 맺는 다층적 관계를 탐구한다.",
+  "lens": "일상의 사물과 문학적 캐릭터를 패션의 언어로 치환하여, 동시대 정체성을 규정하는 사르토리얼 코드를 해체하는 데 주목해야 한다.",
+  "why_now": "디지털 피로가 극에 달한 시점에, 의복이라는 물리적 매체가 어떻게 계급과 정체성, 그리고 역사를 기록하는 강력한 아카이브가 되는지 증명한다.",
+  "mechanism": "문학적 텍스트와 일상적 재료를 패션 오브제와 결합하여, 익숙한 사물을 낯선 시각으로 재배치하는 시노그래피를 구사한다.",
+  "sensory": "산화된 금속, 플라스틱, 종이 등 일상의 물성을 해체한 질감과, 문학적 서사가 깃든 의복의 구조적 실루엣이 공간의 긴장감을 형성한다.",
+  "transfer": "일상적 사물을 의복의 재료로 전용하거나, 문학적 캐릭터의 서사를 의상 실루엣에 투영하여 콘티의 시각적 밀도를 높이는 장치로 활용한다.",
+  "context": "바비칸 센터는 과거 연극 '탐 나 파젠다'를 통해 진흙이라는 물성으로 서사를 극대화한 바 있으며, 이번 전시는 문학 텍스트를 패션의 입체적 구조로 치환하는 연장선에 있다. 윌리 챠바리아는 이주민의 구전 역사를 아카이브로 구축하며 도시의 주권을 재구성하는 작업을 지속해왔다.",
+  "findings": [
+   {
+    "text": "윌리 챠바리아는 2025년 타임지가 선정한 세계에서 가장 영향력 있는 100인 중 한 명으로 지목되었다.",
+    "s": 7,
+    "quote": "In 2025, Time magazine listed him as one of the world's 100 most influential people."
+   },
+   {
+    "text": "아제딘 알라이아는 마들렌 비오네, 잔 랑방 등 선대 거장들의 재단 기술을 연구하며 자신만의 독창적인 패션 역사를 구축했다.",
+    "s": 3,
+    "quote": "Drawing on designs by Madeleine Vionnet, Jeanne Lanvin, Cristóbal Balenciaga, Charles James, Adrian, Claire McCardell, Madame Grès, Jacques Fath, Christian Dior, Comme des Garçons, Jean Paul Gaultier and Thierry Mugler, "
+   }
+  ],
+  "keywords": [
+   "사르토리얼 코드",
+   "아카이빙",
+   "시노그래피",
+   "물성",
+   "정체성"
+  ],
+  "evidence": "these are ten style exhibitions to look out for in the new year",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "주요 전시의 기획 의도와 디자이너의 맥락을 구체적으로 연결하여 동시대 패션 담론을 명확히 제시한다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
+  "original_title": "Unmissable fashion exhibitions to add to your calendar in 2027",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "Willy Chavarria",
+    "Bárbara Sánchez-Kane",
+    "Azzedine Alaïa",
+    "Viktor&Rolf",
+    "Barbican Centre"
+   ],
+   "questions": [
+    "2027년 바비칸 센터에서 열리는 'Characters of Fashion' 전시는 어떤 방식으로 영화와 패션의 관계를 조명하는가?",
+    "V&A 이스트에서 개최되는 'South Asia Now: Fashion. Art. Design.' 전시가 주목하는 남아시아 출신 신진 디자이너들의 특징은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Home",
+     "url": "https://www.fitnyc.edu/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "The V&A is a family of museums dedicated to the power of creativity · V&A",
+     "url": "https://www.vam.ac.uk/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "Azzedine Alaïa. The Eye of the Collector / MoMu - Fashion Museum Antwerp",
+     "url": "https://www.momu.be/en/exhibitions/azzedine-alaia"
+    },
+    {
+     "n": 4,
+     "type": "공식·1차",
+     "title": "Willy Chavarria | Willy Chavarria",
+     "url": "https://willychavarria.com/"
+    },
+    {
+     "n": 5,
+     "type": "Wikidata",
+     "title": "Willy Chavarria",
+     "url": "https://www.wikidata.org/wiki/Q78171792"
+    },
+    {
+     "n": 6,
+     "type": "Wikidata",
+     "title": "Barbara Sanchez-Kane",
+     "url": "https://www.wikidata.org/wiki/Q39086952"
+    },
+    {
+     "n": 7,
+     "type": "위키백과",
+     "title": "Willy Chavarria",
+     "url": "https://en.wikipedia.org/wiki/Willy%20Chavarria"
+    },
+    {
+     "n": 8,
+     "type": "위키백과",
+     "title": "Azzedine Alaïa",
+     "url": "https://en.wikipedia.org/wiki/Azzedine%20Ala%C3%AFa"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "진흙 덮인 무대 위로 소환된 퀴어 스릴러, 탐 나 파젠다",
+     "url": "https://www.anothermag.com/design-living/17550/armando-babaioff-tom-na-fazenda-barbican-interview?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-brazilian-play-that-became-armando-babaioff-s-life-s-work"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 뮤지엄, 140년 된 시장의 뼈대 속에 도시의 시간을 박제하다",
+     "url": "https://www.wallpaper.com/architecture/asif-khan-profile-london-museum-uk"
+    },
+    {
+     "n": 11,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "라틴계 아티스트들의 저항적 아카이빙과 도시 서사 재구성",
+     "url": "https://hyperallergic.com/latinx-artists-are-the-new-visionaries/"
+    },
+    {
+     "n": 12,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "독일의 수중 유토피아, 도이칠란티스: 렌나르트 크라우제의 상류층 비틀기",
+     "url": "https://www.dazeddigital.com/fashion/article/71499/1/lennart-krause-fashion-designer-germany-camel-toe-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=camel-toe-cashmere-and-chastity-belts-the-freaky-fashion-of-lennart-krause"
+    }
+   ],
+   "used": [
+    3,
+    7,
+    9,
+    11
+   ],
+   "chars": 8870
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/new-wave-of-vietnamese-architecture": {
+  "title_ko": "전통의 뼈대와 기후의 지혜로 짓는 베트남 현대 건축의 새 국면",
+  "summary_ko": "베트남 건축가들이 2010년대의 장식적 바이오필릭 디자인을 넘어, 전통 가옥의 기후 순응적 원리를 현대 주거에 이식하고 있다. 비곤 아키텍츠(Vigon Architects)와 에스엘에이 아키텍츠(SLA Architects) 등은 죽집의 구조와 9분할 격자 평면을 재해석해 환기와 빛의 흐름을 제어하는 실용적 건축을 선보인다.",
+  "lens": "단순한 녹화 사업을 넘어, 전통 가옥의 통풍·채광 원리를 현대적 공간 조직으로 치환해 기후 위기와 도시 밀도를 동시에 돌파한다.",
+  "why_now": "시각적 화려함에 치중했던 초기 바이오필릭 건축의 피로도를 극복하고, 유지보수가 용이하며 현지 기후에 최적화된 실질적 설계 언어를 정립하는 단계다.",
+  "mechanism": "필로티 구조로 지면의 습기를 차단하고 바람 길을 열며, 중앙 정원과 빛 우물(lightwell)을 배치해 깊은 실내까지 자연광을 투사한다.",
+  "sensory": "해안가 호텔의 필로티 아래를 통과하는 서늘한 해풍과, 전통 가옥의 겹겹이 배치된 베란다가 만드는 명암의 대비가 공간의 깊이를 결정한다.",
+  "transfer": "공간 콘티 구성 시, 건물의 하부를 비워 공기 흐름을 유도하는 필로티 기법을 도입해 시각적 개방감과 물리적 쾌적함을 동시에 확보할 수 있다.",
+  "context": "2000년대 중반 보 쫑 응이아(Võ Trọng Nghĩa)가 주도한 대나무 파빌리온 중심의 건축 사조가, 이제는 2018년 전후 설립된 신진 스튜디오들을 통해 기능적 전통 재해석으로 진화했다. 이는 협소 주택의 개구부 설계를 통해 빛의 밀도를 제어하는 최근의 공간 설계 경향과 궤를 같이한다.",
+  "findings": [],
+  "keywords": [
+   "기후순응",
+   "바이오클라이매틱",
+   "베트남건축",
+   "전통재해석",
+   "공간조직"
+  ],
+  "evidence": "The building incorporates a front-to-back lightwell that draws daylight deep into its interior. [...] The hovering guest rooms form a contemporary composition with distinctly vernacular antecedents.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "전통 건축 원리의 현대적 이식이라는 구체적 방법론을 제시하며, 기후와 구조의 상관관계를 명확히 설명하고 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
+  "original_title": "Explore a new wave of Vietnamese architecture, which looks back to build forward",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6931,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "Võ Trọng Nghĩa",
+    "VTN Architects",
+    "Vigon Architects",
+    "SLA Architects"
+   ],
+   "questions": [
+    "베트남 현대 건축에서 '바이오필릭(biophilic)' 디자인과 전통적인 '바이오클라이매틱(bioclimatic)' 원리가 어떻게 결합되고 있나요?",
+    "베트남의 전통 가옥 구조(예: 죽집, 9분할 격자 구조)가 현대 건축가들에 의해 어떻게 재해석되고 있나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Vo Trong Nghia",
+     "url": "https://www.wikidata.org/wiki/Q20687524"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "VTN Architects",
+     "url": "https://www.wikidata.org/wiki/Q125495144"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "길이 25미터의 협소한 틈새에 빛을 채우는 여섯 가지 개구부 장치",
+     "url": "https://www.archdaily.com/1027157/mila-house-isla-architects"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 470
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community": {
+  "title_ko": "이츠 프란스... SS27: 서핑 커뮤니티의 창의적 몰입과 공예적 연결",
+  "summary_ko": "어반아웃피터스의 자체 브랜드 이츠 프란스(iets frans...)가 서퍼들의 창의적 삶을 조명하는 SS27 캠페인을 공개했다. 서핑을 넘어 DJ, 의류 제작, 텍스타일 아트 등 각자의 영역에서 몰입 상태를 찾는 서퍼들의 일상을 다큐멘터리 형식으로 담았다. 또한 보드 제작 공예인 셰이핑(shaping) 과정을 통해 서퍼와 파도 사이의 물리적 연결을 탐구한다.",
+  "lens": "서핑이라는 신체적 행위를 창작의 영역으로 확장하여, 파도 위에서의 몰입을 일상 속 공예와 커뮤니티 구축으로 치환하는 방식에 주목한다.",
+  "why_now": "디지털 피로를 겪는 세대에게 서핑과 수공예라는 아날로그적 몰입은 단순한 스포츠를 넘어 예술적 정체성을 구축하는 핵심 수단으로 부상했다.",
+  "mechanism": "다큐멘터리 영상과 매장 내 설치된 수제 서핑보드를 통해 서핑을 정적인 전시물이 아닌, 제작자와 사용자가 끊임없이 상호작용하는 역동적인 공예 과정으로 시각화한다.",
+  "sensory": "보드 쇼츠의 채도 높은 색감과 거친 질감의 니트, 그리고 손으로 깎아 만든 서핑보드의 매끄러운 곡선이 대비되며 물과 금속, 섬유가 섞인 감각을 전달한다.",
+  "transfer": "영상 콘티 구성 시 서핑 장면과 작업실에서의 세밀한 수공예 과정을 교차 편집하여, 파도의 리듬과 도구의 질감이 만드는 일관된 호흡을 시각화할 것.",
+  "context": "이츠 프란스는 미국 라이프스타일 기업 어반아웃피터스(Urban Outfitters)의 전용 브랜드다. 이번 캠페인은 세계 서핑 연맹(World Surf League) 소속 서퍼 보디 리-존스(Bodhi Leigh-Jones)를 통해 서핑보드 제작 기술인 셰이핑의 전문성을 조명한다.",
+  "findings": [
+   {
+    "text": "어반아웃피터스는 1970년 펜실베이니아 대학교의 창업 수업 프로젝트로 시작된 기업이다.",
+    "s": 2,
+    "quote": "The company was founded as the retail store Free People by Richard Hayne, Judy Wicks and Scott Belair in 1970 as a project for an entrepreneurship class at University of Pennsylvania."
+   },
+   {
+    "text": "세계 서핑 연맹은 2015년 이전까지는 전문 서핑 협회(ASP)라는 명칭으로 운영되었다.",
+    "s": 3,
+    "quote": "At the start of the 2015 season, the ASP changed its name to the World Surf League."
+   }
+  ],
+  "keywords": [
+   "서핑",
+   "몰입 상태",
+   "수공예",
+   "이츠 프란스",
+   "셰이핑"
+  ],
+  "evidence": "The campaign homes in on the creative practices that surround surfing.",
+  "kind": "브랜드·캠페인",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "서핑 커뮤니티의 창의적 실천을 브랜드 캠페인으로 잘 연결했으나, 기법적 혁신보다는 라이프스타일 제안에 무게를 두고 있다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/fashion/article/71553/1/for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=for-ss27-iets-frans-explores-the-creative-lives-of-the-surf-community",
+  "original_title": "For SS27, iets frans... explores the creative lives of the surf community",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3883,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-26 17:56",
+  "research": {
+   "entities": [
+    "iets frans...",
+    "Urban Outfitters",
+    "World Surf League",
+    "Bodhi Leigh-Jones"
+   ],
+   "questions": [
+    "서핑 문화에서 '셰이핑(shaping)'이라는 공예 작업이 갖는 문화적, 기술적 의미는 무엇인가요?",
+    "iets frans... 브랜드가 추구하는 라이프스타일과 이번 SS27 캠페인이 강조하는 '플로우 상태(flow state)'의 연결 고리는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Urban Outfitters",
+     "url": "https://www.wikidata.org/wiki/Q3552193"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Urban Outfitters",
+     "url": "https://en.wikipedia.org/wiki/Urban%20Outfitters"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "World Surf League",
+     "url": "https://en.wikipedia.org/wiki/World%20Surf%20League"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 2605
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }

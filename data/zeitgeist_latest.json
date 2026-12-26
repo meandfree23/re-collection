@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26 10:13 KST",
+  "generated_at": "2026-12-26 17:55 KST",
   "period": "2026.12.19 - 2026.12.26",
-  "total_articles": 282,
+  "total_articles": 288,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 185
+      "count": 189
     },
     {
       "genre": "동시대 미술",
@@ -13,7 +13,7 @@
     },
     {
       "genre": "아방가르드 패션",
-      "count": 24
+      "count": 26
     },
     {
       "genre": "미디어 파사드·3D",
@@ -21,6 +21,38 @@
     }
   ],
   "themes": [
+    {
+      "keyword": "가구 디자인",
+      "count": 9,
+      "previous_count": 4,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "Atelier Igor Zigor는 가구 디자인에 본능적인 감각을 불어넣습니다.",
+          "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "LS Gomma, 녹인 고무로 가구를 만듭니다",
+          "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/8jLCpXJWxVkPRZacpuBJyC-1920-80.png",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "뉴키드, 긴 테이블이 있는 사무실 / 사라 리드",
+          "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
+          "image_url": "https://images.adsttc.com/media/images/6b2a/7f3f/3184/a500/0113/a09f/large_jpg/Newkid_by_Sarah_Reid__Photo_Copyright_Alex_Lesage_1.jpg?1797947215",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "중동 및 아시아 지역 2026년 피벗 도어 스케치 콘테스트에서 선정된 10가지 우승 아이디어",
+          "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia",
+          "image_url": "https://images.adsttc.com/media/images/6b25/5316/5068/a601/8992/d6cd/large_jpg/_1.jpg?1797608224",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
     {
       "keyword": "리노베이션·재생",
       "count": 9,
@@ -50,38 +82,6 @@
           "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
           "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
           "source_name": "Leibal"
-        }
-      ]
-    },
-    {
-      "keyword": "가구 디자인",
-      "count": 8,
-      "previous_count": 4,
-      "trend": "rising",
-      "items": [
-        {
-          "title": "LS Gomma, 녹인 고무로 가구를 만듭니다",
-          "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/8jLCpXJWxVkPRZacpuBJyC-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "뉴키드, 긴 테이블이 있는 사무실 / 사라 리드",
-          "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
-          "image_url": "https://images.adsttc.com/media/images/6b2a/7f3f/3184/a500/0113/a09f/large_jpg/Newkid_by_Sarah_Reid__Photo_Copyright_Alex_Lesage_1.jpg?1797947215",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "중동 및 아시아 지역 2026년 피벗 도어 스케치 콘테스트에서 선정된 10가지 우승 아이디어",
-          "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia",
-          "image_url": "https://images.adsttc.com/media/images/6b25/5316/5068/a601/8992/d6cd/large_jpg/_1.jpg?1797608224",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "AD가 소개하는 Artemest와 Gachot의 새로운 가구 컬래버레이션 'The New York Edit'",
-          "url": "https://www.architecturaldigest.com/story/inside-ads-celebration-of-artemest-and-gachots-new-furniture-collaboration-the-new-york-edit",
-          "image_url": "https://media.architecturaldigest.com/photos/6b299568166c170d24ea0a06/master/pass/AD_Artemest_Final1.jpg",
-          "source_name": "Architectural Digest"
         }
       ]
     },
@@ -183,10 +183,16 @@
     },
     {
       "keyword": "박물관·전시",
-      "count": 14,
+      "count": 15,
       "previous_count": 30,
       "trend": "falling",
       "items": [
+        {
+          "title": "2027년 일정에 추가해야 할 놓칠 수 없는 패션 전시회",
+          "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/9H4o6s6W7S4f6e2TfmnPTe-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "박물관과 갤러리에서 영감을 얻은 트빌리시의 타이어 수리점",
           "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia",
@@ -203,12 +209,6 @@
           "title": "An exhibition of exhibitions",
           "url": "https://www.archdaily.com/1190796/an-exhibition-of-exhibitions",
           "image_url": "https://images.adsttc.com/media/images/6b2b/d2aa/3184/a500/0113/a625/large_jpg/WhatsApp_Image_2026-12-17_at_2.40.54_PM__1_.jpg?1798034098",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "이(Yi) 뮤지엄: 창고 개조 / JK DESIGN OFFICE",
-          "url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/331d/3184/a500/0113/a38b/large_jpg/3________________-RUNZI_ZHU.jpg?1797993335",
           "source_name": "ArchDaily"
         }
       ]
