@@ -670781,5 +670781,240 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "wallpaper.com/transportation/conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026": {
+  "title_ko": "유산의 재구조화: 2026년 자동차 디자인이 과거의 형상에서 미래를 읽는 법",
+  "summary_ko": "2026년 자동차 업계는 기술적 불확실성 속에서 브랜드 고유의 역사적 유산을 현대적으로 재해석하는 '레트로 콘셉트'에 집중했다. 특히 스텔란티스는 'Fast Lane 2030' 프로그램을 통해 시트로엥 2CV를 비롯한 핵심 브랜드의 과거 영광을 전기차 시대의 언어로 번역했다. 이는 플랫폼 공유로 희석되는 브랜드 정체성을 회복하고, 물리적 실재감을 강조하려는 전략적 대응이다.",
+  "lens": "플랫폼 표준화라는 효율의 시대, 자동차는 과거의 아이코닉한 실루엣을 현대적 구동계와 결합해 브랜드의 존재 이유를 물리적으로 증명한다.",
+  "why_now": "디지털 피로와 브랜드 개성 상실에 직면한 제조사들이 기계적 유산이라는 강력한 서사를 통해 소비자에게 정서적 신뢰를 구축하려 한다.",
+  "mechanism": "내연기관 시절의 상징적 조형을 전기차 플랫폼의 패키징 기술로 재구성한다. 물리적 버튼과 조절 가능한 인터페이스를 배치하여 디지털 제어와 아날로그적 조작감을 동시에 구현한다.",
+  "sensory": "금속의 견고한 질감과 과거의 향수를 자극하는 곡선적 실루엣, 그리고 운전자 중심으로 재배치된 물리적 인터페이스의 촉각적 피드백이 핵심이다.",
+  "transfer": "콘티 연출 시, 과거의 아이코닉한 오브제를 현대적 공간에 배치하여 시간의 층위를 시각화하라. 인터페이스 조작 장면에서는 햅틱 피드백을 강조하는 클로즈업 샷을 활용해 기술의 정교함과 인간적 감각을 연결한다.",
+  "context": "스텔란티스는 2021년 PSA 그룹과 FCA의 합병으로 탄생한 다국적 기업으로, 14개 브랜드의 유산을 플랫폼 공유 전략으로 관리한다. 과거 시트로엥 정비소를 미술관으로 바꾼 '카날' 프로젝트나 포르쉐의 수공예적 접근과 같이, 자동차 업계는 브랜드 헤리티지를 현대적 공간과 서사로 치환하는 실험을 지속하고 있다.",
+  "findings": [
+   {
+    "text": "스텔란티스는 2021년 PSA 그룹과 피아트 크라이슬러 오토모빌스의 합병으로 설립된 다국적 자동차 제조사다.",
+    "s": 5,
+    "quote": "Stellantis N.V. is a multinational automotive manufacturing corporation formed in 2021 through the merger of the French PSA Group and Italian-American Fiat Chrysler Automobiles (FCA)"
+   },
+   {
+    "text": "시트로엥은 1919년 앙드레 시트로엥에 의해 설립되었으며, 전륜 구동과 유압식 서스펜션 등 혁신적인 기술을 선도해 왔다.",
+    "s": 6,
+    "quote": "The Automobiles Citroën manufacturing company was founded on 4 June 1919 by André Citroën. In 1934, the firm established its reputation for innovative technology with the Traction Avant."
+   },
+   {
+    "text": "폴스타는 스티어링 칼럼을 제거한 바이와이어(steer-by-wire) 시스템을 통해 운전자에게 도로의 질감을 전달하는 햅틱 피드백을 제공한다.",
+    "s": 2,
+    "quote": "The steer-by-wire system has inputs sent from the steering wheel to actuators via electronic control units. No mechanical input, no steering column. Haptic feedback is provided to gauge road feel and wheel resistance."
+   },
+   {
+    "text": "스텔란티스는 중국 전기차 제조사 리프모터와의 전략적 파트너십을 통해 비용 경쟁력을 확보하고 저가 전기차 시장 진입을 가속화하고 있다.",
+    "s": 11,
+    "quote": "A central focus is the strategic partnership with the Chinese electric vehicle manufacturer Leapmotor, a distinctive approach among Western OEMs to improving cost competitiveness and accelerating entry into the low-cost "
+   }
+  ],
+  "keywords": [
+   "레트로 콘셉트",
+   "스텔란티스",
+   "브랜드 헤리티지",
+   "물리적 인터페이스",
+   "자동차 디자인"
+  ],
+  "evidence": "Truly dramatic concept cars were quite thin on the ground in 2026; (European) car makers were too busy trying to build and sell cars rather than showcase a far future",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "2026년 자동차 산업의 흐름을 유산의 재전유라는 관점에서 구체적 브랜드 사례와 함께 분석했다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/transportation/conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026",
+  "original_title": "Conceptual art: Transport Editor Jonathan Bell rounds up ten impressive show cars from 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 5922,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-27 02:50",
+  "research": {
+   "entities": [
+    "Stellantis",
+    "Citroën",
+    "Polestar",
+    "Porsche",
+    "Alpina"
+   ],
+   "questions": [
+    "2026년 자동차 업계에서 '레트로 디자인'을 활용한 콘셉트카가 주류로 떠오른 배경은 무엇인가?",
+    "스텔란티스의 'Fast Lane 2030' 프로그램이 향후 그룹 내 브랜드 포트폴리오 전략에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Citroën 2 CV concept: the icon reinvented",
+     "url": "https://2cv-concept.citroen.com/en/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Polestar Formula 2030 | Polestar XX",
+     "url": "https://www.polestar.com/global/concept-cars/formula-2030/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Stellantis",
+     "url": "https://www.wikidata.org/wiki/Q97439162"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Citroën",
+     "url": "https://www.wikidata.org/wiki/Q6746"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Stellantis",
+     "url": "https://en.wikipedia.org/wiki/Stellantis"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Citroën",
+     "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "싱어와 루이비통, 포르쉐 911을 여행과 항해의 서사로 재구성하다",
+     "url": "https://design-milk.com/louis-vuitton-singer-porsche-911/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브뤼셀의 1930년대 시트로엥 차고, 거대한 시민의 무대로 재탄생한 카날",
+     "url": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "짐앤조우, 종이의 물성으로 재현한 포르쉐의 겨울 풍경",
+     "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마세라티 트라이덴테, 1960년대 날 선 미학으로 귀환한 감성적 현대성",
+     "url": "https://www.wallpaper.com/transportation/maserati-tridente-concept-car"
+    },
+    {
+     "n": 11,
+     "type": "학술·비평",
+     "title": "Equity research : Stellantis (2026)",
+     "url": "https://openalex.org/W7221730190"
+    }
+   ],
+   "used": [
+    2,
+    5,
+    6,
+    11
+   ],
+   "chars": 8135
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter": {
+  "title_ko": "오슬로 뢰렌 공업단의 전환, 릴레 뢰렌 파크의 녹색 마침표",
+  "summary_ko": "오슬로 뢰렌의 옛 Industrial zone에 위치한 릴레 뢰렌 파크 복합개발의 마지막 단계로 에이치알티비 아키텍테르(HRTB arkitekter)가 설계한 'The Green House'가 완공되었다. 이 건물은 37세대의 아파트와 공용 시설, 게스트 아파트 등을 포함하며 공원 서측 경계에 자리 잡고 있다. 건축, 조경, 일상의 삶을 하나의 유기적 구성으로 결합하여 주거 지역의 녹색 랜드마크 역할을 수행한다.",
+  "lens": "산업 유산 부지의 재개발 속에서 건축과 조경을 하나의 덩어리로 엮어내는 도시적 수단이다.",
+  "why_now": "도시 내 폐쇄된 산업 인프라가 대규모 주거 단지로 전환되는 시점에서, 공원과 주거의 경계를 허무는 공간 구성 방식의 모범적인 선례를 제시한다.",
+  "mechanism": "공원 서측의 돌출된 대지에 건물을 배치하여 주변 공원과 주거 블록을 자연스럽게 잇고, 공용 시설과 게스트 아파트를 통합하여 단지 내부의 동선을 밀도 있게 엮었다.",
+  "sensory": "주거동과 인접한 공원의 녹지가 시각적으로 끊김 없이 이어지며, 37세대의 거주 공간과 공용 구역이 밀도 높은 일상의 질감을 형성한다.",
+  "transfer": "도시 재생 지구의 주거동 외벽과 공용부 매스를 설계할 때, 조경과 건물의 경계를 허물며 공원 축에 접하는 입면 구성을 콘티에 적용한다.",
+  "context": "본 프로젝트는 오슬로 뢰렌 지역의 대규모 주거 전환 계획 속에서 릴레 뢰렌 파크 개발의 최종 단계를 완성하는 건축물이다.",
+  "findings": [
+   {
+    "text": "The Green House는 오슬로 뢰렌의 옛 산업 지역에 위치한 릴레 뢰렌 파크 복합개발의 완결편이다.",
+    "s": 1,
+    "quote": "该项目为奥斯陆 Lille Løren 公园综合体开发项目的收官之作。该地区此前为 Løren 工业区"
+   },
+   {
+    "text": "건축면적 2,770제곱미터 규모로 37세대의 아파트와 공용 시설, 게스트 아파트를 포함한다.",
+    "s": 1,
+    "quote": "拥有 37 套公寓、公共设施及客房公寓，被设计为一个将建筑、景观与日常生活融为一体的绿色地标"
+   }
+  ],
+  "keywords": [
+   "도시재생",
+   "집합주거",
+   "조경통합",
+   "오슬로"
+  ],
+  "evidence": "The project completes Lille Løren Park, a mixed-use development in the former industrial zone of Løren in Oslo which is now being transformed into a vibrant residential neighborhood.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "산업 유산의 주거지 변모를 보여주는 명확한 사례이나 세부 기술 데이터가 다소 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+  "original_title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1555,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-27 02:50",
+  "research": {
+   "entities": [
+    "HRTB arkitekter",
+    "Selvaag Bolig",
+    "Grindaker",
+    "Veidekke"
+   ],
+   "questions": [
+    "Lille Løren Park 프로젝트가 오슬로의 산업 지역을 주거 단지로 재생하는 과정에서 어떤 도시 계획적 의미를 갖나요?",
+    "The Green House가 건축과 조경을 통합하기 위해 적용한 구체적인 지속 가능성 설계 요소는 무엇인가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+     "url": "https://www.archdaily.cn/1190783/the-green-house-lille-loren-park-oslo-hrtb-arkitekter?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Nye boliger fra Selvaag Bolig",
+     "url": "http://www.selvaagbolig.no"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Selvaag Bolig",
+     "url": "https://www.wikidata.org/wiki/Q17079963"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Selvaag Bolig",
+     "url": "https://en.wikipedia.org/wiki/Selvaag%20Bolig"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Veidekke",
+     "url": "https://en.wikipedia.org/wiki/Veidekke"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 4303
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
