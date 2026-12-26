@@ -5785,12 +5785,38 @@
  },
  "2026-12-26": {
   "date": "2026-12-26",
-  "headline": "방글라데시의 목조 파빌리온과 숲의 생애를 담은 가구",
-  "editorial": "델프트 식물원에 자리 잡은 방글라데시의 이동식 주택은 본래의 구조를 잇대어 새로운 파빌리온이 되었다. 아틀리에 이고르 지고르가 숲의 시간을 조각한 가구들 역시 죽은 나무의 생애를 인간의 사물로 옮겨온 흔적이다. 이처럼 낡은 재료와 과거의 조각들은 사라지지 않고 쓰임의 방식을 바꾸며 현재의 삶 속으로 스며든다. 사물에 깃든 이전의 기억을 온전히 보존하면서도 지금 필요한 형태로 변주하는 시도들이 돋보인다.",
+  "headline": "제임스 터렐의 깎아낸 빛과 숲을 조각하는 검은 나무",
+  "editorial": "제임스 터렐의 스카이스페이스는 물리적 모서리를 덜어내어 빛의 부피를 입체로 빚어낸다. 아틀리에 이고르 지고르는 숲의 생애를 가구라는 사물로 번역하며 재료의 저항을 수용하고, 방글라데시의 이동식 주택은 비정형의 재료를 구조적 문법으로 다시 세운다. 이들은 모두 주어진 환경의 제약을 지우거나 밀어내며 새로운 물리적 질서를 구축하는 데 집중한다.",
   "threads": [
    {
-    "name": "재료의 두 번째 생애",
-    "note": "이전의 용도를 다한 재료나 구조를 가져와 전혀 다른 기능과 형태의 사물로 다시 태어나게 한다.",
+    "name": "환경과 맺는 물리적 조응",
+    "note": "지형과 기후라는 물리적 조건에 순응하며 건축적 형태를 결정하는 방식에 주목한다.",
+    "items": [
+     {
+      "title": "지하 돔으로 침잠한 빛의 부피, 제임스 터렐의 백 번째 스카이스페이스",
+      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/"
+     },
+     {
+      "title": "전통의 뼈대와 기후의 지혜로 짓는 베트남 현대 건축의 새 국면",
+      "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture"
+     },
+     {
+      "title": "노르웨이 숲의 시간, 칼쇠이 오두막의 수직적 안착",
+      "url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca"
+     },
+     {
+      "title": "신트라의 지형을 조망하는 수평적 레이어, 가라마레스 주택",
+      "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua"
+     },
+     {
+      "title": "욕야카르타의 벽돌 장인정신과 기후 순응을 엮어낸 현대 주택",
+      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects"
+     }
+    ]
+   },
+   {
+    "name": "재료의 변형과 재조합",
+    "note": "기존의 재료나 사물을 다른 맥락으로 옮겨와 새로운 구조적 쓰임을 찾아낸다.",
     "items": [
      {
       "title": "방글라데시의 이동식 주택, 델프트 식물원에서 목조 파빌리온으로 다시 태어나다",
@@ -5799,31 +5825,21 @@
      {
       "title": "아틀리에 이고르 지고르: 숲의 기억을 조각하는 가구의 연대기",
       "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile"
-     }
-    ]
-   },
-   {
-    "name": "기후와 환경을 엮는 뼈대",
-    "note": "지역 고유의 기후 환경과 지형을 고려하여 건물의 배치와 구조를 결정하고 자립적인 생태계를 조성한다.",
-    "items": [
-     {
-      "title": "전통의 뼈대와 기후의 지혜로 짓는 베트남 현대 건축의 새 국면",
-      "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture"
      },
      {
-      "title": "캣스킬 숲의 태양광 자립, 마크 소프의 포레스트 엣지 하우스",
-      "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd"
+      "title": "전통의 담면과 현대의 배후: 네덜란드 농가의 이중적 재탄생",
+      "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
      },
      {
-      "title": "욕야카르타의 벽돌 장인정신과 기후 순응을 엮어낸 현대 주택",
-      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects"
+      "title": "쇼핑몰 영화관을 도서관으로 전환한 스콧 브라운리그의 나선형 책탑",
+      "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
      }
     ]
    }
   ],
-  "based_on": 13,
+  "based_on": 17,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-26 17:56"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-26 23:09"
  }
 }
