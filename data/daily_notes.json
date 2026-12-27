@@ -5844,16 +5844,20 @@
  },
  "2026-12-27": {
   "date": "2026-12-27",
-  "headline": "적층한 기와의 단면과 기하학적 골조에 갇힌 자연의 파편",
-  "editorial": "브라질 쿠리치바의 요코즈나 이자카야는 기와를 층층이 쌓아올려 일본 갑옷의 견고함을 실내로 옮겨왔다. 수베투즈는 차가운 금속 프레임 속에 자연물을 박제하여 기하학적 구조와 유기적 기억의 충돌을 보여준다. 이들은 모두 흩어진 조각을 물리적으로 결합하고 재배치함으로써, 매끄러운 디지털 환경 속에서 잃어버린 실재감을 단단한 형태로 붙잡아두고 있다.",
+  "headline": "적층한 기와 외벽과 금속 프레임에 박제된 자연의 파편",
+  "editorial": "브라질 쿠리치바의 요코즈나 이자카야는 기와를 적층형 마감재로 쌓아올려 실내의 질감을 바꾸고, 수베투즈는 차가운 금속 골조 속에 원형 그대로의 자연물을 끼워 넣는다. 페트라 파거스트롬의 렌티큘러 플리팅은 디지털 이미지를 물리적 주름 속에 가두어 의복의 질감을 흔든다. 이처럼 매끄러운 디지털 환경 대신 손으로 만질 수 있는 물성과 구조적 결합을 택한 구축의 방식들이 오늘날 공간과 사물의 태도를 규정한다.",
   "threads": [
    {
-    "name": "쌓고 끼워 만드는 물리적 실재",
-    "note": "파편화된 재료를 적층하거나 프레임에 고정하여 새로운 질감과 형상을 구축하는 방식에 주목한다.",
+    "name": "물성과 질감의 결합",
+    "note": "기와와 금속, 플리팅 주름 등 손으로 만질 수 있는 물질적 특성을 전면에 내세운 건축과 패션의 시도들이다.",
     "items": [
      {
       "title": "브라질 쿠리치바의 요코즈나 이자카야, 일본 갑옷과 기와로 빚은 서사",
       "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/"
+     },
+     {
+      "title": "페트라 파거스트롬: 렌티큘러 플리팅으로 구현한 패션의 글리치",
+      "url": "https://www.wallpaper.com/fashion-beauty/petra-fagerstrom-rising-style-stars-2027"
      },
      {
       "title": "수베투즈(Suvetuz), 기하학적 산업 골조에 박제한 자연의 파편들",
@@ -5862,12 +5866,12 @@
     ]
    },
    {
-    "name": "과거를 잇는 현대의 구동계",
-    "note": "시간이 깃든 아이코닉한 형상을 현대적인 기술이나 동선으로 이식하여 존재 이유를 증명한다.",
+    "name": "구조적 적층과 공간 재구성",
+    "note": "부지의 제약이나 비정형적 평면을 입체적인 적층과 동선 편입으로 풀어낸 주거 및 상업 공간 설계다.",
     "items": [
      {
-      "title": "유산의 재구조화: 2026년 자동차 디자인이 과거의 형상에서 미래를 읽는 법",
-      "url": "https://www.wallpaper.com/transportation/conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026"
+      "title": "사다리꼴 대지의 제약을 입체 적층으로 풀어낸 카타리나 빌딩",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura"
      },
      {
       "title": "칼라산스 아파트: 1970년대 건물의 불규칙한 각도를 수용하는 주거 재구성",
@@ -5876,9 +5880,9 @@
     ]
    }
   ],
-  "based_on": 16,
+  "based_on": 19,
   "v": 3,
-  "model": "gemini-3.1-flash-lite-preview",
-  "written_at": "2026-12-27 18:13"
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2026-12-27 23:30"
  }
 }

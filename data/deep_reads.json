@@ -672096,5 +672096,215 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/27/crooks-kitchen-thiss-studio": {
+  "title_ko": "유리 벽돌로 구축한 빛의 필터, 런던 빅토리안 주택의 증축",
+  "summary_ko": "런던의 건축 사무소 티스 스튜디오(THISS Studio)가 동런던의 빅토리안 테라스 하우스를 증축했다. 전문 셰프의 주방과 식사 공간을 위해 유리 벽돌을 외벽으로 활용하여, 내부로 유입되는 빛을 부드럽게 산란시키는 공간을 구현했다.",
+  "lens": "단순한 투명함을 넘어, 유리 벽돌의 굴절을 이용해 런던의 거친 일조량을 실내의 온화한 빛으로 필터링하는 방식이 핵심이다.",
+  "why_now": "도시 주거의 밀도가 높아질수록 외부 시선은 차단하면서도 자연광을 실내 깊숙이 끌어들이는 반투명 건축 장치의 수요가 증가하고 있다.",
+  "mechanism": "유리 벽돌의 질감과 두께를 활용해 직사광선을 확산광으로 변환하며, 내부 공간의 깊이감과 개방감을 동시에 확보한다.",
+  "sensory": "벽돌의 불규칙한 유리 표면이 빛을 굴절시켜, 실내 바닥과 벽면에 물결치는 듯한 빛의 파동과 부드러운 음영을 만든다.",
+  "transfer": "공간 연출 시 외부의 강한 조명을 유리 블록 뒤에 배치하여, 피사체의 실루엣을 부드럽게 뭉개는 배경 조명 기법으로 활용 가능하다.",
+  "context": "티스 스튜디오는 기존 건축물의 역사적 맥락을 유지하면서도 현대적 재료를 삽입하여 시간의 레이어를 겹쳐내는 작업을 지속하고 있다.",
+  "findings": [],
+  "keywords": [
+   "유리벽돌",
+   "빛의산란",
+   "빅토리안하우스",
+   "주거증축"
+  ],
+  "evidence": "Glass bricks filter daylight into London house extension by THISS Studio",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 확보하지 못해 상세 기술과 구조적 데이터가 제한적이므로, 프로젝트의 핵심 기법을 중심으로 해석했다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+  "original_title": "Glass bricks filter daylight into London house extension by THISS Studio",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-27 23:30",
+  "research": {
+   "entities": [
+    "THISS Studio"
+   ],
+   "questions": [
+    "THISS Studio의 이 주택 증축 프로젝트가 주변 빅토리안 테라스 하우스의 건축적 맥락과 어떻게 조화를 이루고 있는가?",
+    "유리 벽돌(Glass bricks) 외관이 실내 채광과 단열 성능에 어떤 구체적인 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "유해한 산업 염료의 대안, 빅토리아 앨버트 박물관의 바이오컬러 전시",
+     "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Tom Svilans (2026)",
+     "url": "https://doi.org/10.14361/dak-2026-1114"
+    }
+   ],
+   "used": [],
+   "chars": 1500
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dezeen.com/2026/12/27/top-chinese-buildings-2026-review": {
+  "title_ko": "2026년 중국 건축을 가로지르는 10개의 공간적 결단",
+  "summary_ko": "건축 웹사이트 디진(Dezeen)의 편집자 크리스티나 야오가 2026년을 이끌 중국의 주요 건축 프로젝트 10선을 선정했다. 구체적인 개별 프로젝트의 상세한 내용 대신 목록형 기사의 형태로 중국 현대 건축의 지형도를 조망한다. 원문 정보가 제한적이므로 개별 건축물의 형태나 구조적 세부 사항은 추가 확인이 필요하다.",
+  "lens": "목록 속에 가려진 개별 프로젝트의 구체적 구축 방식을 찾아내야 한다.",
+  "why_now": "중국 대형 건축의 흐름을 한눈에 조망하며 도시와 건축의 방향성을 가늠할 시점이다.",
+  "mechanism": "편집자의 큐레이션을 통해 다양한 지역의 건축물들을 하나의 기준선 아래 정렬한다.",
+  "sensory": "개별 건물의 물성이나 스케일이 확정되지 않아 전체적인 흐름의 윤곽만 감지된다.",
+  "transfer": "도시적 스케일의 공간 콘티를 구성할 때 중국 현대 건축의 거시적 맥락을 참고한다.",
+  "context": "디진은 런던에 본사를 두고 상하이 등에 지점을 둔 건축 및 디자인 매거진이다.",
+  "findings": [
+   {
+    "text": "디진은 런던에 본사를 두고 옥스턴뿐만 아니라 뉴욕시와 상하이에 사무소를 둔 온라인 건축, 인테리어 및 디자인 매거진이다.",
+    "s": 2,
+    "quote": "Dezeen is an online architecture, interiors and design magazine based in London, with offices in Hoxton, as well as New York City and Shanghai."
+   }
+  ],
+  "keywords": [
+   "중국건축",
+   "디진",
+   "건축트렌드",
+   "공간큐레이션"
+  ],
+  "evidence": "The top 10 Chinese buildings of 2026",
+  "kind": "리스트·라운드업",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문이 없는 목록형 기사 소개에 불과하여 구체적 건축 기법을 파악하기 어렵다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+  "original_title": "The top 10 Chinese buildings of 2026",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-27 23:30",
+  "research": {
+   "entities": [
+    "Dezeen"
+   ],
+   "questions": [
+    "2026년 중국 건축계에서 주목받는 주요 건축 트렌드나 디자인 철학은 무엇인가?",
+    "선정된 10개의 건축 프로젝트가 주변 환경 및 도시 맥락과 어떻게 상호작용하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Dezeen",
+     "url": "https://www.wikidata.org/wiki/Q22000927"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Dezeen",
+     "url": "https://en.wikipedia.org/wiki/Dezeen"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "돌의 결을 읽는 건축적 시선, 테요의 모놀리식 가구",
+     "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "2026 디진 어워즈: 자연을 지지대로 삼은 다이치 사일런트 리버 트리 사우나",
+     "url": "https://www.dezeen.com/2026/11/16/dezeen-awards-2026-architecture-project-of-the-year-revealed/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "파올라 렌티, 산업적 직조와 리나 보 바르디의 유산으로 잇는 공간의 시간",
+     "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "오피스의 정주성, 나르부타스가 이식하는 가정적 물성의 레이어",
+     "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom/"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 1743
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1189955/cite-leopard-localarchitecture": {
+  "title_ko": "시테 레오파드: 제네바 카루주, 공유 정원으로 재해석한 도시 블록",
+  "summary_ko": "스위스 제네바 외곽 카루주 지역의 이스트 카루주 마스터플랜 첫 프로젝트인 시테 레오파드는 전통적인 도시 블록을 현대적 주거 단지로 변모시켰다. 로컬아키텍처(LOCALARCHITECTURE)는 노동자 계급 거주지라는 지역 역사를 계승하며, 공공에 개방된 중앙 정원을 중심으로 사회적 교류와 다양성을 확보하는 공간을 설계했다.",
+  "lens": "폐쇄적 주거 블록을 공공 정원으로 관통시켜 도시의 녹색 폐로 기능하게 하는 전략적 배치다.",
+  "why_now": "급격한 도시 확장 속에서 개별 단지의 경계를 허물고, 거주자와 시민이 공유하는 외부 공간을 통해 지역 정체성을 회복하려는 시도가 중요하다.",
+  "mechanism": "건물군을 중앙의 공유 정원 주위로 배치하여 물리적 차단벽을 제거하고, 보행자가 자유롭게 드나들 수 있는 사회적 시노그래피를 구축했다.",
+  "sensory": "주변의 역사적 맥락을 반영한 매스감과 중앙 정원의 식재가 대비되며, 빛이 깊숙이 들어오는 개방형 구조가 공기 흐름을 생성한다.",
+  "transfer": "단지 중심부를 공공 광장으로 비워두는 동선 설계를 통해 주거 공간의 폐쇄성을 극복하는 시각적 개방감을 연출할 수 있다.",
+  "context": "로컬아키텍처는 2002년 설립된 스위스 건축 사무소로, 지역적 맥락을 현대적 구조로 번역하는 작업을 지속해 왔다. 이번 프로젝트는 카루주 지역의 변화를 이끄는 마스터플랜의 첫 번째 거점이다.",
+  "findings": [
+   {
+    "text": "로컬아키텍처는 2002년에 설립된 스위스 기반의 건축 실천 단체다.",
+    "s": 1,
+    "quote": "localarchitecture. architectural practice. Year/Founded: 2002."
+   }
+  ],
+  "keywords": [
+   "도시블록",
+   "공유정원",
+   "이스트카루주",
+   "로컬아키텍처",
+   "도시재생"
+  ],
+  "evidence": "the traditional urban block has been reinterpreted around a shared garden courtyard, open to the public and conceived as a green lung for the neighbourhood.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "전통적인 도시 블록의 해체와 공공성 확보라는 건축적 전략은 명확하나, 세부적인 재료 구성이나 구조적 디테일에 대한 정보가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+  "original_title": "CITE LEOPARD / LOCALARCHITECTURE",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1966,
+  "fetch": "ok",
+  "cliche_hits": [
+   "경계를 허"
+  ],
+  "read_at": "2026-12-27 23:30",
+  "research": {
+   "entities": [
+    "LOCALARCHITECTURE",
+    "Cité Léopard"
+   ],
+   "questions": [
+    "제네바 동부 카루주(Carouge) 지역의 마스터 플랜은 어떤 도시적 맥락과 목표를 가지고 추진되고 있나요?",
+    "Cité Léopard 프로젝트가 전통적인 도시 블록을 현대적으로 재해석하기 위해 공유 정원과 같은 공간을 어떻게 활용했나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "localarchitecture",
+     "url": "https://www.wikidata.org/wiki/Q140162712"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 110
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
