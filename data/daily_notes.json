@@ -5841,5 +5841,44 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-26 23:09"
+ },
+ "2026-12-27": {
+  "date": "2026-12-27",
+  "headline": "과거의 실루엣을 품은 금속과 엇갈려 쌓은 콘크리트의 부피",
+  "editorial": "자동차의 과거 실루엣을 현대적 구동계로 불러낸 유산의 재구조화는 브랜드의 존재 이유를 물리적으로 증명한다. 이러한 태도는 사다리꼴 부지를 엇갈린 적층으로 풀어낸 카타리나 빌딩이나 1970년대 아파트의 모서리를 거주 동선으로 편입시킨 칼라산스 아파트와 맞닿아 있다. 기존의 제약을 삭제하지 않고 그 고유한 형상을 구조의 중심부로 끌어들여 새로운 기능을 부여하는 일이다. 건축과 제품 디자인은 이처럼 주어진 조건의 한계를 논리적인 물리적 인터페이스로 전환하며 발전한다.",
+  "threads": [
+   {
+    "name": "제약을 활용하는 방식",
+    "note": "한정된 부지나 오래된 건물의 불규칙한 형태를 제거하지 않고 구조적 특징으로 삼아 공간의 리듬을 만든다.",
+    "items": [
+     {
+      "title": "사다리꼴 대지의 제약을 입체 적층으로 풀어낸 카타리나 빌딩",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura"
+     },
+     {
+      "title": "칼라산스 아파트: 1970년대 건물의 불규칙한 각도를 수용하는 주거 재구성",
+      "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos"
+     }
+    ]
+   },
+   {
+    "name": "물리적 형태와 브랜드의 증명",
+    "note": "자동차의 과거 실루엣이나 산업 유산 부지를 건축과 조경의 통합으로 엮어내어 각 장소와 브랜드가 가진 고유한 역사를 물리적으로 드러낸다.",
+    "items": [
+     {
+      "title": "유산의 재구조화: 2026년 자동차 디자인이 과거의 형상에서 미래를 읽는 법",
+      "url": "https://www.wallpaper.com/transportation/conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026"
+     },
+     {
+      "title": "오슬로 뢰렌 공업단의 전환, 릴레 뢰렌 파크의 녹색 마침표",
+      "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter"
+     }
+    ]
+   }
+  ],
+  "based_on": 8,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-27 09:51"
  }
 }
