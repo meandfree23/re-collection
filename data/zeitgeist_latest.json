@@ -1,31 +1,89 @@
 {
-  "generated_at": "2026-12-27 23:30 KST",
-  "period": "2026.12.20 - 2026.12.27",
-  "total_articles": 290,
+  "generated_at": "2026-12-28 03:13 KST",
+  "period": "2026.12.21 - 2026.12.28",
+  "total_articles": 271,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 190
+      "count": 179
     },
     {
       "genre": "동시대 미술",
-      "count": 60
+      "count": 56
     },
     {
       "genre": "아방가르드 패션",
-      "count": 27
+      "count": 25
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 13
+      "count": 11
     }
   ],
   "themes": [
     {
-      "keyword": "가구 디자인",
-      "count": 8,
-      "previous_count": 5,
+      "keyword": "지속가능성",
+      "count": 3,
+      "previous_count": 1,
       "trend": "rising",
+      "items": [
+        {
+          "title": "델프트 학생 조정 협회 Laga | 친환경 클럽하우스 / de Architekten Cie",
+          "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+          "image_url": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/large_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Terra Anima가 뉴사우스웨일스 주에 위치한 주택에 영혼과 친환경적 접근 방식을 선사합니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/ground-force-zWtAkd6aiWTRgi7rayEmbQ-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
+        {
+          "title": "\"지속 가능성이라는 용어가 유행하기 전에 건축 일을 시작하게 되어 기쁩니다.\"라고 안우파마 군두(Anupama Kundoo)가 말합니다. Museo ICO 전시회가 개막합니다.",
+          "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/anupama-kundoo-exhibition_dezeen_2364_sq_1-1024x1024.jpg",
+          "source_name": "Dezeen"
+        }
+      ]
+    },
+    {
+      "keyword": "리노베이션·재생",
+      "count": 8,
+      "previous_count": 9,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "와스 하우스 / 스튜디오 MM 건축사사무소",
+          "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+          "image_url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/large_jpg/Galli_Accord_NY-177.jpg?1766064668",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "칼라산스 아파트 / Iterare arquitectos",
+          "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/large_jpg/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/large_jpg/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
+          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+          "source_name": "ArchDaily"
+        }
+      ]
+    },
+    {
+      "keyword": "가구 디자인",
+      "count": 6,
+      "previous_count": 7,
+      "trend": "steady",
       "items": [
         {
           "title": "Atelier Igor Zigor는 가구 디자인에 본능적인 감각을 불어넣습니다.",
@@ -54,72 +112,60 @@
       ]
     },
     {
-      "keyword": "해변·리조트 건축",
-      "count": 4,
-      "previous_count": 2,
-      "trend": "rising",
+      "keyword": "콘크리트 물성",
+      "count": 3,
+      "previous_count": 4,
+      "trend": "steady",
       "items": [
         {
-          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
-          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
+          "title": "5 Sólidos, 메데인 위 언덕에 자리한 주택을 위한 '역동적인 경험' 창조",
+          "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/casa-flecto_5-solidos_dezeen_sq1-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
+          "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/cocoanut-bayou-house-damien-blumetti-architect-florida-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "목재를 중심으로 한 설계: 2026년 건축가들이 목재에 대해 배운 것",
+          "url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
+          "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "Amina Wind Resort / Jaime Guzman Creative Group",
-          "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/large_jpg/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "디자인이 과소평가된 시드니의 현대적인 에어비앤비 숙소 7곳(2026)",
-          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney",
-          "image_url": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg",
-          "source_name": "Architectural Digest"
-        },
-        {
-          "title": "2026년 전 세계를 누비며 촬영한 10가지 포토 스토리",
-          "url": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-photo-stories-that-took-us-around-the-world-in-2026",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1450/7/1457739.jpeg",
-          "source_name": "Dazed"
         }
       ]
     },
     {
-      "keyword": "레스토랑·호스피탈리티",
-      "count": 4,
+      "keyword": "미니멀리즘",
+      "count": 3,
       "previous_count": 3,
       "trend": "steady",
       "items": [
         {
-          "title": "무에서 유를 창조하는 일은 없습니다. 2026년, 폐기물과 철거물에서 건축물이 탄생하는 방식",
-          "url": "https://www.archdaily.com/1190187/nothing-starts-from-zero-how-architecture-built-from-waste-and-demolition-in-2026",
-          "image_url": "https://images.adsttc.com/media/images/6b1c/3d3f/1c72/c970/fd64/d6a3/large_jpg/nothing-starts-from-zero-how-architecture-worked-with-what-was-already-there-in-2026_1.jpg?1797012806",
-          "source_name": "ArchDaily"
+          "title": "제임스 레카(James Reka)의 미니멀한 도형이 겹쳐져 만들어진 역동적이고 추상적인 벽화",
+          "url": "https://www.thisiscolossal.com/2026/02/james-reka-abstract-murals-street-art/",
+          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/Reka_Mural_9.jpg",
+          "source_name": "This Is Colossal"
         },
         {
-          "title": "중동 및 아시아 지역 2026년 피벗 도어 스케치 콘테스트에서 선정된 10가지 우승 아이디어",
-          "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia",
-          "image_url": "https://images.adsttc.com/media/images/6b25/5316/5068/a601/8992/d6cd/large_jpg/_1.jpg?1797608224",
-          "source_name": "ArchDaily"
+          "title": "순교자",
+          "url": "https://leibal.com/interiors/martyrs/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal_martyrs_akasha-interiors_09.jpg",
+          "source_name": "Leibal"
         },
         {
-          "title": "바트 부티크 호텔 및 탄 레스토랑 아유타야 / BodinChapa Architects",
-          "url": "https://www.archdaily.com/1190641/baat-boutique-hotel-and-tarn-restaurant-ayutthaya-bodinchapa-architects",
-          "image_url": "https://images.adsttc.com/media/images/6b29/37ef/3184/a500/0113/97f6/large_jpg/B05_Witsawarut_Kekina.jpg?1797863436",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "그랑 카페 도(Grand Café Do), 로테르담의 사랑받는 브라세리 엥겔스(Brasserie Engels)의 정신을 되살리다",
-          "url": "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_sq_0-1024x1024.jpg",
-          "source_name": "Dezeen"
+          "title": "쿠바 아파트",
+          "url": "https://leibal.com/interiors/cuba-apartment/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-cuba-apartment-mata-estudio-9.jpg",
+          "source_name": "Leibal"
         }
       ]
     },
     {
       "keyword": "박물관·전시",
-      "count": 14,
+      "count": 12,
       "previous_count": 31,
       "trend": "falling",
       "items": [
@@ -146,70 +192,6 @@
           "url": "https://www.archdaily.com/1190796/an-exhibition-of-exhibitions",
           "image_url": "https://images.adsttc.com/media/images/6b2b/d2aa/3184/a500/0113/a625/large_jpg/WhatsApp_Image_2026-12-17_at_2.40.54_PM__1_.jpg?1798034098",
           "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "목재 건축",
-      "count": 11,
-      "previous_count": 17,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
-          "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/470564/2026-11-09/the-dohar-pavilion-resituating-a-bangladeshi-house-1-6af1f3d54d84b.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "블랙 브리지 캐빈 / 위키 월드",
-          "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/3d9e/3184/a500/0113/a3dd/large_jpg/30LR-22-ps.jpg?1797996027",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "다도 카스텔로 브랑코, 상파울루 주택에 '일상생활을 위한 공유 공간' 조성",
-          "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/kas-residence-dado-castello-branco-sao-paulo-home-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        }
-      ]
-    },
-    {
-      "keyword": "리노베이션·재생",
-      "count": 7,
-      "previous_count": 10,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "칼라산스 아파트 / Iterare arquitectos",
-          "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/large_jpg/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
-          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
-          "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/large_jpg/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
-          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
-          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
-          "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-1920-80.jpg",
-          "source_name": "Wallpaper*"
         }
       ]
     }
