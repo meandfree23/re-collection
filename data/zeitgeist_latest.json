@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27 09:51 KST",
+  "generated_at": "2026-12-27 18:13 KST",
   "period": "2026.12.20 - 2026.12.27",
-  "total_articles": 279,
+  "total_articles": 287,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 183
+      "count": 187
     },
     {
       "genre": "동시대 미술",
-      "count": 58
+      "count": 60
     },
     {
       "genre": "아방가르드 패션",
-      "count": 26
+      "count": 27
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 12
+      "count": 13
     }
   ],
   "themes": [
@@ -118,32 +118,6 @@
       ]
     },
     {
-      "keyword": "미니멀리즘",
-      "count": 3,
-      "previous_count": 4,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "제임스 레카(James Reka)의 미니멀한 도형이 겹쳐져 만들어진 역동적이고 추상적인 벽화",
-          "url": "https://www.thisiscolossal.com/2026/02/james-reka-abstract-murals-street-art/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/Reka_Mural_9.jpg",
-          "source_name": "This Is Colossal"
-        },
-        {
-          "title": "순교자",
-          "url": "https://leibal.com/interiors/martyrs/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal_martyrs_akasha-interiors_09.jpg",
-          "source_name": "Leibal"
-        },
-        {
-          "title": "쿠바 아파트",
-          "url": "https://leibal.com/interiors/cuba-apartment/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-cuba-apartment-mata-estudio-9.jpg",
-          "source_name": "Leibal"
-        }
-      ]
-    },
-    {
       "keyword": "박물관·전시",
       "count": 14,
       "previous_count": 31,
@@ -177,10 +151,16 @@
     },
     {
       "keyword": "목재 건축",
-      "count": 10,
+      "count": 11,
       "previous_count": 17,
       "trend": "falling",
       "items": [
+        {
+          "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
+          "source_name": "Designboom Architecture"
+        },
         {
           "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
           "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
@@ -198,12 +178,38 @@
           "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/12/kas-residence-dado-castello-branco-sao-paulo-home-sq_dezeen_2364_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
+        }
+      ]
+    },
+    {
+      "keyword": "리노베이션·재생",
+      "count": 7,
+      "previous_count": 10,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "칼라산스 아파트 / Iterare arquitectos",
+          "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+          "image_url": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/large_jpg/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233",
+          "source_name": "ArchDaily"
         },
         {
-          "title": "콘월의 더치 반(Dutch Barn)",
-          "url": "https://leibal.com/interiors/dutch-barn-cornwall/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-dutch-barn-cornwall-ebba-architects-16.webp",
-          "source_name": "Leibal"
+          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/large_jpg/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "농가 주택 개조 / Wenink Holtkamp Architecten",
+          "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+          "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/large_jpg/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "덜 알려진 존 로트너의 리노베이션 작품이 꿈을 실현합니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-1920-80.jpg",
+          "source_name": "Wallpaper*"
         }
       ]
     }
