@@ -676136,5 +676136,798 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage": {
+  "title_ko": "기억의 파편으로 세운 금속 샬레: 퀘벡의 사다리꼴 건축",
+  "summary_ko": "파비용(Pavillon)이 캐나다 퀘벡주 라 미네르브에 사다리꼴 형태의 금속 샬레를 설계했다. 이 건축물은 설립자의 유년 시절 파괴된 1970년대 오락용 오두막에 대한 기억을 바탕으로 독특한 분위기를 자아낸다. 원문 본문이 수집되지 않아 메타 정보와 RSS 요약을 바탕으로 신중하게 작성했다.",
+  "lens": "사라진 기억을 사다리꼴 금속 매스로 복원해 풍경 속에 낯선 시간의 레이어를 심는다.",
+  "why_now": "가상 공간과 디지털 아카이브가 기억을 대체하는 시대에, 물리적 건축물로 과거의 파편을 공간화하는 시도가 지닌 감각적 가치를 환기한다.",
+  "mechanism": "사다리꼴 형태의 금속 외장 구조를 통해 주변 자연 지형과 대비되는 기하학적 긴장감을 형성한다.",
+  "sensory": "차가운 금속 표면에 반사되는 자연광과 숲의 풍경이 유년 시절의 기억을 환기하는 서늘한 질감을 만든다.",
+  "transfer": "공간 연출 시 과거의 기억이나 파괴된 구조물의 흔적을 기하학적 금속 매스로 시각화하는 오프닝 컷에 적용한다.",
+  "context": "파비용은 공간과 건축의 형태적 변주를 다루는 스튜디오로 알려져 있다.",
+  "findings": [],
+  "keywords": [
+   "금속샬레",
+   "사다리꼴건축",
+   "기억의건축",
+   "파비용"
+  ],
+  "evidence": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\".",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 수집하지 못하고 메타 정보와 요약만으로 작성된 제한적인 내용이기 때문이다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+  "original_title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Pavillon"
+   ],
+   "questions": [
+    "파비용(Pavillon)이 설계한 퀘벡의 샬레는 과거의 어떤 기억을 바탕으로 디자인되었나요?",
+    "이 트라페이즈(사다리꼴) 형태의 금속 샬레가 주변 자연환경 및 건축 양식과 어떻게 조화를 이루나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Pavillon",
+     "url": "https://www.wikidata.org/wiki/Q63760726"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "운동의 상태: 이동을 멈춘 건축과 움직이는 사물들의 역설",
+     "url": "https://www.designboom.com/art/what-we-learned-states-of-motion/"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "르 코르뷔지에의 마지막 유산, 파빌리온은 왜 이동할 수 없는 기계인가",
+     "url": "https://www.designboom.com/interviews/can-le-corbusier-last-building-disassembled-shipped/"
+    },
+    {
+     "n": 4,
+     "type": "학술·비평",
+     "title": "Pavillon Schlosspark (2010)",
+     "url": "https://openalex.org/W7131517438"
+    }
+   ],
+   "used": [],
+   "chars": 1801
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1191015/colibri-naturalistic-garden-gladiola-estudio-de-paisaje": {
+  "title_ko": "빗물 배수로의 재발견, 멕시코 콜리브리 자연주의 정원",
+  "summary_ko": "멕시코 산타 카타리나의 도로 중앙 분리대에 위치한 빗물 배수로가 2,000㎡ 규모의 도시 생태계로 탈바꿈했다. 글라디올라 에스튜디오 데 파이사헤(Gladiola Estudio de Paisaje)는 인프라 시설을 생물 다양성을 위한 녹지로 전환하며 자연주의 정원 기법을 적용했다.",
+  "lens": "토목 인프라의 기능적 틈새를 생태적 거점으로 전환하여 도시의 버려진 선형 공간을 회복시킨 사례다.",
+  "why_now": "도시 내 불투수 면적을 줄이고 빗물 관리와 생물 다양성을 결합한 자연 기반 해결책이 필수적인 시점이다.",
+  "mechanism": "기존 빗물 배수로의 구조를 보존하면서 자연주의 식재 기법을 도입해 물길을 생태적 흐름으로 유도했다.",
+  "sensory": "건조한 도시 환경 속에서 계절에 따라 변화하는 식생의 질감과 빗물이 흐르는 소리가 대조를 이룬다.",
+  "transfer": "도로 중앙 분리대나 보행로 옆 버려진 배수로를 활용할 때, 인위적인 조경 대신 지역 자생 식물을 군락으로 배치해 생태적 깊이를 더하는 콘티를 구성한다.",
+  "context": "글라디올라 에스튜디오 데 파이사헤는 멕시코의 지역적 생태 환경을 정원 디자인으로 번역하는 작업을 수행한다.",
+  "findings": [],
+  "keywords": [
+   "도시 생태",
+   "자연주의 정원",
+   "빗물 배수로",
+   "선형 공원"
+  ],
+  "evidence": "a median strip containing a storm water channel was transformed into an urban ecosystem where biodiversity is the primary intervention.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "인프라의 생태적 전환이라는 의도는 선명하나, 구체적인 식재 전략이나 생태적 데이터가 원문에 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1191015/colibri-naturalistic-garden-gladiola-estudio-de-paisaje",
+  "original_title": "Colibrí Naturalistic Garden / Gladiola Estudio de Paisaje",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 987,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Gladiola Estudio de Paisaje",
+    "Gladiola Camacho Díaz",
+    "Carlos Esponda",
+    "Colibrí Naturalistic Garden"
+   ],
+   "questions": [
+    "자연주의 정원(Naturalistic Garden) 디자인 기법이 도시의 빗물 배수로와 같은 인프라 공간에 어떻게 적용되었는가?",
+    "산타 카타리나 지역의 생태적 특성을 고려하여 어떤 식물군과 생물 다양성 전략을 도입했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Cobalto en poscosecha de varas florales de gladiola (Gladiolus grandiflorus Hort.) (2014)",
+     "url": "https://doi.org/10.29312/remexca.v0i9.1049"
+    }
+   ],
+   "used": [],
+   "chars": 1100
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/hidden-crucifix-painting-discovered-at-gilcrease-museum-1234766836": {
+  "title_ko": "19세기 초상화의 캔버스 이면에 숨겨진 은밀한 십자가상",
+  "summary_ko": "미국 오클라호마주 길크리스 박물관이 2027년 3월 재개관을 앞두고 보존 작업을 진행하던 중, 19세기 에르난 코르테스 초상화 뒷면에 부착된 숨겨진 십자가 그림을 발견했다. 댈러스 보존가 크리스티아나 아세르비 지나타가 발견한 이 은폐된 작품은 멕시코 기원의 십자가상을 담고 있으며, 접착제 층에도 불구하고 물감이 온전하게 보존되어 있다.",
+  "lens": "오래된 회화의 이면을 보강재로 해체하여 가려진 시간의 층위를 드러낸다.",
+  "why_now": "미술관들이 재개관을 앞두고 소장품 전수 조사와 보존 처리를 거치며 숨겨진 역사적 레이어를 발굴해내는 국면이다.",
+  "mechanism": "초상화의 지지체 후면에 종교화를 보강재 형태로 덧대어 두 개의 서로 다른 시간대와 시각 자료를 물리적으로 겹쳤다.",
+  "sensory": "수십 년간 접착제와 캔버스 겹 아래 은폐되어 있다가 드러난 물감의 온전한 질감과 잔존 흔적.",
+  "transfer": "공간 파사드나 영상 세트 뒤에 전혀 다른 시대의 텍스처를 겹쳐 세워 은밀한 시각적 이질감을 만든다.",
+  "context": "오클라호마주 털사에 위치한 길크리스 박물관은 1943년에 설립되었으며, 2021년부터 기존 시설을 철거하고 신축 공사를 거쳐 2027년 3월에 재개관을 앞두고 있다.",
+  "findings": [
+   {
+    "text": "길크리스 박물관은 1943년에 설립되었다.",
+    "s": 2,
+    "quote": "Gilcrease Museum. museum in Tulsa, Oklahoma. Year/Founded: 1943."
+   },
+   {
+    "text": "에르난 코르테스는 스페인의 정복자이자 군사 지휘관이다.",
+    "s": 5,
+    "quote": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca (c. 1485 – 2 December 1547) was a Spanish conquistador, military commander, explorer"
+   }
+  ],
+  "keywords": [
+   "보존처리",
+   "회화이면",
+   "길크리스박물관",
+   "은닉"
+  ],
+  "evidence": "A painting of a crucifix was found affixed to a 19th-century portrait of conquistador Hernán Cortés held in the collection of Oklahoma’s Gilcrease Museum.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "미술관 소장품 보존 과정에서 숨겨진 회화가 발견된 사례이나 적용 범위가 제한적이다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/hidden-crucifix-painting-discovered-at-gilcrease-museum-1234766836/",
+  "original_title": "Hidden Crucifix Painting Discovered at Tulsa’s Gilcrease Museum",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2230,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Gilcrease Museum",
+    "Hernán Cortés",
+    "Cristo de Ixmiquilpan",
+    "Thomas Gilcrease"
+   ],
+   "questions": [
+    "19세기 초상화 뒤에 종교화가 보강재로 사용된 역사적 배경과 당시의 관습은 무엇인가?",
+    "길크리스 박물관이 소장한 서부 미국 예술 컬렉션의 성격과 이번 발견이 박물관 연구에 갖는 의미는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Home | Gilcrease Museum",
+     "url": "https://gilcrease.org/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Gilcrease Museum",
+     "url": "https://www.wikidata.org/wiki/Q14708424"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Hernán Cortés",
+     "url": "https://www.wikidata.org/wiki/Q7326"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Gilcrease Museum",
+     "url": "https://en.wikipedia.org/wiki/Gilcrease%20Museum"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Hernán Cortés",
+     "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n%20Cort%C3%A9s"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "미국 국립미술관의 전국 대여 프로그램 2단계 확장",
+     "url": "https://www.artforum.com/news/national-gallery-of-art-continues-regional-museum-lending-1234763574/"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Documentation of Caddo Funerary Objects in the Gilcrease Museum Collections (2009)",
+     "url": "https://doi.org/10.21112/ita.2009.1.17"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "chars": 5842
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190734/coleja-house-antonio-cruz-lopes": {
+  "title_ko": "포르투갈 도루 지역, 고립된 마을에 남긴 시간의 층위: 콜레자 하우스",
+  "summary_ko": "포르투갈 도루 와인 산지의 오지 마을 콜레자에 위치한 115㎡ 규모의 주택 리노베이션 프로젝트다. 안토니오 크루즈 로페스(António Cruz Lopes)는 인구 20명 남짓한 마을의 쇠락하는 흔적을 보존하고, 계단식 포도밭으로 둘러싸인 지형적 맥락을 공간 내부에 투영했다.",
+  "lens": "지리적 고립을 소외가 아닌 시간의 퇴적물로 치환하여, 척박한 지형 위에 낡은 골조를 현대적 주거로 재구성하는 방식이 정교하다.",
+  "why_now": "디지털 과잉 시대에 물리적 거리감이 명확한 장소에서 재료의 노후화를 긍정하며 공간의 본질을 찾는 시도가 유효하다.",
+  "mechanism": "기존 건물의 외벽과 골조를 유지하며 내부 동선을 재배치하고, 도루 강 건너편의 철도와 경사지 포도밭을 조망할 수 있도록 개구부를 최적화했다.",
+  "sensory": "거친 석재 질감과 주변 포도밭의 테라스 지형이 만드는 수평적 리듬이 대조를 이루며, 굽이진 길을 통해 도달하는 고요한 물리적 무게감을 선사한다.",
+  "transfer": "공간의 역사성을 드러내기 위해 노후된 벽면을 일부 노출하고, 자연광이 유입되는 창의 프레임을 최소화해 외부 풍경을 액자처럼 고정하는 연출을 적용한다.",
+  "context": "안토니오 크루즈 로페스는 포르투갈 도루 지역의 유산적 가치를 현대적 주거 기능으로 전환하는 리노베이션 작업을 지속해 왔다.",
+  "findings": [],
+  "keywords": [
+   "재생건축",
+   "포르투갈건축",
+   "도루지역",
+   "지형순응"
+  ],
+  "evidence": "We embarked on a rehabilitation project in the remote village of Coleja, nestled in the heart of the Douro Wine Region.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "구체적인 리노베이션 기법이나 재료의 상세한 기술적 해석이 부족하여 일반적인 건축 프로젝트 소개 수준에 머무른다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190734/coleja-house-antonio-cruz-lopes",
+  "original_title": "Coleja House / António Cruz Lopes",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1496,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "António Cruz Lopes",
+    "Douro Wine Region"
+   ],
+   "questions": [
+    "Coleja 마을의 지리적 고립성이 건축 설계 과정에서 어떤 제약이나 영감을 주었는가?",
+    "기존 건물을 재활용(Adaptive Reuse)하는 과정에서 어떤 건축적 요소를 보존하고 현대적으로 재해석했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "UFC Fight Night: Lopes vs. Silva",
+     "url": "https://en.wikipedia.org/wiki/UFC%20Fight%20Night%3A%20Lopes%20vs.%20Silva"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Antonio Sánchez Jiménez, Lope El verso y la vida; Marco Santagata, Dante. La novela de su ",
+     "url": "https://doi.org/10.14672/1.2019.1564"
+    }
+   ],
+   "used": [],
+   "chars": 485
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190962/atlas-of-twenty-first-century-houses": {
+  "title_ko": "21세기 주거의 지형도: 75개국 400개 사례로 본 현대 건축의 궤적",
+  "summary_ko": "도서 '21세기 주택 도감(Atlas of Twenty-First Century Houses)'은 안도 다다오, 존 파슨, 妹島和世(세지마 가즈요), 자하 하디드 등 거장과 신진 건축가가 설계한 400개의 혁신적 주거를 75개국에 걸쳐 조명한다. 멕시코부터 일본까지 각기 다른 기후와 지형에 대응하며 정의된 현대 주거의 공간적 해법을 집대성했다.",
+  "lens": "지리적 특수성과 미학적 보편성이 충돌하며 빚어내는 21세기 주거의 물리적 해법을 거시적으로 조망한다.",
+  "why_now": "디지털 설계의 정밀함이 보편화된 시대, 지역의 기후와 지형이라는 물리적 제약을 어떻게 건축적 문법으로 치환했는지 확인해야 한다.",
+  "mechanism": "각 지역의 기후와 지형적 조건을 평면과 단면의 논리로 번역하며, 재료의 물성을 극대화해 거주자의 신체와 공간의 접점을 설계한다.",
+  "sensory": "산화된 금속, 거친 석재, 정밀한 콘크리트 등 각 지역의 원재료가 빛과 만나 형성하는 공간의 온도와 질감이 핵심이다.",
+  "transfer": "특정 지형의 경사를 활용한 동선 설계나, 기후에 대응하는 개구부의 깊이를 콘티의 배경 레이어로 활용해 공간의 밀도를 높인다.",
+  "context": "안도 다다오는 '비판적 지역주의'를 통해 콘크리트라는 재료를 장소성과 결합해왔으며, 존 파슨은 미니멀리즘을 통해 공간의 본질적 여백을 구축해왔다. 이 도서는 RE:COLLECTION이 다뤘던 안도 다다오의 콘크리트 로툰다나 세지마 가즈요의 종을 넘어서는 주거 실험을 잇는 방대한 아카이브다.",
+  "findings": [
+   {
+    "text": "이 도서는 75개국 이상의 국가에서 혁신적인 주택 400곳을 선정하여 21세기 주거 건축의 흐름을 기록했다.",
+    "s": 1,
+    "quote": "书中收录了来自75个国家和地区的400座创新住宅——从墨西哥到摩洛哥，从巴西到比利时，从约旦到日本——为读者呈现了一场定义二十一世纪居住空间的非凡旅程。"
+   },
+   {
+    "text": "안도 다다오는 1995년 프리츠커상을 수상한 일본의 건축가로, 건축과 풍경의 독창적인 통합을 시도해왔다.",
+    "s": 5,
+    "quote": "Self-taught, he is known for his unique integration of architecture and landscape. Ando was awarded the Pritzker Prize in 1995."
+   }
+  ],
+  "keywords": [
+   "주거건축",
+   "지형대응",
+   "물성",
+   "공간설계",
+   "비판적지역주의"
+  ],
+  "evidence": "Atlas of Twenty-First Century Houses is a landmark survey of contemporary residential architecture across the globe.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "400개 사례를 망라하는 방대한 아카이브이나, 개별 프로젝트의 구체적 설계 기법보다는 도서의 성격을 소개하는 데 집중되어 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190962/atlas-of-twenty-first-century-houses",
+  "original_title": "Atlas of Twenty-First Century Houses",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 908,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Tadao Ando",
+    "John Pawson",
+    "Kazuyo Sejima",
+    "Zaha Hadid",
+    "Atlas of Twenty-First Century Houses"
+   ],
+   "questions": [
+    "21세기 현대 주거 건축을 관통하는 주요 설계 트렌드와 지속가능성 이슈는 무엇인가?",
+    "이 도서에서 다루는 400개의 주택 중 지역적 특색과 현대적 미학을 가장 잘 결합한 사례는 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "二十一世纪住宅图集",
+     "url": "https://www.archdaily.cn/1190972/er-shi-shi-ji-zhu-zhai-tu-ji?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "安藤忠雄展｜青春",
+     "url": "https://www.tadao-ando.com/"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Tadao Ando",
+     "url": "https://www.wikidata.org/wiki/Q208220"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "John Pawson",
+     "url": "https://www.wikidata.org/wiki/Q18783758"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Tadao Ando",
+     "url": "https://en.wikipedia.org/wiki/Tadao%20Ando"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "John Pawson",
+     "url": "https://en.wikipedia.org/wiki/John%20Pawson"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "돌의 결을 읽는 건축적 시선, 테요의 모놀리식 가구",
+     "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "소음(NOICE): 압구정 리테일, 혼 스피커로 설계한 음향적 미니멀리즘",
+     "url": "https://leibal.com/interiors/noice/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "바바라 크루거, 안도 다다오의 콘크리트 로툰다를 관객의 거울로 전유하다",
+     "url": "https://www.designboom.com/art/life-spectacle-barbara-kruger-tadao-ando-rotunda-monumental-texts-bourse-de-commerce-paris-remember-me-exhibition/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "반려견의 눈높이로 재해석한 건축, 하라 켄야의 '건축을 위한 개들'",
+     "url": "https://www.wallpaper.com/design-interiors/architecture-for-dogs-book-kenya-hara-lars-mueller"
+    }
+   ],
+   "used": [
+    1,
+    5,
+    6,
+    9,
+    10
+   ],
+   "chars": 4401
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190522/culture-repair-and-shared-ground-the-best-interviews-of-2026": {
+  "title_ko": "2026년 건축 담론의 핵심: 문화, 수선, 그리고 공유된 대지",
+  "summary_ko": "아키데일리(ArchDaily)가 2026년 한 해 동안 진행한 35건 이상의 인터뷰 중 20건을 선정해 건축의 문화적 정책, 유산 복원, 지역 재료, 공동체 실천이라는 네 가지 궤적을 정리했다. 왕슈(Wang Shu), 루원위(Lu Wenyu), 안드레스 하케(Andrés Jaque) 등은 건축을 고정된 결과물이 아닌 유동적인 사회적 실천이자 지속적인 수선 과정으로 재정의한다.",
+  "lens": "건축을 완성된 사물이 아닌, 끊임없이 고쳐 쓰고 공유하는 사회적 유기체로 바라보는 관점의 전환을 확인한다.",
+  "why_now": "디지털 설계의 효율성 너머, 지역의 물성과 신체적 노동이 깃든 건축의 원형을 되찾아 기후 위기 시대의 실재적 대안을 모색해야 하기 때문이다.",
+  "mechanism": "건축물을 철거의 대상이 아닌 재료의 저장소로 보거나, 수로를 보행로로 전환하는 등 물리적 구조물을 생태적 순환 체계로 재편한다.",
+  "sensory": "산화된 금속, 토벽, 현지에서 채취한 흙과 같은 거친 물성이 주는 시간의 무게가 디지털 피로를 상쇄하며 공간의 실재감을 복원한다.",
+  "transfer": "콘티 설계 시 고정된 세트 대신, 분리·교체가 가능한 모듈형 가구와 현지 조달 재료를 배치하여 공간의 생애주기를 시각화하는 연출을 시도한다.",
+  "context": "왕슈와 루원위는 아마추어 건축 스튜디오(Amateur Architecture Studio)를 통해 자연 재료와 전통 기법을 현대 건축에 이식해왔다. 이들은 2027년 베네치아 건축 비엔날레를 앞두고 건축의 본질로 회귀를 강조하며, 과거의 유산을 미래적 유토피아로 재해석하는 담론을 주도하고 있다.",
+  "findings": [
+   {
+    "text": "왕슈는 2012년 프리츠커상을 수상한 최초의 중국인 건축가이며, 아내 루원위와 함께 아마추어 건축 스튜디오를 설립했다.",
+    "s": 3,
+    "quote": "In 2012, Wang became the first Chinese citizen to win the Pritzker Prize, the world's top prize in architecture. With his practice partner and wife Lu Wenyu, he founded the firm Amateur Architecture Studio."
+   },
+   {
+    "text": "루원위는 2010년 아마추어 건축 스튜디오의 작업으로 독일 셸링 건축상을 수상했다.",
+    "s": 4,
+    "quote": "In 2010, Lu Wenyu and her partner Wang Shu won the German Schelling Architecture Prize for their work with Amateur Architecture."
+   }
+  ],
+  "keywords": [
+   "건축 수선",
+   "공유 공간",
+   "지역 재료",
+   "사회적 실천"
+  ],
+  "evidence": "Nothing starts from zero",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "건축 담론의 주요 흐름을 정리한 요약 리포트로, 구체적인 실천 전략보다는 담론의 지형을 파악하는 데 유용한 정보를 담고 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190522/culture-repair-and-shared-ground-the-best-interviews-of-2026",
+  "original_title": "Culture, Repair, and Shared Ground: The Best Interviews of 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 8797,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Wang Shu",
+    "Lu Wenyu",
+    "Fondation Cartier",
+    "Sharjah Architecture Triennial",
+    "Venice Architecture Biennale"
+   ],
+   "questions": [
+    "2026년 건축계 인터뷰들에서 공통적으로 강조된 지역 재료와 생태적 건축의 핵심 방법론은 무엇인가?",
+    "베니스 비엔날레와 샤르자 건축 트리엔날레 등 주요 행사가 현대 건축 담론에 미친 영향은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Wang Shu",
+     "url": "https://www.wikidata.org/wiki/Q16077446"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Lu Wenyu",
+     "url": "https://www.wikidata.org/wiki/Q16239806"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Wang Shu",
+     "url": "https://en.wikipedia.org/wiki/Wang%20Shu"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Lu Wenyu",
+     "url": "https://en.wikipedia.org/wiki/Lu%20Wenyu"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "건물을 재료의 창고로, 2027 베네치아 비엔날레 싱가포르관의 제안",
+     "url": "https://www.archdaily.com/1190766/singapore-pavilion-to-explore-buildings-as-material-reserves-at-the-2027-venice-architecture-biennale"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브라질의 풍경 재생: 수로의 복원과 사라지는 건축의 기억",
+     "url": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브라질관, 2027 베네치아 비엔날레에서 사라진 건축의 기억을 복원하다",
+     "url": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "용암의 흐름을 도시의 골조로, 아이슬란드의 화산 브루탈리즘",
+     "url": "https://www.nowness.com/series/nowness-experiments/lavaforming-sukanya-mukherjee-arnar-skarphedinsson"
+    }
+   ],
+   "used": [
+    3,
+    4
+   ],
+   "chars": 2703
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190963/pietro-porcinai-a-modernist-landscape-architect": {
+  "title_ko": "피에트로 포르치나이, 인간의 손길을 지운 조경의 미학",
+  "summary_ko": "20세기 이탈리아 조경의 거장 피에트로 포르치나이의 첫 종합 모노그래프가 출간되었다. 그는 카를로 스카르파, 오스카 니마이어 등과 협업하며 브리온 묘지, 퐁피두 센터 등 기념비적 건축물의 조경을 설계했다. 인간이 개입하지 않은 듯 자연과 완벽히 동화되는 풍경을 구축하는 것이 그의 핵심 작업 방식이다.",
+  "lens": "인간의 손길을 지운 자연스러운 조경을 통해 건축물의 물리적 골조와 대지의 생태적 지형 사이의 간극을 메운다.",
+  "why_now": "디지털 설계가 가속화되는 시점에, 대지의 지형과 기후를 거스르지 않고 자연의 일부로 녹아드는 포르치나이의 생태적 감각이 절실하다.",
+  "mechanism": "인위적인 조경 요소를 최소화하고 원래 그곳에 존재했던 것처럼 지형을 다듬어, 건축물과 식재가 하나의 유기체처럼 보이게 한다.",
+  "sensory": "인공적인 정형미 대신 시간의 퇴적을 머금은 비정형 석재와 자연 식재의 질감을 통해 묵직한 몰입감을 조성한다.",
+  "transfer": "공간 연출 시 건축물의 경계선에 식물을 배치할 때, 대칭적 정렬을 피하고 지형의 흐름에 따라 식재의 밀도를 조절하여 인공물과 자연물의 경계를 모호하게 만드는 샷을 구성한다.",
+  "context": "포르치나이는 피렌체 인근 빌라 감베라이아의 정원사 집안에서 자라며 르네상스 정원과 이탈리아 전통 조경을 체득했다. 카를로 스카르파와 협업한 브리온 묘지 등에서 보여준 그의 조경은 건축 유산의 골조를 존중하며 공간의 시간성을 확장하는 역할을 수행해 왔다.",
+  "findings": [
+   {
+    "text": "피에트로 포르치나이는 1910년 피렌체 인근 세티냐노에서 태어났으며, 1986년 사망할 때까지 1,100개 이상의 프로젝트를 수행한 이탈리아 최고의 조경가였다.",
+    "s": 1,
+    "quote": "E stato il pi grande Paesaggista italiano del 900. Ha progettato e realizzato sistemazioni paesaggistiche nelle scale pi diverse: dal giardino al parco urbano, dallarea industriale al villaggio turistico, dallautostrada "
+   },
+   {
+    "text": "포르치나이는 자연과 조화를 이루는 건축을 강조하며, 조경가는 자연을 파괴하는 도시 개발에 대응해 자연의 미를 회복시키는 역할을 수행해야 한다고 보았다.",
+    "s": 1,
+    "quote": "Per vigliaccheria o per denaro la maggior parte degli architetti ha abbandonato il mondo delle cose costruite in armonia con la Natura, consentendo che sorgessero brutte citt e orribili periferie. Spetta all’architetto p"
+   }
+  ],
+  "keywords": [
+   "피에트로 포르치나이",
+   "조경 건축",
+   "생태적 지형",
+   "카를로 스카르파",
+   "현대 조경"
+  ],
+  "evidence": "designed a diverse array of projects, from private gardens and public parks to hotels, cemeteries, and museums.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "거장의 작업 세계를 종합적으로 정리한 모노그래프를 바탕으로, 그의 조경 철학과 건축적 협업의 맥락을 구체적으로 짚어냈다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190963/pietro-porcinai-a-modernist-landscape-architect",
+  "original_title": "Pietro Porcinai: A Modernist Landscape Architect",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1141,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Pietro Porcinai",
+    "Carlo Scarpa",
+    "Oscar Niemeyer",
+    "Brion Cemetery",
+    "Centre Pompidou"
+   ],
+   "questions": [
+    "피에트로 포르치나이가 현대 조경 건축에서 추구했던 디자인 철학은 무엇인가요?",
+    "그가 협업한 건축가들과의 작업에서 조경이 건축물과 어떻게 상호작용하며 공간의 가치를 높였나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Pietro Porcinai",
+     "url": "http://pietroporcinai.it"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Pietro Porcinai",
+     "url": "https://www.wikidata.org/wiki/Q3904184"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Carlo Scarpa",
+     "url": "https://www.wikidata.org/wiki/Q51137"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Pietro Porcinai",
+     "url": "https://en.wikipedia.org/wiki/Pietro%20Porcinai"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Carlo Scarpa",
+     "url": "https://en.wikipedia.org/wiki/Carlo%20Scarpa"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "시게루 반, 퐁피두-메츠의 골조를 종이 관으로 다시 쓰다",
+     "url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "제레미 쇼, 7채널 영상으로 재현한 신성한 도취와 신체의 해체",
+     "url": "https://hyperallergic.com/jeremy-shaw-dances-with-the-divine/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "로마의 은행을 점유한 1970년대의 영화적 과잉, 익스페리멘털 로마",
+     "url": "https://www.yatzer.com/experimental-roma-rodolphe-parente"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브뤼셀의 거대한 자동차 성전, 4만 제곱미터의 ‘미완성’ 공공 거실로",
+     "url": "https://www.wallpaper.com/architecture/public-buildings/kanal-brussels-opens-belgium"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chars": 4787
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750": {
+  "title_ko": "아르테 포베라의 증인, 지안프랑코 베네데티를 기리며",
+  "summary_ko": "갤러리아 크리스티안 스타인을 이끌며 아르테 포베라의 국제적 확산을 주도한 갤러리스트 지안프랑코 베네데티가 향년 77세로 별세했다. 그는 1971년부터 마르게리타 스타인과 협력하며 이탈리아 전후 미술을 미국과 유럽에 소개했다. 생전에는 뉴욕 마가치노 이탈리아 미술관 설립 과정에서 컬렉션 구축을 도우며 이탈리아 미술의 생명력을 증명하는 데 기여했다.",
+  "lens": "속도와 스펙터클이 지배하는 미술 시장에서 물질의 시간성과 예술가의 본질을 끈질기게 응시한 큐레이팅의 태도를 본다.",
+  "why_now": "디지털 피로가 극에 달한 시점, 낡고 저렴한 재료의 유기적 변화를 통해 현재를 질문했던 아르테 포베라의 미학은 물질의 무게를 회복하려는 오늘의 창작자들에게 유효한 지점이다.",
+  "mechanism": "아르테 포베라는 고정된 역사적 공식이 아니라 재료와 시간의 상호작용을 통해 현재를 심문하는 살아있는 실체로 작동한다.",
+  "sensory": "산화된 금속, 흙, 나무 등 유기적 재료가 겪는 시간의 부식과 변화를 통해 디지털로 치환할 수 없는 물질의 물성을 환기한다.",
+  "transfer": "공간 연출 시 매끈한 마감재 대신 시간의 흔적이 남은 거친 재료를 배치하고, 조명은 그 재료의 질감이 그림자를 통해 극대화되도록 낮은 각도에서 투사한다.",
+  "context": "지안프랑코 베네데티는 1967년 제르마노 첼란트가 명명한 아르테 포베라 운동의 핵심 인물들과 수십 년간 협력하며 활동했다. 그가 후기에 협력한 마가치노 이탈리아 미술관은 과거 컴퓨터 칩 공장을 개조한 공간으로, 이탈리아 전후 미술을 보존하는 연구 거점 역할을 한다.",
+  "findings": [
+   {
+    "text": "마가치노 이탈리아 미술관은 2017년 뉴욕 콜드 스프링의 옛 컴퓨터 칩 공장 부지에 개관했다.",
+    "s": 1,
+    "quote": "It opened in 2017 at the site of a former computer chip factory, from which it takes its name, which translates to \"warehouse.\""
+   },
+   {
+    "text": "제르마노 첼란트는 1967년 플래시 아트에 기고한 글을 통해 아르테 포베라라는 용어를 처음 사용했다.",
+    "s": 2,
+    "quote": "Germano Celant (11 September 1940 – 29 April 2020) was an Italian art historian, critic, and curator who coined the term \"Arte Povera\" (poor art) in the 1967 Flash Art piece"
+   }
+  ],
+  "keywords": [
+   "아르테포베라",
+   "이탈리아전후미술",
+   "물질성",
+   "큐레이팅"
+  ],
+  "evidence": "He did not view Arte Povera as a static historical formula, but as a living reality—one capable of interrogating the present through a fresh conception of matter, time, and space.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "갤러리스트의 업적과 아르테 포베라의 미학적 태도를 정리했으나, 새로운 프로젝트나 구체적인 전시 기법에 대한 정보는 제한적이다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/gianfranco-benedetti-champion-of-arte-povera-dies-at-77-1234766750/",
+  "original_title": "Gianfranco Benedetti, Champion of Arte Povera, Dead at 77",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4228,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Gianfranco Benedetti",
+    "Arte Povera",
+    "Magazzino Italian Art",
+    "Galleria Christian Stein",
+    "Germano Celant"
+   ],
+   "questions": [
+    "아르테 포베라(Arte Povera) 운동이 현대 미술사에서 가지는 미학적 의미와 특징은 무엇인가?",
+    "지안프랑코 베네데티가 갤러리아 크리스티안 스타인에서 수행한 역할이 이탈리아 전후 미술의 국제적 확산에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Magazzino Italian Art",
+     "url": "https://en.wikipedia.org/wiki/Magazzino%20Italian%20Art"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Germano Celant",
+     "url": "https://en.wikipedia.org/wiki/Germano%20Celant"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "Intervista a Benedetti Ulisse (2012)",
+     "url": "https://openalex.org/W2586976868"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2209
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/news/russian-drones-ukraines-dnipro-center-for-culture-1234766851": {
+  "title_ko": "우크라이나 드니프로 현대문화센터, 러시아 드론 공습으로 피해",
+  "summary_ko": "우크라이나 드니프로에 위치한 드니프로 현대문화센터(DCCC)가 12월 18일 러시아 드론 공습으로 피해를 입었다. 19세기 역사적 건물에 자리 잡은 이 기관은 창문 유리 등이 파손되었으나, 직원 부상 없이 전시 공간과 작품은 안전하게 유지되었다. 현재 센터는 보수 공사를 위해 임시 휴관 중이며 피해 상황을 조사하고 있다.",
+  "lens": "19세기 역사적 골조에 자리 잡은 문화 시설이 분쟁 속에서 물리적 피해를 입고 복구 작업에 들어간다.",
+  "why_now": "분쟁 지역 내 문화 기관들이 직면한 물리적 위협과 이에 대응하는 예술 현장의 기록 방식을 보여준다.",
+  "mechanism": "드론 공습으로 파손된 창문을 합판으로 막고 유리를 정리하며, 전시 공간과 작품의 안전을 확인하는 수동적 복구 체계로 작동한다.",
+  "sensory": "깨진 유리 파편이 흩어진 바닥과 합판으로 임시 차단된 창틈 사이로 들어오는 차가운 빛, 그리고 정적 속의 긴장감.",
+  "transfer": "공간 다큐멘터리나 분쟁 지역 배경의 세트 디자인에서 파괴 직후의 임시 보수 공정과 합판 마감 디테일을 차용한다.",
+  "context": "드니프로 현대문화센터는 2019년 설립 이후 19세기 옛 지방 자치(젬스트보) 건물에 자리 잡았으며, 2022년 이후 구호 활동과 문화 행사를 병행해 왔다.",
+  "findings": [
+   {
+    "text": "The article traces the emergence and development of DCCC (Dnipro Center for Contemporary Culture) as a civic-driven institution that combines the presentation of contemporary artistic practices with sustained engagement with local contexts and urban communities.",
+    "s": 1,
+    "quote": "The article traces the emergence and development of DCCC (Dnipro Center for Contemporary Culture) as a civic-driven institution that combines the presentation of contemporary artistic practices with sustained engagement "
+   },
+   {
+    "text": "The text describes the launch of DCCC in the former provincial zemstvo building on Krutohirnyi Uzviz, the ongoing restoration process, and the residency-based institutional model bringing together NGO Kultura Medialna, Artsvi",
+    "s": 1,
+    "quote": "The text describes the launch of DCCC in the former provincial zemstvo building on Krutohirnyi Uzviz, the ongoing restoration process, and the residency-based institutional model bringing together NGO Kultura Medialna, A"
+   }
+  ],
+  "keywords": [
+   "드니프로",
+   "현대문화센터",
+   "드론공습",
+   "우크라이나",
+   "문화유산"
+  ],
+  "evidence": "The Dnipro Center for Contemporary Culture (DCCC) in Dnipro, Ukraine, was hit by a Russian drone strike on December 18.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "전쟁 중 문화 시설의 피해와 대응을 다룬 시사 뉴스이며 구체적인 공간 정보와 현황을 담고 있다.",
+  "v": 3,
+  "url": "https://www.artforum.com/news/russian-drones-ukraines-dnipro-center-for-culture-1234766851/",
+  "original_title": "Russian Drones Hit Ukraine’s Dnipro Center for Contemporary Culture",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1783,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-29 07:55",
+  "research": {
+   "entities": [
+    "Dnipro Center for Contemporary Culture",
+    "Andrii Palash"
+   ],
+   "questions": [
+    "드니프로 현대문화센터(DCCC)는 전쟁 기간 동안 구체적으로 어떤 인도주의적 지원과 문화 활동을 수행해 왔는가?",
+    "우크라이나 내전 및 러시아의 공습 속에서 지역 문화 유산과 예술 기관들을 보호하기 위한 국제 사회와 현지의 대응 방안은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "DCCC (DNIPRO CENTER FOR CONTEMPORARY CULTURE): HISTORY OF ESTABLISHMENT, TRANSFORMATIONS, ",
+     "url": "https://doi.org/10.15407/mics2026.se.085"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 1100
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }

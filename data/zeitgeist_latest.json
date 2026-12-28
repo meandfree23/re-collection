@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29 02:44 KST",
+  "generated_at": "2026-12-29 07:55 KST",
   "period": "2026.12.22 - 2026.12.29",
-  "total_articles": 220,
+  "total_articles": 229,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 152
+      "count": 158
     },
     {
       "genre": "동시대 미술",
-      "count": 46
+      "count": 49
     },
     {
       "genre": "아방가르드 패션",
@@ -138,6 +138,38 @@
       ]
     },
     {
+      "keyword": "박물관·전시",
+      "count": 10,
+      "previous_count": 34,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "Hidden Crucifix Painting Discovered at Tulsa’s Gilcrease Museum",
+          "url": "https://www.artforum.com/news/hidden-crucifix-painting-discovered-at-gilcrease-museum-1234766836/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/01.1969_recto4_o6.jpg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "뉴올리언스 미술관에서 열리는 다니엘 매키니의 '레이디스 라이브 온(Ladies Live On)' 전시회",
+          "url": "https://elephant.art/danielle-mckinneys-ladies-live-on-at-the-new-orleans-museum-of-art/",
+          "image_url": "https://elephant.art/wp-content/uploads/2026/12/Yesterday_DMC.21577-scaled.jpg",
+          "source_name": "Elephant"
+        },
+        {
+          "title": "폐쇄된 마이애미 교도소에 아프리카 디아스포라 미술관 개관 예정",
+          "url": "https://www.artforum.com/news/museum-for-african-diasporic-art-to-open-in-miami-jail-1234766693/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/miami-mocad.jpeg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "파르테논 대리석 분할 거래를 촉구한 사디크 칸, 대영박물관 이사로 임명",
+          "url": "https://www.artforum.com/news/london-mayor-sadiq-khan-trustee-of-british-museum-1234766702/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2174482346.jpg?w=650",
+          "source_name": "Artforum"
+        }
+      ]
+    },
+    {
       "keyword": "목재 건축",
       "count": 10,
       "previous_count": 16,
@@ -166,38 +198,6 @@
           "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
           "image_url": "https://images.adsttc.com/media/images/6b2b/3d9e/3184/a500/0113/a3dd/large_jpg/30LR-22-ps.jpg?1797996027",
           "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "박물관·전시",
-      "count": 9,
-      "previous_count": 34,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "뉴올리언스 미술관에서 열리는 다니엘 매키니의 '레이디스 라이브 온(Ladies Live On)' 전시회",
-          "url": "https://elephant.art/danielle-mckinneys-ladies-live-on-at-the-new-orleans-museum-of-art/",
-          "image_url": "https://elephant.art/wp-content/uploads/2026/12/Yesterday_DMC.21577-scaled.jpg",
-          "source_name": "Elephant"
-        },
-        {
-          "title": "폐쇄된 마이애미 교도소에 아프리카 디아스포라 미술관 개관 예정",
-          "url": "https://www.artforum.com/news/museum-for-african-diasporic-art-to-open-in-miami-jail-1234766693/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/miami-mocad.jpeg?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "파르테논 대리석 분할 거래를 촉구한 사디크 칸, 대영박물관 이사로 임명",
-          "url": "https://www.artforum.com/news/london-mayor-sadiq-khan-trustee-of-british-museum-1234766702/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2174482346.jpg?w=650",
-          "source_name": "Artforum"
-        },
-        {
-          "title": "ARCHSTUDIO가 회전된 테라코타 벽돌로 옛 공장을 청두 박물관으로 탈바꿈시키다",
-          "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/453783/2026-11-18/shu-brocade-culture-museum-by-archstudio-1-6afd5dfeabf06.jpg",
-          "source_name": "Designboom Architecture"
         }
       ]
     }
