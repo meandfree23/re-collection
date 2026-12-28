@@ -5887,41 +5887,41 @@
  },
  "2026-12-28": {
   "date": "2026-12-28",
-  "headline": "열대 식생의 수직 정원과 거대한 암석을 마주한 주택",
-  "editorial": "노매드 싱가포르의 수직적 조우에 나타난 열대 식생과 물의 흐름은 고밀도 도시에서 건축이 자연을 품는 방식을 보여준다. 이타아라 다 세하 주택은 무성한 수풀 속 거대한 암석을 건축의 기준으로 삼아 지형에 순응한다. 알보르즈 산맥 아래의 로스트 하우스는 외부를 차단하고 하늘을 향해 수직으로 열린 내향적 공간을 완성한다.",
+  "headline": "폐공장의 벽돌 뼈대와 숲을 밀어내는 암석의 중력",
+  "editorial": "청두 슈 비단 문화 박물관은 폐공장의 산업적 뼈대를 비단의 파동으로 감싸며 과거의 물리적 무게를 새로운 리듬으로 치환한다. 이는 이타아라 다 세하 주택이 숲을 훼손하지 않고 거대한 암석을 건축의 기준으로 삼은 태도와 맞닿아 있다. 인도네시아 신수도 누산타라 또한 지형을 깎아내기보다 필로티로 띄워 숲의 흐름을 보존하며 땅과 건축의 관계를 재정의한다. 이들은 모두 거친 지형이나 낡은 구조물을 거스르지 않고 그 자리에 스며드는 방식으로 공간의 밀도를 채워 나간다.",
   "threads": [
    {
-    "name": "지형과 암석에 맞춘 거주",
-    "note": "자연의 지형과 거대한 바위를 그대로 두거나 기준으로 삼아 주거 공간을 세웠다.",
+    "name": "지형에 머무는 태도",
+    "note": "본래의 지형과 구조를 훼손하지 않고 건축의 물리적 기준으로 활용하는 방식이다.",
     "items": [
+     {
+      "title": "숲을 관통하는 도시, 인도네시아 신수도 누산타라의 지형 역설",
+      "url": "https://www.wallpaper.com/architecture/nusantara-new-capital-of-indonesia"
+     },
      {
       "title": "브라질 베제루스의 거대한 암석과 조응하는 이타아라 다 세하 주택",
       "url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados"
-     },
-     {
-      "title": "로스트 하우스: 알보르즈 산맥 아래 하늘을 가두는 내향적 공간",
-      "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio"
      }
     ]
    },
    {
-    "name": "도시와 식생의 수직적 만남",
-    "note": "도심 속 건물에 열대 식생과 물을 들여 입체적인 동선을 만들었다.",
+    "name": "산업 유산의 새로운 쓰임",
+    "note": "버려진 공장이나 폐자재를 공간의 뼈대로 삼아 시간의 흔적을 가시화한다.",
     "items": [
      {
-      "title": "열대 식생과 맨해튼의 잔영, 노매드 싱가포르의 수직적 조우",
-      "url": "https://www.wallpaper.com/travel/hotels/nomad-singapore-review"
+      "title": "청두 슈 비단 문화 박물관: 폐공장의 벽돌 뼈대에 직조의 리듬을 입히다",
+      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/"
      },
      {
-      "title": "에스튜디오 갈레라의 알레프 하우스, 숲과 주차장 사이에 심은 벌새의 동선",
-      "url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera"
+      "title": "리스본 와인 저장고의 잔해로 구축한 비브라 카페",
+      "url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos"
      }
     ]
    }
   ],
-  "based_on": 8,
+  "based_on": 22,
   "v": 3,
-  "model": "gemini-3.5-flash-lite",
-  "written_at": "2026-12-28 10:09"
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-28 19:10"
  }
 }
