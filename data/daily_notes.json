@@ -5923,5 +5923,56 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-28 19:10"
+ },
+ "2026-12-29": {
+  "date": "2026-12-29",
+  "headline": "투명한 회로의 시계태엽과 거목을 감싸는 파라메트릭 천",
+  "editorial": "H. 모저의 스트림라이너는 기계식 부품을 투명하게 드러내며 정교함의 내부를 증명한다. 자카르타의 스톡 트리허거 바는 거대한 나무를 훼손하지 않으려는 파라메트릭 천의 유연한 덮개로 공간의 온도를 조절한다. 하이뱅크 레지던스는 지형의 높낮이를 따라 호수의 풍경을 거실로 끌어들이며 물리적 환경과 거주자의 관계를 잇는다. 이처럼 구조의 노출과 자연의 포용은 더 이상 충돌하지 않고 새로운 형태의 접점을 만든다.",
+  "threads": [
+   {
+    "name": "환경과 맺는 물리적 태도",
+    "note": "지형과 기후라는 물리적 조건에 순응하거나 이를 보완하는 건축적 개입을 다룬다.",
+    "items": [
+     {
+      "title": "하이뱅크 레지던스: 아이오와 호숫가 절벽에 새긴 다세대의 기억",
+      "url": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson"
+     },
+     {
+      "title": "자카르타의 30미터 거목을 감싸 안는 파라메트릭 천의 건축, 스톡 트리허거 바",
+      "url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture"
+     },
+     {
+      "title": "아열대 기후를 위한 15㎡의 해법: 그린 저니 파빌리온 공모전",
+      "url": "https://www.archdaily.com/1190996/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition"
+     },
+     {
+      "title": "시젠: 자연의 법칙으로 공간을 빚는 일본 현대 건축의 문법",
+      "url": "https://www.archdaily.com/1190964/shizen-spaces-shaped-by-nature-in-japan"
+     }
+    ]
+   },
+   {
+    "name": "내부의 구조를 드러내는 방식",
+    "note": "감춰져 있던 기능이나 기술적 뼈대를 외부로 노출하거나 투명하게 배치하여 새로운 미학을 완성한다.",
+    "items": [
+     {
+      "title": "기계식의 정교함과 디지털의 투명성, H. 모저의 스트림라이너 오프-그리드",
+      "url": "https://coolhunting.com/design/what-a-formula-1-pit-crew-taught-h-moser-about-digital-watches/"
+     },
+     {
+      "title": "클라이언트의 제약을 넘어선 모션 디자이너들의 실험실, 스태시 2026",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/"
+     },
+     {
+      "title": "파리 오스만 아파트, 두꺼워진 벽으로 앙필라드를 되살리다",
+      "url": "https://leibal.com/interiors/treilhard-apartment/"
+     }
+    ]
+   }
+  ],
+  "based_on": 20,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-29 02:48"
  }
 }

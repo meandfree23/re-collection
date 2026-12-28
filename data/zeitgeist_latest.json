@@ -1,32 +1,44 @@
 {
-  "generated_at": "2026-12-28 19:08 KST",
-  "period": "2026.12.21 - 2026.12.28",
-  "total_articles": 291,
+  "generated_at": "2026-12-29 02:44 KST",
+  "period": "2026.12.22 - 2026.12.29",
+  "total_articles": 220,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 194
+      "count": 152
     },
     {
       "genre": "동시대 미술",
-      "count": 59
+      "count": 46
     },
     {
       "genre": "아방가르드 패션",
-      "count": 27
+      "count": 16
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 11
+      "count": 6
     }
   ],
   "themes": [
     {
       "keyword": "리노베이션·재생",
-      "count": 9,
-      "previous_count": 9,
-      "trend": "steady",
+      "count": 10,
+      "previous_count": 8,
+      "trend": "rising",
       "items": [
+        {
+          "title": "스탬프가 개조한 코츠월드 마차 창고의 접이식 목재 셔터 전면",
+          "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "셰르브루크",
+          "url": "https://leibal.com/interiors/sherbrooke/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-sherbrooke-vives-st-laurent-11.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "아파트 GG",
           "url": "https://leibal.com/interiors/apartment-gg/",
@@ -37,50 +49,6 @@
           "title": "와스 하우스 / 스튜디오 MM 건축사사무소",
           "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
           "image_url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/large_jpg/Galli_Accord_NY-177.jpg?1766064668",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "칼라산스 아파트 / Iterare arquitectos",
-          "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
-          "image_url": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/large_jpg/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
-          "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
-          "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/large_jpg/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
-          "source_name": "ArchDaily"
-        }
-      ]
-    },
-    {
-      "keyword": "가구 디자인",
-      "count": 6,
-      "previous_count": 7,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "Atelier Igor Zigor는 가구 디자인에 본능적인 감각을 불어넣습니다.",
-          "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "LS Gomma, 녹인 고무로 가구를 만듭니다",
-          "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/8jLCpXJWxVkPRZacpuBJyC-1920-80.png",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "뉴키드, 긴 테이블이 있는 사무실 / 사라 리드",
-          "url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
-          "image_url": "https://images.adsttc.com/media/images/6b2a/7f3f/3184/a500/0113/a09f/large_jpg/Newkid_by_Sarah_Reid__Photo_Copyright_Alex_Lesage_1.jpg?1797947215",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "중동 및 아시아 지역 2026년 피벗 도어 스케치 콘테스트에서 선정된 10가지 우승 아이디어",
-          "url": "https://www.archdaily.com/1190584/10-winning-ideas-from-the-2026-pivot-door-sketch-contest-in-the-middle-east-and-asia",
-          "image_url": "https://images.adsttc.com/media/images/6b25/5316/5068/a601/8992/d6cd/large_jpg/_1.jpg?1797608224",
           "source_name": "ArchDaily"
         }
       ]
@@ -118,91 +86,125 @@
       ]
     },
     {
-      "keyword": "텍스타일·직물",
+      "keyword": "지속가능성",
       "count": 3,
       "previous_count": 2,
       "trend": "steady",
       "items": [
         {
-          "title": "ARCHSTUDIO가 회전된 테라코타 벽돌로 옛 공장을 청두 박물관으로 탈바꿈시키다",
-          "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/453783/2026-11-18/shu-brocade-culture-museum-by-archstudio-1-6afd5dfeabf06.jpg",
-          "source_name": "Designboom Architecture"
+          "title": "[Luke Him Sau 교육 재단] 참가작 모집: 그린 저니 — 제2회 아열대 지속 가능한 디자인 공모전",
+          "url": "https://www.archdaily.com/1190996/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition",
+          "image_url": "https://images.adsttc.com/media/images/6b32/7263/3184/a500/0113/b38c/large_jpg/SSDC_2nd-Poster.jpg?1798468212",
+          "source_name": "ArchDaily"
         },
         {
-          "title": "이지민, 음식, 가족, 환대의 기억을 섬세한 조각으로 엮다",
-          "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-07.jpg",
-          "source_name": "Designboom Art"
+          "title": "델프트 학생 조정 협회 Laga | 친환경 클럽하우스 / de Architekten Cie",
+          "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+          "image_url": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/large_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897",
+          "source_name": "ArchDaily"
         },
         {
-          "title": "잊지 못할 테이블 세팅을 위한 최고의 테이블 린넨",
-          "url": "https://www.architecturaldigest.com/gallery/best-table-linen",
-          "image_url": "https://media.architecturaldigest.com/photos/6850651ad3a444714ef79938/master/pass/AD_TableTop_Final%207%20(1).jpg",
+          "title": "Terra Anima가 뉴사우스웨일스 주에 위치한 주택에 영혼과 친환경적 접근 방식을 선사합니다.",
+          "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/ground-force-zWtAkd6aiWTRgi7rayEmbQ-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        }
+      ]
+    },
+    {
+      "keyword": "해변·리조트 건축",
+      "count": 3,
+      "previous_count": 2,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
+          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "Amina Wind Resort / Jaime Guzman Creative Group",
+          "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/large_jpg/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "디자인이 과소평가된 시드니의 현대적인 에어비앤비 숙소 7곳(2026)",
+          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney",
+          "image_url": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg",
           "source_name": "Architectural Digest"
         }
       ]
     },
     {
-      "keyword": "미니멀리즘",
-      "count": 3,
-      "previous_count": 3,
-      "trend": "steady",
+      "keyword": "목재 건축",
+      "count": 10,
+      "previous_count": 16,
+      "trend": "falling",
       "items": [
         {
-          "title": "제임스 레카(James Reka)의 미니멀한 도형이 겹쳐져 만들어진 역동적이고 추상적인 벽화",
-          "url": "https://www.thisiscolossal.com/2026/02/james-reka-abstract-murals-street-art/",
-          "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/Reka_Mural_9.jpg",
-          "source_name": "This Is Colossal"
+          "title": "스탬프가 개조한 코츠월드 마차 창고의 접이식 목재 셔터 전면",
+          "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
         },
         {
-          "title": "순교자",
-          "url": "https://leibal.com/interiors/martyrs/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal_martyrs_akasha-interiors_09.jpg",
-          "source_name": "Leibal"
+          "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
+          "source_name": "Designboom Architecture"
         },
         {
-          "title": "쿠바 아파트",
-          "url": "https://leibal.com/interiors/cuba-apartment/",
-          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-cuba-apartment-mata-estudio-9.jpg",
-          "source_name": "Leibal"
+          "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
+          "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/470564/2026-11-09/the-dohar-pavilion-resituating-a-bangladeshi-house-1-6af1f3d54d84b.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "블랙 브리지 캐빈 / 위키 월드",
+          "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
+          "image_url": "https://images.adsttc.com/media/images/6b2b/3d9e/3184/a500/0113/a3dd/large_jpg/30LR-22-ps.jpg?1797996027",
+          "source_name": "ArchDaily"
         }
       ]
     },
     {
       "keyword": "박물관·전시",
-      "count": 13,
-      "previous_count": 31,
+      "count": 9,
+      "previous_count": 34,
       "trend": "falling",
       "items": [
+        {
+          "title": "뉴올리언스 미술관에서 열리는 다니엘 매키니의 '레이디스 라이브 온(Ladies Live On)' 전시회",
+          "url": "https://elephant.art/danielle-mckinneys-ladies-live-on-at-the-new-orleans-museum-of-art/",
+          "image_url": "https://elephant.art/wp-content/uploads/2026/12/Yesterday_DMC.21577-scaled.jpg",
+          "source_name": "Elephant"
+        },
+        {
+          "title": "폐쇄된 마이애미 교도소에 아프리카 디아스포라 미술관 개관 예정",
+          "url": "https://www.artforum.com/news/museum-for-african-diasporic-art-to-open-in-miami-jail-1234766693/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/miami-mocad.jpeg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "파르테논 대리석 분할 거래를 촉구한 사디크 칸, 대영박물관 이사로 임명",
+          "url": "https://www.artforum.com/news/london-mayor-sadiq-khan-trustee-of-british-museum-1234766702/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2174482346.jpg?w=650",
+          "source_name": "Artforum"
+        },
         {
           "title": "ARCHSTUDIO가 회전된 테라코타 벽돌로 옛 공장을 청두 박물관으로 탈바꿈시키다",
           "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
           "image_url": "https://www.designboom.com/wp-content/dbsub/453783/2026-11-18/shu-brocade-culture-museum-by-archstudio-1-6afd5dfeabf06.jpg",
           "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "2027년 일정에 추가해야 할 놓칠 수 없는 패션 전시회",
-          "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/9H4o6s6W7S4f6e2TfmnPTe-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "박물관과 갤러리에서 영감을 얻은 트빌리시의 타이어 수리점",
-          "url": "https://www.yatzer.com/reimagine-the-ride-tbilisi-georgia",
-          "image_url": "https://media.yatzer.com/23-Reimagine-the-Ride-Tbilisi-Georgia-Tegeta-photo-Grigory-Sokolinsky-yatzer-1400x1050.jpg",
-          "source_name": "Yatzer"
-        },
-        {
-          "title": "바르셀로나의 새로운 해안가 공연장과 이스탄불의 개관 예정 박물관: 이번 주 리뷰",
-          "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/cd44/70ad/ec54/dd7e/fabb/large_jpg/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review_7.jpg?1798032752",
-          "source_name": "ArchDaily"
         }
       ]
     }
   ],
   "notable_names": [
+    "Frank Lloyd Wright",
+    "Illustrator Spotlight",
     "NoMad Singapore"
   ],
   "has_comparison": true
