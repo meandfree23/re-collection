@@ -5977,41 +5977,53 @@
  },
  "2026-12-30": {
   "date": "2026-12-30",
-  "headline": "신문지를 덮은 화지의 시간과 화산재로 빚은 의자의 질감",
-  "editorial": "미코 리칼라는 신문 지면 위에 얇은 화지를 겹쳐 긴박한 정보의 속도를 늦춘다. 이처럼 표면을 덮거나 덜어내는 행위는 공간과 사물의 본래 성질을 다르게 읽히게 한다. 모노 체어는 석고라는 벽의 마감재를 가구로 가져와 공간의 질감을 의자로 전이시켰고, 욕실의 커튼은 차가운 표면을 직물로 덮어 빛의 밀도를 조절한다. 고정된 관습을 걷어내고 대상의 층위를 다시 세우는 시도들이 일상의 풍경을 재배치한다.",
+  "headline": "화지 아래 숨은 뉴스의 속도와 폐허를 잇는 석조의 뼈대",
+  "editorial": "미코 리칼라가 화지로 뉴스의 긴박함을 덮어 시간의 흐름을 늦추듯, 리스본 팔라시오 다 아눈시아다는 사라진 지붕의 폐허를 뼈대 삼아 두 시대의 기억을 한 공간에 겹쳐 세운다. 2026년의 건축과 디자인은 이처럼 고정된 상태를 유지하기보다 재료의 물리적 이동과 시간의 축적을 허용하는 방식으로 일상을 재편하고 있다. 고정된 대지의 관습을 버린 방글라데시의 이동식 인프라부터 과거의 흔적을 잇는 슈타트슈튁의 보행 동선까지, 우리는 고정된 사물이 아니라 흐르는 시간의 틈새를 주목한다.",
   "threads": [
    {
-    "name": "표면을 덮는 방식",
-    "note": "기존 사물이나 공간 위에 새로운 층을 덧대어 그 속도와 질감을 제어하는 행위이다.",
+    "name": "사라진 시간의 겹침",
+    "note": "기존 건축물이나 폐허의 골조 위에 새로운 재료를 덧대어 시간의 층위를 쌓는 방식이다.",
     "items": [
      {
       "title": "미코 리칼라, 신문 지면 위 화지를 덮어 시간의 속도를 늦추다",
       "url": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/"
      },
      {
-      "title": "욕실의 정적인 질감을 깨우는 카페 커튼: 8가지 물성과 동선 설계",
-      "url": "https://www.architecturaldigest.com/story/cafe-curtains-for-bathroom"
+      "title": "시간이 무너진 두 고 건축물의 결합: 리스본 팔라시오 다 아눈시아다",
+      "url": "https://www.archdaily.com/1191035/hotel-palacio-da-anunciada-fragmentos"
+     },
+     {
+      "title": "라 메모아르 레지던스: 테리 훈지커의 원형과 지형의 공존",
+      "url": "https://www.archdaily.com/1036507/la-memoire-residence-studio-phh-architects"
+     },
+     {
+      "title": "프랑스 농가의 재구성, 1930년대 석조 골조와 오크 목재의 결합",
+      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/"
      }
     ]
    },
    {
-    "name": "재료의 역할 전이",
-    "note": "건축이나 공간에서 쓰이던 재료를 가구로 옮겨와 구조와 질감의 경계를 지운다.",
+    "name": "유동적 구조의 일상",
+    "note": "고정된 장소성을 탈피하여 수위 변화나 보행 동선에 따라 변화하는 공간의 유연한 태도다.",
     "items": [
      {
-      "title": "모노 체어: 화산재 미장으로 빚어낸 단일한 조형의 의자",
-      "url": "https://leibal.com/furniture/mono-chair/"
+      "title": "고정된 건축을 넘어: 방글라데시의 홍수 적응형 이동식 인프라",
+      "url": "https://www.archdaily.com/1190532/bangladeshs-floating-schools-from-prototype-to-social-infrastructure"
      },
      {
-      "title": "어퍼 이스트 사이드 타운하우스: 1920년의 뼈대 위로 겹쳐진 미국적 물성의 실험",
-      "url": "https://leibal.com/interiors/upper-east-side-townhouse/"
+      "title": "브레멘의 옛 백화점 부지를 잇는 도시의 조각, 슈타트슈튁",
+      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen"
+     },
+     {
+      "title": "토마스 캔버스와 모듈러 파빌리온이 이끈 2026년 디자인 밀크의 기록들",
+      "url": "https://design-milk.com/top-linkedin-posts-2026/"
      }
     ]
    }
   ],
-  "based_on": 16,
+  "based_on": 24,
   "v": 3,
-  "model": "gemini-3.1-flash-lite",
-  "written_at": "2026-12-30 00:49"
+  "model": "gemini-3.1-flash-lite-preview",
+  "written_at": "2026-12-30 05:22"
  }
 }
