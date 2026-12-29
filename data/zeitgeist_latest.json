@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29 18:54 KST",
-  "period": "2026.12.22 - 2026.12.29",
-  "total_articles": 244,
+  "generated_at": "2026-12-30 00:47 KST",
+  "period": "2026.12.23 - 2026.12.30",
+  "total_articles": 203,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 168
+      "count": 140
     },
     {
       "genre": "동시대 미술",
-      "count": 50
+      "count": 41
     },
     {
       "genre": "아방가르드 패션",
-      "count": 19
+      "count": 15
     },
     {
       "genre": "미디어 파사드·3D",
@@ -24,7 +24,7 @@
     {
       "keyword": "리노베이션·재생",
       "count": 10,
-      "previous_count": 8,
+      "previous_count": 6,
       "trend": "rising",
       "items": [
         {
@@ -55,8 +55,8 @@
     },
     {
       "keyword": "콘크리트 물성",
-      "count": 6,
-      "previous_count": 4,
+      "count": 5,
+      "previous_count": 3,
       "trend": "rising",
       "items": [
         {
@@ -86,9 +86,29 @@
       ]
     },
     {
+      "keyword": "몰입형 경험",
+      "count": 2,
+      "previous_count": 1,
+      "trend": "steady",
+      "items": [
+        {
+          "title": "Task Eternal — A Museum Within a Museum / OPEN Architecture",
+          "url": "https://www.archdaily.com/1190900/task-eternal-a-museum-within-a-museum-open-architecture",
+          "image_url": "https://images.adsttc.com/media/images/6b30/8d5d/3184/a500/0113/ad6c/large_jpg/Act_4_Entrance_to_James_Turrell_s_Shangri_La__Over_The_Hump_..jpg?1798344046",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
+          "url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/415549/2026-11-27/cyril-lancelin-reimagines-the-christmas-tree-as-an-immersive-inflatable-hexflake-in-perth-4-6b0950b809cda.jpg",
+          "source_name": "Designboom Art"
+        }
+      ]
+    },
+    {
       "keyword": "지속가능성",
-      "count": 3,
-      "previous_count": 2,
+      "count": 2,
+      "previous_count": 3,
       "trend": "steady",
       "items": [
         {
@@ -102,45 +122,13 @@
           "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
           "image_url": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/large_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897",
           "source_name": "ArchDaily"
-        },
-        {
-          "title": "Terra Anima가 뉴사우스웨일스 주에 위치한 주택에 영혼과 친환경적 접근 방식을 선사합니다.",
-          "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/ground-force-zWtAkd6aiWTRgi7rayEmbQ-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        }
-      ]
-    },
-    {
-      "keyword": "해변·리조트 건축",
-      "count": 3,
-      "previous_count": 2,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "알라베르디 리조트 / 수르굴라 스튜디오",
-          "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/large_jpg/facade___4_.jpg?1797437155",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "Amina Wind Resort / Jaime Guzman Creative Group",
-          "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/large_jpg/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "디자인이 과소평가된 시드니의 현대적인 에어비앤비 숙소 7곳(2026)",
-          "url": "https://www.architecturaldigest.com/story/best-airbnbs-in-sydney",
-          "image_url": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg",
-          "source_name": "Architectural Digest"
         }
       ]
     },
     {
       "keyword": "박물관·전시",
-      "count": 12,
-      "previous_count": 34,
+      "count": 11,
+      "previous_count": 26,
       "trend": "falling",
       "items": [
         {
@@ -171,10 +159,16 @@
     },
     {
       "keyword": "목재 건축",
-      "count": 11,
-      "previous_count": 16,
+      "count": 8,
+      "previous_count": 19,
       "trend": "falling",
       "items": [
+        {
+          "title": "Mono Chair",
+          "url": "https://leibal.com/furniture/mono-chair/",
+          "image_url": "https://leibal.com/wp-content/uploads/2026/12/leibal-mono-chair-studio-makoto-8.webp",
+          "source_name": "Leibal"
+        },
         {
           "title": "블록 하우스 / mf+arquitetos",
           "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
@@ -192,19 +186,12 @@
           "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
           "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
           "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
-          "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/470564/2026-11-09/the-dohar-pavilion-resituating-a-bangladeshi-house-1-6af1f3d54d84b.jpg",
-          "source_name": "Designboom Architecture"
         }
       ]
     }
   ],
   "notable_names": [
     "Frank Lloyd Wright",
-    "Illustrator Spotlight",
     "NoMad Singapore"
   ],
   "has_comparison": true

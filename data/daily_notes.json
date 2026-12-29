@@ -5974,5 +5974,44 @@
   "v": 3,
   "model": "gemini-3.5-flash-lite",
   "written_at": "2026-12-29 07:55"
+ },
+ "2026-12-30": {
+  "date": "2026-12-30",
+  "headline": "신문지를 덮은 화지의 시간과 화산재로 빚은 의자의 질감",
+  "editorial": "미코 리칼라는 신문 지면 위에 얇은 화지를 겹쳐 긴박한 정보의 속도를 늦춘다. 이처럼 표면을 덮거나 덜어내는 행위는 공간과 사물의 본래 성질을 다르게 읽히게 한다. 모노 체어는 석고라는 벽의 마감재를 가구로 가져와 공간의 질감을 의자로 전이시켰고, 욕실의 커튼은 차가운 표면을 직물로 덮어 빛의 밀도를 조절한다. 고정된 관습을 걷어내고 대상의 층위를 다시 세우는 시도들이 일상의 풍경을 재배치한다.",
+  "threads": [
+   {
+    "name": "표면을 덮는 방식",
+    "note": "기존 사물이나 공간 위에 새로운 층을 덧대어 그 속도와 질감을 제어하는 행위이다.",
+    "items": [
+     {
+      "title": "미코 리칼라, 신문 지면 위 화지를 덮어 시간의 속도를 늦추다",
+      "url": "https://www.designboom.com/art/mikko-rikala-global-news-headlines-images-nature-time/"
+     },
+     {
+      "title": "욕실의 정적인 질감을 깨우는 카페 커튼: 8가지 물성과 동선 설계",
+      "url": "https://www.architecturaldigest.com/story/cafe-curtains-for-bathroom"
+     }
+    ]
+   },
+   {
+    "name": "재료의 역할 전이",
+    "note": "건축이나 공간에서 쓰이던 재료를 가구로 옮겨와 구조와 질감의 경계를 지운다.",
+    "items": [
+     {
+      "title": "모노 체어: 화산재 미장으로 빚어낸 단일한 조형의 의자",
+      "url": "https://leibal.com/furniture/mono-chair/"
+     },
+     {
+      "title": "어퍼 이스트 사이드 타운하우스: 1920년의 뼈대 위로 겹쳐진 미국적 물성의 실험",
+      "url": "https://leibal.com/interiors/upper-east-side-townhouse/"
+     }
+    ]
+   }
+  ],
+  "based_on": 16,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-30 00:49"
  }
 }
