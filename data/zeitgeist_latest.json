@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29 07:55 KST",
+  "generated_at": "2026-12-29 12:44 KST",
   "period": "2026.12.22 - 2026.12.29",
-  "total_articles": 229,
+  "total_articles": 233,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 158
+      "count": 162
     },
     {
       "genre": "동시대 미술",
@@ -55,10 +55,16 @@
     },
     {
       "keyword": "콘크리트 물성",
-      "count": 5,
+      "count": 6,
       "previous_count": 4,
-      "trend": "steady",
+      "trend": "rising",
       "items": [
+        {
+          "title": "블록 하우스 / mf+arquitetos",
+          "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/264f/5068/a657/02b8/9b53/large_jpg/casa-bloco-mf-plus-arquitetos_20.jpg?1798055559",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "타원형 천창을 통해 야마자키 겐타로의 도쿄 콘크리트 예배당으로 울창한 일본식 정원이 들어옵니다.",
           "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
@@ -75,12 +81,6 @@
           "title": "5 Sólidos, 메데인 위 언덕에 자리한 주택을 위한 '역동적인 경험' 창조",
           "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
           "image_url": "https://static-2026.dezeen.com/uploads/2026/12/casa-flecto_5-solidos_dezeen_sq1-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
-          "url": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/cocoanut-bayou-house-damien-blumetti-architect-florida-sq_dezeen_2364_col_0-1024x1024.jpg",
           "source_name": "Dezeen"
         }
       ]
@@ -138,6 +138,38 @@
       ]
     },
     {
+      "keyword": "목재 건축",
+      "count": 11,
+      "previous_count": 16,
+      "trend": "falling",
+      "items": [
+        {
+          "title": "블록 하우스 / mf+arquitetos",
+          "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/264f/5068/a657/02b8/9b53/large_jpg/casa-bloco-mf-plus-arquitetos_20.jpg?1798055559",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "스탬프가 개조한 코츠월드 마차 창고의 접이식 목재 셔터 전면",
+          "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
+          "source_name": "Dezeen"
+        },
+        {
+          "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
+          "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/470564/2026-11-09/the-dohar-pavilion-resituating-a-bangladeshi-house-1-6af1f3d54d84b.jpg",
+          "source_name": "Designboom Architecture"
+        }
+      ]
+    },
+    {
       "keyword": "박물관·전시",
       "count": 10,
       "previous_count": 34,
@@ -166,38 +198,6 @@
           "url": "https://www.artforum.com/news/london-mayor-sadiq-khan-trustee-of-british-museum-1234766702/",
           "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2174482346.jpg?w=650",
           "source_name": "Artforum"
-        }
-      ]
-    },
-    {
-      "keyword": "목재 건축",
-      "count": 10,
-      "previous_count": 16,
-      "trend": "falling",
-      "items": [
-        {
-          "title": "스탬프가 개조한 코츠월드 마차 창고의 접이식 목재 셔터 전면",
-          "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
-          "source_name": "Dezeen"
-        },
-        {
-          "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "학생들이 델프트 식물원을 위해 방글라데시 범람원 주택을 목조 파빌리온으로 개조하다",
-          "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/470564/2026-11-09/the-dohar-pavilion-resituating-a-bangladeshi-house-1-6af1f3d54d84b.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "블랙 브리지 캐빈 / 위키 월드",
-          "url": "https://www.archdaily.com/1190755/black-bridge-cabins-wiki-world",
-          "image_url": "https://images.adsttc.com/media/images/6b2b/3d9e/3184/a500/0113/a3dd/large_jpg/30LR-22-ps.jpg?1797996027",
-          "source_name": "ArchDaily"
         }
       ]
     }
