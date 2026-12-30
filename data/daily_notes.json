@@ -6025,5 +6025,52 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite-preview",
   "written_at": "2026-12-30 05:22"
+ },
+ "2026-12-31": {
+  "date": "2026-12-31",
+  "headline": "경사지에 묻힌 글루램의 결, 데이터 포인트가 벼린 안경의 궤적",
+  "editorial": "브라간사 파울리스타의 바로네자 하우스는 경사를 깎아내지 않고 지형의 높낮이를 층위로 치환하여 사적 영역을 대지 안으로 밀어 넣는다. 브리즈엠 뉴욕 플래그십은 표준화된 규격 대신 1,200개의 안면 데이터를 통해 안경을 개인의 신체 궤적에 종속시킨다. 도고 온천이 계급을 지우고 벌거벗은 몸을 마주하게 하듯, 오늘날의 건축과 사물은 고정된 틀을 벗어나 인간의 신체와 지형이 만나는 접점을 정교하게 조율하고 있다.",
+  "threads": [
+   {
+    "name": "지형에 겹쳐진 삶의 층위",
+    "note": "경사지와 대지의 굴곡을 따라 건축적 밀도를 조절하고 거주자의 이동 경로를 재편한다.",
+    "items": [
+     {
+      "title": "브라간사 파울리스타의 바로네자 하우스: 지형의 굴곡을 따라 배치한 수평적 층위",
+      "url": "https://leibal.com/interiors/baroneza-house/"
+     },
+     {
+      "title": "도고 온천의 건축이 증명하는 평등의 공간, '벌거벗은 우정'의 기록",
+      "url": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/"
+     },
+     {
+      "title": "스톤 베일 레지던스: 지중해를 향한 건축적 산책로의 구축",
+      "url": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects"
+     }
+    ]
+   },
+   {
+    "name": "신체에 밀착한 물리적 설계",
+    "note": "표준화된 규격에서 벗어나 개인의 데이터와 신체 움직임을 반영하여 도구를 재정의한다.",
+    "items": [
+     {
+      "title": "브리즈엠 뉴욕 플래그십, 1,200개 데이터로 재정의한 안경의 물리적 접점",
+      "url": "https://coolhunting.com/uncategorized/inside-breezms-nyc-flagship/"
+     },
+     {
+      "title": "움직임을 설계하는 건축: 계단과 옥상이 만드는 일상의 물리적 경로",
+      "url": "https://www.archdaily.com/1190672/stairs-ramps-and-rooftops-how-buildings-get-people-moving"
+     },
+     {
+      "title": "터키산 면 타월의 물성과 GSM이 결정하는 욕실의 감각적 밀도",
+      "url": "https://www.architecturaldigest.com/story/best-turkish-cotton-bath-towels-reviewed"
+     }
+    ]
+   }
+  ],
+  "based_on": 18,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2026-12-31 00:10"
  }
 }
