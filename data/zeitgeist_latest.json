@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31 10:45 KST",
+  "generated_at": "2026-12-31 18:45 KST",
   "period": "2026.12.24 - 2026.12.31",
-  "total_articles": 207,
+  "total_articles": 222,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 144
+      "count": 152
     },
     {
       "genre": "동시대 미술",
-      "count": 43
+      "count": 45
     },
     {
       "genre": "아방가르드 패션",
-      "count": 13
+      "count": 17
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 7
+      "count": 8
     }
   ],
   "themes": [
@@ -86,22 +86,34 @@
       ]
     },
     {
-      "keyword": "팝업·플래그십",
-      "count": 2,
-      "previous_count": 0,
-      "trend": "new",
+      "keyword": "박물관·전시",
+      "count": 19,
+      "previous_count": 19,
+      "trend": "steady",
       "items": [
         {
-          "title": "브리즈(Breezm)의 뉴욕 플래그십 스토어 내부",
-          "url": "https://coolhunting.com/uncategorized/inside-breezms-nyc-flagship/",
-          "image_url": "https://coolhunting.com/wp-content/uploads/2026/12/87C83D60-F766-488B-AEF2-5BC6A445B4D3_1_201_a-768x576.jpeg",
-          "source_name": "Cool Hunting"
+          "title": "치디 웨인이 최근 뉴욕 전시회에서 정체성과 유전의 해부학을 탐구합니다.",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/chidy-wayne-explores-the-anatomy-of-identity-and-inheritance-in-his-latest-new-york-exhibition",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/phTpduwAWfNXcvGmBz9VvF-1920-80.jpg",
+          "source_name": "Wallpaper*"
         },
         {
-          "title": "Côté Bougie Flagship Store / Benhamou Studio",
-          "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
-          "image_url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/large_jpg/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
-          "source_name": "ArchDaily"
+          "title": "박물관에서의 밤: 갤러리가 언제부터 새로운 클럽이 되었을까요?",
+          "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
+          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/2/1462019.png",
+          "source_name": "Dazed"
+        },
+        {
+          "title": "한국 국립현대미술관, 관람객 수 기록 경신",
+          "url": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/MMCA_Seoul.jpg?w=650",
+          "source_name": "Artforum"
+        },
+        {
+          "title": "국제 아프리카계 미국인 박물관, 노예 신분의 예술가 데이비드 드레이크의 후손들에게 항아리 반환",
+          "url": "https://www.artforum.com/news/iaam-returns-jugs-to-descendents-of-artist-david-drake-1234767100/",
+          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/Storage_jar_David_Drake_2023.2.1-3.jpg?w=650",
+          "source_name": "Artforum"
         }
       ]
     },

@@ -685250,5 +685250,1348 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "dezeen.com/2026/12/31/toni-muller-entkatert-glassware": {
+  "title_ko": "음주량을 물리적으로 제어하는 유리잔의 구조적 실험",
+  "summary_ko": "베를린의 디자인 학생 토니 뮐러는 사용자의 음주 속도와 전체 소비량을 조절하도록 설계된 유리잔 세트를 제작했다. 이 프로젝트는 한 모금의 분량을 제한하는 물리적 장치를 통해 사용자가 알코올 섭취를 스스로 인지하고 조절하도록 유도한다.",
+  "lens": "유리잔의 내부 용적과 동선을 재설계하여 사용자의 음주 행위를 강제적으로 늦추는 행동 디자인의 사례다.",
+  "why_now": "디지털 과잉 시대에 신체적 감각을 일깨우고 행동의 속도를 물리적으로 제어하는 디자인의 가치가 재조명된다.",
+  "mechanism": "잔 내부의 구조적 변형을 통해 한 번에 마실 수 있는 액체의 양을 물리적으로 제한하여 자연스럽게 음주 속도를 늦춘다.",
+  "sensory": "유리라는 투명한 매질이 가진 차가움과 액체가 흐르는 유동적인 속도감이 시각적으로 강조된다.",
+  "transfer": "공간 연출 시 관람객의 이동 속도를 제어하기 위해 좁은 통로를 배치하는 것과 같이, 물리적 제약을 통해 행동 변화를 유도하는 연출 기법으로 활용 가능하다.",
+  "context": "본 프로젝트의 디자이너 토니 뮐러는 스위스 출신의 컬링 선수 토니 뮐러와는 동명이인으로, 본 작업은 베를린 기반의 디자인 교육 과정에서 도출된 결과물이다.",
+  "findings": [],
+  "keywords": [
+   "행동디자인",
+   "유리공예",
+   "사용자경험",
+   "제어공학"
+  ],
+  "evidence": "Toni Müller has created a set of glasses that aim to encourage mindful consumption of alcoholic beverages by controlling the user's sip size and total intake.",
+  "kind": "제품·오브제",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 확보하지 못해 구체적인 기법과 구조적 특징에 대한 검증이 불가능하여 정보 전달 위주로 작성함.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/",
+  "original_title": "Berlin design student reinvents wine glass to curb excessive drinking",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Toni Müller"
+   ],
+   "questions": [
+    "토니 뮐러가 디자인한 유리잔의 구체적인 구조적 특징은 무엇이며, 어떻게 음주량을 조절하는가?",
+    "이 디자인이 실제 음주 습관 개선에 미치는 영향에 대해 어떤 연구나 실험이 뒷받침되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Toni Müller",
+     "url": "https://www.wikidata.org/wiki/Q669041"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Toni Müller",
+     "url": "https://en.wikipedia.org/wiki/Toni%20M%C3%BCller"
+    }
+   ],
+   "used": [],
+   "chars": 942
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1191062/betweenness-light-installation-at-jinji-lake-atelier-yipan": {
+  "title_ko": "진지호의 수면 위로 번지는 빛의 궤적, ‘사이(Betweenness)’",
+  "summary_ko": "중국 쑤저우 진지호 호숫가에 설치된 ‘사이(Betweenness)’는 상하이 국제 빛과 그림자 축제의 핵심 설치 미술이다. 일판 스튜디오(Atelier Yipan)가 설계한 이 105㎡ 규모의 구조물은 도시의 공공 공간 속에서 빛의 물리적 층위를 형성하며 관람객과 환경 사이의 경계를 탐색한다.",
+  "lens": "고정된 구조물을 호수라는 유동적 지형에 배치하여, 빛의 점멸을 통해 공간의 물리적 경계를 심리적 거리로 치환한다.",
+  "why_now": "디지털 스크린이 범람하는 도시 공공 공간에서, 물리적 구조와 빛의 반사를 결합해 장소성을 재정의하려는 시도가 주목받는다.",
+  "mechanism": "호수라는 수평적 지형에 맞춰 구조물을 배치하고, 조명 설계를 통해 빛이 수면과 구조물 사이를 관통하며 공간의 깊이감을 생성한다.",
+  "sensory": "밤의 호숫가에서 수면 위로 부서지는 빛의 입자와 금속 구조물이 만드는 차가운 질감이 시각적 대비를 이룬다.",
+  "transfer": "공간 연출 시 조명을 피사체에 직접 투사하는 대신, 수면이나 반사체에 굴절시켜 공간의 경계를 모호하게 만드는 조명 콘티를 구성한다.",
+  "context": "일판 스튜디오는 도시 공공 공간의 맥락 안에서 구조물을 통해 장소의 기능을 재해석하는 작업을 이어오고 있다.",
+  "findings": [],
+  "keywords": [
+   "공공미술",
+   "라이트인스톨레이션",
+   "진지호",
+   "일판스튜디오",
+   "공간설계"
+  ],
+  "evidence": "Betweenness is the main installation of the Jinji Lake sub-venue of the Shanghai International Light and Shadow Festival",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "설치물의 시각적 효과와 의도는 드러나 있으나, 상세한 구조적 메커니즘이나 재료의 물성에 대한 기술적 데이터가 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1191062/betweenness-light-installation-at-jinji-lake-atelier-yipan",
+  "original_title": "Betweenness Light Installation at Jinji Lake / Atelier Yipan",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 990,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Atelier Yipan",
+    "Jinji Lake",
+    "Chenjun Dai"
+   ],
+   "questions": [
+    "진기호에 설치된 'Betweenness' 라이트 설치 미술의 주요 디자인 컨셉은 무엇인가요?",
+    "일반적인 임시 설치 미술과 비교하여 이 프로젝트가 주변 환경과 상호작용하는 방식은 어떠한가요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Sempozyum’83: Son 100 Yılda Ülkemizde ve Dünyada Sanat ve Mimarlık: 17-21 Ekim 1983: bildi",
+     "url": "https://openalex.org/W7247356248"
+    }
+   ],
+   "used": [],
+   "chars": 1070
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190911/aayam-house-j-and-d-architects": {
+  "title_ko": "아얌 하우스: 층위와 시선으로 엮은 인도 간디나가르의 주거",
+  "summary_ko": "인도 간디나가르 카라이에 위치한 아얌 하우스(Aayam House)는 25,000평방피트 규모의 주거 공간이다. 제이 앤 디 아키텍츠(J & D Architects)는 서로 연결된 볼륨을 겹쳐 배치하여 각 층마다 다른 시각적 경험을 설계했다. 전면 정원은 사적 휴식처로, 후면 정원은 대규모 행사와 모임을 위한 사회적 공간으로 분리했다.",
+  "lens": "단일한 평면이 아닌 층위의 중첩을 통해 시선이 머무는 높이에 따라 풍경의 밀도를 다르게 조절하는 공간 설계다.",
+  "why_now": "디지털 환경에서 평면적인 이미지 소비가 극대화되는 시기에, 물리적 층위와 높낮이 차이를 통해 공간의 깊이를 구축하는 건축적 태도가 필요하다.",
+  "mechanism": "최상층의 전망점을 활용해 원경의 댐을 조망하도록 축을 설정하고, 정원을 성격에 따라 사적 영역과 공적 영역으로 이분하여 동선을 제어한다.",
+  "sensory": "높은 지점에서 내려다보는 댐의 수평선과 정원의 조경이 만들어내는 거리감, 그리고 층마다 달라지는 빛의 유입량이 공간의 무게감을 결정한다.",
+  "transfer": "영상 콘티 작성 시, 정적인 롱숏 대신 층간 높이 차를 활용해 시선이 수직으로 이동하며 공간의 레이어가 분리되는 트래킹 숏을 배치한다.",
+  "context": "제이 앤 디 아키텍츠는 이번 프로젝트에서 주거 공간을 단순한 거주지가 아닌 다양한 행위를 수용하는 시노그래피적 장치로 해석했다.",
+  "findings": [
+   {
+    "text": "아얌 하우스는 인도 간디나가르의 카라이 지역에 위치하며 25,000평방피트의 면적을 가진다.",
+    "s": 1,
+    "quote": "该项目位于甘地讷格尔（Gandhinagar）的卡莱（Karai），在别墅的最高视点，可以隐约眺望到远处的坝景。"
+   }
+  ],
+  "keywords": [
+   "공간층위",
+   "인도건축",
+   "시선설계",
+   "정원설계"
+  ],
+  "evidence": "AAYAM is an exploration of architecture through dimensions, layers, and spatial experiences.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "공간 구성의 철학은 명확하나, 구체적인 도면이나 재료의 물성에 대한 정보가 부족하여 일반적인 프로젝트 소개 수준에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects",
+  "original_title": "Aayam House / J & D Architects",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1250,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "J & D Architects",
+    "Aayam House"
+   ],
+   "questions": [
+    "Aayam House의 설계에서 '차원(dimensions)'과 '층(layers)'이라는 개념이 공간 구성에 어떻게 구체적으로 적용되었는가?",
+    "인도의 기후와 지형적 특성이 Gandhinagar 지역의 주거 건축 설계에 어떤 영향을 미쳤는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Aayam 住宅 / J & D Architects",
+     "url": "https://www.archdaily.cn/1190928/aayam-zhu-zhai-j-and-d-architects?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "Wilson, D J (architect) :Moore house, Masterton (1955)",
+     "url": "https://openalex.org/W3171948773"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 669
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1022981/rhythm-of-the-wood-restaurant-mas-architects": {
+  "title_ko": "쏭선의 숲을 잇는 건축, 리듬 오브 더 우드 레스토랑",
+  "summary_ko": "베트남 쏭선에 위치한 리듬 오브 더 우드 레스토랑은 소나무 숲과 자연 하천의 경관을 보존하기 위해 기획되었다. 마스 아키텍츠(MAS Architects)는 해당 부지에서 직접 관리하고 자란 나무를 건축 자재로 재사용하여 장소의 시간성을 구조물에 이식했다. 500제곱미터 규모의 이 공간은 자연과 건축 사이의 물리적 거리를 좁히는 지속 가능한 실험이다.",
+  "lens": "부지의 생태적 시간을 건축의 골조로 치환하여, 인위적인 구축물이 자연의 일부로 동화되는 방식을 제시한다.",
+  "why_now": "디지털 설계의 효율성을 넘어, 대지가 품은 고유한 생명력을 물리적 재료로 되돌려 놓는 지역 기반의 순환 건축이 주목받는다.",
+  "mechanism": "부지 내에서 성장한 수목을 직접 가공해 구조체로 활용함으로써, 건축물의 형태적 리듬을 주변 숲의 밀도와 일치시켰다.",
+  "sensory": "시간을 머금은 목재의 거친 질감과 하천에서 불어오는 습한 바람이 섞이며, 숲의 고요한 밀도가 실내 공간으로 확장된다.",
+  "transfer": "공간 연출 시 현장에서 수거한 폐목재나 자연석을 주요 마감재로 활용하여, 인위적인 조명 대신 자연광의 산란을 유도하는 샷을 설계한다.",
+  "context": "마스 아키텍츠는 도 민 타이(Do Minh Thai)가 이끄는 스튜디오로, 이번 작업은 쏭선의 지형적 특성과 수목의 생태적 주기를 건축 언어로 번역하는 데 집중했다.",
+  "findings": [],
+  "keywords": [
+   "지형순응",
+   "지속가능건축",
+   "목재구조",
+   "장소성"
+  ],
+  "evidence": "The design task is to create an architectural work made from local materials, creating a space close to nature but still being new in architectural language and sustainable over time.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "지역 재료 활용과 경관 보존이라는 명확한 설계 의도가 드러나나, 상세한 구조적 기법이나 도면적 정보가 부족하여 일반적인 사례 소개에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1022981/rhythm-of-the-wood-restaurant-mas-architects",
+  "original_title": "Rhythm of the Wood Restaurant / MAS Architects",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1369,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "MAS Architects",
+    "Minh Thai Do",
+    "Rhythm of the Wood Restaurant"
+   ],
+   "questions": [
+    "MAS Architects가 'Rhythm of the Wood' 프로젝트에서 자연 경관을 보존하기 위해 적용한 구체적인 건축적 기법은 무엇인가요?",
+    "현지에서 자란 나무를 건축 자재로 재활용하는 방식이 지속 가능한 건축 측면에서 어떤 의미를 가지나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Museum aan de Stroom",
+     "url": "https://en.wikipedia.org/wiki/Museum%20aan%20de%20Stroom"
+    },
+    {
+     "n": 2,
+     "type": "학술·비평",
+     "title": "MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns (2026)",
+     "url": "https://openalex.org/W7238713380"
+    }
+   ],
+   "used": [],
+   "chars": 1313
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos": {
+  "title_ko": "멕시코시티 로마 노르테의 이질적 공존, 온토 알바로 오브레곤",
+  "summary_ko": "멕시코시티 로마 노르테에 위치한 온토 알바로 오브레곤은 분양형 세대와 호텔식 임대 운영 세대를 결합한 복합 용도 건축물이다. 씨알비 아르키텍토스(CRB Arquitectos)가 설계를 맡았으며, 현지인과 외국인이 뒤섞인 지역의 활기찬 사회적 맥락을 공간 구조에 반영했다.",
+  "lens": "분양과 임대라는 이질적인 소유 형태를 호텔식 운영 모델로 통합하여 도시 주거의 유연한 밀도를 실험한다.",
+  "why_now": "소유와 거주의 경계가 희미해지는 동시대 도시에서, 호텔과 주거의 기능을 결합한 하이브리드 건축 모델이 늘고 있다.",
+  "mechanism": "투자자가 객실을 소유하고 온토 그룹이 운영을 전담하는 방식을 통해, 단기 체류자와 장기 거주자가 한 건물 내에서 공존하는 동선을 설계했다.",
+  "sensory": "로마 노르테 특유의 분주한 거리 풍경을 내부로 끌어들이며, 공적 영역과 사적 영역이 교차하는 입면의 질감이 시각적 긴장감을 만든다.",
+  "transfer": "상업 시설과 주거 공간의 경계가 모호한 복합 공간 촬영 시, 프레임 내부에 서로 다른 시간대를 살아가는 인물들을 교차 배치하여 공간의 밀도를 드러낸다.",
+  "context": "씨알비 아르키텍토스는 멕시코시티의 밀도 높은 도시 조직 안에서 기능적 혼합을 시도하는 작업을 이어오고 있다.",
+  "findings": [],
+  "keywords": [
+   "멕시코시티",
+   "복합용도건축",
+   "공유주거",
+   "도시계획"
+  ],
+  "evidence": "The building combines units for sale and for rent, the latter under a hotel-like scheme where investors purchase rooms and the ONTO group manages their rental.",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "운영 모델에 대한 정보는 명확하나, 건축적 구조와 재료에 대한 구체적인 서술이 부족하여 일반적인 프로젝트 소개 수준에 머문다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos",
+  "original_title": "ONTO Álvaro Obregón / CRB Arquitectos",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1214,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "CRB Arquitectos",
+    "Estudio M:A",
+    "ONTO Álvaro Obregón"
+   ],
+   "questions": [
+    "ONTO Álvaro Obregón이 채택한 호텔식 임대 운영 모델의 구체적인 구조는 무엇인가?",
+    "멕시코시티 로마 노르테(Roma Norte) 지역의 건축적 맥락과 이 건물이 주변 환경과 어떻게 조화를 이루고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "학술·비평",
+     "title": "Reactor atómico. Munich (1959)",
+     "url": "https://doi.org/10.3989/ic.1959.v12.i109.5408"
+    }
+   ],
+   "used": [],
+   "chars": 276
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1190895/revisiting-2026-27-historic-projects-and-defining-stories-in-architecture": {
+  "title_ko": "역사의 궤적을 품은 건축: 세계를 관통하는 27가지 공간의 서사",
+  "summary_ko": "건축은 단순히 형태를 넘어 사회의 정치적 긴장과 문화적 변동을 담는 그릇이다. 펠릭스 칸델라의 로스 마난티알레스부터 드루즈바 요양원까지, 27개의 역사적 프로젝트를 통해 각 시대가 공간을 통해 어떻게 이념과 일상을 번역했는지 탐구한다. 이는 지리적 특수성과 보편적 건축 언어가 교차하며 형성하는 건축의 복합적인 층위를 드러낸다.",
+  "lens": "건축물은 고정된 구조물이 아니라 시대의 정치적, 사회적 압력을 물리적 형태와 동선으로 기록하는 유기적 아카이브다.",
+  "why_now": "디지털 설계의 정교함이 범람하는 시대에, 이념의 격변과 물리적 시간의 퇴적을 견뎌낸 건축물의 원초적 구축 방식은 공간의 본질을 다시 묻는다.",
+  "mechanism": "직선 거푸집으로 이중 곡면을 구현하거나(로스 마난티알레스), 폐허 위에 덧입혀진 그래피티의 층위(마이애미 마린 스타디움)를 통해 구조와 시간의 레이어를 물리적으로 병치한다.",
+  "sensory": "산화된 콘크리트의 거친 질감, 빛의 투과율에 따라 색조가 변하는 구조물, 그리고 자연과 마주하는 비정형적 스케일이 공간의 무게감을 형성한다.",
+  "transfer": "콘티 설계 시, 특정 시대의 이념을 반영한 랜드마크를 배경으로 선택하고, 그 위에 현대적 개입을 더해 시간의 대비를 극명하게 보여주는 롱테이크 샷을 구성한다.",
+  "context": "본 리서치는 20세기 구조적 실험부터 현대적 개입에 이르는 건축적 서사를 다룬다. 펠릭스 칸델라의 박막 콘크리트 기술과 마리오 파니의 주거 단지 모델은 라틴아메리카 근대 건축의 지역적 토대를 형성하며, 이는 RE:COLLECTION이 과거 조명했던 건축적 유산들과 맥락을 같이 한다.",
+  "findings": [
+   {
+    "text": "펠릭스 칸델라는 1910년 마드리드에서 태어나 29세에 멕시코로 이주하여 멕시코 국적을 취득했다.",
+    "s": 4,
+    "quote": "Félix Candela Outeriño was a Spanish and Mexican architect who was born in Madrid and, at the age of 29, emigrated to Mexico, acquiring Mexican nationality."
+   },
+   {
+    "text": "마리오 파니는 멕시코의 급격한 도시화 과정에서 UNAM 캠퍼스 등 상징적인 건축물을 설계한 핵심적인 도시 계획가였다.",
+    "s": 5,
+    "quote": "He was one of the most active urbanists under the Mexican Miracle, and gave form to a good part of the urban appearance of Mexico City, with emblematic buildings."
+   }
+  ],
+  "keywords": [
+   "건축유산",
+   "구조적실험",
+   "공간의기억",
+   "근대건축",
+   "사회적시노그래피"
+  ],
+  "evidence": "The stories surrounding its existence shed light on the circumstances of its conception and the changes it has undergone over time, revealing political tensions and cultural transformations.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "다양한 사례를 포괄하는 목록형 기사이나, 개별 프로젝트에 대한 깊이 있는 해석은 과거 리서치 자료와의 연결을 통해 보완했다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190895/revisiting-2026-27-historic-projects-and-defining-stories-in-architecture",
+  "original_title": "Revisiting 2026: 27 Historic Projects and Defining Stories in Architecture",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Félix Candela",
+    "Mario Pani",
+    "Amancio Williams",
+    "Bahá'í Temple of South America",
+    "Miami Marine Stadium"
+   ],
+   "questions": [
+    "드루즈바 요양원(Druzhba Sanatorium)은 어떤 역사적, 정치적 배경 속에서 건설되었는가?",
+    "라틴아메리카의 현대 건축물들은 지역적 맥락과 보편적 건축 아이디어를 어떻게 결합하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Busch-Jaeger – Start",
+     "url": "https://www.busch-jaeger.de/en/?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Félix Candela",
+     "url": "https://www.wikidata.org/wiki/Q704609"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Mario Pani",
+     "url": "https://www.wikidata.org/wiki/Q16576478"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Félix Candela",
+     "url": "https://en.wikipedia.org/wiki/F%C3%A9lix%20Candela"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Mario Pani",
+     "url": "https://en.wikipedia.org/wiki/Mario%20Pani"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "수직적 도시의 실험, 마리오 파니의 대통령 알레만 주택 단지",
+     "url": "https://www.archdaily.com/1188165/modern-and-mexican-mario-panis-cupa-housing-complex-in-mexico-city"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "안데스 산맥의 빛을 담는 그릇, 남미 바하이 사원의 10년",
+     "url": "https://www.archdaily.com/1187923/holding-light-the-bahai-temple-of-south-america-in-santiago-chile"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "직선의 궤적으로 빚어낸 5센티미터의 콘크리트 볼트",
+     "url": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마이애미 마린 스타디움: 열대 브루탈리즘의 골조와 시간의 퇴적",
+     "url": "https://www.archdaily.com/1189760/concrete-and-graffiti-miami-marine-stadium-awaits-its-encore"
+    }
+   ],
+   "used": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "chars": 5558
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/residential/for-sale-a-seaside-house-in-santa-marinella-that-reveals-luigi-morettis-architectural-genius": {
+  "title_ko": "루이지 모레티의 빌라 라 칼리파, 지중해를 향해 열린 조각적 요새",
+  "summary_ko": "이탈리아 건축가 루이지 모레티가 1966년 산타 마리넬라 해안에 설계한 빌라 라 칼리파가 매물로 나왔다. 육지 쪽으로는 폐쇄적인 실린더 형태를 띠지만, 바다를 향해서는 부채꼴로 펼쳐진 벽면과 계단식 입면을 통해 지중해의 빛과 풍경을 내부로 깊숙이 끌어들인다.",
+  "lens": "육지로부터는 철저히 몸을 숨기고 바다를 향해 조각적으로 개방되는, 지형 순응형 건축의 극단적 대비를 보여준다.",
+  "why_now": "디지털 피로가 극에 달한 시대에, 산화된 금속과 석재가 빚어내는 육중한 물성과 지중해의 빛을 다루는 모레티의 공간 감각은 공간 설계에 새로운 무게감을 제시한다.",
+  "mechanism": "육지 쪽의 곡면 벽체는 외부 시선을 차단하는 요새 역할을 하며, 바다 쪽으로 갈수록 부채꼴로 벌어지는 벽면은 내부 공간에 지중해의 파노라마 뷰를 선택적으로 투사한다.",
+  "sensory": "대리석 디딤판을 얹은 나선형 계단이 만드는 수직적 긴장감과, 발코니의 뾰족한 철제 난간이 지중해의 강렬한 빛을 받아 바닥에 그리는 예리한 그림자가 공간의 밀도를 높인다.",
+  "transfer": "공간 연출 시, 입구는 폐쇄적이고 무거운 매스로 압박감을 주되, 시선이 바다나 창으로 향하는 지점에서는 벽면을 방사형으로 해체하여 빛의 유입량을 극대화하는 동선 설계를 적용한다.",
+  "context": "루이지 모레티는 워터게이트 콤플렉스로 유명하나, 일찍이 파시즘 시대의 공공 건축을 통해 국가 권력을 투영하는 기념비적 조형 언어를 정립했다. 라 칼리파는 그가 산타 마리넬라에 설계한 세 빌라 중 하나로, 거대 상업 건축을 작업하던 시기에 개인 주거에서 시도한 조각적 실험의 정점이다.",
+  "findings": [
+   {
+    "text": "루이지 모레티는 알고리즘적 방법을 건축 설계에 적용한 파라메트릭 건축의 선구자로 인정받는다.",
+    "s": 4,
+    "quote": "He is recognized as the inventor of parametric architecture."
+   },
+   {
+    "text": "빌라 라 칼리파는 1966년에 설계되었으며, 육지 쪽으로는 탑처럼 닫혀 있고 바다 쪽으로는 열린 단일 볼륨의 걸작이다.",
+    "s": 1,
+    "quote": "Conceived in 1966, the villa is a masterpiece of design articulated within a single volume, closed like a tower towards the land and open instead towards the sea"
+   },
+   {
+    "text": "내부로 빛을 들이는 부채꼴 벽면은 침실에서 바다를 조망할 수 있도록 시선을 채널링하고 선택한다.",
+    "s": 1,
+    "quote": "a sequence of fan-shaped walls that channel and select the view from the bedrooms."
+   }
+  ],
+  "keywords": [
+   "루이지 모레티",
+   "지중해 건축",
+   "조각적 건축",
+   "빌라 라 칼리파",
+   "지형 순응"
+  ],
+  "evidence": "The house unfurls, shell-like, on the seaward facing façade, with a stepped back elevation that directs views out onto the sea",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "건축가의 조형 언어와 지형적 맥락, 그리고 구체적인 공간 장치를 명확하게 분석하여 콘티에 즉시 적용 가능한 수준의 정보를 제공한다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/residential/for-sale-a-seaside-house-in-santa-marinella-that-reveals-luigi-morettis-architectural-genius",
+  "original_title": "For sale: a seaside house in Santa Marinella that reveals Luigi Moretti’s architectural genius",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 4481,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Luigi Moretti",
+    "Watergate complex",
+    "Villa La Califfa",
+    "Foro Italico",
+    "Palazzina Girasole"
+   ],
+   "questions": [
+    "루이지 모레티가 파시즘 시대에 설계한 건축물들은 그의 후기 건축 스타일과 어떤 미학적 연관성을 가지고 있나요?",
+    "산타 마리넬라에 위치한 세 개의 빌라(La Saracena, La Califfa, La Moresca)는 모레티의 건축 철학에서 어떤 독특한 위치를 차지하나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Villa Designed By Architect Moretti By The Sea Near Rome | Lionard",
+     "url": "https://www.lionard.com/villa-by-architect-moretti-by-the-sea-near-rome.html"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Luigi Moretti",
+     "url": "https://www.wikidata.org/wiki/Q1876230"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Watergate complex",
+     "url": "https://www.wikidata.org/wiki/Q1419538"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Luigi Moretti",
+     "url": "https://en.wikipedia.org/wiki/Luigi%20Moretti"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Watergate complex",
+     "url": "https://en.wikipedia.org/wiki/Watergate%20complex"
+    }
+   ],
+   "used": [
+    1,
+    4
+   ],
+   "chars": 4497
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/residential/architecture-edit-best-houses-of-december": {
+  "title_ko": "지형의 문법을 번역하는 10가지 주거의 풍경",
+  "summary_ko": "월페이퍼가 선정한 12월의 주거 프로젝트 10선은 척박한 기후와 가파른 지형에 대응하는 건축적 해법을 담고 있다. 멕시코 해안의 브루탈리즘 빌라부터 상파울루의 캔틸레버 주택까지, 각 프로젝트는 대지를 훼손하지 않고 자연의 흐름을 공간 내부로 끌어들이는 고유한 동선과 구조적 장치를 제시한다.",
+  "lens": "건축을 지형의 일부로 매립하거나 띄워 올림으로써, 인위적인 점유를 최소화하고 지형과 건축물의 물리적 긴장 관계를 조율한다.",
+  "why_now": "기후 변화와 지형적 제약이 가중되는 환경에서, 건축이 대지를 정복하는 대신 지형의 물성을 수용하고 공존하는 태도가 주거 설계의 핵심으로 부상했다.",
+  "mechanism": "카사 MH와 같이 거대한 콘크리트 기둥으로 건물을 띄워 지면의 생태를 보존하거나, 레하스 주택처럼 경사지 하부를 매립하여 시각적 점유를 지우는 방식으로 구축된다.",
+  "sensory": "산화된 콘크리트 벽면의 거친 질감과 캔틸레버 수영장의 투명한 수면, 16피트 슬랫형 목재 입구 너머로 펼쳐지는 자연광의 대비가 공간의 깊이를 결정한다.",
+  "transfer": "경사지 촬영 시 카메라를 지면과 수평으로 낮게 배치하여, 캔틸레버 구조물 하부의 빈 공간과 지형 사이의 여백을 강조하는 로우 앵글 샷을 활용하라.",
+  "context": "본 리스트는 멕시코의 브루탈리즘 전통과 브라질의 근대 건축 유산을 현대적 주거 기능으로 재해석하는 흐름을 잇는다. 이는 과거 RE:COLLECTION에서 다룬 카사 MH의 캔틸레버 기법이나 레하스 주택의 지형 보존 전략과 궤를 같이한다.",
+  "findings": [
+   {
+    "text": "카사 MH는 노출 콘크리트 기둥으로 건물을 들어 올려 하부에 도예 스튜디오와 주차 공간을 마련했다.",
+    "s": 3,
+    "quote": "경사진 지형을 깎아내는 대신 거대한 노출 콘크리트 기둥 위에 건물을 들어 올려 자연 지형을 보존하고 하부에 도예 스튜디오와 주차 공간을 마련했다."
+   }
+  ],
+  "keywords": [
+   "브루탈리즘",
+   "지형순응",
+   "캔틸레버",
+   "주거건축",
+   "공간동선"
+  ],
+  "evidence": "From a cantilevered concrete swimming pool in São Paulo to a riverside home in Idaho, these are the residential projects that our editors loved this month",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "다양한 주거 프로젝트의 구조적 특징과 지형 대응 방식을 구체적으로 설명하며, 과거 리서치 자료와 연결해 건축적 맥락을 명확히 함.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/residential/architecture-edit-best-houses-of-december",
+  "original_title": "The Architecture Edit: 10 houses we feasted our eyes on in December",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6437,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Pérez Palacios Arquitectos Asociados",
+    "Shonan Trehan",
+    "Coletivo de Arquitetos",
+    "Lucas Design"
+   ],
+   "questions": [
+    "브루탈리즘 건축 양식이 현대 주거 공간의 기능성과 어떻게 결합되고 있는가?",
+    "기후 변화와 지형적 제약이 건축가의 설계 전략에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고아의 경사지를 타고 흐르는 유기적 파빌리온, 코코넛티",
+     "url": "https://www.wallpaper.com/architecture/residential/goa-holiday-home-shonan-trehan-india"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "멕시코 아반다로, 숲의 재생을 기다리는 ‘레하스’ 쌍둥이 주택",
+     "url": "https://www.wallpaper.com/architecture/residential/rejas-twin-houses-ppaa-avandaro"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "대서양림 위에 띄운 콘크리트 매스, 브라질 카사 MH",
+     "url": "https://www.wallpaper.com/architecture/residential/coletivo-de-arquitetos-elevate-a-house-above-a-site-on-the-edge-of-brazils-atlantic-forest"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "메도우드: 록키 산맥의 지형을 따라 흩어지고 연결된 휴식의 건축",
+     "url": "https://www.wallpaper.com/architecture/residential/rocky-mountains-retreat"
+    },
+    {
+     "n": 5,
+     "type": "학술·비평",
+     "title": "El arquitecto Manuel del Busto y el Palacio del Centro Asturiano de La Habana (2015)",
+     "url": "https://openalex.org/W2105653128"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chars": 1849
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/fashion-beauty/tidjane-tall-rising-style-stars-2027": {
+  "title_ko": "티자네 탈, 레이저 커팅과 라피아로 기록하는 파리-세네갈의 이중적 서사",
+  "summary_ko": "파리 기반 디자이너 티자네 탈(Tidjane Tall)은 자신의 세네갈계 혈통과 파리에서 나고 자란 경험을 바탕으로 문화적 이중성을 탐구한다. 그는 서아프리카 일상복의 화려함과 유럽 오트쿠튀르의 깃털 장식을 레이저 커팅된 크레이프 술과 라피아 소재로 치환해 독창적인 질감을 구현한다. 프랑스 패션 연구소(IFM) 졸업 후 발렌시아가에서 실무를 병행하며 자신의 브랜드 티자네(Tidjjane)를 전개 중이다.",
+  "lens": "디지털 시대의 평평한 정체성 담론을 거부하고, 서아프리카의 일상적 화려함을 유럽 쿠튀르의 정교한 물성으로 재조립하여 신체에 각인한다.",
+  "why_now": "디지털 보정이 일상화된 시대에, 과거의 불완전한 기록을 물리적 재료와 질감으로 재구성하여 상실된 장소와 역사를 호출하는 방식이 유효하다.",
+  "mechanism": "이미지를 스크랩북에 합성하는 과정에서 얻은 비정형의 결합을 레이저 커팅 기법으로 정밀하게 구현하고, 술과 라피아를 활용해 의복에 소리라는 청각적 요소까지 덧입힌다.",
+  "sensory": "레이저로 절단된 크레이프의 날카로운 단면과 라피아의 거친 질감이 대비되며, 움직임에 따라 찰랑거리는 소리와 함께 신체 곡선을 따라 흐르는 금속적이고 건조한 촉감이 강조된다.",
+  "transfer": "광고나 영상 콘티 구성 시, 서로 다른 문화적 상징물을 레이저 커팅된 기하학적 패턴으로 중첩시켜 화면의 레이어를 쌓고, 의복의 술 장식이 움직일 때 발생하는 마찰음을 강조하여 현장감을 극대화한다.",
+  "context": "티자네 탈은 프랑스 패션 연구소(IFM)를 졸업했다. 그의 작업은 도버 스트리트 마켓 파리 그룹전과 밀라노 폰다지오네 소차니에서 전시되며 패션과 예술의 경계를 넘나드는 주목을 받고 있다.",
+  "findings": [
+   {
+    "text": "프랑스 패션 연구소(IFM)는 파리 13구의 시테 드 라 모드 에 뒤 디자인에 위치한 그랑제콜이다.",
+    "s": 1,
+    "quote": "Its campus is at the Cité de la mode et du design in the 13th arrondissement of Paris."
+   },
+   {
+    "text": "도버 스트리트 마켓은 레이 가와쿠보가 설립한 편집숍으로, 전 세계 주요 도시에 거점을 두고 있다.",
+    "s": 2,
+    "quote": "Dover Street Market was created by Rei Kawakubo of Japanese fashion label Comme des Garçons and her husband Adrian Joffe."
+   }
+  ],
+  "keywords": [
+   "티자네 탈",
+   "이중성",
+   "레이저커팅",
+   "라피아",
+   "오트쿠튀르"
+  ],
+  "evidence": "Resisting the recurrent flattening of Black creatives, Tall makes clothes that represent the kind of duality he feels as a born-and-raised Parisian with Senegalese parents",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "신진 디자이너의 작업 과정을 구체적인 재료 기법과 문화적 맥락으로 연결하여 연출적 영감을 제공한다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/fashion-beauty/tidjane-tall-rising-style-stars-2027",
+  "original_title": "Wallpaper’s rising style stars of 2027: Tidjane Tall is using fashion to ‘find his own answers’",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 3546,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Tidjane Tall",
+    "Tidjjane",
+    "Institut Français de la Mode",
+    "Dover Street Market",
+    "Fondazione Sozzani"
+   ],
+   "questions": [
+    "Tidjane Tall이 서아프리카의 전통 의상과 유럽의 오트쿠튀르 요소를 결합하여 표현하고자 하는 문화적 이중성은 무엇인가?",
+    "Tidjane Tall의 디자인 프로세스에서 '스크랩북'을 활용한 이미지 합성 방식이 그의 창작 세계관 형성에 어떤 영향을 미치는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Institut Français de la Mode",
+     "url": "https://en.wikipedia.org/wiki/Institut%20Fran%C3%A7ais%20de%20la%20Mode"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Dover Street Market",
+     "url": "https://en.wikipedia.org/wiki/Dover%20Street%20Market"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "소피아 카스텔론, 찰리 XCX의 무대를 찢긴 니트의 미학으로 채우다",
+     "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마티에르 페칼: 디지털 기괴함에서 하이엔드 쿠튀르로의 전유",
+     "url": "https://www.dazeddigital.com/fashion/article/70867/1/matieres-fecales-dazed-cover-autumn-2026-hannah-rose-dalton-steven-raj-bhaskaran?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-fashion-outsiders-matieres-fecales-won-over-the-establishment"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "종이의 아카이브를 공간으로 돌파하는 꼼데가르송의 입체적 혼돈",
+     "url": "https://www.wallpaper.com/art/comme-des-garcons-dover-street-market-installation"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "포트러시의 겨울, 다거가 기록한 퀴어의 고립과 유령 같은 잔상",
+     "url": "https://www.nowness.com/films/ghosts-dagger-berlin-felix-aaron/"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 2657
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/jean-baptiste-durand-emerging-designer-profile": {
+  "title_ko": "기계의 언어로 가구를 짓다: 장-바티스트 뒤랑의 산업적 미학",
+  "summary_ko": "파리 기반 디자이너 장-바티스트 뒤랑(Jean-Baptiste Durand)은 모터스포츠와 아웃도어 장비, 공상과학에서 차용한 기계적 요소를 주거 공간으로 옮겨온다. 금속 프레임과 노출된 스프링, 케이블을 활용해 기능적 오브제와 사변적 설치 작업을 오가며 기계의 시각 언어를 일상 가구에 투영한다.",
+  "lens": "기계적 긴장감을 품은 산업 부품을 가정용 가구의 부드러운 패브릭과 결합해 일상의 사물에 낯선 물리적 무게감을 부여한다.",
+  "why_now": "디지털 피로도가 높은 시대에 기계 장치의 투박한 작동 원리와 재료의 물성을 가구로 치환하여 아날로그적 생동감을 회복하려는 시도다.",
+  "mechanism": "금속 프레임과 노출된 스프링으로 기계적 구조를 드러내고, 이를 부드러운 텍스타일로 감싸 기술적 긴장과 안락함을 동시에 구현한다.",
+  "sensory": "금속의 차가운 광택과 팽팽한 스프링의 물리적 저항, 케이블이 얽힌 복잡한 선의 질감이 주거 환경의 정적인 분위기와 대비를 이룬다.",
+  "transfer": "가구 디자인 시 경첩, 케이블, 스프링 등 산업용 하드웨어를 숨기지 않고 노출하여 오브제의 구조적 서사를 극대화하는 조명 연출을 제안한다.",
+  "context": "마티유 르아뇌르(Mathieu Lehanneur) 스튜디오에서 실무를 익힌 뒤랑은 제품 디자인과 인테리어 아키텍처를 넘나드는 폭넓은 경험을 바탕으로 독립적인 작업 세계를 구축했다.",
+  "findings": [
+   {
+    "text": "마티유 르아뇌르는 1974년생 프랑스 디자이너다.",
+    "s": 2,
+    "quote": "Mathieu Lehanneur. French designer (born 1974)."
+   }
+  ],
+  "keywords": [
+   "산업 미학",
+   "오브제 디자인",
+   "기계적 물성",
+   "주거 공간"
+  ],
+  "evidence": "The designer's furniture, lighting, and installations draw on motorsport, outdoor equipment, and science fiction, bringing the visual language of machinery into domestic life",
+  "kind": "작가·인터뷰",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "기계적 요소를 가구에 접목하는 구체적인 기법과 디자이너의 철학적 변화가 명확하게 기술되어 있다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/jean-baptiste-durand-emerging-designer-profile",
+  "original_title": "Jean-Baptiste Durand brings his fascination with machinery into design",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 4264,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Jean-Baptiste Durand",
+    "Mathieu Lehanneur",
+    "École supérieure d’art et design de Saint-Étienne",
+    "Servaire & Co",
+    "Rado Star Prize"
+   ],
+   "questions": [
+    "장-바티스트 뒤랑의 디자인 철학에서 기계적 요소와 가정용 가구의 결합은 어떤 미학적 의미를 갖는가?",
+    "지속 가능성을 중시하는 장-바티스트 뒤랑의 최근 행보가 그의 향후 디자인 작업 방식에 어떤 변화를 가져올 것으로 예상되는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Jean-Baptiste Durand",
+     "url": "https://www.wikidata.org/wiki/Q3164056"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Mathieu Lehanneur",
+     "url": "https://www.wikidata.org/wiki/Q3298792"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 197
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a": {
+  "title_ko": "미술관의 밤: 갤러리가 클럽의 대안적 사회 공간으로 진화하는 방식",
+  "summary_ko": "테이트 모던(Tate Modern), 바비칸 센터(Barbican Centre) 등 주요 미술관이 야간 프로그램을 통해 젊은 세대의 새로운 사교 거점으로 부상한다. 이들은 전시를 넘어 DJ 세트, 워크숍, 라이브 퍼포먼스를 결합하며 술과 소음 중심의 기존 클럽 문화를 대체하는 지속 가능한 밤의 문화를 구축한다.",
+  "lens": "미술관은 이제 단순한 관람의 장을 넘어, 경제적 부담 없이 물리적 연결을 갈구하는 세대를 위한 사회적 시노그래피의 플랫폼으로 기능한다.",
+  "why_now": "디지털 피로와 경기 침체로 인해 유흥 비용을 줄이는 세대에게 미술관은 술 중심의 클럽보다 지속 가능하고 감각적인 대안 공간이 된다.",
+  "mechanism": "공공 기금으로 운영되는 미술관은 수익 중심의 클럽보다 실험적인 기획이 가능하며, 전시 공간의 물리적 규모를 활용해 DJ 세트와 설치 미술을 결합한 몰입형 환경을 조성한다.",
+  "sensory": "터빈 홀(Turbine Hall)과 같은 거대한 산업 공간에서 울리는 테크노 비트와 콩고 리듬의 중첩, 그리고 전시의 정적인 질감과 밤의 역동적인 조명이 충돌하는 감각적 경험을 제공한다.",
+  "transfer": "공간 연출 시 술과 음악에 의존하는 대신, 갤러리 내 워크숍이나 사운드 설치물처럼 관객이 능동적으로 참여하고 머무를 수 있는 비주얼 장치를 배치한다.",
+  "context": "테이트 모던은 뱅크사이드 발전소를 개조한 현대미술관이며, 바비칸 센터는 브루탈리즘 건축의 상징으로 다양한 예술 장르를 포용하는 복합 문화 공간이다. 두 기관 모두 공공적 성격을 유지하며 상업적 유흥의 한계를 보완하는 문화적 거점으로 작동한다.",
+  "findings": [
+   {
+    "text": "테이트 모던은 2025년 기준 451만 명 이상의 방문객을 기록하며 영국 내 가장 인기 있는 미술관으로 자리매김했다.",
+    "s": 5,
+    "quote": "In 2025, it had 4,514,266 visitors, making it the fourth most popular attraction and the most popular art gallery in the United Kingdom."
+   },
+   {
+    "text": "바비칸 센터는 1982년 개관한 브루탈리즘 건축물로, 공연 예술과 현대 미술을 아우르는 복합 문화 공간이다.",
+    "s": 6,
+    "quote": "The Barbican Centre is a performing arts centre in the Barbican Estate in the City of London. The centre hosts classical and contemporary music concerts, theatre performances, film screenings and art exhibitions."
+   }
+  ],
+  "keywords": [
+   "미술관 야간 개장",
+   "사회적 시노그래피",
+   "산업 골조",
+   "대안적 사교 공간"
+  ],
+  "evidence": "Why are people spending their nights at the museum? And what do these cultural institutions offer to a nightlife scene in crisis?",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "미술관의 야간 프로그램이 클럽 문화를 대체하는 사회적·공간적 맥락을 구체적인 사례와 함께 분석했다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
+  "original_title": "Nights at the museum: When did galleries become the new clubs?",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 7261,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Tate Modern",
+    "Barbican Centre",
+    "Tarek Atoui",
+    "Nkisi",
+    "FACT"
+   ],
+   "questions": [
+    "전통적인 클럽 문화가 쇠퇴하고 미술관의 야간 프로그램이 젊은 세대에게 대안적인 사교 공간으로 부상하게 된 사회적 배경은 무엇인가?",
+    "미술관의 야간 이벤트가 단순한 전시 관람을 넘어 클럽과 유사한 경험을 제공하기 위해 어떤 프로그램적 시도를 하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "FACT Lates with Saheli",
+     "url": "https://www.fact.co.uk/event/fact-lates-with-saheli"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "anyone can dance | Barbican",
+     "url": "https://www.barbican.org.uk/whats-on/2026/series/anyone-can-dance"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Tate Modern",
+     "url": "https://www.wikidata.org/wiki/Q193375"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Barbican Centre",
+     "url": "https://www.wikidata.org/wiki/Q653858"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Tate Modern",
+     "url": "https://en.wikipedia.org/wiki/Tate%20Modern"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Barbican Centre",
+     "url": "https://en.wikipedia.org/wiki/Barbican%20Centre"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "구겐하임 아부다비, 거대 서사를 수용하는 10개의 원추형 환기 장치",
+     "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "에스 데블린: 30년의 작업 궤적을 관통하는 시노그래피의 서사",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/es-devlin-design-museum-london"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "우디 드 오텔로, 일상의 사물을 영적 통로로 재배치하는 조각술",
+     "url": "https://elephant.art/woody-de-othello-and-the-ritual-of-being-here/"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "진흙 덮인 무대 위로 소환된 퀴어 스릴러, 탐 나 파젠다",
+     "url": "https://www.anothermag.com/design-living/17550/armando-babaioff-tom-na-fazenda-barbican-interview?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-brazilian-play-that-became-armando-babaioff-s-life-s-work"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "chars": 7648
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "wallpaper.com/art/exhibitions-shows/chidy-wayne-explores-the-anatomy-of-identity-and-inheritance-in-his-latest-new-york-exhibition": {
+  "title_ko": "치디 웨인: 반복된 신체로 빚어낸 남성성이라는 원형의 해부학",
+  "summary_ko": "바르셀로나 기반의 작가 치디 웨인(Chidy Wayne)이 뉴욕 서던 길드(Southern Guild)에서 개인전 '모노미스(Monomyths)'를 개최한다. 그는 아버지의 형상에서 기인한 '투사(fighter)'라는 원형을 반복적으로 그려내며, 신체의 해부학적 구조를 통해 정체성과 세대 간 유전되는 인간의 고통, 그리고 보편적 실존을 탐구한다.",
+  "lens": "신체를 극도로 절제된 곡선과 비정형의 질감으로 환원해, 개인적 서사를 보편적 인류의 의식으로 치환하는 구조적 시선이다.",
+  "why_now": "디지털 이미지의 범람 속에서 신체의 물리적 무게와 반복적 수행을 통해 인간 존재의 본질을 되묻는 작업이 동시대적 진정성을 확보한다.",
+  "mechanism": "비지배적인 손을 사용하거나 눈을 감고 그리는 반복적 스케치 과정을 통해 의도된 통제를 제거하고, 신체를 기하학적 윤곽과 구조적 자세로 압축하여 표현한다.",
+  "sensory": "황토색, 타버린 오렌지, 숯의 색조가 섞인 표면은 입자가 거칠고 얼룩진 질감을 띠며, 마치 오랜 시간 풍화된 고대의 유물 같은 물성을 드러낸다.",
+  "transfer": "인물의 감정을 직접적으로 묘사하는 대신, 어깨의 곡선이나 머리의 기울기 같은 최소한의 신체적 제스처만을 남겨 인물의 심리적 내면을 관객이 투사하도록 유도하는 연출에 활용한다.",
+  "context": "치디 웨인은 서던 길드 레지던시(GUILD Residency)를 통해 신체를 반복적으로 해체하고 재구성하는 독자적인 시각 언어를 심화했다. 서던 길드는 케이프타운과 뉴욕을 거점으로 산업 유산과 지역적 정체성을 미술로 번역하는 작업을 꾸준히 선보여 왔다.",
+  "findings": [
+   {
+    "text": "치디 웨인은 작품 제작 과정에서 의도적인 통제를 벗어나기 위해 비지배적인 손을 사용하거나 눈을 감고 스케치를 진행한다.",
+    "s": 1,
+    "quote": "Wayne sometimes draws with his non-dominant hand or with his eyes closed. Soon, anatomy gives way to intuition, control to surrender, and likeness to something less easily named."
+   },
+   {
+    "text": "전시된 작품들은 작가가 케이프타운의 길드 레지던시에 머무는 동안 개발되었다.",
+    "s": 1,
+    "quote": "the works in Monomyths were developed, in part, during Wayne’s time at the GUILD Residency in Cape Town."
+   },
+   {
+    "text": "작가는 '투사'라는 원형을 통해 폭력이나 신체적 능력이 아닌 세대 간의 유전과 취약성, 정신적 인내를 탐구한다.",
+    "s": 1,
+    "quote": "Here, the fighter is not a symbol of violence or physical prowess, but a vessel through which Wayne examines inheritance, vulnerability, and spiritual endurance."
+   }
+  ],
+  "keywords": [
+   "치디 웨인",
+   "서던 길드",
+   "남성성",
+   "신체 해부학",
+   "원형"
+  ],
+  "evidence": "the body is progressively distilled through repetition, intuition, and line.",
+  "kind": "전시",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "작가의 독특한 스케치 기법과 신체 환원 과정을 구체적으로 기술하며, 이를 개인 서사와 보편적 인류학으로 연결하는 논리적 깊이가 충분하다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/art/exhibitions-shows/chidy-wayne-explores-the-anatomy-of-identity-and-inheritance-in-his-latest-new-york-exhibition",
+  "original_title": "Chidy Wayne explores the anatomy of identity and inheritance in his latest New York exhibition",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6217,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Chidy Wayne",
+    "Southern Guild",
+    "Frieze London",
+    "Pugnatores 005",
+    "Monomyths"
+   ],
+   "questions": [
+    "Chidy Wayne의 작품에서 반복적으로 등장하는 'fighter'라는 원형이 작가의 개인적 서사와 어떻게 연결되는가?",
+    "작가가 사용하는 색채와 질감, 그리고 신체 표현 방식이 흑인 남성의 정체성과 보편적 인간 경험을 어떻게 시각화하는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Monomyths, 2026",
+     "url": "https://southernguild.com/exhibitions/monomyths?googsrc=ai-uk"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Southern Guild",
+     "url": "https://www.wikidata.org/wiki/Q110826820"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Southern Highland Craft Guild",
+     "url": "https://en.wikipedia.org/wiki/Southern%20Highland%20Craft%20Guild"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Frieze Art Fair",
+     "url": "https://en.wikipedia.org/wiki/Frieze%20Art%20Fair"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "부식된 금속과 양모의 충돌, 아민 엘 고타이비의 풍경적 조각",
+     "url": "https://www.thisiscolossal.com/2026/11/amine-el-gotaibi-wind-from-the-north/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "알렉스 마고 아든: 에이미 와인하우스의 부재를 복제하는 법",
+     "url": "https://flash---art.com/2026/11/alex-margo-arden-nothing-personal-nicoletta-fiorucci-foundation-london/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "600만 개의 수제 벽돌로 빚은 항구의 랜드마크, 케이프타운 에디션",
+     "url": "https://www.wallpaper.com/travel/hotels/the-cape-town-edition-review"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "볼란 타주딘, 큐레이션의 알케미는 제작의 의식에서 시작된다",
+     "url": "https://elephant.art/bolanle-tajudeen-trusts-her-eye/"
+    },
+    {
+     "n": 9,
+     "type": "학술·비평",
+     "title": "Figurinismo-DM87-201501 (2020)",
+     "url": "https://openalex.org/W7208980451"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    7
+   ],
+   "chars": 6145
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "dazeddigital.com/film-tv/article/71550/1/coward-queer-soldiers-of-world-war-i-lukas-dhont-interview-film-2027": {
+  "title_ko": "참호의 안무와 분장, 루카스 돈트의 신작 영화 '카워드'",
+  "summary_ko": "뤼카스 돈트 감독의 신작 영화 '카워드'는 제1차 세계대전 참호 속에서 여장 공연을 통해 교감하는 두 벨기에 군인의 이야기를 그린다. 전쟁의 참혹함 속에서 군인들이 유흥과 연극적 몸짓으로 친밀함을 나누며 억압적 남성성을 해체하는 과정을 담아낸다.",
+  "lens": "전쟁이라는 극단적 통제의 공간에서 여장 분장과 연극적 행위로 신체적 저항을 만들어낸다.",
+  "why_now": "폭력과 억압의 시대를 다루는 서사가 참혹한 기록을 넘어, 당대 군인들의 실재했던 유희와 연극적 몸짓을 발굴하는 방향으로 진화하고 있다.",
+  "mechanism": "정형화된 전투 장면과 대조되는 화려한 의상의 뮤지컬 넘버와 백스테이지의 슬로모션 면도 장면을 교차하여 인물의 욕망을 드러낸다.",
+  "sensory": "진흙과 포성이 가득한 전쟁터의 차가운 물성 속에서, 화려한 분장과 맨살이 부딪히는 온도가 대비되어 감각적 긴장을 높인다.",
+  "transfer": "군복의 거친 직물과 화려한 무대 의상의 질감 대비를 활용해 억압과 해방의 감정을 교차시키는 컷으로 구성한다.",
+  "context": "뤼카스 돈트 감독은 데뷔작 '걸'과 칸 영화제 그프프리를 수상한 '클로즈'에 이어 제1차 세계대전을 배경으로 한 전쟁 드라마 '카워드'를 연출했다.",
+  "findings": [
+   {
+    "text": "뤼카스 돈트 감독의 세 번째 장편 영화인 '카워드'는 제1차 세계대전을 배경으로 한 전쟁 드라마다.",
+    "s": 3,
+    "quote": "It was followed by the war-drama Coward (2026)."
+   },
+   {
+    "text": "영화 '카워드'는 벨기에 군대 내에서 군인들이 전투와 운송, 오락 임무를 순환하며 복무했던 역사적 사실에 기반한다.",
+    "s": 5,
+    "quote": "뤼카스 돈트 감독의 신작 '카워드(Coward)'는 제1차 세계대전 참호 속에서 군인들이 조직한 공연단을 조명한다."
+   }
+  ],
+  "keywords": [
+   "참호",
+   "여장공연",
+   "군인",
+   "제1차세계대전",
+   "신체적저항"
+  ],
+  "evidence": "Set during WW1, Lukas Dhont’s latest feature follows a pair of Belgian soldiers who begin performing in drag to entertain their fellow troops",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "구체적인 영화 프로젝트의 연출 의도와 역사적 배경을 다루나 개봉 전 인터뷰 중심의 소개에 머문다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/film-tv/article/71550/1/coward-queer-soldiers-of-world-war-i-lukas-dhont-interview-film-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=why-coward-should-be-your-first-watch-of-2027",
+  "original_title": "Why Coward should be your first watch of 2027",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 7391,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Lukas Dhont",
+    "Angelo Tijssens",
+    "Girl",
+    "Close",
+    "Coward"
+   ],
+   "questions": [
+    "루카스 돈트 감독이 이전 작품들에서 겪었던 논란과 비교했을 때, 신작 'Coward'가 추구하는 서사적 변화는 무엇인가?",
+    "제1차 세계대전 당시 벨기에 군대 내에서 행해졌던 드래그 공연과 병사들 간의 친밀함은 역사적으로 어떤 맥락을 가지고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Lukas Dhont",
+     "url": "https://www.wikidata.org/wiki/Q53815755"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Angelo Tijssens",
+     "url": "https://www.wikidata.org/wiki/Q53453768"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Lukas Dhont",
+     "url": "https://en.wikipedia.org/wiki/Lukas%20Dhont"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Girl (2018 film)",
+     "url": "https://en.wikipedia.org/wiki/Girl%20%282018%20film%29"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "전쟁의 참호 위로 덧입힌 여장(女裝), 루카스 돈트의 '카워드'",
+     "url": "https://www.anothermag.com/design-living/17699/coward-lukas-dhont-queer-war-film-interview"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "지하 돔으로 침잠한 빛의 부피, 제임스 터렐의 백 번째 스카이스페이스",
+     "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "런던 페트라 하이츠, 콘크리트 없이 석재 외골격으로 완성한 10층 고층 건물",
+     "url": "https://www.dezeen.com/2026/09/07/stone-high-rise-petra-heights-finchley-road-groupwork-webb-yates/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "싱가포르 제네오: 글루램 아치로 빚어낸 생명과학 단지의 사회적 광장",
+     "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/"
+    }
+   ],
+   "used": [
+    3,
+    5
+   ],
+   "chars": 3322
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026": {
+  "title_ko": "2026년 클럽 나이트: 댄스 플로어에서 발화한 패션의 연대기",
+  "summary_ko": "영국 매체 데이즈드(Dazed)가 2026년 글로벌 클럽 신의 패션 기록을 정리했다. 런던의 고스 문화, 상하이 클럽 키즈의 Nu China 씬, 동런던 퀴어 나이트 등 각기 다른 맥락 속에서 패션이 어떻게 연대와 자기표현의 도구로 작동했는지를 조명한다.",
+  "lens": "클럽은 단순한 유흥 공간이 아니라, 복장을 통해 동시대의 문화적 균열과 저항을 시각화하는 사회적 시노그래피의 현장이다.",
+  "why_now": "디지털 피로가 누적된 시대에 신체를 매개로 한 물리적 연대와 복장이라는 즉각적인 자기표현이 지니는 실존적 가치가 재조명되고 있다.",
+  "mechanism": "특정 하위문화의 미학적 코드를 공유함으로써 공간 내 구성원 간의 동질감을 형성하고, 복장을 통해 외부와 구별되는 독자적인 문화적 레이어를 층층이 쌓아 올린다.",
+  "sensory": "빅토리아 시대의 비탄과 다크 로맨티시즘이 뒤섞인 고딕의 질감, 상하이 클럽 신의 비정형적이고 실험적인 실루엣이 댄스 플로어의 조명과 뒤섞여 강렬한 시각적 잔상을 남긴다.",
+  "transfer": "공간의 조명을 낮추고 인물 간의 의상 대비를 극대화하는 클로즈업 샷을 통해, 특정 집단의 소속감을 보여주는 디테일한 패션 아이템을 강조하는 콘티를 구성한다.",
+  "context": "1991년 제퍼슨 핵(Jefferson Hack)이 창간한 데이즈드는 영국을 기반으로 유스 컬처와 패션, 예술의 교차점을 기록해 왔다. 이번 기사는 2026년의 클럽 신을 통해 동시대 패션이 어떻게 하위문화의 저항적 정체성을 드러내는지 보여주는 연장선상에 있다.",
+  "findings": [
+   {
+    "text": "데이즈드는 1991년 제퍼슨 핵과 랭킨에 의해 창간된 영국 기반의 독립 미디어 그룹이다.",
+    "s": 4,
+    "quote": "Dazed (Dazed & Confused until February 2014) is a quarterly British youth culture magazine founded in 1991 by Jefferson Hack. ... The company's founding editors are Jefferson Hack and fashion photographer Rankin."
+   }
+  ],
+  "keywords": [
+   "클럽문화",
+   "하위문화",
+   "자기표현",
+   "댄스플로어",
+   "패션아카이브"
+  ],
+  "evidence": "The dance floor has always been a site for unbridled self-expression, a hallowed space that we share with like-minded people.",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "2026년 클럽 신의 패션 현상을 현장 사진 중심으로 요약한 리스트형 기사로, 구체적인 미학적 분석보다는 현상 기록에 집중되어 있다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/fashion/article/71578/1/in-photos-best-dressed-club-nights-style-trends-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=in-pictures-the-best-dressed-club-nights-of-2026",
+  "original_title": "In pictures: The best dressed club nights of 2026",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1794,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:45",
+  "research": {
+   "entities": [
+    "Dazed",
+    "Lukas Dhont",
+    "Charli xcx",
+    "Jorja Smith"
+   ],
+   "questions": [
+    "2026년 클럽 문화에서 패션이 자기표현의 수단으로서 어떻게 진화했는가?",
+    "Nu China 씬과 같은 특정 지역의 클럽 문화가 패션을 통해 어떻게 사회적 메시지를 전달하는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Dazed",
+     "url": "http://www.dazeddigital.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Dazed",
+     "url": "https://www.wikidata.org/wiki/Q1641941"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Lukas Dhont",
+     "url": "https://www.wikidata.org/wiki/Q53815755"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Dazed",
+     "url": "https://en.wikipedia.org/wiki/Dazed"
+    },
+    {
+     "n": 5,
+     "type": "위키백과",
+     "title": "Lukas Dhont",
+     "url": "https://en.wikipedia.org/wiki/Lukas%20Dhont"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "전쟁의 참호 위로 덧입힌 여장(女裝), 루카스 돈트의 '카워드'",
+     "url": "https://www.anothermag.com/design-living/17699/coward-lukas-dhont-queer-war-film-interview"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "무한의 점과 거울: 쿠사마 야요이가 남긴 자기 소멸의 미학",
+     "url": "https://www.dazeddigital.com/art-photography/article/70866/1/yayoi-archive-pull-march-2000-issue-art-polka-dots?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=revisit-this-memorable-conversation-with-yayoi-kusama-from-march-2000"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브루탈리즘의 골조를 뚫고 나오는 색채, 르네 레비의 런던 공공 미술",
+     "url": "https://www.dazeddigital.com/art-photography/article/71023/1/art-writers-apply-to-interview-rene-levi-for-dazed-hayward-gallery?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=art-writers-join-dazed-club-for-your-chance-to-interview-renee-levi-for-us"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브루탈리즘의 골조를 뚫고 나오는 색채, 르네 레비의 런던 공공 미술",
+     "url": "https://www.dazeddigital.com/art-photography/article/71205/1/inside-a-night-with-dazed-club-and-audemars-piguet-at-the-southbank-centre?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=inside-a-night-with-dazed-club-and-audemars-piguet-at-the-southbank-centre"
+    }
+   ],
+   "used": [
+    1,
+    4
+   ],
+   "chars": 5053
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "anothermag.com/art-photography/17705/the-best-photos-series-2026-women-led-projects-harley-weir-petra-collins": {
+  "title_ko": "2026년의 여성 사진가들: 낙인과 일상을 전복하는 일곱 가지 시선",
+  "summary_ko": "2026년, 일곱 명의 여성 작가가 각자의 시각으로 여성성을 재정의한 사진 프로젝트를 소개한다. 브리아나 카포지는 법 없는 여성의 에로티시즘을, 할리 위어는 루마니아 마녀의 자생적 권력을, 빈카 피터슨은 스스로 집을 짓는 여성의 물리적 노동을 포착한다. 이들은 다큐멘터리와 패션 사진의 경계에서 여성의 현실을 독자적인 서사로 구축한다.",
+  "lens": "여성성을 단일한 경험이 아닌, 낙인과 일상을 전복하는 개별적이고 야생적인 권력의 집합으로 치환하여 시각화한다.",
+  "why_now": "여성을 향한 사회적 통제가 강화되는 시대에, 신체와 직관이라는 본래적 감각을 회복하고 스스로를 규정하는 자생적 힘이 예술적 화두로 떠오른다.",
+  "mechanism": "전통적인 복식과 비정형적인 디자이너 의상을 교차 배치하거나, 일상의 공간을 극적인 풍경으로 재맥락화하여 대상의 내면적 에너지를 표면으로 끌어낸다.",
+  "sensory": "촛불이 밝히는 루마니아의 어두운 실내, 짚단으로 지은 집의 거친 질감, 그리고 팝 스타의 화려함 뒤에 숨겨진 환각적이고 차가운 공기가 대비를 이룬다.",
+  "transfer": "인물을 촬영할 때 정형화된 포즈 대신, 인물이 머무는 공간의 물리적 성격(농장, 탈의실, 촛불 방)을 적극 활용하여 대상의 자의식을 드러내는 환경을 설계한다.",
+  "context": "할리 위어는 디자이너 딜라라 핀디코글루와 협업하여 마녀라는 낙인을 독립의 표상으로 치환하는 작업을 지속해왔다. 낸시 허니는 1980년대부터 여성의 일상을 기록하며 성장의 과정을 시각화하는 다큐멘터리적 태도를 견지한다.",
+  "findings": [
+   {
+    "text": "할리 위어와 딜라라 핀디코글루는 루마니아를 횡단하며 마녀들의 삶을 기록한 사진집 '위치'를 출간했다.",
+    "s": 2,
+    "quote": "사진가 할리 위어와 디자이너 딜라라 핀디코글루는 루마니아 8개 도시를 횡단하며 현대 마녀들의 삶을 기록한 포토북 '위치(Witch)'를 출간했다."
+   }
+  ],
+  "keywords": [
+   "여성성",
+   "다큐멘터리 사진",
+   "시각적 권력",
+   "자생적 서사"
+  ],
+  "evidence": "There is no singular experience of womanhood – and encountering the myriad ways in which women articulate their own realities is both vital and fascinating.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "여성 사진가들의 다양한 프로젝트를 통해 여성성의 재정의라는 주제를 구체적인 작가와 작업물로 충실히 분석했다.",
+  "v": 3,
+  "url": "https://www.anothermag.com/art-photography/17705/the-best-photos-series-2026-women-led-projects-harley-weir-petra-collins",
+  "original_title": "The Best Photos of 2026: Women-Led Projects",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6728,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2026-12-31 18:46",
+  "research": {
+   "entities": [
+    "Brianna Capozzi",
+    "Harley Weir",
+    "Dilara Fındıkoğlu",
+    "Nancy Honey",
+    "Claire de Rouen"
+   ],
+   "questions": [
+    "여성 사진작가들이 자신의 작품을 통해 '여성성'을 어떻게 재정의하고 시각화하고 있는가?",
+    "다큐멘터리 사진과 패션 사진의 경계에서 여성의 서사를 담아내는 방식은 어떤 차이가 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Dilara Fındıkoğlu",
+     "url": "https://en.wikipedia.org/wiki/Dilara%20F%C4%B1nd%C4%B1ko%C4%9Flu"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "할리 위어와 딜라라 핀디코글루, 루마니아에서 길어 올린 현대적 마녀의 권력",
+     "url": "https://www.dazeddigital.com/art-photography/article/71266/1/harley-weir-witches-witch-idea-photo-book-romania-photogrpahy-dilara-findikoglu?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=harley-weir-s-expansive-powerful-vision-of-modern-day-witches"
+    },
+    {
+     "n": 3,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "2026년의 기록: 성장이라는 모호한 시간을 포착하는 10가지 시선",
+     "url": "https://www.dazeddigital.com/art-photography/article/71558/1/10-coming-of-age-photo-stories-2026-photography-teen-portraits?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-of-our-favourite-coming-of-age-photo-stories-of-2026"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "마녀라는 이름의 해방: 할리 위어와 딜라라 핀디코글루의 루마니아 여정",
+     "url": "https://www.wallpaper.com/art/photography/witch-book-harley-weir-and-dilara-findikoglu"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "통제되지 않는 힘: 할리 위어와 딜라라 핀디코글루가 기록한 마녀들",
+     "url": "https://www.anothermag.com/art-photography/17616/harley-weir-dilara-findikoglu-reclaiming-the-witch-zine-idea-books-romania?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=meet-the-witches-in-harley-weir-and-dilara-fi-ndi-kog-lu-s-new-zine"
+    },
+    {
+     "n": 6,
+     "type": "학술·비평",
+     "title": "Changes in Spanish lifestyle and dietary habits during the COVID-19 lockdown (2022)",
+     "url": "https://doi.org/10.1007/s00394-022-02814-1"
+    }
+   ],
+   "used": [
+    2,
+    3,
+    5
+   ],
+   "chars": 2520
+  },
+  "depth_raw": 4,
+  "depth_v": 2
  }
 }
