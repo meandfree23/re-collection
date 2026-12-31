@@ -6072,5 +6072,48 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2026-12-31 04:52"
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "headline": "거친 콘크리트의 모놀리스와 겹쳐진 옷감의 톱니 경계",
+  "editorial": "오늘의 기록은 견고한 구조물과 물리적 외피를 통해 고정된 질서를 비껴가는 방식에 주목한다. 페조 폰 엘리히스하우젠의 콘크리트 파빌리온이 거친 덩어리로 공간의 긴장을 조성한다면, 줄리 케겔스의 옷감은 신체의 경계를 톱니처럼 분절하여 디지털 시대의 이미지를 차단한다. 또한 겐트브뤼헤의 레이어드 리어 하우스와 할리우드 힐즈 레지던스는 낡은 골조에 새로운 층위를 쌓아 고정된 양식을 해체한다. 이들은 모두 물리적인 뼈대와 겹침을 통해 기존의 틀을 유연하게 교정한다.",
+  "threads": [
+   {
+    "name": "구조의 적층과 골조의 확장",
+    "note": "기존 건축의 뼈대를 유지하거나 재해석하여 공간의 물리적 한계를 확장하는 시도들이다.",
+    "items": [
+     {
+      "title": "할리우드 힐즈 레지던스: 1978년의 골조와 조각적 기하학의 재구성",
+      "url": "https://leibal.com/interiors/hollywood-hills-residence/"
+     },
+     {
+      "title": "벨기에 겐트브뤼헤, 기존 외피의 한계를 적층 구조로 재해석한 레이어드 리어 하우스",
+      "url": "https://leibal.com/interiors/the-layered-rear-house/"
+     },
+     {
+      "title": "올림픽 항공의 유산, 아테네 니코시아대 의대로 재탄생하다",
+      "url": "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture"
+     }
+    ]
+   },
+   {
+    "name": "신체와 공간의 물리적 경계",
+    "note": "고정된 이미지나 물리적 환경으로부터 고유한 아우라와 일상의 가변성을 보호하는 장치들이다.",
+    "items": [
+     {
+      "title": "마드리드 아파트 리노베이션, 주방을 도서관으로 치환하는 실험적 거주",
+      "url": "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello/"
+     },
+     {
+      "title": "줄리 케겔스의 ‘페이스 밸류’: 디지털 시대, 아우라를 보호하는 물리적 장치",
+      "url": "https://www.anothermag.com/fashion-beauty/17708/another-loves-julie-kegels-lvmh-prize-nominee"
+     }
+    ]
+   }
+  ],
+  "based_on": 15,
+  "v": 3,
+  "model": "gemini-3.1-flash-lite",
+  "written_at": "2027-01-01 00:19"
  }
 }
