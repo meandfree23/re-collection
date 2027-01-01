@@ -6075,20 +6075,20 @@
  },
  "2027-01-01": {
   "date": "2027-01-01",
-  "headline": "거친 콘크리트의 틈새와 낡은 골조가 품은 도시의 적층",
-  "editorial": "파리 미올리스 행정 복합단지는 기존 건물의 폐쇄성을 걷어내며 공공의 영역을 도시로 확장한다. 페조 폰 엘리히스하우젠의 부다 파빌리온은 거친 콘크리트 덩어리로 시각적 긴장을 만들고, 할리우드 힐즈 레지던스는 과거의 골조 위에 새로운 기하학을 쌓아 올린다. 이들은 고정된 형태를 벗어나 시간과 환경의 흐름을 물리적 구조로 받아들인다. 공간은 이제 멈춰진 결과물이 아니라 끊임없이 변화하는 적응의 현장이다.",
+  "headline": "낡은 골조의 틈새와 덧댄 벽면이 빚는 층위의 시간",
+  "editorial": "파리 미올리스 행정 복합단지는 폐쇄적인 벽을 허물어 도시와 호흡하며, 할리우드 힐즈 레지던스는 1978년의 골조 위에 새로운 기하학을 겹쳐 시간의 층을 쌓는다. 벨기에 레이어드 리어 하우스와 엥가딘의 아파트 또한 기존 구조를 보존하며 그 위에 적층된 재료로 안식을 구축한다. 이들은 고정된 형태를 고집하기보다 과거의 흔적을 수용하고 그 틈새를 유연하게 채워나가는 방식을 택한다.",
   "threads": [
    {
-    "name": "골조의 새로운 쓰임",
-    "note": "기존 건축물의 구조를 보존하고 그 위에 현대적 기능을 덧입혀 공간의 생명력을 유지한다.",
+    "name": "기존 구조의 새로운 틈새",
+    "note": "이전의 뼈대를 완전히 지우지 않고 그 안에서 새로운 기능을 발견하거나 공간을 비워낸다.",
     "items": [
      {
       "title": "파리 미올리스 행정 복합단지, 1970년대 오피스의 기후 대응형 재구성",
       "url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas"
      },
      {
-      "title": "할리우드 힐즈 레지던스: 1978년의 골조와 조각적 기하학의 재구성",
-      "url": "https://leibal.com/interiors/hollywood-hills-residence/"
+      "title": "벨기에 겐트브뤼헤, 기존 외피의 한계를 적층 구조로 재해석한 레이어드 리어 하우스",
+      "url": "https://leibal.com/interiors/the-layered-rear-house/"
      },
      {
       "title": "올림픽 항공의 유산, 아테네 니코시아대 의대로 재탄생하다",
@@ -6101,23 +6101,27 @@
     ]
    },
    {
-    "name": "콘크리트가 만드는 긴장",
-    "note": "장식을 덜어낸 콘크리트와 기하학적 형태를 통해 공간 안에서 일어나는 시각적, 물리적 대립을 포착한다.",
+    "name": "적층으로 쌓아 올린 시간",
+    "note": "서로 다른 시대의 재료와 양식을 층층이 쌓아올려 물리적 깊이감을 더한다.",
     "items": [
      {
-      "title": "페조 폰 엘리히스하우젠의 부다 파빌리온: 콘크리트 모놀리스로 번역한 금욕의 문법",
-      "url": "https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen"
+      "title": "할리우드 힐즈 레지던스: 1978년의 골조와 조각적 기하학의 재구성",
+      "url": "https://leibal.com/interiors/hollywood-hills-residence/"
      },
      {
       "title": "벨기에 겐트브뤼헤, 기존 외피의 한계를 적층 구조로 재해석한 레이어드 리어 하우스",
       "url": "https://leibal.com/interiors/the-layered-rear-house/"
+     },
+     {
+      "title": "스위스 엥가딘의 1960년대 아파트, 거친 물성으로 기억을 채우다",
+      "url": "https://www.architecturaldigest.com/story/st-moritz-apartment-design-by-antje-hruby"
      }
     ]
    }
   ],
-  "based_on": 18,
+  "based_on": 22,
   "v": 3,
   "model": "gemini-3.1-flash-lite",
-  "written_at": "2027-01-01 05:07"
+  "written_at": "2027-01-01 10:57"
  }
 }
