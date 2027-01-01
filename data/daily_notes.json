@@ -6123,5 +6123,70 @@
   "v": 3,
   "model": "gemini-3.1-flash-lite",
   "written_at": "2027-01-01 10:57"
+ },
+ "2027-01-02": {
+  "date": "2027-01-02",
+  "headline": "35밀리필름의 진흙과 숲속으로 쪼개진 단독주택의 볼륨",
+  "editorial": "이번 호는 제니 새빈의 반응형 구조와 알바루 시자의 도시 계획, 로버트 에거스의 35mm 필름이 빚은 지옥도를 통해 물리적 실체의 질감을 전면에 세운다. 고정된 구조물 대신 열과 빛에 반응하는 생태적 기계와 중세의 끈적한 절망을 담은 필름 입자가 서로 맞닿는다. 기존의 지형과 수목을 파괴하지 않고 쪼개진 카클레비의 단독주택 역시 자연과 건축이 만나는 방식을 새롭게 정의한다.",
+  "threads": [
+   {
+    "name": "구조의 유기적 변주",
+    "note": "고정된 형태를 탈피해 환경과 유기적으로 반응하는 건축의 태도를 살핀다.",
+    "items": [
+     {
+      "title": "제니 새빈, 건축을 생명체처럼 반응하고 적응하는 유기적 프로토타입으로 치환하다",
+      "url": "https://www.archdaily.com/1028420/nature-is-an-incredible-teacher-jenny-sabin-on-the-fusion-of-the-digital-biological-and-physical-in-louisiana-channel-interview"
+     },
+     {
+      "title": "도시의 불완전함을 설계의 원리로 삼는 알바루 시자의 도시론",
+      "url": "https://www.archdaily.com/1182366/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making"
+     },
+     {
+      "title": "건축의 언어로 읽는 가구: 스키드모어 오윙스 앤 메릴의 숨겨진 유산",
+      "url": "https://design-milk.com/friday-five-som-furniture-exhibition/"
+     }
+    ]
+   },
+   {
+    "name": "물리적 질감의 재현",
+    "note": "디지털의 매끄러움을 거부하고 아날로그 필름과 자연 재료로 실체적 감각을 복원한다.",
+    "items": [
+     {
+      "title": "로버트 에거스의 늑대인간, 1305년의 진흙과 35mm 필름이 빚은 지옥도",
+      "url": "https://www.dazeddigital.com/film-tv/article/71585/1/werwulf-robert-eggers-willem-dafoe-film-new-interview-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=it-s-mercilessly-grim-werwulf-is-robert-eggers-darkest-film-yet"
+     },
+     {
+      "title": "2026년 건축과 디자인의 궤적, 디진이 기록한 공간의 언어",
+      "url": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/"
+     },
+     {
+      "title": "시간이 빚은 물성: AD100 디자이너들이 권하는 1,000달러 이하의 빈티지",
+      "url": "https://www.architecturaldigest.com/story/ad100-vintage-finds-under-1000"
+     }
+    ]
+   },
+   {
+    "name": "지형과 골조의 공존",
+    "note": "기존의 대지와 낡은 뼈대를 해체하지 않고 그 위에 건물을 엮어낸다.",
+    "items": [
+     {
+      "title": "수목을 비워내지 않고 쪼갠 볼륨, 카클레비의 단독주택",
+      "url": "https://leibal.com/interiors/private-house-in-kaklebi/"
+     },
+     {
+      "title": "기존 골조를 조각적 형태로 비틀다, 방콕 서클 클럽",
+      "url": "https://www.archdaily.com/1190910/circle-club-studionomad"
+     },
+     {
+      "title": "볼로냐 산맥의 버려진 무도회장을 고쳐 세운 관광 거점, 누오보 캄폴로",
+      "url": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura"
+     }
+    ]
+   }
+  ],
+  "based_on": 16,
+  "v": 3,
+  "model": "gemini-3.5-flash-lite",
+  "written_at": "2027-01-02 00:50"
  }
 }
