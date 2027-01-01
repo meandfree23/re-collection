@@ -688470,5 +688470,1433 @@
   },
   "depth_raw": 3,
   "depth_v": 2
+ },
+ "archdaily.com/1190942/bibury-building-cho-and-partners": {
+  "title_ko": "성수동의 틈을 파고드는 비버리 빌딩, 골목의 흐름을 수용하는 건축적 제스처",
+  "summary_ko": "초앤파트너스(Cho and Partners)가 서울 성수동 140.5㎡ 부지에 완공한 비버리 빌딩은 보행자와 차량이 공유하는 4미터 도로와 맞닿아 있다. 과거 공장 지대에서 문화·기술의 거점으로 변모한 성수동의 맥락을 반영하여, 개방된 측면을 통해 보행자와 긴밀하게 소통하는 복합 용도 건축물로 설계되었다.",
+  "lens": "단순한 점유를 넘어 보행자의 시선과 골목의 동선이 교차하는 지점을 건물의 정면으로 치환하여 도시의 흐름을 공간 내부로 끌어들인다.",
+  "why_now": "밀도 높은 도심 이면 도로에서 건물이 주변 환경과 단절되지 않고 보행자의 시각적 경험을 확장하는 건축적 태도가 요구되는 시점이다.",
+  "mechanism": "대지의 한쪽 면이 개방된 지형적 특성을 활용해 정면과 측면에서 동시에 보행자와 조우하도록 동선을 설계했다.",
+  "sensory": "성수동 특유의 적벽돌 질감과 대비되는 매끄러운 면의 굴절이 4미터 골목길의 좁은 스케일 속에서 건물의 존재감을 드러낸다.",
+  "transfer": "좁은 골목을 배경으로 촬영할 때, 건물의 측면을 정면처럼 활용하여 보행자의 이동 경로와 시선이 겹치는 롱테이크 샷을 구성해 보라.",
+  "context": "초앤파트너스는 합정동의 기요 빌딩에서 도로의 곡률을 외피의 굴절로 변환했고, 연남동 베지터블 빌딩에서는 좁은 골목의 물리적 한계를 도시적 생태 공간으로 재해석한 바 있다. 이번 비버리 빌딩 역시 성수동이라는 특정 장소의 흐름을 공간적 언어로 번역하는 이들의 일관된 방법론을 보여준다.",
+  "findings": [
+   {
+    "text": "초앤파트너스는 합정동 기요 빌딩 설계 시 도로의 곡선과 교차점이라는 대지 조건을 설계의 핵심 요소로 활용했다.",
+    "s": 1,
+    "quote": "기요(Giyo) 상업 빌딩은 도로의 곡선과 교차점이라는 대지 조건을 설계의 핵심으로 삼았다."
+   },
+   {
+    "text": "초앤파트너스는 연남동 베지터블 빌딩 프로젝트를 통해 4미터 이면 도로의 물리적 한계를 생태적 공간으로 전환하는 시도를 했다.",
+    "s": 2,
+    "quote": "폭 4미터의 좁은 골목길이라는 물리적 한계를 도시적 생태 공간으로 전환한다."
+   }
+  ],
+  "keywords": [
+   "성수동",
+   "복합건축",
+   "초앤파트너스",
+   "골목길",
+   "도시재생"
+  ],
+  "evidence": "One side of the plot is open, so the building can address passers-by with both its front and its flank.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "성수동의 지역적 맥락과 대지 조건에 대한 해석은 명확하나, 재료와 상세 설계 방식에 대한 정보가 제한적이다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190942/bibury-building-cho-and-partners",
+  "original_title": "Bibury Building / Cho and Partners",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1196,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Cho and Partners",
+    "Hyeonjin Cho",
+    "Bibury Building"
+   ],
+   "questions": [
+    "성수동의 지역적 맥락이 Bibury Building의 건축적 형태와 재료 선택에 어떤 영향을 미쳤는가?",
+    "Cho and Partners가 추구하는 복합 용도 건축(Mixed Use Architecture)의 설계 철학은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "합정의 삼거리 꼭짓점, 시선의 궤적을 따라 빚은 기요 상업 빌딩",
+     "url": "https://www.archdaily.com/1189897/giyo-commercial-building-cho-and-partners"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "연남동 4미터 골목에 심은 수직의 정원, 베지터블 빌딩",
+     "url": "https://www.archdaily.com/1188498/vegetable-building-cho-and-partners"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "Accelerated Clone Selection for Recombinant CHO Cells Using a FACS‐Based High‐Throughput S",
+     "url": "https://doi.org/10.1021/bp060298i"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 1799
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1191091/gaochuang-world-industrial-park-gad": {
+  "title_ko": "비효율의 부지 위에 세운 항저우의 미래형 산업단지",
+  "summary_ko": "중국 항저우시 첸탕구 샤샤 산업단지에 위치한 가오창 월드 산업단지는 비효율적인 산업용지를 재개발한 연면적 7만 9366제곱미터 규모의 프로젝트다. 건축 스튜디오 gad가 설계를 맡았으며 협업과 지속가능성을 중심에 둔 미래형 산업 단지로 조성되었다.",
+  "lens": "오래된 산업 유산을 해체하고 재조립해 협업의 공간으로 바꾸는 구조적 전환이다.",
+  "why_now": "낡은 산업단지를 철거하고 새로운 생산과 협업 방식을 담는 공간 구조로 재편하는 도시 재생의 흐름을 보여준다.",
+  "mechanism": "대규모 부지를 재개발하여 연구와 생산이 유기적으로 맞물리도록 동선을 짜고 다층적인 업무 환경을 구축했다.",
+  "sensory": "7만 제곱미터가 넘는 거대한 대지 위에 펼쳐지는 매스들의 정돈된 스케일과 금속 및 유리 파사드의 차가운 물성이 드러난다.",
+  "transfer": "대형 오피스나 산업 공간을 배경으로 한 씬에서 콘크리트 매스와 금속 외피가 교차하는 롱테이크 샷을 구성할 때 참고한다.",
+  "context": "중국 항저우의 첸탕구 샤샤 산업단지 내에 위치하며 설계 스튜디오 gad가 참여했다.",
+  "findings": [],
+  "keywords": [
+   "산업단지",
+   "도시재생",
+   "건축구조",
+   "항저우"
+  ],
+  "evidence": "Gaochuang WORLD Industrial Park is regenerated from inefficient industrial...",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "비효율적 산업용지의 재개발이라는 점은 흥미로우나 상세한 디자인 전략의 서술이 부족하다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1191091/gaochuang-world-industrial-park-gad",
+  "original_title": "Gaochuang WORLD Industrial Park / gad",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 1432,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "gad",
+    "Gaochuang WORLD Industrial Park",
+    "Zhejiang Zhongnan Construction Group",
+    "Zhejiang Yasha Decoration"
+   ],
+   "questions": [
+    "gad(杰地设计)가 설계한 가오촹 월드 산업단지의 건축적 특징과 공간 구성 방식은 무엇인가요?",
+    "산업단지 설계 시 지속가능성과 효율성을 높이기 위해 어떤 건축적 전략이 적용되었나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "高创WORLD产业园 / gad 杰地设计",
+     "url": "https://www.archdaily.cn/1191094/gao-chuang-shi-jie-chan-ye-yuan-gad-jie-di-she-ji?ad_name=article_cn_redirect=popup"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Gad",
+     "url": "https://www.wikidata.org/wiki/Q3756826"
+    }
+   ],
+   "used": [
+    1
+   ],
+   "chars": 435
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "archdaily.com/1022886/dapur-naga-communal-kitchen-and-dining-space-bamboo-u": {
+  "title_ko": "다푸르 나가: 수피 스커트의 곡선을 입은 대나무 공동 주방",
+  "summary_ko": "인도네시아 발리에 위치한 다푸르 나가는 50명 이상을 수용하는 공동 주방 및 식사 공간이다. 건축가 오린 하디, 줄스 드 라쥬, 엘로라 하디는 경사지의 지형적 차이를 극복하고 수피 무용수의 치마 곡선에서 착안한 안티클래스틱 지붕을 구현했다. 220제곱미터 규모의 이 구조물은 대나무를 활용해 자연 환기와 경관 조망을 극대화한 실험적 건축물이다.",
+  "lens": "고정된 평면을 벗어나 무용수의 회전하는 치마 곡선을 대나무 구조로 번역해 지형의 높낮이를 자연스럽게 덮어낸다.",
+  "why_now": "디지털 설계의 정형화된 그리드에서 벗어나, 유기적인 곡선과 자연 환기를 결합한 대나무 건축이 기후 순응적 공간의 가능성을 제시한다.",
+  "mechanism": "지면의 세 가지 높이 차이를 안티클래스틱 지붕의 물결치는 곡면으로 연결하여, 구조적 강성을 확보함과 동시에 공기 흐름을 유도하는 기류 통로를 형성한다.",
+  "sensory": "대나무의 유연한 질감이 엮인 천장 아래로 열대 바람이 통과하며, 겹겹이 쌓인 지붕 곡선이 시각적으로 율동감을 준다.",
+  "transfer": "경사지 공간을 설계할 때 지형을 평평하게 깎는 대신, 천장의 곡률을 지형의 높낮이에 맞춰 변주하여 공간의 깊이감을 조절하는 연출에 활용한다.",
+  "context": "본 프로젝트는 대나무 건축 전문 교육 기관인 밤부 유와 엘로라 하디가 이끄는 건축 사무소 이부쿠의 협업으로 완성되었다. 이들은 발리의 열대 지형을 활용한 지속 가능한 대나무 건축 실험을 지속하고 있다.",
+  "findings": [],
+  "keywords": [
+   "대나무건축",
+   "안티클래스틱",
+   "지형순응",
+   "공동주방",
+   "발리건축"
+  ],
+  "evidence": "The main conceptual inspiration for Dapur Naga came from the graceful form of a whirling Sufi skirt, whose fluidity guided the development of the building's undulating roof.",
+  "kind": "프로젝트",
+  "depth": 4,
+  "grounding": "full",
+  "depth_reason": "대나무라는 재료의 물성을 안티클래스틱 구조로 해석해 지형과 유기적으로 결합한 구체적인 설계 논리가 돋보인다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1022886/dapur-naga-communal-kitchen-and-dining-space-bamboo-u",
+  "original_title": "Dapur Naga Communal Kitchen and Dining Space / Bamboo U",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1632,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Bamboo U",
+    "IBUKU",
+    "Orin Hardy",
+    "Elora Hardy",
+    "Neil Thomas"
+   ],
+   "questions": [
+    "Dapur Naga 프로젝트에서 대나무 구조의 경사지 시공과 안티클래스틱 지붕은 어떻게 구현되었는가?",
+    "Bamboo U와 IBUKU는 발리의 자연환경 속에서 지속 가능한 대나무 건축을 위해 어떤 협업 방식을 취했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Bamboo Union",
+     "url": "https://www.wikidata.org/wiki/Q708051"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Mitratogel - Togel Hongkong - Togel Singapore - Keluaran Togel Hari Ini - Data SGP HK Priz",
+     "url": "http://ibukunawosika.org"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Ibukun Awosika",
+     "url": "https://www.wikidata.org/wiki/Q22990978"
+    }
+   ],
+   "used": [],
+   "chars": 1544
+  },
+  "depth_raw": 4,
+  "depth_v": 2
+ },
+ "archdaily.com/1038577/how-to-frame-the-landscape-design-strategies-applied-to-residences": {
+  "title_ko": "풍경을 편집하는 건축의 시선: 주거 공간 내 시각적 위계와 프레임 전략",
+  "summary_ko": "아키데일리(ArchDaily)는 대지의 잠재력과 긴장 요소를 식별하여 주거 공간의 조망을 선택, 차단, 강조하는 건축적 프레이밍 전략을 분석한다. 건축가는 개구부의 크기와 배치를 조절해 외부 풍경을 내밀하게 끌어들이거나 인간의 척도를 자연의 거대함과 대비시켜 거주자의 공간 경험을 능동적으로 설계한다.",
+  "lens": "건축은 풍경을 단순히 보여주는 창이 아니라, 거주자의 시선을 강제하고 감정적 강도를 조절하는 정교한 시각적 편집 장치다.",
+  "why_now": "디지털 피로도가 높은 시대에 건축의 내외부 관계를 재설정하여 거주자가 자연과 맺는 감각적 연결 방식을 재정의할 필요가 있다.",
+  "mechanism": "특정 수평선을 포착하는 제어된 개구부나 유리 면의 확장을 통해 실내외 경계를 해체하며, 시각적 위계를 설정해 거주자가 외부 환경을 해석하는 방식을 결정한다.",
+  "sensory": "고정된 프레임 너머로 확장되는 풍경의 깊이감과, 창의 크기 및 위치에 따라 달라지는 빛의 밀도와 공간의 심리적 무게감을 체감한다.",
+  "transfer": "콘티 작업 시 특정 피사체를 강조할 때 창틀을 가상의 뷰파인더로 활용하거나, 인물과 배경의 대비를 극대화하기 위해 개구부의 물리적 크기를 조절하는 연출 기법을 적용한다.",
+  "context": "아키데일리는 2008년 설립되어 전 세계 건축 프로젝트와 기술을 기록하는 플랫폼으로, 최근 빌트99(Built99)와 같은 프로젝트를 통해 지역 맥락과 기후에 순응하는 실무적 지능을 아카이빙하고 있다. 본 분석은 이러한 건축적 맥락을 주거 공간의 조망 설계라는 미시적 관점으로 확장한다.",
+  "findings": [
+   {
+    "text": "아키데일리는 2008년에 설립된 건축 웹사이트로 현재 산티아고, 베를린, 상하이, 멕시코시티에 사무소를 두고 있다.",
+    "s": 3,
+    "quote": "ArchDaily is a website covering architectural news, projects, products, events, interviews and competitions, opinion pieces, among others, catering to architects, designers and other interested parties. It is currently b"
+   }
+  ],
+  "keywords": [
+   "건축 프레이밍",
+   "시각적 위계",
+   "공간 경험",
+   "조망 설계",
+   "아키데일리"
+  ],
+  "evidence": "design strategy goes beyond aesthetic decisions to actively manipulate the phenomenological experience of space.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "주거 공간 내 조망 설계의 건축적 원리를 잘 정리했으나, 구체적인 사례 프로젝트의 상세 분석보다는 보편적 전략 설명에 집중되어 있다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1038577/how-to-frame-the-landscape-design-strategies-applied-to-residences",
+  "original_title": "How to Frame the Landscape: Design Strategies Applied to Residences",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1518,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Spacework Architects",
+    "ArchDaily"
+   ],
+   "questions": [
+    "건축에서 풍경을 프레임하는 디자인 전략은 거주자의 공간 경험에 어떤 심리적 영향을 미치는가?",
+    "실내와 외부의 경계를 허무는 유리 패널 활용 외에 자연을 주거 공간으로 끌어들이는 다른 건축적 기법에는 무엇이 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "ArchDaily | Broadcasting Architecture Worldwide",
+     "url": "http://www.archdaily.com"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "ArchDaily",
+     "url": "https://www.wikidata.org/wiki/Q18712763"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "ArchDaily",
+     "url": "https://en.wikipedia.org/wiki/ArchDaily"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빌트99, 인도 현대 건축의 맥락적 지능을 기록하는 99개의 아카이브",
+     "url": "https://www.designboom.com/architecture/built99-event-india-global-conversations-architects/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "인도 건축의 맥락적 지능을 기록하는 영구 아카이브, 빌트99",
+     "url": "https://www.designboom.com/architecture/built99-coffee-table-book-indian-architecture/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "부감의 시선으로 읽는 도시: 드론 데이터가 드러내는 물질의 층위와 순환",
+     "url": "https://www.archdaily.com/1188215/reading-the-city-from-above-drone-imagery-and-the-material-layers-of-urban-environments"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빌트99: 인도 현대 건축의 맥락적 지능을 기록하는 99개의 시선",
+     "url": "https://www.archdaily.com/1188574/built99-brings-together-99-practices-in-a-survey-of-contemporary-indian-architecture"
+    }
+   ],
+   "used": [
+    1,
+    3
+   ],
+   "chars": 4319
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "wallpaper.com/design-interiors/eunchong-park-creates-emerging-designer-profile": {
+  "title_ko": "창살과 강철의 교차: 박은총의 미니멀 금속 구조물",
+  "summary_ko": "한국의 디자이너 박은총은 철과 스테인리스스틸 같은 금속 소재를 활용해 미니멀한 오브제와 가구를 만든다. 한옥의 창살과 처마 구조에서 영감을 받아 평면적인 패턴을 입체적인 3차원 구조로 번역한다. 그는 금속의 엄격한 오차 허용 범위를 바탕으로 기능과 조형성이 공존하는 작업을 이어간다.",
+  "lens": "전통 창살의 기하학을 오차 없는 강철의 교차 구조로 번역해 공간의 깊이를 만든다.",
+  "why_now": "디지털 피로도가 높은 시대에 수 밀리미터의 오차도 허용하지 않는 금속의 정직한 물성과 손으로 빚어낸 물리적 공정이 주목받고 있다.",
+  "mechanism": "철판의 두께와 벤딩 반경을 고려한 정밀한 도면 설계와 교차하는 선과 면의 구조를 통해 단순한 형태에서 예상치 못한 공간감을 이끌어낸다.",
+  "sensory": "차가운 철재 표면과 빛의 각도에 따라 교차하는 선이 만들어내는 미세한 음영, 그리고 단단하게 맞물린 구조의 무게감이 시각과 촉각을 자극한다.",
+  "transfer": "공간 디자인 콘티에서 직선의 금속 프레임과 창살 구조를 교차 배치해 깊이감을 주는 파티션이나 램프 설계를 위한 레퍼런스로 활용한다.",
+  "context": "서울 건국대학교에서 금속공예 학사와 석사 학위를 취득한 박은총은 9년간 박은총스튜디오를 운영하며 전통 가구와 한옥 창살에서 형태적 기반을 다졌다.",
+  "findings": [
+   {
+    "text": "건국대학교는 서울과 충주에 캠퍼스를 둔 사립 연구 중심 대학이다.",
+    "s": 2,
+    "quote": "Konkuk University is a private research university founded in South Korea in 1931."
+   }
+  ],
+  "keywords": [
+   "금속공예",
+   "창살구조",
+   "미니멀리즘",
+   "교차구조",
+   "박은총"
+  ],
+  "evidence": "EunChong Park takes inspiration from traditional window lattices to create sculptural metal objects, balancing everyday function with artistic expression",
+  "kind": "작가·인터뷰",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "구체적인 작가의 작업 방식과 전통 요소를 다루지만 형식 면에서 일반적인 디자이너 소개 기사에 가깝다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/design-interiors/eunchong-park-creates-emerging-designer-profile",
+  "original_title": "Eunchong Park creates minimalist metal objects through intersecting structures",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 3761,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "EunChong Park",
+    "Parkeunchong Studio",
+    "Konkuk University",
+    "Commune 107"
+   ],
+   "questions": [
+    "박은총 작가가 한국 전통 건축 요소인 '창살'을 금속 공예의 구조적 미학으로 어떻게 재해석하고 있나요?",
+    "금속이라는 소재가 가진 엄격한 물성과 박은총 작가의 미니멀리즘 디자인 철학은 어떤 방식으로 결합되나요?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "위키백과",
+     "title": "Park Chung Hee",
+     "url": "https://en.wikipedia.org/wiki/Park%20Chung%20Hee"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Konkuk University",
+     "url": "https://en.wikipedia.org/wiki/Konkuk%20University"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 1754
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/features/dana-dawud-internet-cinema-1234767134": {
+  "title_ko": "인터넷 시네마: 무한 스크롤을 영화적 서사로 치환하는 법",
+  "summary_ko": "엔젤리시즘01(angelicism01)이 주도하는 '인터넷 시네마'는 소셜 미디어와 네트워크를 통해 수집된 파편적 기록을 재구성한 새로운 영화 형식이다. 이는 디스코드와 트위터 등 온라인 공간에서 생성된 영상과 일상적 기록을 몽타주하여, 인터넷이라는 거대한 아카이브를 하나의 역사적 순간으로 박제한다.",
+  "lens": "인터넷의 무한한 파편을 단순한 데이터가 아닌, 영화적 시간의 질료로 재편하는 아카이브의 연금술이다.",
+  "why_now": "디지털 피로를 유발하던 정보의 과잉 상태가 오히려 영화적 서사를 구축하는 새로운 원동력으로 전환되고 있다.",
+  "mechanism": "디스코드 채널을 통해 대리인들에게 지시를 내려 영상을 수집하고, 이를 기존 영화적 문법과 혼합하여 파편화된 이미지 사이의 인과관계를 인위적으로 생성한다.",
+  "sensory": "아이폰으로 촬영된 로우파이(lo-fi) 질감과 틱톡의 가속화된 리듬이 충돌하며 발생하는 디지털 노이즈와 파편적인 시각적 잔상이 특징이다.",
+  "transfer": "콘티 작업 시 특정 서사를 위해 영상을 찍기보다, SNS상의 파편적 클립들을 수집해 시간 순서가 아닌 감각적 연상 작용으로 편집하는 비선형적 몽타주 기법을 적용할 수 있다.",
+  "context": "홀리스 프램튼의 메타히스토리 개념을 현대적으로 계승하여, 인터넷에 흩어진 파편들을 재배치함으로써 가상의 영화적 전통을 구축한다. 이는 기존의 영화가 인터넷을 단순히 소재로 다루던 방식에서 벗어나, 인터넷의 생산·분배 방식 자체를 영화의 핵심 원리로 삼는다.",
+  "findings": [
+   {
+    "text": "앤솔로지 필름 아카이브는 실험 영화와 아방가르드 영화의 보존 및 전시를 전문으로 하는 국제적인 센터이다.",
+    "s": 2,
+    "quote": "Anthology Film Archives is an international center for the preservation, study, and exhibition of film and video, with a particular focus on independent, experimental, and avant-garde cinema."
+   },
+   {
+    "text": "홀리스 프램튼은 비선형적 구조의 영화를 통해 아방가르드 영화 운동을 정의한 인물이다.",
+    "s": 3,
+    "quote": "Hollis William Frampton Jr. was an American avant-garde filmmaker, photographer, writer, theoretician, and pioneer of digital art. He was best known for his innovative and non-linear structural films that defined the mov"
+   }
+  ],
+  "keywords": [
+   "인터넷 시네마",
+   "메타히스토리",
+   "디지털 아카이브",
+   "비선형 몽타주",
+   "엔젤리시즘01"
+  ],
+  "evidence": "The internet is already a principle of composition.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "인터넷 문화의 생산 방식을 영화의 구조로 치환하는 구체적인 방법론을 제시하며, 아방가르드 영화사적 맥락과 결합해 독창적인 제작 모델을 구축했다.",
+  "v": 3,
+  "url": "https://www.artforum.com/features/dana-dawud-internet-cinema-1234767134/",
+  "original_title": "Internet Cinema’s Infinite Scroll",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "angelicism01",
+    "Film01",
+    "Anthology Film Archives",
+    "Hollis Frampton",
+    "Magellan"
+   ],
+   "questions": [
+    "angelicism01이 주도하는 '인터넷 시네마'가 기존 영화 제작 방식과 구별되는 핵심적인 특징은 무엇인가?",
+    "홀리스 프램튼의 '메타히스토리' 개념이 현대의 디지털 아카이빙 및 재편집 기반 영화들에 어떻게 투영되고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Angelicism01",
+     "url": "https://www.wikidata.org/wiki/Q130264054"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Anthology Film Archives",
+     "url": "https://en.wikipedia.org/wiki/Anthology%20Film%20Archives"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Hollis Frampton",
+     "url": "https://en.wikipedia.org/wiki/Hollis%20Frampton"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "낸시 그레이스 로먼 망원경, 10억 화소로 재구성한 우주의 거대 지형",
+     "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "빛과 오크의 결합, 미켈레 데 루키가 빚어낸 마젤라노 27M의 바다 위 회랑",
+     "url": "https://coolhunting.com/design/aboard-azimuts-magellano-27m/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "바다 위의 움직이는 회랑, 미켈레 데 루키가 빚은 마젤라노 27M 인테리어",
+     "url": "https://www.wallpaper.com/design-interiors/azimut-magellano-27m-superyacht-michele-de-lucchi-amdl-circle"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "La muerte del autorretrato fotográfico en la era post-selfie (2026)",
+     "url": "https://doi.org/10.4995/aniav.2026.24233"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 2825
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "wallpaper.com/architecture/new-cities-of-the-world": {
+  "title_ko": "미래 도시의 설계도: 유토피아적 상상력에서 기후 적응형 인프라로",
+  "summary_ko": "전 세계에서 추진 중인 신도시 프로젝트들은 기후 변화와 인구 이동에 대응하는 새로운 도시 모델을 제시한다. 인도네시아의 누산타라, 부탄의 겔레푸 마인드풀니스 시티, 일본의 도요타 우븐 시티 등은 기술과 자연, 전통을 결합한 공간 구조를 실험한다. 이는 20세기 아키그램과 슈퍼스튜디오가 제안했던 급진적 도시론의 계보를 잇는 동시에, 현대 도시가 직면한 실존적 과제에 대한 건축적 해답을 모색하는 과정이다.",
+  "lens": "신도시를 단순한 인프라 확장이 아닌, 기후 위기와 사회적 요구를 재해석하는 정신적·물리적 실험의 장으로 읽어낸다.",
+  "why_now": "기술 만능주의적 스마트 시티 모델이 한계에 봉착한 시점에서, 20세기 아방가르드 건축가들이 제안했던 유연하고 적응적인 도시 개념이 다시금 유효한 대안으로 호출된다.",
+  "mechanism": "도요타 우븐 시티는 보행자, 자동차, 이동 수단이라는 세 가지 교차 그리드를 통해 이동성 중심의 도시 구조를 설계하며, 겔레푸 마인드풀니스 시티는 지형적 특성과 불교적 가치를 통합한 공간 레이어로 지역 정체성을 구축한다.",
+  "sensory": "디지털 데이터와 결합된 매끄러운 인프라와 자연 지형이 충돌하며 발생하는 비정형적 스케일, 그리고 척박한 환경을 극복하기 위해 도입된 모듈화된 재료의 질감이 공존한다.",
+  "transfer": "콘티 설계 시, 이동 수단에 따라 분리된 동선 체계를 층위별로 시각화하거나, 자연 지형을 인위적 그리드와 결합하여 미래적이고도 생태적인 도시의 레이어를 구축하는 연출을 적용한다.",
+  "context": "아키그램과 슈퍼스튜디오는 1960년대 산업적 생산과 기술 발전에 대응해 도시를 고정된 실체가 아닌 해체와 이동이 가능한 유연한 구조로 재정의했다. 현대의 신도시들은 이러한 전위적 담론을 자원으로 삼아 기후 대응과 사회적 시노그래피를 실천적 인프라로 번역한다.",
+  "findings": [
+   {
+    "text": "아키그램은 1960년부터 1974년까지 활동한 영국의 아방가르드 건축 그룹으로, 기술 발전에 따라 변화하는 사회적 요구에 대응하는 가변적 도시 모델을 제시했다.",
+    "s": 6,
+    "quote": "Archigram was an avant-garde British architectural group (1961–1974) whose unbuilt projects and media-savvy provocations spawned the most influential architectural movement of the 1960s."
+   },
+   {
+    "text": "슈퍼스튜디오는 1966년 이탈리아 피렌체에서 아돌포 나탈리니와 크리스티아노 토랄도 디 프란시아가 설립한 건축 사무소다.",
+    "s": 7,
+    "quote": "Superstudio was an architectural firm, founded in 1966 in Florence, Italy by Adolfo Natalini and Cristiano Toraldo di Francia."
+   },
+   {
+    "text": "부탄의 겔레푸 마인드풀니스 시티는 불교적 가치와 지속 가능한 비즈니스를 결합한 특별 행정 구역으로, 수력 발전을 이용한 비트코인 채굴 등 혁신적 경제 모델을 도입한다.",
+    "s": 1,
+    "quote": "It will be a Mindfulness City, encompassing conscious and sustainable businesses,inspired by Buddhist spiritual heritage, and distinguished by the uniqueness of the Bhutanese identity."
+   },
+   {
+    "text": "도요타 우븐 시티는 이동성 기술과 인프라를 일상생활에 통합하여 사회적 가치를 창출하는 테스트 베드로서의 도시를 지향한다.",
+    "s": 2,
+    "quote": "We’re reimagining how the movement of people, goods, information and energy integrates into everyday life to create new value for society."
+   }
+  ],
+  "keywords": [
+   "신도시",
+   "기후 적응",
+   "도시 인프라",
+   "아키그램",
+   "슈퍼스튜디오"
+  ],
+  "evidence": "architects can’t help imagining new ways for humans to occupy space at all scales.",
+  "kind": "프로젝트",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "역사적 아방가르드 계보와 현대 신도시 프로젝트를 연결하여 도시 설계의 본질적 담론을 구체적인 사례와 함께 제시한다.",
+  "v": 3,
+  "url": "https://www.wallpaper.com/architecture/new-cities-of-the-world",
+  "original_title": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Nusantara",
+    "Gelephu Mindfulness City",
+    "Toyota Woven City",
+    "Archigram",
+    "Superstudio"
+   ],
+   "questions": [
+    "현대 도시 계획에서 기술 중심의 스마트 시티 모델이 직면한 비판적 한계는 무엇인가?",
+    "20세기 아방가르드 건축가들의 유토피아적 도시 구상이 오늘날의 신도시 개발에 어떤 영향을 미치고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Gelephu Mindfulness City",
+     "url": "https://gmc.bt/"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Woven by Toyota",
+     "url": "https://woven.toyota/en/"
+    },
+    {
+     "n": 3,
+     "type": "공식·1차",
+     "title": "ABOUT — MARS CITY DESIGN",
+     "url": "https://www.marscitydesign.com/about"
+    },
+    {
+     "n": 4,
+     "type": "Wikidata",
+     "title": "Archigram",
+     "url": "https://www.wikidata.org/wiki/Q634145"
+    },
+    {
+     "n": 5,
+     "type": "Wikidata",
+     "title": "Superstudio",
+     "url": "https://www.wikidata.org/wiki/Q617456"
+    },
+    {
+     "n": 6,
+     "type": "위키백과",
+     "title": "Archigram",
+     "url": "https://en.wikipedia.org/wiki/Archigram"
+    },
+    {
+     "n": 7,
+     "type": "위키백과",
+     "title": "Superstudio",
+     "url": "https://en.wikipedia.org/wiki/Superstudio"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고정된 주소를 벗어난 주거, 이동하는 건축의 계보와 실천",
+     "url": "https://www.designboom.com/architecture/search-home-fixed-address-prefabricated-houses-floating-dwellings/"
+    },
+    {
+     "n": 9,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "도시의 주도권을 시민에게, 유토피안 아워스 10주년 에디션",
+     "url": "https://www.archdaily.com/1184470/utopian-hours-ten-years-edition-part-2"
+    },
+    {
+     "n": 10,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "정신적 무기로서의 도시: 토리노에서 열린 제10회 유토피안 아워스",
+     "url": "https://www.archdaily.com/1186668/cities-are-mental-weapons-utopian-hours-2026-returns-to-turin-with-sir-peter-cook-and-a-program-on-city-making"
+    },
+    {
+     "n": 11,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "감각의 본질을 벼리는 12가지 미니멀리즘 오브제",
+     "url": "https://www.wallpaper.com/design-interiors/minimalist-gift-guide-2026"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "chars": 10298
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "artforum.com/features/julian-castronovo-verticals-1234767138": {
+  "title_ko": "할리우드 공장의 종말과 수직형 마이크로드라마의 도래",
+  "summary_ko": "할리우드 영화 산업이 고용 감소와 제작 위축으로 쇠퇴하는 사이, 중국발 수직형 마이크로드라마 플랫폼 '릴숏(ReelShort)'이 전 세계 시장을 점유하고 있다. 이들은 세로 프레임에 최적화된 초단편 서사와 데이터 기반의 알고리즘을 결합해, 파편화된 일상 속에서 즉각적인 보상과 복수를 갈구하는 대중을 공략한다.",
+  "lens": "고전적 서사의 무게를 덜어내고, 파편화된 일상 속에서 즉각적인 카타르시스를 제공하는 세로 프레임의 연출 문법을 관찰해야 한다.",
+  "why_now": "디지털 피로와 현실의 경제적 결핍이 극에 달한 시대에, 2분마다 도파민을 공급하는 초단편 영상은 가장 빠르고 강력한 도피처로 기능한다.",
+  "mechanism": "사용자가 유료 재화인 '젬(gem)'을 사용해 서사의 분기점을 선택하거나 결말을 바꾸는 상호작용 장치를 통해 시청자의 능동적 개입을 유도한다.",
+  "sensory": "화면을 가득 채우는 세로형 프레임과 극단적인 감정 표현, 인물들의 과장된 대사는 정교한 미장센보다 즉각적인 자극을 우선시한다.",
+  "transfer": "콘티 제작 시, 1분 내외의 짧은 호흡으로 감정의 폭발과 반전을 배치하고, 관객이 선택권을 행사하는 듯한 인터랙티브한 서사 구조를 도입해 보라.",
+  "context": "릴숏은 2022년 출시 이후 중국 웹 소설의 '다리안(얼굴 때리기)' 같은 복수 서사를 현지화하여 세계적인 플랫폼으로 성장했다. 유진 코틀랴렌코는 이러한 온라인 기반 콘텐츠가 기존 할리우드의 영화적 문법을 잠식하고 재편하는 현상을 주목해 왔다.",
+  "findings": [
+   {
+    "text": "릴숏은 2022년 출시된 중국의 비디오 스트리밍 애플리케이션이다.",
+    "s": 2,
+    "quote": "ReelShort. Chinese video streaming application. Year/Founded: 2022."
+   },
+   {
+    "text": "릴숏은 중국 웹 소설의 특징인 '오만한 CEO' 테마와 서구의 늑대인간, 뱀파이어 설정을 결합하여 해외 사용자를 유인한다.",
+    "s": 7,
+    "quote": "ReelShort, a short drama software under Chinese Online, a representative of Chinese digital publishing enterprises, has been developing rapidly, and its short dramas, relying on the theme of “Overbearing CEO”, which is a"
+   }
+  ],
+  "keywords": [
+   "마이크로드라마",
+   "릴숏",
+   "수직형콘텐츠",
+   "서사구조",
+   "플랫폼"
+  ],
+  "evidence": "There’s a new multibillion-dollar motion picture industry in Hollywood, and it isn’t Hollywood. These new motion pictures are called duanju, but they’re perhaps better known as microdramas or verticals.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "할리우드 산업의 쇠퇴와 신흥 플랫폼의 부상을 산업적·문화적 맥락에서 분석하며, 구체적인 서사 기법과 수익 모델까지 상세히 다루고 있다.",
+  "v": 3,
+  "url": "https://www.artforum.com/features/julian-castronovo-verticals-1234767138/",
+  "original_title": "Myth and Microdrama",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "ReelShort",
+    "Eugene Kotlyarenko"
+   ],
+   "questions": [
+    "할리우드 전통 영화 산업의 쇠퇴와 중국 중심의 수직형 숏폼 드라마(duanju) 시장의 급성장은 어떤 연관이 있는가?",
+    "릴숏(ReelShort) 같은 마이크로드라마 플랫폼이 전 세계 대중을 사로잡은 서사적·형식적 특징은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "ReelShort: Every Second Is Drama",
+     "url": "https://www.reelshort.com/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "ReelShort",
+     "url": "https://www.wikidata.org/wiki/Q124739528"
+    },
+    {
+     "n": 3,
+     "type": "Wikidata",
+     "title": "Eugene Kotlyarenko",
+     "url": "https://www.wikidata.org/wiki/Q114912498"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "스크린으로 옮겨온 인터넷의 미로: 2026년 영화 산업의 온라인적 전환",
+     "url": "https://www.artforum.com/features/eugene-kotlyarenko-movies-1234765001/"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "수직의 도파민: 스마트폰 화면을 점유한 초단편 마이크로 드라마의 구조",
+     "url": "https://www.dazeddigital.com/film-tv/article/71084/1/horny-vertical-micro-romances-tiktok-youtube-shorts-reelshort-microdrama?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-horny-hopeful-world-of-vertical-micro-romances"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "공포의 문턱을 지우는 서브버전: 비전통적 컬트 영화 7선",
+     "url": "https://www.dazeddigital.com/film-tv/article/71259/1/7-horror-films-for-people-who-hate-who-dislike-horror-halloween-list-spooky?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=7-horror-films-for-people-who-don-t-like-being-scared"
+    },
+    {
+     "n": 7,
+     "type": "학술·비평",
+     "title": "Analysis of the Empathy Communication Strategy for the Short Drama Overseas Platform ReelS",
+     "url": "https://doi.org/10.12677/jc.2025.137182"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 4780
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "artforum.com/features/hito-steyerl-vector-perspective-1234767104": {
+  "title_ko": "벡터 원근법: 히토 슈타이얼이 분석한 인공지능 시대의 시각과 시장",
+  "summary_ko": "히토 슈타이얼은 르네상스 선원근법이 인간 중심적 재현을 위해 고안된 것과 달리, 생성형 인공지능의 '벡터 원근법'은 잠재 공간 내 데이터 압축과 가치 평가를 통해 작동한다고 진단한다. 그는 머신러닝 모델의 이미지 생성 논리가 시장의 가격 결정 기제와 유사하게 정보를 압축하고 서열화하는 과정임을 논증한다.",
+  "lens": "이미지를 보는 방식에서 가치를 매기는 방식으로의 전환, 인공지능의 잠재 공간을 금융 시장의 가격 결정 시스템으로 읽어내는 감각적 결단이다.",
+  "why_now": "인공지능이 생성한 이미지가 범람하는 시대에, 시각적 재현의 본질이 광학적 투영이 아닌 데이터의 시장적 가치 산출로 이동했음을 포착해야 한다.",
+  "mechanism": "이미지 생성 모델은 신경망의 병목 현상을 통해 데이터를 압축하고, 이 과정에서 발생하는 벡터 간의 거리를 최소화하는 손실 최적화 논리를 따른다.",
+  "sensory": "고정된 단일 시점의 투명한 창이 아닌, 수만 개의 다차원 좌표가 충돌하고 재조합되는 비정형적이고 휘발적인 데이터의 흐름이 감지된다.",
+  "transfer": "이미지 연출 시 단일 프레임의 구도보다, 대상이 어떤 데이터 셋과 프로토콜을 통해 가치화되는지 그 시스템적 구조를 콘티의 배경 레이어로 삼아야 한다.",
+  "context": "히토 슈타이얼은 미디어와 기술, 이미지의 글로벌 유통을 탐구해 온 작가이자 이론가다. 레오나르도 다 빈치의 선원근법을 고전적 도상으로 설정하고 이를 현대의 인공지능 기술과 대조하는 방식은 그녀의 이전 작업인 '깨진 창문의 도시'에서 보여준 기술과 사회적 공간의 상관관계 탐구와 맥을 같이 한다.",
+  "findings": [
+   {
+    "text": "슈타이얼은 베를린 예술대학교에서 뉴미디어 아트 교수로 재직했으며, 대리 정치 연구 센터를 공동 설립했다.",
+    "s": 2,
+    "quote": "Until 2024, she was a professor of New Media Art at the Berlin University of the Arts, where she co-founded the Research Center for Proxy Politics"
+   },
+   {
+    "text": "레오나르도 다 빈치는 르네상스 인문주의 이상을 구현한 이탈리아의 다재다능한 인물로, 선원근법을 포함한 다양한 과학적·예술적 업적을 남겼다.",
+    "s": 3,
+    "quote": "Leonardo is widely regarded as a genius who epitomised the Renaissance humanist ideal, and his collective works contributed to the development of European art"
+   }
+  ],
+  "keywords": [
+   "벡터 원근법",
+   "잠재 공간",
+   "데이터 압축",
+   "가치 평가",
+   "히토 슈타이얼"
+  ],
+  "evidence": "Vector perspective is not a way of seeing but a way of pricing: compressing the world into a space where everything is valued against everything else.",
+  "kind": "작가·인터뷰",
+  "depth": 5,
+  "grounding": "full",
+  "depth_reason": "예술 이론을 시장 경제와 인공지능 기술 구조로 연결하는 독창적인 분석 틀을 제시하며, 향후 영상 및 공간 연출의 방법론적 전환을 시사한다.",
+  "v": 3,
+  "url": "https://www.artforum.com/features/hito-steyerl-vector-perspective-1234767104/",
+  "original_title": "The Price of Vision: Hito Steyerl on How Markets See",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Hito Steyerl",
+    "Leonardo da Vinci",
+    "Erwin Panofsky",
+    "Codex Atlanticus",
+    "Perspective as Symbolic Form"
+   ],
+   "questions": [
+    "히토 슈타이얼이 정의하는 '벡터 원근법(vector perspective)'은 르네상스의 선원근법과 기술적, 철학적으로 어떻게 다른가?",
+    "머신러닝 모델의 잠재 공간(latent space)에서 일어나는 정보 압축과 재구성이 시각적 재현의 본질을 어떻게 변화시키고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Hito Steyerl",
+     "url": "https://www.wikidata.org/wiki/Q98366"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "Hito Steyerl",
+     "url": "https://en.wikipedia.org/wiki/Hito%20Steyerl"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Leonardo da Vinci",
+     "url": "https://en.wikipedia.org/wiki/Leonardo%20da%20Vinci"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "신성한 도상의 전유: 트랜스젠더 모델들이 재현한 최후의 만찬",
+     "url": "https://hyperallergic.com/smiles-meyer-queers-the-last-supper/"
+    },
+    {
+     "n": 5,
+     "type": "학술·비평",
+     "title": "Hito Steyerl (2018)",
+     "url": "https://doi.org/10.4000/critiquedart.62246"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3
+   ],
+   "chars": 2829
+  },
+  "depth_raw": 5,
+  "depth_v": 2
+ },
+ "artforum.com/columns/josef-strau-red-marble-1234767116": {
+  "title_ko": "고대 이집트의 꿈과 붉은 대리석: 요제프 슈트라우가 마주한 비평의 공포",
+  "summary_ko": "작가 요제프 슈트라우는 멕시코 여행 후 유럽으로 돌아온 뒤 꾼 파편적인 악몽과 고대 이집트의 조각 공사장을 회고한다. 그는 가상의 공사장에서 마주한 강렬하고 불길한 붉은 대리석 바닥을 통해 예술 비평의 의무감과 창작의 공포를 탐색한다. 이 글은 꿈이라는 비선형적 매체를 통해 동시대 예술가와 비평가가 처한 강박적 소통의 구조를 은유한다.",
+  "lens": "꿈속의 강렬한 붉은 대리석은 비평이라는 언어가 지닌 폭력성과 말할 수 없는 공포를 드러낸다.",
+  "why_now": "디지털 화면의 과잉 속에서 꿈과 무의식이라는 아날로그적 원천을 통해 창작의 강박을 되짚는다.",
+  "mechanism": "파편화된 수면 시간 동안 재생되는 서사의 해체와, 기억을 붙잡기 위해 빠르게 글을 쓰는 '나사 풀기(unscrewing)' 기법으로 작동한다.",
+  "sensory": "어두운 실내와 고대의 거친 석재, 그리고 바닥에 스며든 피처럼 붉은 대리석의 원색적 충격이 대비된다.",
+  "transfer": "공간 연출이나 영상 콘티에서 인위적인 조명과 비현실적인 붉은 색채를 활용해 심리적 불안감을 시각화한다.",
+  "context": "미국 동시대 미술 잡지 아트포럼(Artforum)에 기재된 에세이로 작가 요제프 슈트라우(Josef Strau)의 내면적 글쓰기 형식을 보여준다.",
+  "findings": [
+   {
+    "text": "요제프 슈트라우는 1957년에 태어난 작가이다.",
+    "s": 1,
+    "quote": "Josef Strau. artist (born 1957)."
+   },
+   {
+    "text": "아트포럼은 1962년에 창간된 미국의 동시대 미술 잡지이다.",
+    "s": 2,
+    "quote": "Artforum. American contemporary art magazine. Year/Founded: 1962."
+   },
+   {
+    "text": "아트포럼은 펜스키 미디어 코퍼레이션의 자회사인 아트포럼 미디어에서 발행한다.",
+    "s": 4,
+    "quote": "Artforum is published by Artforum Media, LLC, a subsidiary of Penske Media Corporation."
+   }
+  ],
+  "keywords": [
+   "요제프슈트라우",
+   "아트포럼",
+   "무의식",
+   "조각",
+   "비평"
+  ],
+  "evidence": "The Dream of the Red Marble",
+  "kind": "작가·인터뷰",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "작가 개인의 꿈과 비평적 불안을 다룬 에세이로 구체적인 조형적 묘사가 흥미롭다.",
+  "v": 3,
+  "url": "https://www.artforum.com/columns/josef-strau-red-marble-1234767116/",
+  "original_title": "The Dream of the Red Marble",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Josef Strau",
+    "Artforum"
+   ],
+   "questions": [
+    "요제프 슈트라우(Josef Strau)의 예술적 실천에서 '글쓰기'와 '꿈'은 어떤 관계를 맺고 있는가?",
+    "본문에서 언급된 'unscrewing'이라는 개념은 작가의 창작 과정에서 어떤 의미를 지니는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Josef Strau",
+     "url": "https://www.wikidata.org/wiki/Q108354103"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Artforum",
+     "url": "https://www.wikidata.org/wiki/Q386599"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Josef Mengele",
+     "url": "https://en.wikipedia.org/wiki/Josef%20Mengele"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Artforum",
+     "url": "https://en.wikipedia.org/wiki/Artforum"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "로잘린드 크라우스가 짚어낸 1970년대 조각의 본질: '포스트 미니멀즘'이라는 이름의 함정",
+     "url": "https://www.artforum.com/columns/rosalind-krauss-makes-sense-minimalism-fta-1234763712/"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "셰리 레빈의 이중 부정: 복제의 복제를 거듭하는 탈저자성",
+     "url": "https://www.artforum.com/columns/sherrie-levine-double-negative-fta-1234763992/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "모더니즘의 유령: 인체 형상이 회화로 복귀한 방식",
+     "url": "https://www.artforum.com/columns/figures-of-modernism-fta-1234765297/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "아트포럼이 기록한 2026년: 동시대 예술의 파편과 감각의 목록",
+     "url": "https://www.artforum.com/features/top-ten-best-of-2026-1234763932/"
+    },
+    {
+     "n": 9,
+     "type": "학술·비평",
+     "title": "JOSEF STRAU: VOICES AND SUBSTITUTES. (2008)",
+     "url": "https://openalex.org/W2962235257"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    4
+   ],
+   "chars": 4137
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "artforum.com/columns/january-2027-toc-1234766649": {
+  "title_ko": "아트포럼 2027년 1월호: 하이퍼파이낸스와 서사의 재구축",
+  "summary_ko": "아트포럼 2027년 1월호는 브라이스 마든의 회화적 긴장부터 요제프 슈트라우의 꿈 일기, 히토 슈타이얼이 분석한 하이퍼파이낸스 시대의 새로운 관점까지 동시대 미술의 비평적 지형을 조명한다. 특히 기술과 금융이 뒤섞인 환경 속에서 예술이 어떻게 매체와 서사를 재구성하는지 다각도로 탐구한다.",
+  "lens": "금융 자본과 디지털 감시가 일상이 된 시대, 예술은 어떻게 고정된 시선을 해체하고 새로운 관점을 제시하는가.",
+  "why_now": "이미지가 초단위로 소비되는 하이퍼파이낸스 환경에서, 예술은 더 이상 관조의 대상이 아닌 데이터와 서사가 충돌하는 접점이 되었다.",
+  "mechanism": "요제프 슈트라우는 포스터, 주석, 자석, 테이프 등 일상적이고 파편적인 재료를 물리적으로 결합하여 서사의 층위를 구성한다.",
+  "sensory": "산화된 금속의 차가운 물성과 테이프가 남긴 불규칙한 흔적, 자석이 뿜어내는 정적인 긴장감이 공간의 서사를 구축한다.",
+  "transfer": "영상 콘티 설계 시, 인물과 공간의 관계를 설명하는 대신 사물(오브제)의 물리적 결합 방식만으로 시간의 흐름을 암시하는 미장센을 구성하라.",
+  "context": "본지는 브라이스 마든의 추상 회화와 셰리 레빈의 복제 미학을 지속적으로 다루며 예술의 저자성과 매체성을 비평해왔다. 요제프 슈트라우는 1980년대 쾰른 예술 현장을 배경으로 비생산적인 태도를 견지하며 설치 작업을 이어온 작가다.",
+  "findings": [
+   {
+    "text": "요제프 슈트라우는 1957년생 작가로, 1980년대 쾰른 예술 현장의 비생산적 태도에 관한 에세이를 발표한 바 있다.",
+    "s": 1,
+    "quote": "Josef Strau. artist (born 1957)."
+   },
+   {
+    "text": "요제프 슈트라우는 2006년 전시에서 램프, 금속 와이어, 접착 테이프 등을 활용해 예술 세계에 대한 통찰을 담은 설치 작업을 선보였다.",
+    "s": 9,
+    "quote": "It discusses the counterpart of Strau show's, Voices and Substitutes, in which he made an installation of floor lamps, metal wire, adhesive tape, and handwritten tags."
+   }
+  ],
+  "keywords": [
+   "하이퍼파이낸스",
+   "비평적 매체",
+   "서사의 재구성",
+   "물리적 설치"
+  ],
+  "evidence": "Hito Steyerl theorizes a new form of perspective for the age of hyperfinance",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "partial",
+  "depth_reason": "아트포럼의 최신 담론을 요약하고 작가의 작업 맥락을 확인했으나, 개별 프로젝트의 상세 분석보다는 잡지의 전체적인 비평적 기조를 다루기 때문이다.",
+  "v": 3,
+  "url": "https://www.artforum.com/columns/january-2027-toc-1234766649/",
+  "original_title": "January 2027 Table of Contents",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 1716,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Josef Strau",
+    "Brice Marden",
+    "Christopher Williams",
+    "Hito Steyerl",
+    "Artforum"
+   ],
+   "questions": [
+    "Artforum 2027년 1월호에서 다루는 현대 미술의 주요 담론과 비평적 흐름은 무엇인가?",
+    "Josef Strau와 같은 작가들이 현대 미술 매체와 서사를 어떻게 재구성하고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Josef Strau",
+     "url": "https://www.wikidata.org/wiki/Q108354103"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Brice Marden",
+     "url": "https://www.wikidata.org/wiki/Q475416"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Josef Mengele",
+     "url": "https://en.wikipedia.org/wiki/Josef%20Mengele"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Brice Marden",
+     "url": "https://en.wikipedia.org/wiki/Brice%20Marden"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "강 위에 띄운 제단, 19세기 페리 터미널의 빛나는 변주",
+     "url": "https://www.architecturaldigest.com/story/artists-helen-marden-and-the-late-brice-marden-refashion-a-19th-century-ferry-terminal"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "로잘린드 크라우스가 짚어낸 1970년대 조각의 본질: '포스트 미니멀즘'이라는 이름의 함정",
+     "url": "https://www.artforum.com/columns/rosalind-krauss-makes-sense-minimalism-fta-1234763712/"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "셰리 레빈의 이중 부정: 복제의 복제를 거듭하는 탈저자성",
+     "url": "https://www.artforum.com/columns/sherrie-levine-double-negative-fta-1234763992/"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "브라이스 마든이 구축한 추상의 중립성: 4 (Bone)에 나타난 회화적 긴장",
+     "url": "https://www.artforum.com/columns/hal-foster-brice-marden-1234765319/"
+    },
+    {
+     "n": 9,
+     "type": "학술·비평",
+     "title": "JOSEF STRAU: VOICES AND SUBSTITUTES. (2008)",
+     "url": "https://openalex.org/W2962235257"
+    }
+   ],
+   "used": [
+    1,
+    9
+   ],
+   "chars": 3749
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dazeddigital.com/music/article/71536/1/10-musicians-to-watch-in-2027-music-trends-viral-gen-z-artists": {
+  "title_ko": "알고리즘의 파편 속에서: 2027년 음악 지형을 재편할 10인의 아티스트",
+  "summary_ko": "2026년 음악 산업은 니나지라치(Ninajirachi)와 제인 리무버(Jane Remover) 등이 주도한 맥시멀리즘 팝의 부상으로 팝과 언더그라운드의 이분법이 붕괴했다. 알고리즘에 의해 개인화된 청취 경험이 주류가 된 시대, 영국과 한국, 스웨덴 등지에서 규칙을 재정의하는 차세대 뮤지션 10인이 2027년의 새로운 물결을 예고한다.",
+  "lens": "알고리즘이 파편화한 개인의 취향을 주류 팝의 새로운 원형으로 치환하며, 고립된 방 안의 사운드를 거대 무대로 이식하는 창작 방식에 주목한다.",
+  "why_now": "디지털 네이티브 세대에게 인터넷은 현실의 결핍을 보완하는 물리적 영토가 되었으며, 이들이 구축한 고유한 시각적·청각적 문법이 기존 팝의 경계를 지우고 있다.",
+  "mechanism": "인터넷 하위문화에서 습득한 맥시멀리즘 미학을 고밀도의 전자음악으로 치환하고, 이를 뮤직비디오와 시각 예술을 결합한 다매체적 서사로 확장한다.",
+  "sensory": "디지털 기기의 글리치(glitch) 노이즈와 과잉된 사운드 질감, 비정형적인 보컬 변조가 결합하여 현실과 가상의 경계가 모호한 감각을 유도한다.",
+  "transfer": "공간 연출 시 특정 장르의 문법에 갇히지 말고, 파편화된 이미지와 고밀도 사운드를 다층적으로 배치하여 관람객이 스스로 서사를 구성하게 하는 동선 설계가 필요하다.",
+  "context": "니나지라치, 제인 리무버, 언더스코어는 2026년 코첼라 무대와 데이즈드 커버를 통해 인터넷 포럼 기반의 미학을 주류 팝의 핵심으로 격상시켰다. 이는 과거 고립된 환경에서 형성된 디지털 맥시멀리즘이 오프라인의 물리적 공간을 점유하며 음악 지형을 재편하는 과정과 궤를 같이한다.",
+  "findings": [
+   {
+    "text": "니나지라치는 2025년 데뷔 앨범 'I Love My Computer'로 비평가들의 찬사를 받으며 국제적인 인지도를 얻었다.",
+    "s": 3,
+    "quote": "Her 2025 debut album, I Love My Computer, received critical acclaim and propelled her to international recognition."
+   },
+   {
+    "text": "제인 리무버는 2023년 트랜스젠더임을 밝힌 후, 임사 체험에서 영감을 받은 슈게이징 및 포스트 록 콘셉트 앨범 'Census Designated'를 발표했다.",
+    "s": 4,
+    "quote": "After coming out as transgender, they released their second studio album, Census Designated, in 2023, a shoegaze and post-rock concept album inspired by a \"near-death experience\" on a road trip."
+   }
+  ],
+  "keywords": [
+   "맥시멀리즘",
+   "디지털 네이티브",
+   "장르 해체",
+   "인터넷 미학"
+  ],
+  "evidence": "the traditional binary of ‘pop’ and ‘underground’ buckled under the weight of the algorithm and fractured into a multitude of personalised, ‘For You’ listening pages.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "동시대 음악 산업의 구조적 변화를 아티스트 사례와 함께 분석했으나, 미래 전망에 치중하여 구체적인 작업 기법의 심층적 분석은 제한적이다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/music/article/71536/1/10-musicians-to-watch-in-2027-music-trends-viral-gen-z-artists?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=10-musicians-to-watch-in-2027",
+  "original_title": "10 musicians to watch in 2027",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Ninajirachi",
+    "Jane Remover",
+    "underscores",
+    "NOVAGANG"
+   ],
+   "questions": [
+    "2026년 이후 음악 산업에서 '팝'과 '언더그라운드'의 경계가 무너진 구체적인 배경과 알고리즘의 영향은 무엇인가?",
+    "기사에서 언급된 'UK Ug'와 '하이퍼팝'의 음악적 특징과 이들이 현재 주류 팝 시장에 미치는 영향은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Ninajirachi",
+     "url": "https://www.wikidata.org/wiki/Q77201716"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Jane Remover",
+     "url": "https://www.wikidata.org/wiki/Q115920342"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Ninajirachi",
+     "url": "https://en.wikipedia.org/wiki/Ninajirachi"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Jane Remover",
+     "url": "https://en.wikipedia.org/wiki/Jane%20Remover"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "카넬 페라귀, 인터넷 요정에서 일렉트로닉 팝의 새로운 파동으로",
+     "url": "https://www.dazeddigital.com/music/article/71549/1/how-frances-cannelle-went-from-internet-it-girl-to-electronic-pop-star?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-cannelle-went-from-internet-it-girl-to-electronic-pop-star"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "사이버 공간의 맥시멀리즘: 언더스코어스, 니나지라치, 제인 리무버가 쓴 팝의 새 문법",
+     "url": "https://www.dazeddigital.com/music/article/71358/1/underscores-ninajirachi-jane-remover-interview-coachella-2026-breakthrough-music?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2026-the-year-underscores-ninajirachi-and-jane-remover-changed-pop"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고너 팝의 탄생: 2참이 재구성한 팝의 파편들",
+     "url": "https://www.dazeddigital.com/music/article/71505/1/listen-to-2charm-s-dazed-mix-of-pop-obsessions-ninajirachi-underscores?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=listen-to-2charm-s-mix-of-pop-obsessions"
+    },
+    {
+     "n": 8,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "고립의 편집학: 카이 뉴먼이 픽셀의 늪에서 탈출하는 법",
+     "url": "https://www.dazeddigital.com/music/article/71036/1/ky-newman-locked-in-focus-playlist-alex-g-jane-remover-skrillex?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=listen-to-ky-newman-s-locked-in-playlist"
+    }
+   ],
+   "used": [
+    3,
+    4,
+    6
+   ],
+   "chars": 3504
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction": {
+  "title_ko": "2027년을 관통할 11편의 서사: 파편화된 개인과 사회적 신화의 재구성",
+  "summary_ko": "2027년 출간 예정인 문학 신작 11편은 90년대 LA 재판 기록부터 근미래의 강제 통합 사회까지 다양한 시공간을 배경으로 한다. 스테파니 댄러, 줄리아 암필드 등 작가들은 계급, 퀴어 정체성, 장애, 세대 간 트라우마를 날카로운 문체로 엮어내며 동시대의 비틀린 단면을 기록한다.",
+  "lens": "개인의 고립을 극단적 환경에 투사하여 사회적 신화가 어떻게 붕괴하고 재조립되는지 관찰하는 서사적 실험이다.",
+  "why_now": "디지털 과잉 시대에 개인의 기억과 신체적 한계를 매개로 현실을 재해석하는 문학적 시도가 다시금 주목받고 있다.",
+  "mechanism": "비정상적인 시간의 루프, 혹은 극한의 지리적 환경을 설정하여 인물 간의 긴장도를 강제로 증폭시키는 구조를 취한다.",
+  "sensory": "빙하의 차가운 질감, 슬럼가의 소음, 그리고 기억의 왜곡이 만들어내는 불안정한 공감각적 잔상을 강조한다.",
+  "transfer": "인물의 심리적 균열을 시각화할 때, 특정 공간(예: 닫힌 캠퍼스, 고립된 해변)의 물리적 압박감을 강조하는 미장센을 구성하라.",
+  "context": "스테파니 댄러는 베스트셀러 '스윗비터'로 데뷔했으며, 줄리아 암필드는 '우리 아내들이 바다 밑에' 등 퀴어 서사와 극한 환경을 결합한 독보적 영역을 구축해 왔다. 이번 신작들은 작가들의 기존 스타일인 예리한 인물 묘사와 사회 비판적 시각을 더욱 확장한 결과물이다.",
+  "findings": [
+   {
+    "text": "스테파니 댄러는 1983년생 미국 작가로, 데뷔작 '스윗비터'가 뉴욕타임스 베스트셀러에 오르며 드라마화된 바 있다.",
+    "s": 3,
+    "quote": "Her debut novel, Sweetbitter (2016), was a New York Times bestseller and was adapted into a television show by the same name."
+   },
+   {
+    "text": "줄리아 암필드는 1990년생 영국 작가로, '우리 아내들이 바다 밑에' 등의 작품을 통해 이름을 알렸다.",
+    "s": 4,
+    "quote": "Julia Armfield (born 1990) is an English author. She is known for her novels Our Wives Under the Sea (2022) and Private Rites (2024)."
+   }
+  ],
+  "keywords": [
+   "동시대문학",
+   "사회적신화",
+   "서사구조",
+   "퀴어서사",
+   "극한환경"
+  ],
+  "evidence": "A meditation on bias, storytelling and the construction of mythos, Danler’s writing and story development are unbelievably sharp and incisive.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "문학 신작 리스트를 통해 동시대 사회적 담론의 흐름을 짚어내고 있으나, 개별 작품의 구체적인 미학적 장치보다는 정보 전달에 집중되어 있다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=11-novels-that-everyone-will-be-reading-in-2027",
+  "original_title": "11 novels that everyone will be reading in 2027",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 9000,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Stephanie Danler",
+    "Julia Armfield",
+    "Emmelie Prophète",
+    "Kathryn Bromwich",
+    "Nicole Flattery"
+   ],
+   "questions": [
+    "2027년에 출간될 주요 소설들이 다루는 현대 사회의 이슈(계급, 퀴어, 장애 등)는 무엇인가?",
+    "각 작가들이 이전 작품에서 보여준 문학적 스타일이 이번 신작에서 어떻게 발전했는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Stephanie Danler",
+     "url": "https://www.wikidata.org/wiki/Q98101102"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "Julia Armfield",
+     "url": "https://www.wikidata.org/wiki/Q113386724"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Stephanie Danler",
+     "url": "https://en.wikipedia.org/wiki/Stephanie%20Danler"
+    },
+    {
+     "n": 4,
+     "type": "위키백과",
+     "title": "Julia Armfield",
+     "url": "https://en.wikipedia.org/wiki/Julia%20Armfield"
+    }
+   ],
+   "used": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "chars": 496
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dazeddigital.com/music/article/71580/1/music-photo-stories-2026-taipei-bucharest-london-lost-nightclub-pokemon": {
+  "title_ko": "2026년의 밤: 버려진 타워와 사원에서 길어 올린 동시대 라이브 현장",
+  "summary_ko": "2026년 한 해 동안 세계 각지에서 기록된 음악과 밤의 풍경을 조명한다. 부쿠레슈티의 폐쇄된 소련 시대 타워 블록에서 열린 퀴어 파티부터 대만 사원 내부의 레이브까지, 주류에서 밀려난 공동체가 스스로 공간을 점유하고 재구성하는 방식을 포착했다.",
+  "lens": "고정된 용도의 공간을 해체하고 그 자리에 비정형의 집단적 에너지를 채워 넣는 나이트라이프의 공간적 전유를 관찰한다.",
+  "why_now": "디지털 연결이 일상화된 시대에, 물리적 고립을 돌파하려는 인간의 본능적인 연대가 버려진 건축물과 종교적 성소라는 이질적 장소에서 발현되고 있다.",
+  "mechanism": "소련 시대의 삭막한 콘크리트 골조와 사원의 정적인 종교적 장식을 레이브의 강렬한 비트와 조명으로 덧씌워 공간의 시간성을 변주한다.",
+  "sensory": "차가운 콘크리트 벽면의 질감과 사원 특유의 향 냄새, 여기에 반복적인 베이스 음향이 겹쳐지며 발생하는 원초적이고 밀도 높은 현장감을 자아낸다.",
+  "transfer": "공간의 기존 맥락을 지우지 않고 그 위에 하위문화의 레이어를 얹는 방식으로, 로케이션 촬영 시 장소의 역사적 잔재와 현대적 소음을 대비시키는 샷 구성을 제안한다.",
+  "context": "찰리 XCX(Charli xcx)와 올리비아 로드리고(Olivia Rodrigo) 등 동시대 아이콘들이 주도하는 공연 문화는 이미 하이브리드 공간과 수공예적 미학을 통해 새로운 연대의 장을 구축해왔다. 이는 버려진 장소를 전유하는 언더그라운드 씬의 움직임과 궤를 같이하며, 공간의 사회적 시노그래피를 확장하는 흐름이다.",
+  "findings": [],
+  "keywords": [
+   "공간전유",
+   "언더그라운드",
+   "나이트라이프",
+   "공간시노그래피"
+  ],
+  "evidence": "Dancing is a vertical expression of a horizontal desire",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "다양한 지역의 현장을 기록한 리스트 형식의 기사로, 각 사례의 공간적 특성과 사회적 맥락을 요약하여 전달한다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/music/article/71580/1/music-photo-stories-2026-taipei-bucharest-london-lost-nightclub-pokemon?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=the-10-best-music-photo-stories-of-2026",
+  "original_title": "The 10 best music photo stories of 2026",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 6459,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "George Bernard Shaw",
+    "Charli xcx",
+    "Olivia Rodrigo",
+    "Toy Tonics",
+    "Pokémon"
+   ],
+   "questions": [
+    "대만 사원에서 열리는 레이브 파티와 종교적 공간의 결합은 어떤 배경에서 이루어졌는가?",
+    "부쿠레슈티의 버려진 소련 시대 건물에서 피어난 퀴어 나이트라이프와 언더그라운드 문화의 특징은 무엇인가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Charli XCX",
+     "url": "https://www.wikidata.org/wiki/Q5084390"
+    },
+    {
+     "n": 2,
+     "type": "위키백과",
+     "title": "George Bernard Shaw",
+     "url": "https://en.wikipedia.org/wiki/George%20Bernard%20Shaw"
+    },
+    {
+     "n": 3,
+     "type": "위키백과",
+     "title": "Charli XCX",
+     "url": "https://en.wikipedia.org/wiki/Charli%20XCX"
+    },
+    {
+     "n": 4,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "데이지 체인 필드: 사적인 취향의 연대가 구축한 여성 중심의 축제 지형",
+     "url": "https://www.dazeddigital.com/music/article/70889/1/olivia-rodrigo-daisy-chain-fields-fans-portraits?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=daisy-chain-fields-meet-the-fans-at-olivia-rodrigo-s-all-women-festival"
+    },
+    {
+     "n": 5,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "소피아 카스텔론, 찰리 XCX의 무대를 찢긴 니트의 미학으로 채우다",
+     "url": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look"
+    },
+    {
+     "n": 6,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "애플 뮤직 홀, 공연의 밀도와 디지털 중계 사이의 균형을 찾다",
+     "url": "https://www.dazeddigital.com/music/article/71572/1/inside-2026-apple-music-hall-charli-xcx-jorja-smith?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=exclusive-photos-of-charli-xcx-jorja-smith-and-more-at-apple-music-hall"
+    },
+    {
+     "n": 7,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "느슨한 실루엣과 낡은 질감, 엠패스가 구축한 동시대적 불완전함",
+     "url": "https://www.dazeddigital.com/fashion/article/70890/1/empath-charli-xcx-la-label-sexy-wardrobe-staples-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=empath-is-the-charli-xcx-approved-label-giving-wardrobe-staples-a-sexy-edge"
+    }
+   ],
+   "used": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "chars": 4383
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "dazeddigital.com/beauty/article/71579/1/dykes-mosh-pits-and-bushes-the-9-most-viewed-beauty-photo-stories-of-2026": {
+  "title_ko": "모쉬 핏과 초장발의 신체: 2026년 뷰티 사진이 포착한 주변부의 지형도",
+  "summary_ko": "데이즈드가 선정한 2026년 주요 뷰티 사진 스토리는 멜버른의 음모 기록부터 런던의 다이크 마치, 리우데자네이루의 트랜스 남성 볼룸, 라스베이거스의 초장발 대회까지 전 세계의 주변부와 하위문화를 횡단한다. 이 작업들은 사람들이 파티와 저항의 현장에서 신체를 어떻게 꾸미고 드러냈는지를 감각적 비주얼로 기록했다.",
+  "lens": "디지털 피로를 돌파하는 신체의 원초적 물질성과 하위문화의 저항적 실천을 뷰티의 언어로 번역한다.",
+  "why_now": "가상 이미지의 범홍 속에서 신체에 직접 새겨진 털, 머리카락, 땀방울 같은 물질적 증거들이 동시대 시각 문화의 가장 날카로운 기록으로 부상했다.",
+  "mechanism": "비디오와 사진 매체를 통해 모쉬 핏의 거친 질감과 초장발 대회의 백스테이지를 밀착 포착하여 관객을 행사의 현장 한가운데로 밀어 넣는다.",
+  "sensory": "허벅지까지 늘어뜨린 초장발의 물리적 무게와 클럽의 땀에 젖은 토르소, 가죽 의상과 민속 설화의 그로테스크한 실루엣이 시각적 충격을 준다.",
+  "transfer": "뮤직비디오나 패션 필름의 콘티에서 언더그라운드 하위문화의 군중 씬을 연출할 때, 매끈한 스타일링 대신 땀과 엉킨 머리카락 같은 원초적 질감을 전면에 배치한다.",
+  "context": "프란체스카 앨런은 라스베이거스 사하라 호텔의 제1회 미스 라푼젤 대회를 기록하며 신체와 일체화된 머리카락의 긴장을 포착했고, 에바니 프라우스토는 루마니아 민속 설화를 현대적 뷰티 비주얼로 재해석했다.",
+  "findings": [],
+  "keywords": [
+   "뷰티 사진",
+   "하위문화",
+   "초장발",
+   "신체 물질성"
+  ],
+  "evidence": "From the transmasc ballroom scene in Rio de Janeiro to long-hair competitions in Las Vegas and the pubic hair of women in Melbourne, this year’s standout photo stories travelled the globe",
+  "kind": "리스트·라운드업",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "한 해의 주요 뷰티 사진 스토리들을 묶어 소개하는 라운드업 기사로 구체적인 현장과 작업 맥락을 충실히 담았다.",
+  "v": 3,
+  "url": "https://www.dazeddigital.com/beauty/article/71579/1/dykes-mosh-pits-and-bushes-the-9-most-viewed-beauty-photo-stories-of-2026?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=dykes-mosh-pits-and-bushes-the-9-most-viewed-beauty-photo-stories-of-2026",
+  "original_title": "Dykes, mosh pits and bushes: The 9 most viewed beauty photo stories of 2026",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 4202,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-01 19:03",
+  "research": {
+   "entities": [
+    "Notting Hill Carnival",
+    "TransMaromba",
+    "Evanie Frausto",
+    "Francesca Allen",
+    "Mollie Mills"
+   ],
+   "questions": [
+    "2026년 뷰티 사진 스토리들이 다루는 하위문화와 정체성 표현 방식은 이전 세대와 어떤 차이점이 있는가?",
+    "전통적인 민속 문화나 특정 지역의 커뮤니티 행사가 현대 뷰티 트렌드와 미학에 어떻게 재해석되고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "라푼젤의 무게: 라스베이거스에서 마주한 초장발의 의식",
+     "url": "https://www.dazeddigital.com/beauty/article/71330/1/women-long-hair-miss-rapunzel-crowned-in-las-vegas-photos-francesca-allen?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photos-from-las-vegas-s-first-long-hair-beauty-contest"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "루마니아 야간 영혼의 물성, 머리카락으로 빚어낸 신화의 실루엣",
+     "url": "https://www.dazeddigital.com/beauty/article/71463/1/photos-hair-art-dark-magic-romanian-folklore-evanie-frausto-catinca-negut?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=these-photos-explore-the-dark-magic-of-romanian-folklore"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 694
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
