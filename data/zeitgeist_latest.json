@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02 00:49 KST",
+  "generated_at": "2027-01-02 05:19 KST",
   "period": "2026.12.26 - 2027.01.02",
-  "total_articles": 227,
+  "total_articles": 232,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 149
+      "count": 153
     },
     {
       "genre": "동시대 미술",
@@ -17,16 +17,22 @@
     },
     {
       "genre": "미디어 파사드·3D",
-      "count": 9
+      "count": 10
     }
   ],
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 18,
+      "count": 19,
       "previous_count": 15,
       "trend": "rising",
       "items": [
+        {
+          "title": "레이크사이드 갤러리 레지던스 / 아틀리에 에셸(Atelier Échelle)",
+          "url": "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
+          "image_url": "https://images.adsttc.com/media/images/67d3/28ce/5165/5001/7bc8/8ec5/large_jpg/lakeside-gallery-residence-atelier-echelle_1.jpg?1741891813",
+          "source_name": "ArchDaily"
+        },
         {
           "title": "CCA의 전시회 '알바로 시자의 도시 건설 접근법 탐구'가 2027년 2월까지 열립니다.",
           "url": "https://www.archdaily.com/1182366/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making",
@@ -44,12 +50,6 @@
           "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
           "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/2/1462019.png",
           "source_name": "Dazed"
-        },
-        {
-          "title": "한국 국립현대미술관, 관람객 수 기록 경신",
-          "url": "https://www.artforum.com/news/south-koreas-mmca-breaks-attendance-record-1234767121/",
-          "image_url": "https://www.artforum.com/wp-content/uploads/2026/12/MMCA_Seoul.jpg?w=650",
-          "source_name": "Artforum"
         }
       ]
     },
