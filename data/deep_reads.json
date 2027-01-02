@@ -692569,5 +692569,221 @@
   },
   "depth_raw": 4,
   "depth_v": 2
+ },
+ "dezeen.com/2027/01/02/soak-potting-shed-sauna": {
+  "title_ko": "런던 정원 속 석회암과 목재로 빚은 사우나 파빌리온",
+  "summary_ko": "건축 스튜디오 소크(Soak)가 빅토리아 시대 온실의 구조를 참조하여 런던의 정원에 파빌리온을 설계했다. 석회암 벽돌을 외벽으로 사용하고 내부에는 화분 보관 창고, 사우나, 샤워실을 배치하여 기능적 공간을 구성했다.",
+  "lens": "고전적인 온실의 비례를 석회암 벽돌이라는 육중한 물성으로 재해석하여 정원 속 사적인 휴식처를 구축했다.",
+  "why_now": "도시 정원 내부에 사적인 기능을 가진 독립 구조물을 배치하는 시도가 늘고 있다.",
+  "mechanism": "빅토리아 시대 온실의 유리와 철골 구조를 석회암 벽돌과 목재 프레임으로 치환하여 외부 환경 변화에 대응하는 견고한 쉘을 형성했다.",
+  "sensory": "석회암의 거친 표면 질감과 습기를 머금은 목재의 은은한 향이 대비되는 공간이다.",
+  "transfer": "사우나나 휴식 공간 연출 시 석회암의 밝은 톤과 목재의 수직 패턴을 활용해 빛의 투과율을 조절하는 샷을 설계한다.",
+  "context": "본 프로젝트를 수행한 건축 스튜디오 소크(Soak)에 대한 정보는 리서치 자료상 음악가와 혼동될 여지가 있어 추가적인 건축적 계보 확인이 어렵다.",
+  "findings": [],
+  "keywords": [
+   "석회암",
+   "파빌리온",
+   "정원건축",
+   "사우나"
+  ],
+  "evidence": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+  "kind": "프로젝트",
+  "depth": 2,
+  "grounding": "thin",
+  "depth_reason": "원문 본문을 확보하지 못해 프로젝트의 구체적인 구조적 장치와 설계 의도를 깊이 있게 분석하기 어렵다.",
+  "v": 3,
+  "url": "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/",
+  "original_title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+  "model": "gemini-3.1-flash-lite",
+  "source_chars": 0,
+  "fetch": "fetch_error:HTTPError",
+  "cliche_hits": [],
+  "read_at": "2027-01-02 23:27",
+  "research": {
+   "entities": [
+    "Soak"
+   ],
+   "questions": [
+    "빅토리아 시대 온실의 건축적 특징이 현대 파빌리온 설계에 어떻게 반영되었는가?",
+    "석회암 벽돌과 목재를 결합한 건축 방식이 사우나와 같은 습한 공간의 내구성에 어떤 영향을 주는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "SOAK - Official Website | Discover SOAK — Book Your Tickets Today",
+     "url": "http://www.soakmusic.co.uk/"
+    },
+    {
+     "n": 2,
+     "type": "Wikidata",
+     "title": "SOAK",
+     "url": "https://www.wikidata.org/wiki/Q19787238"
+    }
+   ],
+   "used": [],
+   "chars": 256
+  },
+  "depth_raw": 2,
+  "depth_v": 2
+ },
+ "archdaily.com/1190527/cities-by-decree-from-astana-to-alatau-inventing-kazakhstans-future": {
+  "title_ko": "정부령으로 세운 미래, 카자흐스탄의 신도시 알라타우와 아스타나",
+  "summary_ko": "카자흐스탄은 수도 아스타나를 건설한 경험을 바탕으로, 알마티 인근에 새로운 신도시 알라타우를 지정했다. 이 도시는 중앙아시아의 비즈니스와 기술 혁신 허브를 목표로 하며, 특별 헌법을 통해 투자자에게 예측 가능한 규제 환경과 행정 편의를 제공하는 국가 주도의 전략적 프로젝트다.",
+  "lens": "도시를 물리적 실체가 아닌 대통령령에 의한 법적 지위로 정의하고, 국가 주도의 행정 설계가 어떻게 공간의 미래를 강제하는지 관찰한다.",
+  "why_now": "국가 단위의 대규모 도시 기획이 물리적 인프라보다 법적·제도적 프레임을 우선시하는 동시대 도시 개발의 단면을 보여준다.",
+  "mechanism": "알라타우 시 당국이라는 별도의 독립적 관리 기구를 설치하여 국가 예산과 행정 절차를 중앙 집중적으로 운용하고, 특별 헌법을 통해 투자 유치를 위한 규제 특례를 제도화한다.",
+  "sensory": "거대한 물류 회랑과 공항 인근에 위치한 광활한 대지에, 아직 실체화되지 않은 도시의 이미지와 데이터가 겹쳐진 비현실적인 스케일감을 전달한다.",
+  "transfer": "도시의 외형보다 '법적 지위'나 '행정 구역'이라는 보이지 않는 프레임을 공간의 핵심으로 삼는 콘티를 구상할 때, 물리적 건축물 대신 문서와 도표를 공간의 레이어로 활용한다.",
+  "context": "카자흐스탄은 30년 전 수도를 아스타나로 이전하며 국가적 정체성을 재편한 바 있다. 이번 알라타우 프로젝트는 아스타나의 경험을 계승하되, 자원 중심의 국가 경제를 투자와 기술 혁신 중심으로 전환하려는 시도다.",
+  "findings": [
+   {
+    "text": "알라타우 시는 중앙아시아 최초로 특별 헌법에 의해 개발이 통제되는 도시다.",
+    "s": 1,
+    "quote": "It is the first city in Central Asia whose development is governed by a dedicated Constitutional Law."
+   },
+   {
+    "text": "알라타우 시 당국은 독립적인 국가 예산 관리자로서 인프라 개발과 장기 프로젝트를 전담한다.",
+    "s": 2,
+    "quote": "According to Bozumbayev, the Alatau City Authority will act as an independent administrator of national budget programs."
+   },
+   {
+    "text": "알라타우 시는 서유럽-서중국 국제 운송 회랑과 중부 국제 운송 경로에 접근할 수 있는 전략적 요충지에 위치한다.",
+    "s": 1,
+    "quote": "Access to the Western Europe-Western China international transport corridor. Access to the Middle (Trans-Caspian) International Transport Route (TITR)."
+   }
+  ],
+  "keywords": [
+   "신도시",
+   "도시행정",
+   "국가기획",
+   "카자흐스탄",
+   "특별법"
+  ],
+  "evidence": "In January 2024, Kazakhstan officially established a new city: Alatau.",
+  "kind": "뉴스·이슈",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "국가 주도의 신도시 개발이라는 거시적 현상을 법적, 행정적 메커니즘 중심으로 분석하여 정보의 밀도가 높다.",
+  "v": 3,
+  "url": "https://www.archdaily.com/1190527/cities-by-decree-from-astana-to-alatau-inventing-kazakhstans-future",
+  "original_title": "Cities by Decree: From Astana to Alatau, Inventing Kazakhstan's Future",
+  "model": "gemini-3.1-flash-lite-preview",
+  "source_chars": 1245,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-02 23:27",
+  "research": {
+   "entities": [
+    "Astana",
+    "Alatau",
+    "Almaty"
+   ],
+   "questions": [
+    "카자흐스탄 정부가 아스타나에 이어 알라타우를 신도시로 지정한 경제적, 정치적 배경은 무엇인가?",
+    "국가 주도의 신도시 건설이 카자흐스탄의 도시화 과정과 지역 균형 발전에 어떤 영향을 미치고 있는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "공식·1차",
+     "title": "Why Alatau City",
+     "url": "https://alataucity.kz/en/why-alatau.html?utm_medium=website&utm_source=archdaily.com"
+    },
+    {
+     "n": 2,
+     "type": "공식·1차",
+     "title": "Kazakhstan to Create Alatau City Authority to Oversee Special-Status City - The Astana Tim",
+     "url": "https://astanatimes.com/2026/03/kazakhstan-to-create-alatau-city-authority-to-oversee-special-status-city/?utm_medium=website&utm_source=archdaily.com"
+    }
+   ],
+   "used": [
+    1,
+    2
+   ],
+   "chars": 5200
+  },
+  "depth_raw": 3,
+  "depth_v": 2
+ },
+ "leibal.com/interiors/rosa-blanca": {
+  "title_ko": "멕시코시티의 천공 블록과 사막의 모래빛으로 구축한 저택, 로사 블랑카",
+  "summary_ko": "미니마 홈즈가 미국 애리조나주 스코츠데일에 설계한 사막 저택 로사 블랑카는 멕시코시티에서 제작된 맞춤형 천공 블록 스크린으로 진입부를 가린다. 외벽은 주변의 자생 초원과 어우러지는 따뜻한 모래빛 스코코로 마감되었고, 내부에는 수평 결의 트래버틴과 백참나무를 적용했다.",
+  "lens": "사막의 강한 태양광을 천공 블록과 결이 살아있는 석재로 여과해 실내로 끌어들인다.",
+  "why_now": "외부 시선을 완벽히 차단하면서도 자연광의 입체적인 변화를 실내로 들여오는 정교한 파사드 설계가 주목받고 있다.",
+  "mechanism": "멕시코시티에서 제작된 천공 블록이 낮에는 햇빛을 걸러내고 저녁에는 측광을 받아 벽의 깊이감을 더한다.",
+  "sensory": "따뜻한 모래빛 스코코와 수평 결을 드러낸 트래버틴 석재, 산화된 금속 후드가 이루는 차분한 물성의 대비.",
+  "transfer": "공간 촬영이나 세트 콘티에서 측면광을 활용해 타공 패턴과 석재의 질감을 극대화하는 앵글로 구성한다.",
+  "context": "미니마 홈즈가 미국 스코츠데일에 선보인 이 주택은 사막 기후의 환경 조건에 대응하는 지역 맞춤형 자재와 정제된 수평선을 보여준다.",
+  "findings": [
+   {
+    "text": "미니마 홈즈가 미국 스코츠데일에 설계한 주택 로사 블랑카는 멕시코시티에서 제작한 맞춤형 블록 스크린을 통해 가려진 진입부로 시작된다.",
+    "s": 2,
+    "quote": "미니마 홈즈(MINIMA Homes)가 미국 스코츠데일에 설계한 주택 '로사 블랑카'는 멕시코시티에서 제작한 맞춤형 블록 스크린을 통해 가려진 진입부로 시작된다."
+   },
+   {
+    "text": "내부에는 결이 살아있는 트래버틴과 백참나무 수납장, 산화된 금속 후드를 배치했다.",
+    "s": 2,
+    "quote": "내부에는 결이 살아있는 트래버틴과 백참나무 수납장, 산화된 금속 후드를 배치했으며"
+   }
+  ],
+  "keywords": [
+   "사막건축",
+   "천공블록",
+   "트래버틴",
+   "미니마홈즈",
+   "파사드스크린"
+  ],
+  "evidence": "The block that screens the front of Rosa Blanca was made in Mexico City for this one house.",
+  "kind": "프로젝트",
+  "depth": 3,
+  "grounding": "full",
+  "depth_reason": "사막 기후에 대응하는 맞춤형 천공 블록과 석재의 활용이 돋보이나 단일 주택 소개 범위를 넘지 않는다.",
+  "v": 3,
+  "url": "https://leibal.com/interiors/rosa-blanca/",
+  "original_title": "Rosa Blanca",
+  "model": "gemini-3.5-flash-lite",
+  "source_chars": 2158,
+  "fetch": "ok",
+  "cliche_hits": [],
+  "read_at": "2027-01-02 23:27",
+  "research": {
+   "entities": [
+    "MINIMA Homes",
+    "Rosa Blanca",
+    "Scottsdale",
+    "Mexico City"
+   ],
+   "questions": [
+    "MINIMA Homes가 설계한 'Rosa Blanca' 주택의 건축적 특징과 디자인 철학은 무엇인가?",
+    "사막 기후인 애리조나 스코츠데일 지역의 환경적 특성을 극복하기 위해 어떤 건축 자재와 기법이 사용되었는가?"
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "type": "Wikidata",
+     "title": "Rosa Blanca",
+     "url": "https://www.wikidata.org/wiki/Q20130770"
+    },
+    {
+     "n": 2,
+     "type": "RE:COLLECTION 과거 기사",
+     "title": "멕시코시티의 맞춤형 블록과 모래빛 스코츠데일 주택, 로사 블랑카",
+     "url": "https://minimalissimo.com/articles/rosa-blanca-by-minima-homes"
+    },
+    {
+     "n": 3,
+     "type": "학술·비평",
+     "title": "War, Home, and Permanent Exile: Theodor Adorno’s Minima Moralia and William Spanos’s In th",
+     "url": "https://doi.org/10.1215/01903659-2828242"
+    }
+   ],
+   "used": [
+    2
+   ],
+   "chars": 1160
+  },
+  "depth_raw": 3,
+  "depth_v": 2
  }
 }
