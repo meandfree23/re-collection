@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-02 11:01 KST",
+  "generated_at": "2027-01-02 18:30 KST",
   "period": "2026.12.26 - 2027.01.02",
-  "total_articles": 234,
+  "total_articles": 241,
   "genre_breakdown": [
     {
       "genre": "공간·건축",
-      "count": 154
+      "count": 159
     },
     {
       "genre": "동시대 미술",
-      "count": 46
+      "count": 47
     },
     {
       "genre": "아방가르드 패션",
-      "count": 24
+      "count": 25
     },
     {
       "genre": "미디어 파사드·3D",
@@ -23,10 +23,16 @@
   "themes": [
     {
       "keyword": "박물관·전시",
-      "count": 19,
+      "count": 20,
       "previous_count": 15,
       "trend": "rising",
       "items": [
+        {
+          "title": "At MASS MoCA, French artist Laurent Grasso illustrates worlds both familiar and alien",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/at-mass-moca-french-artist-laurent-grasso-illustrates-worlds-both-familiar-and-alien",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/uth2fXfBdpzfTWNLHKLCvF-1920-80.jpg",
+          "source_name": "Wallpaper*"
+        },
         {
           "title": "레이크사이드 갤러리 레지던스 / 아틀리에 에셸(Atelier Échelle)",
           "url": "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
@@ -44,12 +50,38 @@
           "url": "https://www.wallpaper.com/art/exhibitions-shows/chidy-wayne-explores-the-anatomy-of-identity-and-inheritance-in-his-latest-new-york-exhibition",
           "image_url": "https://cdn.mos.cms.futurecdn.net/phTpduwAWfNXcvGmBz9VvF-1920-80.jpg",
           "source_name": "Wallpaper*"
+        }
+      ]
+    },
+    {
+      "keyword": "콘크리트 물성",
+      "count": 5,
+      "previous_count": 3,
+      "trend": "rising",
+      "items": [
+        {
+          "title": "rotated wooden panels wrap public restroom by XBTW among trees in china",
+          "url": "https://www.designboom.com/architecture/rotated-wooden-panels-public-restroom-xbtw-office-trees-china/",
+          "image_url": "https://www.designboom.com/wp-content/dbsub/465164/2026-11-24/shell-west-park-public-restroom-1-6b053003aac89.jpg",
+          "source_name": "Designboom Architecture"
         },
         {
-          "title": "박물관에서의 밤: 갤러리가 언제부터 새로운 클럽이 되었을까요?",
-          "url": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs",
-          "image_url": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/2/1462019.png",
-          "source_name": "Dazed"
+          "title": "블록 하우스 / mf+arquitetos",
+          "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
+          "image_url": "https://images.adsttc.com/media/images/6b2c/264f/5068/a657/02b8/9b53/large_jpg/casa-bloco-mf-plus-arquitetos_20.jpg?1798055559",
+          "source_name": "ArchDaily"
+        },
+        {
+          "title": "타원형 천창을 통해 야마자키 겐타로의 도쿄 콘크리트 예배당으로 울창한 일본식 정원이 들어옵니다.",
+          "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-02.jpg",
+          "source_name": "Designboom Architecture"
+        },
+        {
+          "title": "콘크리트의 아름다움: 대만 디자이너 22STUDIO가 산업 자재를 고급스럽게 변신시키다",
+          "url": "https://www.wallpaper.com/tech/the-beauty-of-concrete-taiwanese-designers-22studio-elevate-an-industrial-material",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/F4U3SJFBX8YWuxTdruGzXK-1920-80.jpg",
+          "source_name": "Wallpaper*"
         }
       ]
     },
@@ -178,38 +210,6 @@
           "url": "https://www.wallpaper.com/art/photography/revisit-the-top-ten-photography-stories-of-the-year",
           "image_url": "https://cdn.mos.cms.futurecdn.net/gL38sfdDtpYtSFJAsbxkRQ-1920-80.jpg",
           "source_name": "Wallpaper*"
-        }
-      ]
-    },
-    {
-      "keyword": "콘크리트 물성",
-      "count": 4,
-      "previous_count": 3,
-      "trend": "steady",
-      "items": [
-        {
-          "title": "블록 하우스 / mf+arquitetos",
-          "url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
-          "image_url": "https://images.adsttc.com/media/images/6b2c/264f/5068/a657/02b8/9b53/large_jpg/casa-bloco-mf-plus-arquitetos_20.jpg?1798055559",
-          "source_name": "ArchDaily"
-        },
-        {
-          "title": "타원형 천창을 통해 야마자키 겐타로의 도쿄 콘크리트 예배당으로 울창한 일본식 정원이 들어옵니다.",
-          "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-02.jpg",
-          "source_name": "Designboom Architecture"
-        },
-        {
-          "title": "콘크리트의 아름다움: 대만 디자이너 22STUDIO가 산업 자재를 고급스럽게 변신시키다",
-          "url": "https://www.wallpaper.com/tech/the-beauty-of-concrete-taiwanese-designers-22studio-elevate-an-industrial-material",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/F4U3SJFBX8YWuxTdruGzXK-1920-80.jpg",
-          "source_name": "Wallpaper*"
-        },
-        {
-          "title": "5 Sólidos, 메데인 위 언덕에 자리한 주택을 위한 '역동적인 경험' 창조",
-          "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/casa-flecto_5-solidos_dezeen_sq1-1024x1024.jpg",
-          "source_name": "Dezeen"
         }
       ]
     }
